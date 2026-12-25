@@ -1,0 +1,123 @@
+{
+ "app": "الباطنة",
+ "version": "1.0.0",
+ "sections": [
+  {
+   "id": "heart",
+   "name": "القلب",
+   "name_en": "Cardiology",
+   "icon": "❤️",
+   "desc": "الأمراض القلبية: الإكليلية، قصور القلب، النظم، الصمامات، الخلقية والالتهابية",
+   "count": 20,
+   "complete_count": 10
+  },
+  {
+   "id": "chest",
+   "name": "الصدر (الجهاز التنفسي)",
+   "name_en": "Chest / Respiratory",
+   "icon": "🫁",
+   "desc": "الربو، COPD، الالتهابات الرئوية، الانصمام، الجنبيات والسل",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "git",
+   "name": "الهضمي والكبد",
+   "name_en": "GIT & Hepatology",
+   "icon": "🧫",
+   "desc": "المريء والمعدة، الأمعاء، الكبد والبنكرياس والقنوات الصفراوية",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "neuro",
+   "name": "الأعصاب",
+   "name_en": "Neurology",
+   "icon": "🧠",
+   "desc": "الجلطات، الصرع، الصداع، أمراض العضلات والأعصاب المحيطية",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "rheum",
+   "name": "الروماتيزم",
+   "name_en": "Rheumatology",
+   "icon": "🦴",
+   "desc": "الروماتويد، الذئبة، النقرس، الفقارية والتهابات المفاصل",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "blood",
+   "name": "الدم",
+   "name_en": "Hematology",
+   "icon": "🩸",
+   "desc": "فقر الدم، الثلاسيميا والمنجلية، اللوكيميا، اللمفوما والتخثر",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "renal",
+   "name": "الكلى",
+   "name_en": "Nephrology",
+   "icon": "🫘",
+   "desc": "القصور الكلوي، المتلازمات الكلوية، الالتهابات والحصوات",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "endocrine",
+   "name": "الغدد",
+   "name_en": "Endocrinology",
+   "icon": "⚗️",
+   "desc": "السكري ومضاعفاته، الدرقية، الكظرية، النخامية والكالسيوم",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "infectious",
+   "name": "المعدية",
+   "name_en": "Infectious Diseases",
+   "icon": "🦠",
+   "desc": "الإنتان، الحميات، الملاريا، التيفود، البروسيلا، HIV والالتهابات",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "oncology",
+   "name": "الأورام",
+   "name_en": "Oncology",
+   "icon": "🎗️",
+   "desc": "سرطانات الرئة والثدي والقولون، الدم، الطوارئ والرعاية التلطيفية",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "fluids",
+   "name": "السوائل والكهرباء والحمضية",
+   "name_en": "Fluids, Electrolytes & Acid-Base",
+   "icon": "💧",
+   "desc": "الصوديوم، البوتاسيوم، الكالسيوم، الحماض والقلاء والسوائل الوريدية",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "emergency",
+   "name": "الطوارئ والعناية",
+   "name_en": "Emergency & ICU",
+   "icon": "🚨",
+   "desc": "الصدمات، الإنعاش، التسمم، الفشل التنفسي، الحالات الحرجة",
+   "count": 20,
+   "complete_count": 0
+  },
+  {
+   "id": "cases",
+   "name": "الحالات المتكاملة",
+   "name_en": "Integrated Cases",
+   "icon": "🧩",
+   "desc": "حالات سريرية متكاملة تربط الأقسام: قصة، فحص، تحاليل، تشخيص وخطة",
+   "count": 20,
+   "complete_count": 0
+  }
+ ]
+}

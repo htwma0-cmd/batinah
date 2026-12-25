@@ -1,0 +1,57 @@
+{
+ "id": "",
+ "name": "",
+ "name_en": "",
+ "complete": false,
+ "source": "",
+ "definition": "",
+ "physiology": [],
+ "symptoms": [],
+ "exam": [
+  {
+   "title": "",
+   "text": ""
+  }
+ ],
+ "investigations": [
+  {
+   "title": "",
+   "text": ""
+  }
+ ],
+ "ddx": [
+  {
+   "name": "",
+   "why": ""
+  }
+ ],
+ "treatment": [
+  {
+   "title": "",
+   "text": ""
+  }
+ ],
+ "cases": [
+  {
+   "title": "",
+   "story": "",
+   "findings": "",
+   "dx": "",
+   "plan": ""
+  }
+ ],
+ "mcq": [
+  {
+   "q": "",
+   "options": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "answer": 0,
+   "explain": ""
+  }
+ ],
+ "refs": []
+}
