@@ -10,33 +10,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download chest.json from release asset
-        run: curl -fsSL --retry 3 -o data/chest.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/chest.json"
-      - name: Validate chest.json
-        run: |
-          sha256sum -c <<< "a674c1688caa86515ac50d95af78deee6dd02f2f0c1ab6668fe60a06d3ce02ac  data/chest.json"
-          python3 -c "import json;d=json.load(open('data/chest.json'));print('count',d['count'],'diseases',len(d['diseases']),'mcq',sum(len(x.get('mcq',[])) for x in d['diseases']),'cases',sum(len(x.get('cases',[])) for x in d['diseases']))"
-      - name: Update section count and bump shell cache
+      - name: Patch app.js to accept {en, ar} fields
         run: |
           python3 - <<'PY'
-          import json
-          chest = json.load(open('data/chest.json', encoding='utf-8'))
-          done = sum(1 for x in chest['diseases'] if x.get('complete'))
-          p = 'data/sections.json'
-          d = json.load(open(p, encoding='utf-8'))
-          for sec in d['sections']:
-              if sec['id'] == 'chest':
-                  sec['complete_count'] = done
-          open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+          p = 'app.js'
+          s = open(p, encoding='utf-8').read()
+          old = "  function loadSection(sid) {\n    if (S.sections[sid]) return Promise.resolve(S.sections[sid]);\n    return fetchJson('./data/' + sid + '.json').then(function (d) { S.sections[sid] = d; return d; });\n  }"
+          if 'function loc(v)' not in s and old in s:
+              new = "  function loc(v) {\n    if (Array.isArray(v)) return v.map(loc);\n    if (v && typeof v === 'object') {\n      var ks = Object.keys(v);\n      if (ks.length && ks.every(function (k) { return k === 'ar' || k === 'en'; })) return v.ar || v.en || '';\n      var r = {};\n      ks.forEach(function (k) { r[k] = loc(v[k]); });\n      return r;\n    }\n    return v;\n  }\n  function loadSection(sid) {\n    if (S.sections[sid]) return Promise.resolve(S.sections[sid]);\n    return fetchJson('./data/' + sid + '.json').then(function (d) { d.diseases = (d.diseases || []).map(loc); S.sections[sid] = d; return d; });\n  }"
+              open(p, 'w', encoding='utf-8').write(s.replace(old, new, 1))
+              print('app.js patched')
+          else:
+              print('app.js already patched or anchor missing')
           sw = open('sw.js', encoding='utf-8').read()
-          sw = sw.replace('batinah-shell-v1.0.0', 'batinah-shell-v1.1.0')
+          sw = sw.replace('batinah-shell-v1.0.0', 'batinah-shell-v1.1.1').replace('batinah-shell-v1.1.0', 'batinah-shell-v1.1.1')
           open('sw.js', 'w', encoding='utf-8').write(sw)
-          print('chest complete:', done)
           PY
-      - name: Commit chest data
+      - name: Commit app fix
         run: |
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/chest.json data/sections.json sw.js
-          git commit -m "chest: full 20 diseases EN+AR" || echo "nothing to commit"
+          git add app.js sw.js
+          git commit -m "chest: app renders bilingual {en,ar} fields (Arabic first)" || echo "nothing to commit"
           git push
