@@ -1,0 +1,23 @@
+name: import-chest
+on:
+  push:
+    paths:
+      - '.github/workflows/import-chest.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download chest.json
+        run: curl -fsSL --retry 3 -o data/chest.json "[[file-download-link-HGMU]]"
+      - name: Validate
+        run: python3 -c "import json;d=json.load(open('data/chest.json'));print('count',d['count'],'diseases',len(d['diseases']),'mcq',sum(len(x.get('mcq',[])) for x in d['diseases']),'cases',sum(len(x.get('cases',[])) for x in d['diseases']))"
+      - name: Commit chest data
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/chest.json
+          git commit -m "chest: full 20 diseases EN+AR" || echo "nothing to commit"
+          git push
