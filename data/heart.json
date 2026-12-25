@@ -11,6 +11,7 @@
  "diseases": [
   {
    "id": "acute-coronary-syndrome",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome",
    "name": "المتلازمة الإكليلية الحادة",
    "name_en": "Acute Coronary Syndrome",
    "complete": true,
@@ -417,6 +418,7 @@
   },
   {
    "id": "heart-failure",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=heart-failure",
    "name": "قصور القلب",
    "name_en": "Heart Failure",
    "complete": true,
@@ -833,6 +835,7 @@
   },
   {
    "id": "atrial-fibrillation",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=atrial-fibrillation",
    "name": "الرجفان الأذيني",
    "name_en": "Atrial Fibrillation",
    "complete": true,
@@ -1249,6 +1252,7 @@
   },
   {
    "id": "aortic-stenosis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=aortic-stenosis",
    "name": "ضيق الصمام الأبهري",
    "name_en": "Aortic Stenosis",
    "complete": true,
@@ -1655,6 +1659,7 @@
   },
   {
    "id": "infective-endocarditis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=infective-endocarditis",
    "name": "التهاب الشغاف العدوائي",
    "name_en": "Infective Endocarditis",
    "complete": true,
@@ -2061,6 +2066,7 @@
   },
   {
    "id": "acute-pericarditis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=acute-pericarditis",
    "name": "التهاب التامور الحاد",
    "name_en": "Acute Pericarditis",
    "complete": true,
@@ -2467,6 +2473,7 @@
   },
   {
    "id": "rheumatic-fever",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=rheumatic-fever",
    "name": "الحمى الروماتزمية",
    "name_en": "Rheumatic Fever",
    "complete": true,
@@ -2873,6 +2880,7 @@
   },
   {
    "id": "kawasaki-disease",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=kawasaki-disease",
    "name": "مرض كاواساكي",
    "name_en": "Kawasaki Disease",
    "complete": true,
@@ -3279,6 +3287,7 @@
   },
   {
    "id": "vsd",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=vsd",
    "name": "عيب الحاجز البطيني",
    "name_en": "Ventricular Septal Defect",
    "complete": true,
@@ -3685,6 +3694,7 @@
   },
   {
    "id": "tetralogy-of-fallot",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=tetralogy-of-fallot",
    "name": "رباعية فالو",
    "name_en": "Tetralogy of Fallot",
    "complete": true,
@@ -4091,6 +4101,7 @@
   },
   {
    "id": "hypertension",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=hypertension",
    "name": "ارتفاع ضغط الدم الشرياني",
    "name_en": "Hypertension",
    "complete": true,
@@ -4507,6 +4518,7 @@
   },
   {
    "id": "dyslipidaemia",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=dyslipidaemia",
    "name": "اضطراب شحوم الدم",
    "name_en": "Dyslipidaemia",
    "complete": true,
@@ -4913,6 +4925,7 @@
   },
   {
    "id": "dilated-cardiomyopathy",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=dilated-cardiomyopathy",
    "name": "اعتلال العضلة القلبية المتوسّع",
    "name_en": "Dilated Cardiomyopathy",
    "complete": true,
@@ -5319,6 +5332,7 @@
   },
   {
    "id": "hypertrophic-cardiomyopathy",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=hypertrophic-cardiomyopathy",
    "name": "اعتلال العضلة القلبية الضخامي",
    "name_en": "Hypertrophic Cardiomyopathy",
    "complete": true,
@@ -5725,6 +5739,7 @@
   },
   {
    "id": "myocarditis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=myocarditis",
    "name": "التهاب العضلة القلبية",
    "name_en": "Myocarditis",
    "complete": true,
@@ -6131,6 +6146,7 @@
   },
   {
    "id": "mitral-stenosis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=mitral-stenosis",
    "name": "ضيق الصمام التاجي",
    "name_en": "Mitral Stenosis",
    "complete": true,
@@ -6537,6 +6553,7 @@
   },
   {
    "id": "mitral-regurgitation",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=mitral-regurgitation",
    "name": "القلس التاجي",
    "name_en": "Mitral Regurgitation",
    "complete": true,
@@ -6943,6 +6960,7 @@
   },
   {
    "id": "aortic-regurgitation",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=aortic-regurgitation",
    "name": "القلس الأبهري",
    "name_en": "Aortic Regurgitation",
    "complete": true,
@@ -7349,6 +7367,7 @@
   },
   {
    "id": "pulmonary-stenosis",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=pulmonary-stenosis",
    "name": "ضيق الصمام الرئوي",
    "name_en": "Pulmonary Stenosis",
    "complete": true,
@@ -7755,6 +7774,7 @@
   },
   {
    "id": "coarctation-of-aorta",
+   "model3d": "batinah3d/viewer.html?section=heart&disease=coarctation-of-aorta",
    "name": "تضيّق الأبهر النازل",
    "name_en": "Coarctation of the Aorta",
    "complete": true,
