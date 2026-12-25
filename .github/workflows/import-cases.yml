@@ -1,0 +1,56 @@
+name: import-cases
+on:
+  push:
+    paths:
+      - '.github/workflows/import-cases.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download cases.json from release v1.0.0
+        run: curl -fsSL -o /tmp/cases.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/cases.json
+      - name: Verify sha256 against release asset digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          API_DIGEST=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/htwma0-cmd/batinah/releases/tags/v1.0.0 | python3 -c "import sys,json; d=json.load(sys.stdin); print(next(a['digest'] for a in d['assets'] if a['name']=='cases.json'))")
+          GOT="sha256:$(sha256sum /tmp/cases.json | cut -d' ' -f1)"
+          EXPECTED="sha256:41930b2f8d3c6bdf7d8346aaf13832dbf594ca23a94594f1e9d537e0a3455a1b"
+          echo "api=$API_DIGEST got=$GOT"
+          test "$API_DIGEST" = "$EXPECTED"
+          test "$GOT" = "$API_DIGEST"
+      - name: Install data/cases.json, update sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json, re, shutil
+          shutil.copyfile('/tmp/cases.json', 'data/cases.json')
+          d = json.load(open('data/cases.json', encoding='utf-8'))
+          assert d.get('count') == 20 and d.get('complete_count') == 20 and len(d['diseases']) == 20, 'cases.json invalid'
+          assert all(x.get('complete') is True for x in d['diseases']), 'incomplete diseases'
+          s = json.load(open('data/sections.json', encoding='utf-8'))
+          for sec in s['sections']:
+              if sec['id'] == 'cases':
+                  sec['complete_count'] = 20
+          assert len(s['sections']) == 13 and all(sec['complete_count'] == sec['count'] for sec in s['sections']), 'not all sections complete'
+          with open('data/sections.json', 'w', encoding='utf-8') as f:
+              json.dump(s, f, ensure_ascii=False, indent=1)
+              f.write('\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          sw2 = re.sub(r"batinah-shell-v[0-9]+\.[0-9]+\.[0-9]+", "batinah-shell-v1.2.2", sw)
+          assert 'batinah-shell-v1.2.2' in sw2, 'sw version not bumped'
+          open('sw.js', 'w', encoding='utf-8').write(sw2)
+          print('sections complete total:', sum(x['complete_count'] for x in s['sections']))
+          PY
+      - name: Commit, push and remove workflow
+        run: |
+          set -e
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/import-cases.yml
+          git add data/cases.json data/sections.json sw.js
+          git commit -m "cases: import full section (20 topics, 40 cases, 80 MCQ) · 13/13 sections · sw v1.2.2"
+          git push
