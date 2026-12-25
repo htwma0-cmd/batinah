@@ -108,7 +108,7 @@
    "icon": "🚨",
    "desc": "الصدمات، الإنعاش، التسمم، الفشل التنفسي، الحالات الحرجة",
    "count": 20,
-   "complete_count": 0
+   "complete_count": 20
   },
   {
    "id": "cases",
