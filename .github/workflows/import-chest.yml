@@ -10,10 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download chest.json
-        run: curl -fsSL --retry 3 -o data/chest.json "[[file-download-link-HGMU]]"
+      - name: Download chest.json from release asset
+        run: curl -fsSL --retry 3 -o data/chest.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/chest.json"
       - name: Validate
-        run: python3 -c "import json;d=json.load(open('data/chest.json'));print('count',d['count'],'diseases',len(d['diseases']),'mcq',sum(len(x.get('mcq',[])) for x in d['diseases']),'cases',sum(len(x.get('cases',[])) for x in d['diseases']))"
+        run: |
+          sha256sum -c <<< "a674c1688caa86515ac50d95af78deee6dd02f2f0c1ab6668fe60a06d3ce02ac  data/chest.json"
+          python3 -c "import json;d=json.load(open('data/chest.json'));print('count',d['count'],'diseases',len(d['diseases']),'mcq',sum(len(x.get('mcq',[])) for x in d['diseases']),'cases',sum(len(x.get('cases',[])) for x in d['diseases']))"
       - name: Commit chest data
         run: |
           git config user.name "batinah-bot"
