@@ -1,0 +1,49 @@
+name: import-inf
+on:
+  push:
+    paths:
+      - '.github/workflows/import-inf.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install infectious.json with sha256 check
+        run: |
+          set -euo pipefail
+          EXPECTED="428f08b7efe14ac38a9ffe41de9b8b9a8d80dbcccf9b180566b4c31b7c61626b"
+          CUR="$(sha256sum data/infectious.json | cut -d' ' -f1)"
+          if [ "$CUR" = "$EXPECTED" ]; then
+            echo "data/infectious.json already matches digest; skipping install"
+          else
+            curl -fsSL -o /tmp/infectious.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/infectious.json"
+            ACT="$(sha256sum /tmp/infectious.json | cut -d' ' -f1)"
+            echo "downloaded sha256: $ACT"
+            if [ "$ACT" != "$EXPECTED" ]; then
+              echo "sha256 mismatch: expected $EXPECTED"
+              exit 1
+            fi
+            cp /tmp/infectious.json data/infectious.json
+            python3 - <<'PY'
+          import json
+          p = 'data/sections.json'
+          d = json.load(open(p, encoding='utf-8'))
+          for s in d['sections']:
+              if s.get('id') == 'infectious':
+                  s['complete_count'] = 20
+          open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          sw = sw.replace('batinah-shell-v1.1.4', 'batinah-shell-v1.1.5')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          PY
+          fi
+      - name: Commit and remove workflow
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q --ignore-unmatch .github/workflows/import-inf.yml
+          git add data/infectious.json data/sections.json sw.js
+          git commit -m "infectious: full 20 diseases EN+AR" || echo "nothing to commit"
+          git push
