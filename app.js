@@ -69,9 +69,20 @@
   function loadIndex() {
     return fetchJson('./data/sections.json').then(function (d) { S.index = d; });
   }
+  function loc(v) {
+    if (Array.isArray(v)) return v.map(loc);
+    if (v && typeof v === 'object') {
+      var ks = Object.keys(v);
+      if (ks.length && ks.every(function (k) { return k === 'ar' || k === 'en'; })) return v.ar || v.en || '';
+      var r = {};
+      ks.forEach(function (k) { r[k] = loc(v[k]); });
+      return r;
+    }
+    return v;
+  }
   function loadSection(sid) {
     if (S.sections[sid]) return Promise.resolve(S.sections[sid]);
-    return fetchJson('./data/' + sid + '.json').then(function (d) { S.sections[sid] = d; return d; });
+    return fetchJson('./data/' + sid + '.json').then(function (d) { d.diseases = (d.diseases || []).map(loc); S.sections[sid] = d; return d; });
   }
   function loadAllSections() {
     if (!S.index) return Promise.resolve();
