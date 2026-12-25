@@ -1,0 +1,47 @@
+name: import-onc
+on:
+  push:
+    paths:
+      - '.github/workflows/import-onc.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify oncology.json
+        run: |
+          set -e
+          curl -sSL -o /tmp/oncology.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/oncology.json"
+          echo "043097fbe5f2f1bb62898cc505bac31ea8bbe19b0bc58e6f5b974bec5fbfbab2  /tmp/oncology.json" | sha256sum -c -
+          cp /tmp/oncology.json data/oncology.json
+          ls -l data/oncology.json
+      - name: Update sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json
+          p = 'data/sections.json'
+          d = json.load(open(p, encoding='utf-8'))
+          for s in d['sections']:
+              if s['id'] == 'oncology':
+                  s['complete_count'] = 20
+          json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          sw = open('sw.js', encoding='utf-8').read()
+          sw = sw.replace('batinah-shell-v1.1.7', 'batinah-shell-v1.1.8')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          print([ (s['id'], s['complete_count']) for s in d['sections'] ])
+          PY
+          head -3 sw.js
+      - name: Commit import
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oncology.json data/sections.json sw.js
+          git commit -m "oncology: full 20 diseases EN+AR"
+          git push
+      - name: Remove temporary workflow
+        run: |
+          git rm .github/workflows/import-onc.yml
+          git commit -m "chore: remove import-onc workflow"
+          git push
