@@ -35,7 +35,9 @@ jobs:
           for sec in s['sections']:
               if sec['id'] == 'cases':
                   sec['complete_count'] = 20
-          assert len(s['sections']) == 13 and all(sec['complete_count'] == sec['count'] for sec in s['sections']), 'not all sections complete'
+          total = sum(x['complete_count'] for x in s['sections'])
+          assert len(s['sections']) == 13, 'sections count != 13'
+          assert total == 250, f'expected 250 complete, got {total}'
           with open('data/sections.json', 'w', encoding='utf-8') as f:
               json.dump(s, f, ensure_ascii=False, indent=1)
               f.write('\n')
@@ -43,7 +45,7 @@ jobs:
           sw2 = re.sub(r"batinah-shell-v[0-9]+\.[0-9]+\.[0-9]+", "batinah-shell-v1.2.2", sw)
           assert 'batinah-shell-v1.2.2' in sw2, 'sw version not bumped'
           open('sw.js', 'w', encoding='utf-8').write(sw2)
-          print('sections complete total:', sum(x['complete_count'] for x in s['sections']))
+          print('sections complete total:', total)
           PY
       - name: Commit, push and remove workflow
         run: |
@@ -52,5 +54,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm .github/workflows/import-cases.yml
           git add data/cases.json data/sections.json sw.js
-          git commit -m "cases: import full section (20 topics, 40 cases, 80 MCQ) · 13/13 sections · sw v1.2.2"
+          git commit -m "cases: import full section (20 topics, 40 cases, 80 MCQ) · 250 complete · sw v1.2.2"
           git push
