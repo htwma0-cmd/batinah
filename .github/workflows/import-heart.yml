@@ -1,0 +1,64 @@
+name: import-heart
+on:
+  push:
+    paths:
+      - '.github/workflows/import-heart.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download heart.json and verify sha256 against release asset digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/heart.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/heart.json"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/htwma0-cmd/batinah/releases/tags/v1.0.0" -o /tmp/release.json
+          EXP=$(python3 -c "import json; d=json.load(open('/tmp/release.json')); print([a['digest'] for a in d['assets'] if a['name']=='heart.json'][0].split(':')[-1])")
+          ACT=$(sha256sum /tmp/heart.json | cut -d' ' -f1)
+          echo "release digest sha256: $EXP"
+          echo "downloaded   sha256: $ACT"
+          test "$EXP" = "cf9b78df6e646b3128446546bd841fe98f54abaf266a6c4f475db56403faecad"
+          test "$ACT" = "$EXP"
+          cp /tmp/heart.json data/heart.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('data/heart.json', encoding='utf-8'))
+          assert d['section']['id'] == 'heart'
+          assert len(d['diseases']) == 20
+          assert all(x.get('complete') for x in d['diseases'])
+          print('heart.json ok:', len(d['diseases']), 'diseases, all complete')
+          PY
+      - name: Update sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json
+          p = 'data/sections.json'
+          d = json.load(open(p, encoding='utf-8'))
+          hit = False
+          for s in d['sections']:
+              if s['id'] == 'heart':
+                  s['complete_count'] = 20
+                  hit = True
+          assert hit
+          with open(p, 'w', encoding='utf-8') as f:
+              json.dump(d, f, ensure_ascii=False, indent=1)
+              f.write('\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          assert 'batinah-shell-v1.2.2' in sw or 'batinah-shell-v1.2.3' in sw
+          sw = sw.replace('batinah-shell-v1.2.2', 'batinah-shell-v1.2.3')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          print('sections heart=20, sw -> batinah-shell-v1.2.3')
+          PY
+      - name: Commit and remove workflow
+        run: |
+          set -euo pipefail
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/heart.json data/sections.json sw.js
+          git rm .github/workflows/import-heart.yml
+          git commit -m "heart: full 20 diseases (EN+AR) + sections heart 20/20 + sw v1.2.3"
+          git push
