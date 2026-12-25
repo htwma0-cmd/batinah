@@ -1,0 +1,45 @@
+name: import-fluids
+on:
+  push:
+    paths:
+      - '.github/workflows/import-fluids.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download asset and verify sha256
+        run: |
+          curl -sSL -o fluids.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/fluids.json
+          echo "f4b8b8a7190fa47aa171fe34c043538541aca48eddfc76f80d868cc5cc640982  fluids.json" | sha256sum -c -
+          cp fluids.json data/fluids.json
+      - name: Update sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json
+          p = 'data/sections.json'
+          d = json.load(open(p, encoding='utf-8'))
+          for s in d['sections']:
+              if s['id'] == 'fluids':
+                  s['complete_count'] = 20
+          with open(p, 'w', encoding='utf-8') as f:
+              json.dump(d, f, ensure_ascii=False, indent=1)
+              f.write('\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          sw = sw.replace('batinah-shell-v1.1.8', 'batinah-shell-v1.1.9')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fluids.json data/sections.json sw.js
+          git commit -m "fluids: full 20 topics EN+AR"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-fluids.yml
+          git commit -m "chore: remove import-fluids workflow"
+          git push
