@@ -1,0 +1,50 @@
+name: import-renal
+on:
+  push:
+    paths:
+      - '.github/workflows/import-renal.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import renal.json, verify sha256, update sections.json and sw.js
+        run: |
+          curl -fL -sS -o renal.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/renal.json"
+          echo "02ea3dd2e5d1680fb1e3548989271b02b30af19f6b796d906a71a6c2d8defce3  renal.json" | sha256sum -c -
+          cp renal.json data/renal.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('renal.json', encoding='utf-8'))
+          dis = d.get('diseases', [])
+          comp = sum(1 for x in dis if x.get('complete'))
+          print('renal:', len(dis), 'diseases,', comp, 'complete')
+          assert len(dis) == 20 and comp == 20, 'renal.json not 20/20'
+          p = 'data/sections.json'
+          s = json.load(open(p, encoding='utf-8'))
+          for sec in s['sections']:
+              if sec.get('id') == 'renal':
+                  sec['count'] = 20
+                  sec['complete_count'] = 20
+          open(p, 'w', encoding='utf-8').write(json.dumps(s, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          assert 'batinah-shell-v1.1.1' in sw
+          sw = sw.replace('batinah-shell-v1.1.1', 'batinah-shell-v1.1.2')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          print('sections + sw updated')
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/renal.json data/sections.json sw.js
+          git commit -m "renal: full 20 diseases EN+AR (batinah-shell-v1.1.2)"
+          git push
+      - name: Remove import-renal workflow
+        run: |
+          git pull --rebase
+          git rm .github/workflows/import-renal.yml
+          git commit -m "chore: remove import-renal workflow"
+          git push
