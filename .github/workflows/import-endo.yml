@@ -1,0 +1,44 @@
+name: import-endo
+on:
+  push:
+    paths:
+      - '.github/workflows/import-endo.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, verify and install endocrine.json
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/endocrine.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/endocrine.json
+          echo "bf42620cd77c0a10d37a94f04af413895f50693bad9874c9ac1c1075bad56195  /tmp/endocrine.json" | sha256sum -c -
+          cp /tmp/endocrine.json data/endocrine.json
+          python3 - <<'PY'
+          import json
+          p = 'data/sections.json'
+          d = json.load(open(p, encoding='utf-8'))
+          for s in d['sections']:
+              if s['id'] == 'endocrine':
+                  s['complete_count'] = 20
+          open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          sw = sw.replace('batinah-shell-v1.1.3', 'batinah-shell-v1.1.4')
+          open('sw.js', 'w', encoding='utf-8').write(sw)
+          PY
+          ls -l data/endocrine.json
+          sha256sum data/endocrine.json
+      - name: Commit data
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/endocrine.json data/sections.json sw.js
+          git commit -m "endocrine: full 20 diseases EN+AR"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-endo.yml
+          git commit -m "chore: remove import-endo workflow"
+          git push
