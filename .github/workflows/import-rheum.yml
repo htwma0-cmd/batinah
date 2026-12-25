@@ -1,0 +1,61 @@
+name: import-rheum
+
+on:
+  push:
+    paths:
+      - '.github/workflows/import-rheum.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download asset and verify sha256
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/rheum.json "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/rheum.json"
+          echo "65c546e25bc19fdff05b426d3459a953eae025213f71a2733b10c235f611f9e7  /tmp/rheum.json" | sha256sum -c -
+          python3 - <<'PY'
+import json
+d = json.load(open('/tmp/rheum.json', encoding='utf-8'))
+assert d['section']['id'] == 'rheum'
+assert d['count'] == 20 and d['complete_count'] == 20
+assert len(d['diseases']) == 20
+print('rheum.json ok:', len(d['diseases']), 'diseases')
+PY
+          mkdir -p data
+          cp /tmp/rheum.json data/rheum.json
+
+      - name: Update sections.json and sw.js, delete this workflow
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+import json
+p = 'data/sections.json'
+d = json.load(open(p, encoding='utf-8'))
+hit = [s for s in d['sections'] if s['id'] == 'rheum']
+assert len(hit) == 1
+hit[0]['complete_count'] = 20
+with open(p, 'w', encoding='utf-8') as f:
+    json.dump(d, f, ensure_ascii=False, indent=1)
+    f.write('\n')
+sw = open('sw.js', encoding='utf-8').read()
+assert 'batinah-shell-v1.2.0' in sw
+sw = sw.replace('batinah-shell-v1.2.0', 'batinah-shell-v1.2.1')
+open('sw.js', 'w', encoding='utf-8').write(sw)
+print('sections + sw updated')
+PY
+          rm -f .github/workflows/import-rheum.yml
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "rheum: full 20 diseases (EN+AR) + sections rheum 20/20 + sw v1.2.1"
+          git push
