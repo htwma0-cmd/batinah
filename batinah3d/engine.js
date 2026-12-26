@@ -41,7 +41,7 @@ transformed = uMoveC + (transformed - uMoveC) * (1.0 + dot(uBeat, uMove));
 vWP = (modelMatrix * vec4(transformed, 1.0)).xyz;`;
 const FRAG_HEAD = `
 uniform vec4 uSpot[${MAXS}]; uniform vec4 uFx[${MAXS}]; uniform vec3 uSpotCol[${MAXS}];
-uniform float uAlpha; uniform float uSel; uniform float uPulse; uniform vec4 uCut; uniform vec4 uBand; uniform float uMode; uniform float uD0; uniform float uDens; uniform float uCap; uniform vec3 uCtr; uniform vec3 uScale;
+uniform float uAlpha; uniform float uSel; uniform float uPulse; uniform vec4 uCut; uniform vec4 uBand; uniform float uMode; uniform float uD0; uniform float uDens; uniform float uShell; uniform float uCap; uniform vec3 uCtr; uniform vec3 uScale;
 varying vec3 vOP; varying vec3 vWP;`;
 const FRAG_COLOR = `
 float spotD = 0.0;
@@ -59,6 +59,8 @@ if (!gl_FrontFacing && uCap > 0.5) {
   vec3 ray = vWP - cameraPosition; float dn = dot(ray, uCut.xyz); float t = (uCut.w - dot(cameraPosition, uCut.xyz)) / dn;
   if (dot(cameraPosition, uCut.xyz) > uCut.w && t > 0.0 && t < 1.0) {
     capped = true; } }
+#else
+if (uShell > 0.5 && uMode < 0.5 && !gl_FrontFacing) discard; // half-clear dense wall: only the faces turned to the viewer
 #endif`;
 const FRAG_OUT = `
 vec3 outc = outgoingLight; float outa = uAlpha;
@@ -124,7 +126,7 @@ export class Engine {
   /* ----- loading ----- */
   _material(p, cap) {
     const u = { uSpot: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uFx: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uSpotCol: { value: Array.from({ length: MAXS }, () => new THREE.Color()) },
-      uInflate: { value: 0 }, uCtr: { value: new V3() }, uScale: { value: new V3(1, 1, 1) }, uMove: { value: new THREE.Vector4(0, 0, 0, 0) }, uBand: { value: new THREE.Vector4(0, 0, 0, 0) }, uAlpha: { value: 1 }, uSel: { value: 0 }, uDens: { value: p.dens || .05 }, uCap: { value: cap ? 1 : 0 } };
+      uInflate: { value: 0 }, uCtr: { value: new V3() }, uScale: { value: new V3(1, 1, 1) }, uMove: { value: new THREE.Vector4(0, 0, 0, 0) }, uBand: { value: new THREE.Vector4(0, 0, 0, 0) }, uAlpha: { value: 1 }, uSel: { value: 0 }, uDens: { value: p.dens || .05 }, uCap: { value: cap ? 1 : 0 }, uShell: { value: 0 } };
     Object.assign(u, this.shared);
     const m = new THREE.MeshStandardMaterial({ color: p.color, roughness: p.rough || .52, metalness: 0, side: THREE.DoubleSide }); m.forceSinglePass = true;
     m.onBeforeCompile = s => {
@@ -150,6 +152,7 @@ export class Engine {
     this._clear(this.root); this._clear(this.ctx); this.parts.clear(); this.disease = null; this.selected = null; this.organ = o; this.rhythm = null; this.t = this.tGoal = 0;
     const box = new THREE.Box3();
     for (const d of o.parts) { const p = this._mesh(o, d); this.parts.set(d.id, p); this.root.add(p.mesh); if (p.base.opacity > .05) box.union(p.bb); }
+    this.groups = new Map(); for (const p of this.parts.values()) { const k = p.def.of; if (!k) continue; let g = this.groups.get(k); if (!g) { g = { bb: new THREE.Box3(), c: new V3(), L: [] }; const own = this.parts.get(k); if (own) { g.L.push(own); g.bb.union(own.bb); own.group = g; } this.groups.set(k, g); } g.L.push(p); g.bb.union(p.bb); p.group = g; } for (const g of this.groups.values()) g.bb.getCenter(g.c); // split structures: members of one group
     this.box = box; box.getCenter(this.center = new V3()); this.size = box.getSize(new V3()); this.shared.uMoveC.value.copy(this.center);
     if (o.motionCenter) this.shared.uMoveC.value.fromArray(o.motionCenter);
     for (const p of this.parts.values()) { p.dir.copy(p.c).sub(this.center); const l = p.dir.length() || 1; p.dir.multiplyScalar((.35 + .65 * l / this.size.length()) / l * this.size.length() * .55); const mv = p.def.move; if (mv) p.u.uMove.value.fromArray(mv); }
@@ -162,12 +165,12 @@ export class Engine {
   resolve(ref, snap = true) {
     if (Array.isArray(ref)) return new V3().fromArray(ref);
     if (ref.startsWith('mark:')) { const m = this.organ.marks && this.organ.marks[ref.slice(5)]; if (!m) throw new Error('unknown mark ' + ref); return new V3().fromArray(m); }
-    const at = ref.split('@'), co = ref.split(':'), id = (at.length > 1 ? at : co)[0], p = this.parts.get(id); if (!p) throw new Error('unknown part ' + ref);
-    if (at.length > 1) { const L = p.def.line; if (!L) throw new Error('no line on ' + id); const f = +at[1] * (L.length - 1), i = Math.min(L.length - 2, Math.floor(f)); return new V3().fromArray(L[i]).lerp(new V3().fromArray(L[i + 1]), f - i); }
+    const at = ref.split('@'), co = ref.split(':'), id = (at.length > 1 ? at : co)[0], p = this.parts.get(id) && !(co.length > 1 && this.groups.has(id)) ? this.parts.get(id) : this.groups.get(id); if (!p) throw new Error('unknown part ' + ref);
+    if (at.length > 1) { const L = p.def && p.def.line; if (!L) throw new Error('no line on ' + id); const f = +at[1] * (L.length - 1), i = Math.min(L.length - 2, Math.floor(f)); return new V3().fromArray(L[i]).lerp(new V3().fromArray(L[i + 1]), f - i); }
     if (co.length > 1) { const f = co[1].split(',').map(Number), v = new V3(lerp(p.bb.min.x, p.bb.max.x, f[0]), lerp(p.bb.min.y, p.bb.max.y, f[1]), lerp(p.bb.min.z, p.bb.max.z, f[2])); return snap ? this._snap(p, v) : v; }
     return p.c.clone();
   }
-  _snap(p, v) { const a = p.mesh.geometry.attributes.position, o = new V3(), q = new V3(); let d = 1e9; for (let i = 0; i < a.count; i++) { q.fromBufferAttribute(a, i); const e = q.distanceToSquared(v); if (e < d) { d = e; o.copy(q); } } return o; }
+  _snap(p, v) { const o = new V3(), q = new V3(); let d = 1e9; for (const m of p.L || [p]) { const a = m.mesh.geometry.attributes.position; for (let i = 0; i < a.count; i++) { q.fromBufferAttribute(a, i); const e = q.distanceToSquared(v); if (e < d) { d = e; o.copy(q); } } } return o; }
   _path(list) {
     const pts = []; for (const r of list) {
       const m = typeof r === 'string' && r.match(/^(\w+)(~)?(?:@([\d.]+)-([\d.]+))?$/), p = m && this.parts.get(m[1]);
@@ -194,24 +197,25 @@ export class Engine {
   setDisease(d) { // compiles stages into flat slots, so that scrubbing allocates nothing
     this.disease = d; const S = d ? d.stages : []; this._fine = Math.min(MAXFINE, 7990 - this.organ.tris);
     for (const p of this.parts.values()) {
-      const ids = []; const st = [{}].concat(S.map(s => (s.change && s.change[p.id]) || {}));
+      const ids = []; const st = [{}].concat(S.map(s => (s.change && (s.change[p.id] || s.change[p.def.of])) || {}));
       for (const c of st) for (const sp of c.spots || []) if (!ids.includes(sp.id)) ids.push(sp.id);
       if (ids.length > MAXS) throw new Error('too many spots on ' + p.id);
       p.slots = ids; const first = id => { for (const c of st) for (const sp of c.spots || []) if (sp.id === id) return sp; };
       const where = ids.map(id => this.resolve(first(id).at, true)); this._refine(p, ids.map((id, i) => [where[i], first(id).r, st.some(c => (c.spots || []).some(s => s.id === id && s.bulge))]).filter(x => x[2] && x[1] < 2.3));
-      p.stages = st.map(c => {
-        const sc = c.scale === undefined ? [1, 1, 1] : Array.isArray(c.scale) ? c.scale : [c.scale, c.scale, c.scale];
-        return { opacity: c.opacity === undefined ? p.base.opacity : c.opacity, color: c.color ? new THREE.Color(c.color) : p.base.color.clone(), scale: sc, inflate: c.inflate || 0, shift: c.shift || [0, 0, 0], move: c.move === undefined ? 1 : c.move,
+      const on = p.def.follow && this.parts.get(p.def.follow), base = on ? [{}].concat(S.map(s => (s.change && s.change[on.id]) || {})) : st;
+      p.stages = st.map((c, si) => { const g = base[si];
+        const sc = g.scale === undefined ? [1, 1, 1] : Array.isArray(g.scale) ? g.scale : [g.scale, g.scale, g.scale]; const grow = on && g.inflate ? 1 + g.inflate / (on.mesh.geometry.boundingSphere.radius * .75) : 1; // a thicker wall lifts the vessels on it
+        return { opacity: c.opacity === undefined ? p.base.opacity : c.opacity, color: c.color ? new THREE.Color(c.color) : p.base.color.clone(), scale: grow === 1 ? sc : sc.map(x => x * grow), inflate: c.inflate || 0, shift: g.shift || [0, 0, 0], move: g.move === undefined ? 1 : g.move,
           spots: ids.map(id => { const f = first(id), sp = (c.spots || []).find(x => x.id === id); return { r: (sp || f).r, bulge: sp ? sp.bulge || 0 : 0, amt: sp ? (sp.amt === undefined ? 1 : sp.amt) : 0, hole: sp ? sp.hole || 0 : 0, pulse: ((sp || f).pulse ? 1 : 0) + ((sp || f).out ? 2 : 0), color: new THREE.Color((sp || f).color || '#7a1a1a') }; }) };
       });
-      p.anchor = this._anchor(p, S);
+      p.anchor = this._anchor(on || p, S);
       p.u.uCtr.value.copy(p.anchor);
       for (let i = 0; i < MAXS; i++) { const v = p.u.uSpot.value[i]; if (i < ids.length) v.set(where[i].x, where[i].y, where[i].z, 1); else v.set(0, 0, 0, 0); }
     }
     this.flows = S.map(s => ((s.flow && s.flow.routes) || []).map(f => ({ f, pts: this._path(f.route).map(p => f.shift ? p.add(this._tmp.fromArray(f.shift)) : p), at: f.block ? f.block.at : 0 })));
     this._flowStage = -2; this.t = this.tGoal = 0; this._apply(0); this.invalidate();
   }
-  _anchor(p, S) { for (const s of S) { const c = s.change && s.change[p.id]; if (c && c.anchor) return this.resolve(c.anchor, false); } return p.c; }
+  _anchor(p, S) { for (const s of S) { const c = s.change && (s.change[p.id] || s.change[p.def.of]); if (c && c.anchor) return this.resolve(c.anchor, false); } return p.group ? p.group.c : p.c; }
   get stageCount() { return this.disease ? this.disease.stages.length : 0; }
   stageIndex(t = this.tGoal) { return Math.round(t / 100 * this.stageCount) - 1; } // -1 = normal
   setStage(t, animate = true) { this.tGoal = clamp(t, 0, 100); if (!animate) { this.t = this.tGoal; this._apply(this.t); } this.coast = Math.max(this.coast, 3); this.invalidate(); }
@@ -227,7 +231,7 @@ export class Engine {
       } else { m.color.copy(p.base.color); u.uInflate.value = 0; u.uScale.value.set(1, 1, 1); p.mesh.position.set(0, 0, 0); }
       const us = p.user; if (us.alpha !== null) op = us.alpha; if (us.hidden) op = 0;
       if (this.view === 'patient') op *= .9;
-      u.uAlpha.value = op; m.transparent = op < .995; m.depthWrite = op > .6; p.mesh.visible = op > .02; p.mesh.renderOrder = op < .995 ? 2 : 0;
+      u.uAlpha.value = op; m.transparent = op < .995; m.depthWrite = op > .6; u.uShell.value = this.organ.experimental && op < .995 ? 1 : 0; p.mesh.visible = op > .02; p.mesh.renderOrder = op < .995 ? 2 : 0;
       p.mesh.position.addScaledVector(p.dir, this.explode);
     }
     const si = n ? Math.round(f) - 1 : -1; if (si !== this._flowStage) { this._flowStage = si; this._setFlow(si); this._setSigns(si); }
@@ -279,7 +283,7 @@ export class Engine {
   focus(id) { const p = this.parts.get(id); if (!p) return; const s = p.mesh.geometry.boundingSphere, r = Math.max(s.radius, this.size.length() * .08); this._go({ target: this._tmp.copy(s.center).add(p.mesh.position), dist: clamp(r / Math.sin(16 * Math.PI / 180) * 1.25, this.cam.fit / 6, this.cam.fit * 2) }); }
   setCut(c) {
     Object.assign(this.cut, c); const q = this.cut; const b = this.box; if (!b) return; if (q.on && q.through) this._plane(q); else { const a = q.axis, sg = q.flip ? -1 : 1, pos = lerp(b.min[a], b.max[a], q.pos / 100); this.shared.uCut.value.set(a === 'x' ? sg : 0, a === 'y' ? sg : 0, a === 'z' ? sg : 0, pos * sg); }
-    for (const p of this.parts.values()) { const m = p.mesh.material, on = !!(m.defines && 'CUT' in m.defines), want = q.on && !(q.keep && q.keep.includes(p.id)); if (on !== want) { m.defines = m.defines || {}; if (want) m.defines.CUT = ''; else delete m.defines.CUT; m.needsUpdate = true; } }
+    for (const p of this.parts.values()) { const m = p.mesh.material, on = !!(m.defines && 'CUT' in m.defines), want = q.on && !(q.keep && (q.keep.includes(p.id) || q.keep.includes(p.def.of))); if (on !== want) { m.defines = m.defines || {}; if (want) m.defines.CUT = ''; else delete m.defines.CUT; m.needsUpdate = true; } }
     this.invalidate();
   }
 
@@ -367,7 +371,7 @@ export class Engine {
     const g = cv.getContext('2d'); if (spec.type === 'ECG') return drawECG(g, cv.width, cv.height, spec);
     const W = cv.width, H = cv.height, xr = spec.type === 'XRAY', r = this.renderer; const st = { on: this.cut.on, axis: this.cut.axis, pos: this.cut.pos, flip: this.cut.flip, through: this.cut.through || null, keep: this.cut.keep || null, offset: this.cut.offset || 0 }, cam = this.camera, cs = this.cam, keep = [cs.dist, cs.yaw, cs.pitch, cs.target.clone(), cam.aspect];
     const wide = this.ctx.children.length > 0 && spec.type !== 'US' && spec.context !== false, box = wide ? this._ctxBox() : this.box, s = box.getSize(new V3()), axis = spec.axis || (xr ? 'z' : 'y');
-    this.ctx.visible = wide; const seen = []; for (const p of this.parts.values()) { seen.push(p.mesh.visible, p.mesh.material.transparent, p.u.uDens.value); const o = spec.density && spec.density[p.id]; p.u.uDens.value = o !== undefined ? o : xr ? (p.def.xr === undefined ? p.def.dens || .05 : p.def.xr) : p.def.dens || .05; const solid = p.u.uCap.value > 0 || p.def.closed; p.mesh.visible = solid && p.u.uDens.value !== 0 && (xr && p.def.xr > 0 && !p.def.only || p.u.uAlpha.value > .02); } const cd = this.ctx.children.map(m => m.visible), hd = (spec.hide || []).concat(this.organ.ctxHide || []); for (const m of this.ctx.children) if (hd.includes(m.name)) m.visible = false;
+    this.ctx.visible = wide; const seen = []; for (const p of this.parts.values()) { seen.push(p.mesh.visible, p.mesh.material.transparent, p.u.uDens.value); const o = spec.density && (spec.density[p.id] === undefined ? spec.density[p.def.of] : spec.density[p.id]); p.u.uDens.value = o !== undefined ? o : xr ? (p.def.xr === undefined ? p.def.dens || .05 : p.def.xr) : p.def.dens || .05; const solid = p.u.uCap.value > 0 || p.def.closed; p.mesh.visible = solid && p.u.uDens.value !== 0 && (xr && p.def.xr > 0 && !p.def.only || p.u.uAlpha.value > .02); } const cd = this.ctx.children.map(m => m.visible), hd = (spec.hide || []).concat(this.organ.ctxHide || []); for (const m of this.ctx.children) if (hd.includes(m.name)) m.visible = false;
     const list = [...this.parts.values()].map(p => p.mesh).concat(wide ? this.ctx.children : []); const rv = this.root.visible, bv = this.bodyG.visible; this.root.visible = true; this.bodyG.visible = false; const fl = this.routes.map(q => q.visible); this.routes.forEach(q => { q.visible = false; });
     const ex = this.explode; if (ex) { this.explode = 0; } this.shared.uMode.value = xr ? 2 : 1; const sel = this.selected; if (sel) sel.u.uSel.value = 0;
     if (!xr) { const c = wide ? this.ctx.children.map(m => m.material) : []; this.setCut({ on: true, axis, flip: axis === 'y' && !spec.through, pos: spec.pos === undefined ? 50 : spec.pos, through: spec.through || null, keep: null, offset: spec.offset || 0 }); for (const m of c) if (!m.defines || !('CUT' in m.defines)) { m.defines = m.defines || {}; m.defines.CUT = ''; m.needsUpdate = true; } }

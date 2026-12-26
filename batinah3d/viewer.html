@@ -153,7 +153,7 @@ const W = {
 const t = k => W[k][lang === 'ar' ? 0 : 1], tx = o => (lang === 'ar' ? o.ar || o.en : o.en || o.ar) || '', secName = s => Object.hasOwn(SECTIONS, s) ? SECTIONS[s][lang === 'ar' ? 0 : 1] : s;
 const ltr = s => (/[\u0600-\u06ff]/.test(s) ? 'rtl' : 'ltr'), second = (o, tag = 'p', cls = 'alt') => { const s = lang === 'ar' ? o.en : o.ar; return s ? `<${tag} class="${cls}" lang="${lang === 'ar' ? 'en' : 'ar'}" dir="${lang === 'ar' ? 'ltr' : 'rtl'}">${esc(s)}</${tag}>` : ''; };
 let man, anim, dis = null, disId = '', eng = null, glErr = null, cur = -2, section = Q.get('section') || 'heart', wanted = Q.get('disease') || '', cut = { axis: '', pos: 50, flip: false }, rowOf = new Map();
-const pos = { x: 0, y: 0 };
+const pos = { x: 0, y: 0 }, HD = Q.get('model') === 'hd';
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 
 // ---------- where the page came from ----------
@@ -171,7 +171,7 @@ function goBack(e) { // opened by the app in this tab: step back in history, so 
   if (e.ctrlKey || e.metaKey || e.shiftKey || !FROM || history.length < 2) return; let r = null; try { r = new URL(document.referrer); } catch (x) {} const app = new URL('../', location.href);
   if (r && r.origin === app.origin && (r.pathname === app.pathname || r.pathname === app.pathname + 'index.html')) { e.preventDefault(); history.back(); }
 }
-function keepUrl() { const p = new URLSearchParams({ section, ...(disId ? { disease: disId } : {}), ...(FROM ? { from: FROM } : {}), ...(Q.has('nogl') ? { nogl: '1' } : {}) }); history.replaceState(null, '', '?' + p); }
+function keepUrl() { const p = new URLSearchParams({ section, ...(disId ? { disease: disId } : {}), ...(FROM ? { from: FROM } : {}), ...(Q.has('nogl') ? { nogl: '1' } : {}), ...(HD ? { model: 'hd' } : {}) }); history.replaceState(null, '', '?' + p); }
 
 // ---------- states without a 3D disease ----------
 function stageOn(on) { $('gl').hidden = !on; $('tools').hidden = !on; if (!on) $('tag').hidden = true; $('fallback').hidden = on; }
@@ -239,7 +239,7 @@ async function frames(s, i) {
 function partList(o) {
   rowOf.clear(); const box = $('parts'); box.innerHTML = o.parts.map(p => `<div class="part" data-id="${esc(p.id)}"><button class="nm"><i style="background:${esc(p.color)}"></i><span><b>${esc(tx(p))}</b>${second(p, 'small', '')}</span></button><button class="eye" aria-pressed="true" aria-label="${esc(t('toggle') + tx(p))}"></button></div>`).join('');
   box.querySelectorAll('.part').forEach(r => { const id = r.dataset.id; rowOf.set(id, r); r.querySelector('.nm').onclick = () => { eng.select(id); eng.focus(id); }; r.querySelector('.eye').onclick = () => { eng.setHidden(id, eng.isVisible(id)); eyes(); }; }); eyes(); selected(null);
-  $('credit').innerHTML = o.credit.map(c => { const s = man.sources[c]; return `<p><span dir="ltr">${esc(s.attribution)}</span> · <a href="${esc(s.license_url)}" rel="noopener">${esc(s.license)}</a></p>`; }).join('');
+  $('credit').innerHTML = (o.note ? `<p><b>${esc(tx(o.note))}</b></p>` : '') + o.credit.map(c => { const s = man.sources[c]; return `<p><span dir="ltr">${esc(s.attribution)}</span> · <a href="${esc(s.license_url)}" rel="noopener">${esc(s.license)}</a></p>`; }).join('');
 }
 function eyes() { for (const [id, r] of rowOf) { const v = eng.isVisible(id), b = r.querySelector('.eye'); b.textContent = v ? t('hide') : t('show'); b.setAttribute('aria-pressed', v); } }
 function selected(p) {
@@ -278,6 +278,7 @@ function redraw() { // after a language change: same disease, same stage, same c
 async function start() {
   words();
   try { man = await json('assets/manifest.json'); } catch (e) { return location.protocol === 'file:' ? loadError('fileFail') : loadError('manFail', () => location.reload()); }
+  if (HD && !Q.has('nogl')) try { const h = await json('assets/heart-hd.json'); man.organs[h.id] = { ...h, still: man.organs[h.id].still }; } catch (e) { console.warn('experimental model:', e.message); }
   sectionList(); const canvas = $('gl');
   try {
     const M = await import('./engine.js'); if (Q.has('nogl') || !M.webglOK()) glErr = 'noGL';
