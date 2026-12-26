@@ -1,0 +1,393 @@
+{
+ "section": "oncology",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "lung-cancer-onc": {
+   "n": 20,
+   "candidates": 46,
+   "samples": [
+    "Cavitation of a lung squamous carcinoma, infrahilar, affecting the left lower lo",
+    "Lung cancer seen on chest x-ray. This is an edited version of the source image m",
+    "Representative Ga-68-Trivehexin PET/CT (left) of a 55-year-old woman with lung a",
+    "Diagram showing stage 4 lung cancer."
+   ]
+  },
+  "breast-cancer": {
+   "n": 20,
+   "candidates": 48,
+   "samples": [
+    "X-ray of ultrasound-guided marked of breast cancer. 42-year-old woman. Ultrasoun",
+    "X-ray of ultrasound-guided marked of breast cancer. 42-year-old woman. Ultrasoun",
+    "Breast cancer spheroids incubated with fluoresceinated SKBR3-R1 and MCF10A aptam",
+    "Himeji Castle lit up in pink, in October for Breast Cancer Awareness Month."
+   ]
+  },
+  "colorectal-cancer": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "Gene variants predicting a positive prognosis in colorectal cancer - Wikidata Qu",
+    "Stages of Colorectal Cancer",
+    "Relative incidence of colorectal cancers .",
+    "Colorectal cancer campaign flags at National Mall"
+   ]
+  },
+  "prostate-cancer": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "CT scan of prostate cancer in a 73-year-old man.",
+    "Diagram showing prostate cancer pressing on the urethra.",
+    "Diagram showing T1-3 stages of prostate cancer.",
+    "Diagram showing prostate cancer pressing on the urethra."
+   ]
+  },
+  "gastric-cancer": {
+   "n": 18,
+   "candidates": 18,
+   "samples": [
+    "total gastrectomy with splenectomy",
+    "close-up stomach wall, infiltrative gastric cancer",
+    "Intestines with peritoneal carcinomatosis from gastric cancer, appearing as a gr",
+    "The graph of the gene co-expression network constructed from the microarray data"
+   ]
+  },
+  "esophageal-cancer": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "​食道癌肿瘤标本",
+    "Esophageal cancer(lower part) ; Barrettʼs cancer 81y.o. Female. Japanese. short-",
+    "Esophageal cancer(lower part) ; Barrettʼs cancer SSBE-type. 81y.o. Female. japan",
+    "A Late-Stage Squamous Cell Carcinoma of the Esophagus in a 51-Year-Old Male with"
+   ]
+  },
+  "pancreatic-cancer": {
+   "n": 20,
+   "candidates": 43,
+   "samples": [
+    "Giản đồ ung thư tụy đã di căn.",
+    "Giản đồ ung thư tụy ở hạch bạch huyết.",
+    "Diagram showing pancreatic cancer in the lymph nodes (N staging).",
+    "Diagram showing pancreatic cancer that has spread (M staging)."
+   ]
+  },
+  "hepatocellular-carcinoma": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Non-contrast and contrast CT of hepatocellular carcinoma .",
+    "Ultrasonography of early hepatocellular carcinoma in dysplastic nodule. See en:U",
+    "Hepatocellular carcinoma This specimen is from a 50ish woman who presented to th",
+    "The most common appearance is the trabecular growth pattern which consists of ch"
+   ]
+  },
+  "renal-cell-carcinoma": {
+   "n": 20,
+   "candidates": 49,
+   "samples": [
+    "Renal cell carcinoma with both cystic and solid components located in the cortex",
+    "Micrograph of an unclassified renal cell carcinoma (abbreviated URCC ). Morpholo",
+    "Histopathology of papillary renal cell carcinoma type 2",
+    "Grade 2 clear cell renal cell carcinoma, showing clearly visible and eosinophili"
+   ]
+  },
+  "bladder-cancer": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "CT scan of a bladder cancer .",
+    "Diagram showing invasive bladder cancer",
+    "Diagram showing early stage bladder cancer",
+    "Diagram showing stage N1 bladder cancer"
+   ]
+  },
+  "testicular-cancer": {
+   "n": 16,
+   "candidates": 16,
+   "samples": [
+    "A guide on checking yourself for testicular chancer, found on the back of a pack",
+    "Lump or swelling in the testes.",
+    "Photograph of a 31-year-old male with a single testicle. The left testicle was r",
+    "Photograph of a 31-year-old male with a single testicle. The left testicle was r"
+   ]
+  },
+  "ovarian-cancer": {
+   "n": 20,
+   "candidates": 29,
+   "samples": [
+    "Contrast-enhanced ultrasound of a metastasis of ovarian cancer in the liver.",
+    "رسم يوضح المرحلة الأولى لسرطان المبيض",
+    "رسم يوضح المرحلة الرابعة لسرطان المبيض",
+    "رسم يوضح المرحلة الثانية لسرطان المبيض"
+   ]
+  },
+  "cervical-cancer": {
+   "n": 20,
+   "candidates": 43,
+   "samples": [
+    "Diagram showing stage 2A cervical cancer.",
+    "Diagram showing stage 1B cervical cancer.",
+    "Diagram showing stage 4A cervical cancer.",
+    "Diagram showing stage 2A cervical cancer."
+   ]
+  },
+  "endometrial-cancer": {
+   "n": 20,
+   "candidates": 37,
+   "samples": [
+    "Tissue Specimen For Endometrial cancer during cut up session at a Histopathology",
+    "Histopathology of high=grade serous endometrial cancer with lymphovascular invas",
+    "Histopathology of grade 2 endometrioid endometrial cancer with myometrial invasi",
+    "Karzinom des Corpus uteri, histologisch gesichert. Transversale 5/5 mm MSCT mit "
+   ]
+  },
+  "melanoma": {
+   "n": 20,
+   "candidates": 80,
+   "samples": [
+    "Right inferior choroidal melanoma, MRI. Size of 12 × 11 × 7 mm. 54-year-old man.",
+    "Right inferior choroidal melanoma, MRI. Size of 12 × 11 × 7 mm. 54-year-old man.",
+    "Choroidal melanoma, ultrasound. Size: C1 = 16,1 mm, C2 = 7,2 mm. 54-year-old man",
+    "Right inferior choroidal melanoma, MRI. Size of 12 × 11 × 7 mm. 54-year-old man."
+   ]
+  },
+  "head-neck-cancer": {
+   "n": 20,
+   "candidates": 26,
+   "samples": [
+    "Immunological mechanism of T cells in HNC therapy",
+    "Figure 6. TUNEL staining of HNSCC tumor spheroids. Cancer cells within the spher",
+    "Figure 1. Morphology of HNSCC-derived tumor spheroids. Morphology of HNSCC cell ",
+    "Figure 2. Histological evaluation of HNSCC-derived tumor spheroids. a Immunohist"
+   ]
+  },
+  "febrile-neutropenia": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "​Initial managment of febrile episodes in neutropenic patient",
+    "​Subsequent management of febrile episodes in neutropenic patients"
+   ]
+  },
+  "tumour-lysis-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "malignant-spinal-cord-compression": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "paraneoplastic-syndromes": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "glioma-glioblastoma": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Coronal, post-contrast T1 image of a posterior human butterfly GBM.",
+    "Endothelial proliferations in a biospy specimen of glioblastoma (HE stain)",
+    "Diagnostic algorithm for the integrated classification of the major diffuse glio",
+    "HE stain of a Pilocytic astrocytoma biopsy displaying focally anaplastic tumor c"
+   ]
+  },
+  "primary-cns-lymphoma": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "High magnification micrograph of a primary central nervous system lymphoma , abb",
+    "Low magnification micrograph of a primary central nervous system lymphoma , abbr",
+    "Intermediate magnification micrograph of a primary central nervous system lympho",
+    "Very high magnification micrograph of a primary central nervous system lymphoma "
+   ]
+  },
+  "neuroblastoma": {
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "\"This is a coronal post-gadolinium T1-weighted MPRAGE* MRI of a 2 year-old femal",
+    "Neuroblastoma, CT of the abdomen",
+    "Neuroblastoma, CT of the abdomen",
+    "Neuroblastoma, CT of the abdomen"
+   ]
+  },
+  "wilms-tumor": {
+   "n": 14,
+   "candidates": 14,
+   "samples": [
+    "Low magnification micrograph of a Wilms' tumour , also nephroblastoma and Wilms ",
+    "Very high magnification micrograph of a Wilms' tumour , also nephroblastoma and ",
+    "High magnification micrograph of a Wilms' tumour , also nephroblastoma and Wilms",
+    "Intermediate magnification micrograph of a Wilms' tumour , also nephroblastoma a"
+   ]
+  },
+  "retinoblastoma": {
+   "n": 20,
+   "candidates": 22,
+   "samples": [
+    "MRI pattern of retinoblastoma with optic nerve involvement (sagittal enhanced T1",
+    "An ocular ultrasound of a large retinoblastoma tumor within the eye of a three y",
+    "Title Retinoblastoma Illustration Description Shown is an illustration on how th",
+    "Aspect of trilateral retinoblastoma (MRI)"
+   ]
+  },
+  "osteosarcoma": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "diagram of a human female skeleton with predilection sites of osteosarcoma",
+    "diagram of a human female skeleton with predilection sites of osteosarcoma",
+    "Micrograph of an osteosarcoma , a malignant primary bone tumour. H&E stain . Ost",
+    "Intermediate magnification micrograph of a high-grade osteosarcoma . H&E stain ."
+   ]
+  },
+  "ewing-sarcoma": {
+   "n": 20,
+   "candidates": 25,
+   "samples": [
+    "X-ray (lateral view) of an Ewing's sarcoma (marked by white arrow) in the tibia ",
+    "Ewing Sarcoma",
+    "Genetic exchange between chromosomes can cause cells to become cancerous, like t",
+    "Intermediate magnification micrograph of Ewing sarcoma in lung . PAS stain . The"
+   ]
+  },
+  "soft-tissue-sarcoma": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Labelled CT image of undifferentiated soft tissue sarcoma in left lung of young ",
+    "Title Soft Tissue Sarcoma Description Soft tissue sarcoma photographed through a",
+    "Dermatofibrosarcome protubérant facial situé au niveau de la lèvre supérieure",
+    "Watercolour and ink drawing of a sarcoma of the forearm in a child aged nine mon"
+   ]
+  },
+  "cholangiocarcinoma": {
+   "n": 20,
+   "candidates": 46,
+   "samples": [
+    "Arterial and portal venous phase CT of cholangiocarcinoma. For context, see en:C",
+    "Very high magnification micrograph of cholangiocarcinoma . H&E stain . Related i",
+    "High magnification micrograph of cholangiocarcinoma . H&E stain . Histologically",
+    "Photograph of cholangiocarcinoma in human liver from a patient from Khon Kaen, T"
+   ]
+  },
+  "gallbladder-cancer": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Adenocarcinoma of the gallbladder with satellite foci in the liver, which, like ",
+    "Title Digestive Tract (Upper) Description Line drawing showing large intestine, "
+   ]
+  },
+  "small-bowel-cancer": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Diagram showing how the oesophagus, duodenum and small bowel are reconnected aft",
+    "Diagram of the small bowel 01.",
+    "Diagram showing the position of the small bowel.",
+    "Light microscopy of small intestinal adenocarcinoma, showing small bowel infiltr"
+   ]
+  },
+  "anal-cancer": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Diagram showing stage 1 anal cancer.",
+    "Diagram showing stage 4 anal cancer.",
+    "Diagram showing stage 3 anal cancer.",
+    "Diagram showing stage 2 anal cancer."
+   ]
+  },
+  "vulvar-cancer": {
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "Vulvakarzinom in der Computertomographie.",
+    "Diagram 1 of 2 showing stage 3A vulval cancer",
+    "Diagram 1 of 2 showing stage 3B vulval cancer",
+    "Diagram showing stage 1A and 1B cancer of the vulva."
+   ]
+  },
+  "penile-cancer": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Penile tumor with left Inguinal lymphadenopathy by Dr.Sandulescu Andrei",
+    "Penile cancer, with reference from…",
+    "Micrograph showing squamous cell carcinoma (or squamous carcinoma) of the penis ",
+    "gross section of the penis showing carcinoma"
+   ]
+  },
+  "kaposi-sarcoma": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "sarcome de Kaposi fut décrit à la fin du XIXe siècle comme une maladie chronique",
+    "Micrograph of a Kaposi sarcoma in a lymph node biopsy of a patient with HHV8-ass",
+    "Histopathology of plaque stage Kaposi sarcoma. Large numbers of intracellular an",
+    "Micrograph of Kaposi sarcoma . H&E stain . Related images High mag."
+   ]
+  },
+  "castleman-disease": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "High magnification micrograph of Castleman disease, hyaline vascular variant , a",
+    "Low magnification micrograph of Castleman disease, hyaline vascular variant , al",
+    "Intermediate magnification micrograph of Castleman disease, hyaline vascular var",
+    "Very high magnification micrograph of Castleman disease, hyaline vascular varian"
+   ]
+  },
+  "waldenstrom-macroglobulinemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "cancer-unknown-primary": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "immunotherapy-toxicities": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "cancer-pain-palliative": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  }
+ },
+ "total": 520,
+ "with_images": 33,
+ "zero": [
+  "tumour-lysis-syndrome",
+  "malignant-spinal-cord-compression",
+  "paraneoplastic-syndromes",
+  "waldenstrom-macroglobulinemia",
+  "cancer-unknown-primary",
+  "immunotherapy-toxicities",
+  "cancer-pain-palliative"
+ ],
+ "licenses": {
+  "CC0": 53,
+  "CC BY-SA 4.0": 180,
+  "CC BY 4.0": 65,
+  "CC BY-SA 3.0": 116,
+  "Public domain": 45,
+  "CC BY 3.0": 17,
+  "CC BY 2.0": 28,
+  "CC BY-SA 2.0": 9,
+  "CC BY-SA 2.5": 2,
+  "CC BY 2.5": 5
+ },
+ "elapsed_s": 342.9,
+ "generated": "2026-12-26T07:21:21Z"
+}
