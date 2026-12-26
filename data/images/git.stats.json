@@ -1,0 +1,552 @@
+{
+ "section": "git",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "gerd": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Gastroesophageal reflux disease (GERD)",
+    "Gastroesophageal reflux disease (GERD)",
+    "Gerd Katter, a patient of Dr. Magnus Hirschfeld, in Berlin c. 1929.",
+    "GERD. See a full animation of this medical topic."
+   ]
+  },
+  "pud": {
+   "n": 16,
+   "candidates": 16,
+   "samples": [
+    "There are several neuronal, endocrine, and paracrine determinants of gastric aci",
+    "There are several neuronal, endocrine, and paracrine determinants of gastric aci",
+    "This is a depiction of a patient suffering from peptic ulcers. A cross-section o",
+    "1. Esophagus 2. Stomach 3.Ulcers 4.Duodenum 5.Mucosa 6.Submucosa 7.Muscle When p"
+   ]
+  },
+  "ugib": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "A diagram depicting the most common causes of gastrointestinal bleeding, both up"
+   ]
+  },
+  "variceal-bleeding": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-pancreatitis": {
+   "n": 16,
+   "candidates": 16,
+   "samples": [
+    "Ultrasonography of acute pancreatitis , showing a bulky hypoechoic organ.",
+    "3D Medical Animation still shot of pancreas showing acute pancreatitis",
+    "Acute exudative pancreatitis on computed tomography with extensive fluid around ",
+    "Exsudative Pankreasschwanzpankreatitis: Injektion von Flüssigkeit in das Fettgew"
+   ]
+  },
+  "chronic-pancreatitis": {
+   "n": 7,
+   "candidates": 9,
+   "samples": [
+    "Figure 1. CDX2 expression in normal pancreas and chronic pancreatitis. A. Modera",
+    "Pancreatic stellate cell activation in chronic pancreatitis and pancreatic cance",
+    "Chronische Pankreatitis mit multiplen Verkalkungen in der Computertomographie.",
+    "Chronische Pankreatitis mit multiplen kleinen Verkalkungen als Nebenbefund beim "
+   ]
+  },
+  "cirrhosis": {
+   "n": 20,
+   "candidates": 45,
+   "samples": [
+    "Abdominal computed tomography of a 3 year old child showing liver cirrhosis in t",
+    "Abdominal ultrasound (transverse sectioning) showing liver cirrhosis with nodula",
+    "Micrograph of liver showing nodules of parenchymal liver cells engulfed by broad",
+    "showing nodules of regenerating liver parenchyma with fibrous bands linking port"
+   ]
+  },
+  "ascites": {
+   "n": 20,
+   "candidates": 79,
+   "samples": [
+    "CT of peritoneal carcinomatosis with peritoneal thickening with central fixation",
+    "Ultrasound image demonstrating a cirrhotic liver and ascites. Investigation was ",
+    "CT of peritoneal carcinomatosis with ascites and ovarian mass. For context, see ",
+    "Diagram showing fluid (ascites) being drained from the abdomen."
+   ]
+  },
+  "sbp": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Peritoneal fluid aspirated from diagnostic paracentesis."
+   ]
+  },
+  "hepatic-encephalopathy": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "تصنيفات الفشل الكبدي الحاد.",
+    "classification for acute hepatic insufficiency",
+    "Haworth projection of lactulose (4- O -β- D -galactopyranosyl-β- D -fructofurano"
+   ]
+  },
+  "hepatorenal-syndrome": {
+   "n": 6,
+   "candidates": 6,
+   "samples": [
+    "Figure demonstrating the correlation between hemodynamics and clinical consequen",
+    "Pathology images demonstrating alcoholic cirrhosis as manifested as Mallory's hy",
+    "Figure demonstrating the correlation between hemodynamics and clinical consequen",
+    "مخطط يُظهرُ استسقاء مقاوم لمدر البول، وهو مجموعة من المظاهر السريرية. ويرتبط بار"
+   ]
+  },
+  "hepatitis-b": {
+   "n": 15,
+   "candidates": 15,
+   "samples": [
+    "Prevalence of hepatitis B virus infection",
+    "2D structure of entecavir (brand name Baraclude )—an antiviral drug used to trea",
+    "Graph and line plot detailing the approximate trajectories of blood hepatitis B ",
+    "Figure comparing development of embryos and liver damage in healthy ducks, ducks"
+   ]
+  },
+  "hepatitis-c": {
+   "n": 4,
+   "candidates": 8,
+   "samples": [
+    "Serologic profile of HCV infection.",
+    "The HCV TRI-DOT test is a diagnostic test used to detect antibodies to the hepat",
+    "f1-ijgm-10-039: Genotype 1 is the most common cause of chronic hepatitis C infec",
+    "Transmission electron–micrograph of positively-stained particles that resemble t"
+   ]
+  },
+  "masld": {
+   "n": 14,
+   "candidates": 14,
+   "samples": [
+    "MASLD diagnostic criteria chart according to new fatty liver disease nomenclatur",
+    "Cardiometabolic risk factors in relation to MASLD",
+    "A clinical demonstration of Transient Elastography (TE), commonly known by the p",
+    "Diagram of site-specific histone methyltransferases and demethylases of human hi"
+   ]
+  },
+  "acute-liver-failure": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Figure 3. Characteristics of human pro-restorative monocytes and macrophages in ",
+    "Figure 1. Monocytes and macrophages in the immunopathology of acute and acute-on",
+    "Figure 2. Murine monocyte and liver macrophage subsets and targeted therapeutic "
+   ]
+  },
+  "gallstones-cholecystitis": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Acute cholecystitis with gallbladder wall thickening, a large gallstone, and a l",
+    "Acute cholecystitis with gallbladder wall thickening, a large gallstone, and a l"
+   ]
+  },
+  "acute-cholangitis": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "PAS without diastase showing acutely inflamed bile duct, with accompanying blood",
+    "PAS with diastase showing neutrophil in bille duct lumen, diagnostic of acute ch",
+    "Proliferating bile ductules (cyan arrows) with neutrophils (yellow arrows), not ",
+    "PAS with diastase shows proliferated bile ductules at edge of triad with neutrop"
+   ]
+  },
+  "ibd": {
+   "n": 17,
+   "candidates": 17,
+   "samples": [
+    "Digital art of different types of IBD.",
+    "Figure 2. Role and therapeutic use of tuft cells in inflammatory bowel disease. ",
+    "Increased expression of CD74 (brown) in significant amounts in the proliferating",
+    "Illustration of an underweight and malnourished man during an acute course of a "
+   ]
+  },
+  "coeliac-disease": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "Diagram to show the different stages of Coeliac Disease in the upper jejunal muc",
+    "Diagram to show the different stages of Coeliac Disease. Drawn in adobe photosho",
+    "Maladie cœliaque",
+    "Diagramm zur Veranschaulichung der verschieden Stadien (Marsh-Kriterien) einer Z"
+   ]
+  },
+  "crc-screening": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "Colorectal Cancer Screening in the US 2008",
+    "A fecal immunochemical test for the detection of occult blood in stool, commonly",
+    "Bowel cancer Home Test Kit package in Australia, 2022",
+    "Bowel cancer Home Test Kit package in Australia"
+   ]
+  },
+  "ibs": {
+   "n": 20,
+   "candidates": 20,
+   "samples": [
+    "",
+    "3D medical animation still showing Irritable bowel syndrome and tenesmus in the ",
+    "CNS central nervous system, ENS enteric nervous system. Prominent, proposed IBS-",
+    "Depiction of a person suffering from Irritable Bowel Syndrome (IBS). The typical"
+   ]
+  },
+  "functional-dyspepsia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "achalasia": {
+   "n": 20,
+   "candidates": 32,
+   "samples": [
+    "My goal in writing this is to provide information for others with Achalsia My fa",
+    "A transverse CT image showing marked dilatation of the esophagus.",
+    "Achalasia cardia,Achalasia, also known as esophageal achalasia or achalasia card",
+    "A CXR showing achalasia ( arrows point to the outline of the massively dilated e"
+   ]
+  },
+  "oesophageal-cancer": {
+   "n": 20,
+   "candidates": 27,
+   "samples": [
+    "Diagram showing oesophageal cancer that has spread (M staging) CRUK 175-ta",
+    "Diagram showing stage 2A oesophageal cancer",
+    "Diagram showing stage 3B oesophageal cancer",
+    "Diagram showing oesophageal cancer that has spread (M staging)."
+   ]
+  },
+  "gastric-cancer": {
+   "n": 18,
+   "candidates": 18,
+   "samples": [
+    "total gastrectomy with splenectomy",
+    "close-up stomach wall, infiltrative gastric cancer",
+    "Intestines with peritoneal carcinomatosis from gastric cancer, appearing as a gr",
+    "The graph of the gene co-expression network constructed from the microarray data"
+   ]
+  },
+  "gist": {
+   "n": 17,
+   "candidates": 17,
+   "samples": [
+    "Axial contrast enhanced CT image of a gastrointestinal stromal tumor in the fund",
+    "Low magnification micrograph of a gastrointestinal stromal tumour , abbreviated ",
+    "High magnification micrograph of a gastrointestinal stromal tumour , abbreviated",
+    "Intermediate magnification micrograph of a gastrointestinal stromal tumour , abb"
+   ]
+  },
+  "acute-appendicitis": {
+   "n": 20,
+   "candidates": 28,
+   "samples": [
+    "Contrast-enhanced Computed Tomography (CECT) scan of the abdomen and pelvis in t",
+    "CT scan of the abdomen showing enlarged appendix, suggestive of acute appendicit",
+    "General pathology : Acute inflammation : swollen appendix with exudates on the s",
+    "Acute Appendicitis An exemplary case of acute appendicitis in a 10-year-old boy."
+   ]
+  },
+  "diverticular-disease": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "Zahlreiche Dünndarmdivertikel, z.T. sehr groß, im wesentlichen im Jejunum, wiede",
+    "Hb-wirksame Divertikelblutung: Ein Divertikel im Bereich der linken Flexur zeigt",
+    "Mehrere große Dünndarmdivertikel z.T. mit entzündlichen Veränderungen.",
+    "Mehrere große Dünndarmdivertikel z.T. mit entzündlichen Veränderungen."
+   ]
+  },
+  "small-bowel-obstruction": {
+   "n": 15,
+   "candidates": 15,
+   "samples": [
+    "An upright Xray demonstrating a small bowel obstruction (multiple air fluid leve",
+    "Abdominal radiograph of a patient with small bowel obstruction showing dilated l",
+    "Dünndarmileus bei einem jungen Mann nach offenbar übermäßigem Essen von Chia-Sam",
+    "Dünndarmileus bei inkarzerierter Femoralhernie. Geblähte, aufgespannte Dünndarms"
+   ]
+  },
+  "acute-mesenteric-ischaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "autoimmune-hepatitis": {
+   "n": 16,
+   "candidates": 17,
+   "samples": [
+    "Low magnification micrograph of autoimmune hepatitis . H&E stain . The character",
+    "Very high magnification micrograph of autoimmune hepatitis . H&E stain . The cha",
+    "High magnification micrograph of autoimmune hepatitis . H&E stain . The characte",
+    "Intermediate magnification micrograph of autoimmune hepatitis . H&E stain . The "
+   ]
+  },
+  "pbc": {
+   "n": 20,
+   "candidates": 31,
+   "samples": [
+    "Ill defined triads, inflamed lobule (40X).",
+    "Trichrome of the same triad shows portal fibrosis (200X).",
+    "Inflamed triads [arrows] amid undisturbed hepatocytes (Row 1 Left 40X).",
+    "Stage 4 PBC."
+   ]
+  },
+  "psc": {
+   "n": 11,
+   "candidates": 12,
+   "samples": [
+    "CT scan of a case of primary sclerosing cholangitis",
+    "CT scan of a case of primary sclerosing cholangitis",
+    "Cholangiogram of primary sclerosing cholangitis.",
+    "ultrasound of sclerosing cholangitis"
+   ]
+  },
+  "wilson-disease": {
+   "n": 20,
+   "candidates": 26,
+   "samples": [
+    "Axial T2-weighted MRI of the brain at the level of the midbrain showing the char",
+    "Wilson's Disease",
+    "Wilson's Disease",
+    "Wilson's Disease"
+   ]
+  },
+  "haemochromatosis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "alpha-1-antitrypsin-deficiency": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "Human female shadow diagram with conditions associated with Alpha-1 Antitrypsin ",
+    "Human female shadow diagram with conditions associated with Alpha-1 Antitrypsin ",
+    "Photomicrograph of a liver biopsy from a patient with alpha-1 antitrypsin defici",
+    "There is diffuse destruction of lung tissue throughout the lobule as opposed to "
+   ]
+  },
+  "gastrointestinal-tb": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "This is an HIV-positive patient who showed nodules in the duodenal mucosa on end"
+   ]
+  },
+  "anal-fissure-haemorrhoids": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "In this illustration, we see a woman sitting on a toilet suffering from pain cau"
+   ]
+  },
+  "chronic-constipation": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Chronic constipation"
+   ]
+  },
+  "tropical-sprue": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Sprue Tongue. Acute Stage Chronic Stage",
+    "Transverse section of ileum in case of sprue, showing partial loss of columnar e"
+   ]
+  },
+  "barrett-oesophagus": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Diagram showing before and after a partial oesophagectomy for Barrett's oesophag"
+   ]
+  },
+  "eosinophilic-oesophagitis": {
+   "n": 6,
+   "candidates": 6,
+   "samples": [
+    "Eosinophilic oesophagitis, histologic features",
+    "High magnification micrograph of eosinophilic esophagitis , also eosinophilic oe",
+    "Very high magnification micrograph of eosinophilic esophagitis , also eosinophil",
+    "Intermediate magnification micrograph of eosinophilic esophagitis , also eosinop"
+   ]
+  },
+  "gastroparesis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Simple abdominal X-ray reveals a large amount of material in the stomach, sugges"
+   ]
+  },
+  "perforated-peptic-ulcer": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "helicobacter-pylori": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "H. pylori adheres to the gastric mucosal wall, injecting CagA into gastric linin",
+    "Histopathology of Helicobacter pylori infection in a gastric foveolar pit demons",
+    "Chronic gastritis induced by helicobacter pylori infection. Acetate stained and ",
+    "Helicobacter pylori infection of stomach mucosa under light microscope (using mo"
+   ]
+  },
+  "zollinger-ellison-syndrome": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Endoscopic image of multiple small ulcers located in the distal duodenum in a pa",
+    "Polypectomy from a 78-year-old man who presented with weight loss. The whole tum"
+   ]
+  },
+  "refractory-coeliac-disease": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "ibd-extra-intestinal": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "microscopic-colitis": {
+   "n": 6,
+   "candidates": 6,
+   "samples": [
+    "High magnification micrograph of cytomegalovirus colitis , commonly abbreviated ",
+    "High magnification micrograph of cytomegalovirus colitis , commonly abbreviated ",
+    "Chronic Ulcerative Colitis These photos are from a total colectomy done for clin",
+    "Low magnification micrograph of colonic pseudomembranes in Clostridium difficile"
+   ]
+  },
+  "colorectal-polyps-fap": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Image of en:familial adenomatous polyposis as seen on en:sigmoidoscopy . Release"
+   ]
+  },
+  "lynch-syndrome": {
+   "n": 14,
+   "candidates": 14,
+   "samples": [
+    "Micrograph showing tumour-infiltrating lymphocytes in colorectal carcinoma . H&E",
+    "Schematic view on the differences between LS and CMMRD with a focus on colorecta",
+    "Very high magnification micrograph of tumour infiltrating lymphocytes , abbrevia",
+    "High magnification micrograph of tumour infiltrating lymphocytes , abbreviated T"
+   ]
+  },
+  "diverticular-bleeding": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "ischaemic-colitis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "lactose-intolerance": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "An enzyme that breaks down lactose, a disaccharide sugar found in milk, into glu",
+    "Weltweite Verteilung der Laktoseintoleranz.",
+    "Es wird ein Durchschnitt aller Ethnien der Gesamtbevölkerung eines Landes darges",
+    "Weltweite Verteilung der Laktoseintoleranz"
+   ]
+  },
+  "sibo": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "\"Sibo military colonists\" (i.e. Xibe people). Picture drawn south of Yining, in "
+   ]
+  },
+  "portal-vein-thrombosis": {
+   "n": 20,
+   "candidates": 35,
+   "samples": [
+    "portal vein thrombosis (pylethrombosis), incidental PM finding",
+    "Kavernöse Transformation der verschlossenen Pfortader bei Pankreaskarzinom unter",
+    "Pfortaderthrombose mit beginnender kavernöser Transformation der Pfortader, beso",
+    "Pfortaderthrombose mit beginnender kavernöser Transformation der Pfortader, beso"
+   ]
+  },
+  "budd-chiari-syndrome": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Budd Chiari Syndrome (note clot in the IVC and the metastases in the liver). Thi",
+    "Budd chiari, note clot in the IVC and the mets in the liver",
+    "Budd chiari, note clot in the IVC and the mets in the liver"
+   ]
+  },
+  "drug-induced-liver-injury": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "هپاتیت ناشی از دارو با گرانولوماتا",
+    "Drug induced liver injury in a young adult man.",
+    "Drug induced liver injury in a young adult man.",
+    "Drug induced liver injury in a young adult man."
+   ]
+  },
+  "acute-fatty-liver-of-pregnancy": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "AFLP Dendrogram from GeneMarker Software",
+    "Histopathology of microvesicular steatosis (in a case of acute fatty liver of pr",
+    "Positional Cloning Identifies the mon Gene as Zebrafish tif1γ (A) Physical map o"
+   ]
+  },
+  "liver-transplantation": {
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "Illustration of a \"split\" left liver transplant.",
+    "Mrs. Babitha Adul Rasheed, who had liver failure , received a new lease of life ",
+    "Transport box for a liver transplant displayed in the Berlin Museum of Medical H",
+    "Asociación Peruana de Enfermeras en Hígado y Trasplante Hepático"
+   ]
+  }
+ },
+ "total": 528,
+ "with_images": 51,
+ "zero": [
+  "variceal-bleeding",
+  "functional-dyspepsia",
+  "acute-mesenteric-ischaemia",
+  "haemochromatosis",
+  "perforated-peptic-ulcer",
+  "refractory-coeliac-disease",
+  "ibd-extra-intestinal",
+  "diverticular-bleeding",
+  "ischaemic-colitis"
+ ],
+ "licenses": {
+  "CC BY-SA 3.0": 149,
+  "Public domain": 50,
+  "CC BY-SA 4.0": 201,
+  "CC0": 22,
+  "CC BY 4.0": 52,
+  "CC BY 3.0": 19,
+  "CC BY 2.0": 20,
+  "CC BY 2.5": 3,
+  "CC BY-SA 2.5": 6,
+  "CC BY-SA 2.0": 6
+ },
+ "elapsed_s": 543.0,
+ "generated": "2026-12-26T05:12:16Z"
+}
