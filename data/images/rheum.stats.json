@@ -5,356 +5,437 @@
  "diseases": {
   "rheumatoid-arthritis": {
    "n": 20,
-   "candidates": 54,
    "samples": [
     "X-ray of rheumatoid arthritis of the shoulder of a 28 year old woman. There are ",
     "X-ray of right fourth proximal interphalangeal (PIP) joint with bone erosions by",
     "X-ray of right fourth proximal interphalangeal (PIP) joint with bone erosions by",
     "X-ray of the wrist of a then 58 year old woman with rheumatoid arthritis , showi"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "sle": {
-   "n": 20,
-   "candidates": 42,
+   "n": 17,
    "samples": [
     "Intermediate magnification micrograph of histomorphologic changes in a lymph nod",
     "High magnification micrograph of histomorphologic changes in a lymph node due to",
     "Very high magnification micrograph of histomorphologic changes in a lymph node d",
     "Manifestations cérébrales d'un lupus érythémateux systémique"
-   ]
+   ],
+   "removed": 7,
+   "added": 4,
+   "before": 20
   },
   "systemic-sclerosis": {
    "n": 20,
-   "candidates": 58,
    "samples": [
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "sjogren-syndrome": {
    "n": 20,
-   "candidates": 24,
    "samples": [
     "Figure 1. Schematic representation of the pathogenetic mechanisms at the basis o",
     "Histopathologic image of focal lymphoid infiltration in the minor salivary gland",
     "Histopathologic image of focal lymphoplasmacytic infiltration in the minor saliv",
     "Signs and symptoms of Sjögren syndrome or \"dryness\""
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "mctd": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "ankylosing-spondylitis": {
    "n": 20,
-   "candidates": 43,
    "samples": [
     "Lateral Lumbar Spine X-Ray demonstrating Ankylosing spondylitis",
     "[1] This patient with well known ankylosing spondylitis had a fall. CT at the ti",
     "Ankylosing spondylitis of lumbosacral spine of a 52 year old lady. There is bila",
     "Bamboo spine in a patient with ankylosing spondylitis."
-   ]
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "psoriatic-arthritis": {
-   "n": 13,
-   "candidates": 13,
+   "n": 12,
    "samples": [
     "Magnetic resonance images of fingers: psoriatic arthritis. Shown are T1-weighted",
     "Sagittal magnetic resonance images of ankle region: psoriatic arthritis. (a) Sho",
     "Magnetic resonance image of index finger: psoriatic arthritis (mutilans form). S",
     "Magnetic resonance images of fingers: psoriatic arthritis with dactylitis due to"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 13
   },
   "reactive-arthritis": {
-   "n": 5,
-   "candidates": 5,
+   "n": 4,
    "samples": [
     "La kératodermie blennorrhagicum est le principal symptôme de l'arthrite réactive",
     "A differential diagnosis revealed that the rash on the bottom of this individual",
     "",
-    "Reiter's Syndrome. Ueber eine bisher unerkannte spirochateniafekkon. [Spirochaet"
-   ]
+    "Schema della patogenesi delle artriti reattive"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 5
   },
   "enteropathic-arthritis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 2,
+   "samples": [
+    "Crusts around the ankles and feet in a patient with Crohn's disease and bowel-as",
+    "Pustules and crusts around the elbows in a patient with Crohn's disease and bowe"
+   ],
+   "removed": 0,
+   "added": 2,
+   "before": 0
   },
   "gout": {
    "n": 20,
-   "candidates": 50,
    "samples": [
     "Resolution of tophi after exposure to pegloticase. Three-dimensional dual-energy",
     "Gout signs: a double contour signs and b tophus. CPP signs: c linear hyperechoic",
     "Tophaceous gout affecting the right great toe and finger interphalangeal joints.",
     "gouty tophi on elbow of middle aged male nurse"
-   ]
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "cppd": {
-   "n": 20,
-   "candidates": 20,
+   "n": 18,
    "samples": [
     "Gout, chondrocalcinosis ultrasound",
     "X-ray of a knee with chondrocalcinosis .",
     "X-ray of a knee with chondrocalcinosis .",
-    "Pseudogout crystals, or calcium pyrophosphate dihydrate crystals"
-   ]
+    "Microscopy with polarized light of tissue by a metatarsal joint, showing crystal"
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 20
   },
   "osteoarthritis": {
    "n": 20,
-   "candidates": 60,
    "samples": [
     "X-ray of metacarpophalangeal osteoarthritis, 2nd finger, bilateral and right pre",
     "X-ray of metacarpophalangeal subluxation of the thumb, due to rhizarthrosis and ",
     "X-rays of sacroiliac osteoarthritis, on the right side, with caudal osteophytes ",
     "X-ray of metacarpophalangeal osteoarthritis, 2nd finger, bilateral and right pre"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "osteoporosis": {
    "n": 20,
-   "candidates": 59,
    "samples": [
     "Dual-energy X-ray absorptiometry image of femoral neck with osteoporosis. Woman ",
     "An illustration depicting osteoporosis.",
     "An illustration depicting osteoporosis osteocyte.",
     "Bone structure - Osteoporosis"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "paget-disease": {
-   "n": 20,
-   "candidates": 42,
+   "n": 19,
    "samples": [
     "Intermediate magnification micrograph of Paget's disease of the bone . H&E stain",
     "High magnification micrograph of Paget's disease of the bone . H&E stain . There",
     "Very high magnification micrograph of Paget's disease of the bone . H&E stain . ",
-    "X-ray of mandible with Paget's disease (Reeve 71413), National Museum of Health "
-   ]
+    "An ivory vertebra due to probable Paget disease. This is an edited version of th"
+   ],
+   "removed": 5,
+   "added": 4,
+   "before": 20
   },
   "polymyalgia-rheumatica": {
-   "n": 2,
-   "candidates": 2,
+   "n": 1,
    "samples": [
-    "Polymyalgia rheumatica, man",
-    "Polimialgia reumatyczna"
-   ]
+    "Polymyalgia rheumatica, man"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 2
   },
   "giant-cell-arteritis": {
    "n": 20,
-   "candidates": 35,
    "samples": [
     "Histopathology of giant cell arteritis",
     "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
     "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
     "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "antiphospholipid-syndrome": {
    "n": 9,
-   "candidates": 9,
    "samples": [
     "Venous blood clots in legs due to Antiphospholipid syndrome.",
     "Figure 1 Summary of antiphospholipid syndrome pathogenesis and biologics treatme",
     "Very high magnification micrograph of thrombotic microangiopathy , abbreviated T",
     "Very high magnification micrograph of acute thrombotic microangiopathy , abbrevi"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 9
   },
   "behcet-disease": {
    "n": 8,
-   "candidates": 8,
    "samples": [
     "Principali manifestazioni cliniche della Sindrome di Behçet",
     "Magnetic resonance venogram demonstrating occlusion of the left sigmoid and tran",
     "Axial section computed tomography scan demonstrating hyperdensity in the left si",
     "Abdominal computed tomographic scan showing a common iliac vein thrombosis."
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 8
   },
   "anca-vasculitis": {
    "n": 6,
-   "candidates": 6,
    "samples": [
     "Case series detailing the misdiagnosis of ANCA-associated vasculitis in patients",
     "Intermediate magnification micrograph of Granulomatosis with polyangiitis and AN",
     "Very high magnification micrograph of Granulomatosis with polyangiitis and ANCA-",
     "High magnification micrograph of Granulomatosis with polyangiitis and ANCA-assoc"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 6
   },
   "fibromyalgia": {
-   "n": 20,
-   "candidates": 26,
+   "n": 14,
    "samples": [
-    "Sagittal, coronal, and axial sections of regions of gray matter reduction in fib",
-    "The location of the nine paired tender points that comprise the 1990 American Co",
     "線維筋痛症の症状",
-    "Figure 12. BOLD activation weighted by suggestion to reduce or increase fibromya"
-   ]
+    "線維筋痛症の症状",
+    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and",
+    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and"
+   ],
+   "removed": 8,
+   "added": 2,
+   "before": 20
   },
   "dermatomyositis-polymyositis": {
    "n": 20,
-   "candidates": 31,
    "samples": [
     "Polymyositis: Inflammatory infiltrates in a muscle biopsy. Holes in the muscle c",
     "Muscle biopsy, frozen cross section, HE stain. Invasion of non-necrotic muscle f",
     "Immunostain in a case of dermatomyositis displaying complement complex depositis",
     "Muscle biopsy, frozen cross section, HE stain. Perifascicular atropy in dermatom"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "antisynthetase-syndrome": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "adult-still-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "relapsing-polychondritis": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Ear inflammation with sparing of ear lobe in a person with relapsing polychondri"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "igg4-related-disease": {
    "n": 7,
-   "candidates": 7,
    "samples": [
     "Low power view of IgG4-related prostatitis . The prostatic stroma shows a dense ",
     "IgG4-assoziierte Autoimmunerkrankung: Organbeteiligung. Deutsche Legende. Für da",
     "IgG4-related orbital inflammatory lesions: Swelling of the left superior and lat",
     "IgG4-related orbital inflammatory lesions: Bilateral supraorbital nerve enlargem"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 7
   },
   "takayasu-arteritis": {
    "n": 4,
-   "candidates": 4,
    "samples": [
     "\"15 year-old female patient with known Takayasu arteritis presented for MRI to i",
     "Blood flow pulse wave in the central retinal artery (red) and vein (blue), measu",
     "DSA (AP/oblique) from right ICA injections confirms aneurysm of the distal A1 AC",
     "Angiogram of aortic arch. Left Image: Plaque of left subclavian artery (red circ"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 4
   },
   "polyarteritis-nodosa": {
-   "n": 11,
-   "candidates": 11,
+   "n": 8,
    "samples": [
     "Microscopic skin biopsy sample, stained with hematoxylin/eosin. The figures at d",
     "Nodular lesion seen in a case of cutaneous polyarteritis nodosa",
-    "Polyarteriitis nodosa: Makroskopisches Präparat des Herzens mit in reichlich Fet",
-    "Periarteritis nodosa renis"
-   ]
+    "High magnification micrograph of a vasculitic neuropathy , also neuropathy due t",
+    "Low magnification micrograph of a vasculitic neuropathy , also neuropathy due to"
+   ],
+   "removed": 3,
+   "added": 0,
+   "before": 11
   },
   "cryoglobulinemic-vasculitis": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Sural nerve biopsy in a case of cryoglobulinaemic neuropathy showing vasculitis."
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "iga-vasculitis": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis",
     "en:Henoch–Schönlein purpura"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "familial-mediterranean-fever": {
    "n": 3,
-   "candidates": 3,
    "samples": [
     "Patients with Familial Mediterranean Fever also present with erysipeloid skin ra",
     "Symptoms found in 3454 children with Familial Mediterranean fever",
     "Gender and age distribution of people diagnosed with Familial Mediterranean feve"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 3
   },
   "sapho-syndrome": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "erythema-nodosum": {
-   "n": 9,
-   "candidates": 9,
+   "n": 8,
    "samples": [
     "Erythema nodosum (red nodules) is an inflammation of the fat cells under the ski",
-    "Watercolour drawing of the left arm of a woman, aged 38, said to suffer from ery",
     "Erythema nodosum (EN) associated with systemic lupus erythematosus (SLE). Visit ",
-    "L'érythème nodosum est une maladie qui provoque des bosses rouges douloureuses s"
-   ]
+    "L'érythème nodosum est une maladie qui provoque des bosses rouges douloureuses s",
+    "Fig. 54.—Erythema nodosum."
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 9
   },
   "raynaud-phenomenon": {
-   "n": 20,
-   "candidates": 24,
+   "n": 18,
    "samples": [
     "Montage of Raynaud's Syndrome in 25 yo Male with SLE",
-    "Raynaud's Phenomenon in my right ring finger, viewed from the front of my hand. ",
     "A good illustration of what Raynaud's looks like.",
-    "Oblique X-rays of the hands of a 72 year old woman with CREST syndrome in the fo"
-   ]
+    "Oblique X-rays of the hands of a 72 year old woman with CREST syndrome in the fo",
+    "Example of Raynaud syndrome on the hand of a female airman"
+   ],
+   "removed": 4,
+   "added": 2,
+   "before": 20
   },
   "septic-arthritis": {
    "n": 4,
-   "candidates": 4,
    "samples": [
     "For context, see: en:Hip pain",
     "Melioidosis with septic arthritis and left hip joint destruction",
     "Septic arthritis of the ankle as seen in a 3 month old",
-    "BioFix Hüftspacer aus Acryl-Knochenzement bei septischer Pfannenlockerung. Der P"
-   ]
+    "Kingella kingae is a Gram-negative bacterium known to be a part of the human mic"
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 4
   },
   "osteonecrosis": {
    "n": 20,
-   "candidates": 44,
    "samples": [
     "For context, see: en:Hip pain",
     "Nuclear magnetic resonance of avascular necrosis of left femoral head. Man of 45",
     "Radiography of total avascular necrosis of right humeral head. Woman of 81 years",
     "Radiography of avascular necrosis of left femoral head. Man of 45 years old with"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "palindromic-rheumatism": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "rs3pe-syndrome": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "hypermobility-spectrum-disorder": {
-   "n": 12,
-   "candidates": 12,
+   "n": 16,
    "samples": [
     "Hypermobility Spectrum Disorder symptom and comorbidity by body system",
     "Beighton Score - thumb reaches forearm",
     "Double Jointed Finger",
     "Double jointed thumb, sometimes it pops up like that when im holding something"
-   ]
+   ],
+   "removed": 1,
+   "added": 5,
+   "before": 12
   },
   "haemochromatosis-arthropathy": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "viral-arthritis": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Fifth disease, erythema infectiosum, \"slapped cheek\". It must have been parvovir"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   }
  },
- "total": 398,
- "with_images": 32,
+ "total": 383,
+ "with_images": 33,
  "zero": [
   "mctd",
-  "enteropathic-arthritis",
   "antisynthetase-syndrome",
   "adult-still-disease",
   "sapho-syndrome",
@@ -363,17 +444,29 @@
   "haemochromatosis-arthropathy"
  ],
  "licenses": {
-  "CC BY 3.0": 14,
-  "CC BY 2.0": 24,
-  "CC0": 28,
-  "Public domain": 27,
-  "CC BY-SA 4.0": 86,
-  "CC BY 4.0": 40,
-  "CC BY-SA 3.0": 169,
+  "CC BY 3.0": 16,
+  "CC BY 2.0": 28,
+  "CC0": 30,
+  "Public domain": 21,
+  "CC BY-SA 4.0": 74,
+  "CC BY 4.0": 32,
+  "CC BY-SA 3.0": 172,
   "CC BY-SA 2.0": 3,
   "CC BY 2.5": 5,
   "CC BY 1.0": 2
  },
- "elapsed_s": 343.8,
- "generated": "2026-12-26T08:09:56Z"
+ "elapsed_s": 1309.8,
+ "generated": "2026-12-26T10:47:18Z",
+ "audit": {
+  "before": 398,
+  "removed": 39,
+  "added": 24,
+  "after": 383,
+  "reasons": {
+   "art_history": 13,
+   "nonmedical": 22,
+   "epi": 1,
+   "place_build": 3
+  }
+ }
 }
