@@ -18,21 +18,9 @@ jobs:
           wc -c docs/batinah-research.md
       - name: Add docs section to README
         run: |
-          python3 - <<'PY'
-          p = 'README.md'
-          s = open(p, encoding='utf-8').read()
-          if '## التوثيق (docs/)' not in s:
-              s = s.rstrip() + '''
-
-## التوثيق (docs/)
-- `docs/batinah-research.md` — البحث التأصيلي الكامل: ١٣ قسماً × ٢٠ مرضاً (مراجع التصنيفات · العلامات · الفحوص · العلاج) + مواصفات 3D لكل عضو ومصادر التراخيص.
-- `docs/PROJECT-STATE.md` — حالة المشروع المختصرة: البنية · ٦٠٠ مرض · الصور · 3D وربط `model3d` · الأصول المحمية.
-'''
-              open(p, 'w', encoding='utf-8').write(s)
-              print('README updated')
-          else:
-              print('README already has docs section')
-          PY
+          if ! grep -q "التوثيق (docs/)" README.md; then
+            printf '\n## التوثيق (docs/)\n- `docs/batinah-research.md` — البحث التأصيلي الكامل: ١٣ قسماً × ٢٠ مرضاً (مراجع التصنيفات · العلامات · الفحوص · العلاج) + مواصفات 3D لكل عضو ومصادر التراخيص.\n- `docs/PROJECT-STATE.md` — حالة المشروع المختصرة: البنية · ٦٠٠ مرض · الصور · 3D وربط `model3d` · الأصول المحمية.\n' >> README.md
+          fi
       - name: Commit docs and cleanup
         run: |
           git config user.name "batinah-bot"
