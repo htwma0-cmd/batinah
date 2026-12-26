@@ -1,0 +1,59 @@
+name: import-chest3
+on:
+  push:
+    paths:
+      - '.github/workflows/import-chest3.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download merged chest (60)
+        run: |
+          curl -fsSL -o /tmp/chest-merged2.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/chest-merged2.json
+          got=$(sha256sum /tmp/chest-merged2.json | cut -d' ' -f1)
+          echo "sha256=$got"
+          test "$got" = "9a5d3ffadb327f3e423595bfefcd83bbf6ea2868b477c7fb2ecc8e9237acbafe"
+      - name: Install data/chest.json, update sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json, shutil, re
+          src = '/tmp/chest-merged2.json'
+          d = json.load(open(src, encoding='utf-8'))
+          assert d['count'] == 60 and d['complete_count'] == 60, (d['count'], d['complete_count'])
+          assert len(d['diseases']) == 60
+          assert len(set(x['id'] for x in d['diseases'])) == 60
+          assert all(x.get('complete') is True for x in d['diseases'])
+          assert all(x.get('model3d') for x in d['diseases'])
+          shutil.copyfile(src, 'data/chest.json')
+          sec = json.load(open('data/sections.json', encoding='utf-8'))
+          found = False
+          for s in sec['sections']:
+              if s['id'] == 'chest':
+                  s['count'] = 60
+                  s['complete_count'] = 60
+                  found = True
+          assert found
+          json.dump(sec, open('data/sections.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          sw = open('sw.js', encoding='utf-8').read()
+          sw2 = re.sub(r"batinah-shell-v[0-9.]+", 'batinah-shell-v1.3.8', sw)
+          assert 'batinah-shell-v1.3.8' in sw2
+          open('sw.js', 'w', encoding='utf-8').write(sw2)
+          total = sum(s['complete_count'] for s in sec['sections'])
+          chest = [s for s in sec['sections'] if s['id'] == 'chest'][0]
+          print('chest', chest['count'], chest['complete_count'], 'total', total)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/chest.json data/sections.json sw.js
+          git commit -m "chest: 60 diseases (base 40 + round-2 20) EN+AR + sections chest 60/60 + sw v1.3.8"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-chest3.yml
+          git commit -m "chore: remove import-chest3 workflow"
+          git push
