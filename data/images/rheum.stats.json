@@ -15,7 +15,7 @@
   },
   "sle": {
    "n": 20,
-   "candidates": 43,
+   "candidates": 42,
    "samples": [
     "Intermediate magnification micrograph of histomorphologic changes in a lymph nod",
     "High magnification micrograph of histomorphologic changes in a lymph node due to",
@@ -25,7 +25,7 @@
   },
   "systemic-sclerosis": {
    "n": 20,
-   "candidates": 58,
+   "candidates": 55,
    "samples": [
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
@@ -44,10 +44,13 @@
    ]
   },
   "mctd": {
-   "n": 1,
-   "candidates": 1,
+   "n": 5,
+   "candidates": 5,
    "samples": [
-    "Mixed Connective Tissue Disease (MCTD) Awareness Ribbon"
+    "MCTD 3145 JND 646 2007-10-20",
+    "MCTD 3460 PND 360 2007-10-21",
+    "MCTD 4632 4632 VM 2007-10-20",
+    "MCTD 3229 JND 629 3245 JND 646 2007-10-20"
    ]
   },
   "ankylosing-spondylitis": {
@@ -87,30 +90,32 @@
   },
   "gout": {
    "n": 20,
-   "candidates": 50,
+   "candidates": 40,
    "samples": [
     "Resolution of tophi after exposure to pegloticase. Three-dimensional dual-energy",
+    "Exhibit in the Wadsworth Atheneum - Hartford, Connecticut, USA. This work is old",
     "Gout signs: a double contour signs and b tophus. CPP signs: c linear hyperechoic",
-    "Tophaceous gout affecting the right great toe and finger interphalangeal joints.",
-    "gouty tophi on elbow of middle aged male nurse"
+    "Squash prep of pasty white material that exuded from foot wound. Compensated pol"
    ]
   },
   "cppd": {
-   "n": 2,
-   "candidates": 2,
+   "n": 8,
+   "candidates": 8,
    "samples": [
-    "Calcium pyrophosphate dihydrate crystals without (left) and with (right) condens",
-    "Calcium pyrophosphate dihydrate crystals without (left) and with (right) condens"
+    "Bandförmige Verkalkung Ligamentum transversum atlantis. Ansonsten wenig Manifest",
+    "Bandförmige Verkalkung Ligamentum transversum atlantis. Ansonsten wenig Manifest",
+    "So genanntes \"crowned dens syndrome\" bei einer 95 jährigen Frau: Ablagerungen vo",
+    "So genanntes \"crowned dens syndrome\" bei einer 95 jährigen Frau: Ablagerungen vo"
    ]
   },
   "osteoarthritis": {
    "n": 20,
-   "candidates": 44,
+   "candidates": 48,
    "samples": [
-    "Bilateral joint space narrowing and osteophytes in varus knees with osteoarthrit",
-    "Fig. 2. Morphological characterization of synovial multinucleated giant cell sub",
-    "Additional File 1. Morphological multinucleated giant cell foam subtype and CD68",
-    "Figure 1 Synovial joint architecture and stressors contributing to osteoarthriti"
+    "X-ray of metacarpophalangeal osteoarthritis, 2nd finger, bilateral and right pre",
+    "X-ray of metacarpophalangeal subluxation of the thumb, due to rhizarthrosis and ",
+    "X-rays of sacroiliac osteoarthritis, on the right side, with caudal osteophytes ",
+    "X-ray of metacarpophalangeal osteoarthritis, 2nd finger, bilateral and right pre"
    ]
   },
   "osteoporosis": {
@@ -125,20 +130,18 @@
   },
   "paget-disease": {
    "n": 20,
-   "candidates": 42,
+   "candidates": 40,
    "samples": [
-    "Intermediate magnification micrograph of Paget's disease of the bone . H&E stain",
     "High magnification micrograph of Paget's disease of the bone . H&E stain . There",
+    "Intermediate magnification micrograph of Paget's disease of the bone . H&E stain",
     "Very high magnification micrograph of Paget's disease of the bone . H&E stain . ",
-    "X-ray of mandible with Paget's disease (Reeve 71413), National Museum of Health "
+    "CT scan following bone scan in this patient shows diffuse cortical and trabecula"
    ]
   },
   "polymyalgia-rheumatica": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "Polimialgia reumatyczna"
-   ]
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "giant-cell-arteritis": {
    "n": 20,
@@ -171,30 +174,33 @@
    ]
   },
   "anca-vasculitis": {
-   "n": 7,
-   "candidates": 7,
+   "n": 6,
+   "candidates": 6,
    "samples": [
     "Case series detailing the misdiagnosis of ANCA-associated vasculitis in patients",
-    "\"a Schematic cross-sectional illustration of abdominal segments with thin films ",
     "Intermediate magnification micrograph of Granulomatosis with polyangiitis and AN",
-    "Very high magnification micrograph of Granulomatosis with polyangiitis and ANCA-"
+    "Very high magnification micrograph of Granulomatosis with polyangiitis and ANCA-",
+    "High magnification micrograph of Granulomatosis with polyangiitis and ANCA-assoc"
    ]
   },
   "fibromyalgia": {
-   "n": 20,
-   "candidates": 28,
+   "n": 18,
+   "candidates": 18,
    "samples": [
     "Sagittal, coronal, and axial sections of regions of gray matter reduction in fib",
-    "線維筋痛症の症状",
-    "Figure 12. BOLD activation weighted by suggestion to reduce or increase fibromya",
+    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and",
+    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and",
     "線維筋痛症の症状"
    ]
   },
   "dermatomyositis-polymyositis": {
-   "n": 1,
-   "candidates": 1,
+   "n": 20,
+   "candidates": 31,
    "samples": [
-    "Die Graphik (sog. disease tile) dient der epidemiologischen Information. Die dar"
+    "Polymyositis: Inflammatory infiltrates in a muscle biopsy. Holes in the muscle c",
+    "Muscle biopsy, frozen cross section, HE stain. Invasion of non-necrotic muscle f",
+    "Immunostain in a case of dermatomyositis displaying complement complex depositis",
+    "Muscle biopsy, frozen cross section, HE stain. Perifascicular atropy in dermatom"
    ]
   },
   "antisynthetase-syndrome": {
@@ -245,28 +251,24 @@
    ]
   },
   "cryoglobulinemic-vasculitis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "iga-vasculitis": {
    "n": 1,
    "candidates": 1,
    "samples": [
-    "Sural nerve biopsy in a case of cryoglobulinaemic neuropathy showing vasculitis."
-   ]
-  },
-  "iga-vasculitis": {
-   "n": 2,
-   "candidates": 2,
-   "samples": [
-    "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis",
-    "en:Henoch–Schönlein purpura"
+    "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis"
    ]
   },
   "familial-mediterranean-fever": {
-   "n": 5,
-   "candidates": 5,
+   "n": 3,
+   "candidates": 3,
    "samples": [
     "Patients with Familial Mediterranean Fever also present with erysipeloid skin ra",
     "Symptoms found in 3454 children with Familial Mediterranean fever",
-    "Gender and age distribution of people diagnosed with Familial Mediterranean feve",
-    "Rhodamnia cinerea. Common names: Flame lily, bunga songsang. Distributed from Af"
+    "Gender and age distribution of people diagnosed with Familial Mediterranean feve"
    ]
   },
   "sapho-syndrome": {
@@ -295,23 +297,22 @@
    ]
   },
   "septic-arthritis": {
-   "n": 4,
-   "candidates": 4,
+   "n": 3,
+   "candidates": 3,
    "samples": [
     "For context, see: en:Hip pain",
     "Melioidosis with septic arthritis and left hip joint destruction",
-    "Kingella kingae is a Gram-negative bacterium known to be a part of the human mic",
     "BioFix Hüftspacer aus Acryl-Knochenzement bei septischer Pfannenlockerung. Der P"
    ]
   },
   "osteonecrosis": {
-   "n": 7,
-   "candidates": 7,
+   "n": 20,
+   "candidates": 44,
    "samples": [
+    "For context, see: en:Hip pain",
     "Nuclear magnetic resonance of avascular necrosis of left femoral head. Man of 45",
     "Radiography of total avascular necrosis of right humeral head. Woman of 81 years",
-    "Radiography of avascular necrosis of left femoral head. Man of 45 years old with",
-    "A 74-year-old Nigerian woman was referred to our surgical outpatients department"
+    "Radiography of avascular necrosis of left femoral head. Man of 45 years old with"
    ]
   },
   "palindromic-rheumatism": {
@@ -335,36 +336,40 @@
    "samples": []
   },
   "viral-arthritis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Hock enlargement (right) in a parent flock, about 12-weeks-old probably due to a",
+    "In the background, cryo-electron micrographs of purified viruses with their inne"
+   ]
   }
  },
- "total": 349,
- "with_images": 31,
+ "total": 384,
+ "with_images": 30,
  "zero": [
   "enteropathic-arthritis",
+  "polymyalgia-rheumatica",
   "antisynthetase-syndrome",
   "adult-still-disease",
+  "cryoglobulinemic-vasculitis",
   "sapho-syndrome",
   "palindromic-rheumatism",
   "rs3pe-syndrome",
   "hypermobility-spectrum-disorder",
-  "haemochromatosis-arthropathy",
-  "viral-arthritis"
+  "haemochromatosis-arthropathy"
  ],
  "licenses": {
   "CC BY 3.0": 15,
-  "CC BY 2.0": 25,
-  "CC0": 34,
-  "CC BY-SA 4.0": 74,
-  "Public domain": 25,
-  "CC BY-SA 3.0": 134,
+  "CC BY 2.0": 26,
+  "CC0": 29,
+  "CC BY-SA 4.0": 79,
+  "Public domain": 24,
+  "CC BY-SA 3.0": 162,
   "CC BY 4.0": 37,
-  "CC BY-SA 2.0": 2,
-  "CC BY 2.5": 1,
-  "CC BY 1.0": 2
+  "CC BY-SA 2.0": 7,
+  "CC BY 1.0": 2,
+  "CC BY 2.5": 3
  },
- "elapsed_s": 332.5,
- "generated": "2026-12-26T06:28:54Z"
+ "elapsed_s": 569.4,
+ "generated": "2026-12-26T07:01:24Z"
 }
