@@ -620,7 +620,7 @@
   "CC BY-SA 2.0": 6
  },
  "elapsed_s": 1964.7,
- "generated": "2026-12-26T10:58:27Z",
+ "generated": "2026-12-26T15:34:57Z",
  "audit": {
   "before": 269,
   "removed": 31,
@@ -631,6 +631,558 @@
    "nonmedical": 8,
    "art_history": 4,
    "awareness": 3
+  }
+ },
+ "direct": {
+  "target": 10,
+  "diseases_total": 60,
+  "diseases_below_target_before": 55,
+  "diseases_improved_to_target": 0,
+  "diseases_still_below_target": 55,
+  "images_direct_before": 155,
+  "images_direct_after": 155,
+  "images_total": 246,
+  "per_disease": {
+   "ckd": {
+    "n_before": 10,
+    "direct_before": 5,
+    "n_after": 10,
+    "direct_after": 5,
+    "related_after": 5,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "aki": {
+    "n_before": 9,
+    "direct_before": 1,
+    "n_after": 9,
+    "direct_after": 1,
+    "related_after": 8,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "nephrotic": {
+    "n_before": 12,
+    "direct_before": 11,
+    "n_after": 12,
+    "direct_after": 11,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "nephritic": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "iga-nephropathy": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "fsgs": {
+    "n_before": 12,
+    "direct_before": 11,
+    "n_after": 12,
+    "direct_after": 11,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "mcd": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "membranous": {
+    "n_before": 9,
+    "direct_before": 8,
+    "n_after": 9,
+    "direct_after": 8,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "adpkd": {
+    "n_before": 9,
+    "direct_before": 5,
+    "n_after": 9,
+    "direct_after": 5,
+    "related_after": 4,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "diabetic-nephropathy": {
+    "n_before": 5,
+    "direct_before": 3,
+    "n_after": 5,
+    "direct_after": 3,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypertensive-nephrosclerosis": {
+    "n_before": 2,
+    "direct_before": 2,
+    "n_after": 2,
+    "direct_after": 2,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "uti": {
+    "n_before": 10,
+    "direct_before": 5,
+    "n_after": 10,
+    "direct_after": 5,
+    "related_after": 5,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "pyelonephritis": {
+    "n_before": 11,
+    "direct_before": 11,
+    "n_after": 11,
+    "direct_after": 11,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "nephrolithiasis": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "rhabdomyolysis": {
+    "n_before": 4,
+    "direct_before": 0,
+    "n_after": 4,
+    "direct_after": 0,
+    "related_after": 4,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hyperkalemia": {
+    "n_before": 1,
+    "direct_before": 1,
+    "n_after": 1,
+    "direct_after": 1,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hyponatremia": {
+    "n_before": 2,
+    "direct_before": 0,
+    "n_after": 2,
+    "direct_after": 0,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-artery-stenosis": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "alport": {
+    "n_before": 5,
+    "direct_before": 4,
+    "n_after": 5,
+    "direct_after": 4,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "lupus-nephritis": {
+    "n_before": 12,
+    "direct_before": 9,
+    "n_after": 12,
+    "direct_after": 9,
+    "related_after": 3,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "acute-interstitial-nephritis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "chronic-pyelonephritis-reflux": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-tuberculosis": {
+    "n_before": 4,
+    "direct_before": 4,
+    "n_after": 4,
+    "direct_after": 4,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-amyloidosis": {
+    "n_before": 7,
+    "direct_before": 5,
+    "n_after": 7,
+    "direct_after": 5,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "myeloma-cast-nephropathy": {
+    "n_before": 5,
+    "direct_before": 5,
+    "n_after": 5,
+    "direct_after": 5,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "contrast-associated-aki": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hepatorenal-syndrome": {
+    "n_before": 9,
+    "direct_before": 3,
+    "n_after": 9,
+    "direct_after": 3,
+    "related_after": 6,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "cardiorenal-syndrome": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "nephrogenic-diabetes-insipidus": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-tubular-acidosis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "bartter-gitelman-syndromes": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "medullary-sponge-kidney": {
+    "n_before": 3,
+    "direct_before": 1,
+    "n_after": 3,
+    "direct_after": 1,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-vein-thrombosis": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "bk-polyomavirus-nephropathy": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "thin-basement-membrane-disease": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "anti-gbm-disease": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "anca-associated-vasculitis-renal": {
+    "n_before": 6,
+    "direct_before": 6,
+    "n_after": 6,
+    "direct_after": 6,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "pregnancy-related-aki-preeclampsia": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "dialysis-complications": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "kidney-transplant-rejection": {
+    "n_before": 7,
+    "direct_before": 7,
+    "n_after": 7,
+    "direct_after": 7,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "autosomal-recessive-polycystic-kidney-disease": {
+    "n_before": 9,
+    "direct_before": 0,
+    "n_after": 9,
+    "direct_after": 0,
+    "related_after": 9,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "medullary-cystic-kidney-disease": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-angiomyolipoma": {
+    "n_before": 20,
+    "direct_before": 13,
+    "n_after": 20,
+    "direct_after": 13,
+    "related_after": 7,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-abscess": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "emphysematous-pyelonephritis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "renal-papillary-necrosis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "acute-pyelonephritis-pregnancy": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "post-obstructive-diuresis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "obstructive-uropathy-hydronephrosis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "vesicoureteric-reflux": {
+    "n_before": 1,
+    "direct_before": 1,
+    "n_after": 1,
+    "direct_after": 1,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "nocturia": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "enuresis": {
+    "n_before": 4,
+    "direct_before": 0,
+    "n_after": 4,
+    "direct_after": 0,
+    "related_after": 4,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "urinary-incontinence": {
+    "n_before": 2,
+    "direct_before": 0,
+    "n_after": 2,
+    "direct_after": 0,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "overactive-bladder": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "neurogenic-bladder": {
+    "n_before": 3,
+    "direct_before": 3,
+    "n_after": 3,
+    "direct_after": 3,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "benign-prostatic-hyperplasia": {
+    "n_before": 20,
+    "direct_before": 7,
+    "n_after": 20,
+    "direct_after": 7,
+    "related_after": 13,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "chronic-prostatitis-cpps": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "epididymo-orchitis": {
+    "n_before": 19,
+    "direct_before": 19,
+    "n_after": 19,
+    "direct_after": 19,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "acute-urinary-retention": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "testicular-torsion": {
+    "n_before": 3,
+    "direct_before": 2,
+    "n_after": 3,
+    "direct_after": 2,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   }
   }
  }
 }
