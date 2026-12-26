@@ -342,14 +342,19 @@
     if (S.anim3dPending[sid]) return S.anim3dPending[sid];
     S.anim3dPending[sid] = fetchJson('./batinah3d/animations/' + sid + '.json').then(function (a) {
       var ids = {};
-      if (a && a.diseases) Object.keys(a.diseases).forEach(function (k) { ids[k] = 1; });
+      // an entry counts only when it can be shown: an organ and at least one stage
+      if (a && a.diseases) Object.keys(a.diseases).forEach(function (k) { var x = a.diseases[k]; if (x && x.organ && x.stages && x.stages.length) ids[k] = 1; });
       S.anim3d[sid] = ids;
       return ids;
-    }).catch(function () { S.anim3d[sid] = {}; return S.anim3d[sid]; });
+    }).catch(function () { delete S.anim3dPending[sid]; return null; }); // offline or missing: no button now, asked again on the next page
     return S.anim3dPending[sid];
   }
   function has3d(sid, did) {
-    return !!(S.anim3d[sid] && S.anim3d[sid][did]);
+    return !!(S.anim3d[sid] && Object.prototype.hasOwnProperty.call(S.anim3d[sid], did));
+  }
+  // The viewer gets the page to come back to (section/disease/tab) and the language
+  function href3d(d, sid, tab) {
+    return d.model3d + (d.model3d.indexOf('?') < 0 ? '?' : '&') + 'from=' + encodeURIComponent(sid + '/' + d.id + '/' + tab) + '&lang=' + S.lang;
   }
   function imgCaption(im) {
     if (!im || !im.caption) return '';
@@ -542,7 +547,7 @@
     html += '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / <a onclick="Batinah.go(\'#/s/' + sid + '\')">' + esc(secName(doc.section)) + '</a> / ' + esc(dName(d)) + '</div>';
     html += '<h2 class="d-title">' + esc(dName(d)) + '</h2>';
     if (dSub(d)) html += '<p class="d-en">' + esc(dSub(d)) + '</p>';
-    if (d.model3d && has3d(sid, d.id)) html += '<a class="btn-3d" href="' + esc(d.model3d) + '"><span class="ic">🧬</span><span class="t"><b>' + esc(t.view3d) + '</b><small>' + esc(t.view3dNote) + '</small></span><span class="arr">' + rowArrow() + '</span></a>';
+    if (d.model3d && has3d(sid, d.id)) html += '<a class="btn-3d" href="' + esc(href3d(d, sid, tab)) + '"><span class="ic">🧬</span><span class="t"><b>' + esc(t.view3d) + '</b><small>' + esc(t.view3dNote) + '</small></span><span class="arr">' + rowArrow() + '</span></a>';
     html += langCard();
     if (d.source) html += '<div class="source-note">' + esc(t.source) + esc(d.source) + '</div>';
     if (!d.complete) html += '<div class="card cream"><b>' + esc(t.emptyTplTitle) + '</b> ' + esc(t.emptyTplBody) + '</div>';
@@ -635,7 +640,7 @@
       if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar(t.error, '#/') + '<div class="empty">' + esc(t.loadSectionError) + '</div>'; });
       if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });
       var d3 = findDisease(r.sid, r.did);
-      if (d3 && d3.model3d && S.anim3d[r.sid] === undefined) loadAnim3d(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
+      if (d3 && d3.model3d && S.anim3d[r.sid] === undefined) loadAnim3d(r.sid).then(function (ids) { if (!ids) return; var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
     } else if (r.view === 'search') {
       html = viewSearch(r.q);
       if (S.index && S.index.sections.some(function (s) { return !S.sections[s.id]; })) loadAllSections().then(function () { if (parseHash().view === 'search') render(); });
@@ -742,6 +747,8 @@
     }
     try { document.documentElement.setAttribute('data-theme', S.theme); } catch (e) {}
     if (window.addEventListener) window.addEventListener('hashchange', render);
+    // back from the 3D viewer through the browser's page cache: take over a language changed there
+    if (window.addEventListener) window.addEventListener('pageshow', function (e) { if (e && e.persisted) API.setLang(getLang()); });
     if (document.addEventListener) document.addEventListener('keydown', function (e) {
       if (!LB) return;
       if (e.key === 'Escape') API.lightboxClose();
