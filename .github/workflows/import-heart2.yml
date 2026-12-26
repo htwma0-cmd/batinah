@@ -1,0 +1,82 @@
+name: import-heart2
+on:
+  push:
+    paths:
+      - '.github/workflows/import-heart2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify merged heart section
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/heart-merged.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/heart-merged.json
+          echo "9841d6f9328462f864c551546f6ca52065748c2ddc93ea1443b171a0af66f673  /tmp/heart-merged.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json
+          d = json.load(open('/tmp/heart-merged.json', encoding='utf-8'))
+          assert d['section']['id'] == 'heart'
+          assert d['count'] == 40 and d['complete_count'] == 40
+          assert len(d['diseases']) == 40
+          ids = [x['id'] for x in d['diseases']]
+          assert len(set(ids)) == 40
+          assert all(x.get('complete') for x in d['diseases'])
+          assert all(x.get('section') == 'heart' for x in d['diseases'])
+          assert all(x.get('model3d') for x in d['diseases'])
+          assert all(len(x.get('cases', [])) == 2 and len(x.get('mcq', [])) == 4 for x in d['diseases'])
+          print('heart-merged.json ok: 40 diseases, 80 cases, 160 mcq, model3d on all')
+          PY
+      - name: Install data/heart.json, update sections.json and sw.js
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/heart-merged.json data/heart.json
+          python3 - <<'PY'
+          import json, re
+          s = json.load(open('data/sections.json', encoding='utf-8'))
+          hit = 0
+          for sec in s['sections']:
+              if sec['id'] == 'heart':
+                  sec['count'] = 40
+                  sec['complete_count'] = 40
+                  hit += 1
+          assert hit == 1, 'heart section not found in sections.json'
+          open('data/sections.json', 'w', encoding='utf-8').write(json.dumps(s, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          m = re.search(r"var VER = 'batinah-shell-v([0-9.]+)';", sw)
+          assert m, 'sw VER anchor missing'
+          cur = tuple(int(x) for x in m.group(1).split('.'))
+          if cur < (1, 3, 7):
+              sw = re.sub(r"var VER = 'batinah-shell-v[0-9.]+';", "var VER = 'batinah-shell-v1.3.7';", sw, count=1)
+              open('sw.js', 'w', encoding='utf-8').write(sw)
+              print('sw bumped from', cur, 'to v1.3.7')
+          else:
+              print('sw already at', cur, '- kept')
+          print('installed heart 40/40')
+          PY
+          git add data/heart.json data/sections.json sw.js
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git -c user.name="batinah-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "heart: expansion to 40 diseases (EN+AR) + sections heart 40/40 + sw v1.3.7"
+          if git push origin HEAD:main; then echo pushed; exit 0; fi
+          echo "push failed, retrying"; sleep 8
+          done
+          echo "push retries exhausted"; exit 1
+      - name: Remove this workflow
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+          git fetch origin main
+          git reset --hard origin/main
+          if [ ! -f .github/workflows/import-heart2.yml ]; then echo "workflow already gone"; exit 0; fi
+          git rm -f .github/workflows/import-heart2.yml
+          git -c user.name="batinah-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: remove import-heart2 workflow"
+          if git push origin HEAD:main; then echo removed; exit 0; fi
+          echo "push failed, retrying"; sleep 8
+          done
+          echo "remove retries exhausted"; exit 1
