@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var APP_VER = '1.0.1';
+  var APP_VER = '1.0.2';
   var LANG_KEY = 'batinah_lang';
 
   var TABS = [
@@ -108,7 +108,9 @@
       imgClose: 'Close',
       imgPrev: '‹ Previous',
       imgNext: 'Next ›',
-      imgAlt: 'Medical image: '
+      imgAlt: 'Medical image: ',
+      view3d: '3D anatomy',
+      view3dNote: 'Interactive model: rotate, split and scrub the disease stages'
     },
     ar: {
       appName: 'الباطنة',
@@ -181,7 +183,9 @@
       imgClose: 'إغلاق',
       imgPrev: '‹ السابق',
       imgNext: 'التالي ›',
-      imgAlt: 'صورة طبية: '
+      imgAlt: 'صورة طبية: ',
+      view3d: 'المجسّم التشريحي 3D',
+      view3dNote: 'عارض تفاعلي: دوّر، فكّك الأجزاء وتابع مراحل المرض'
     }
   };
 
@@ -194,6 +198,8 @@
     picks: {},
     images: {},          // sid -> { disease id: [image records] }
     imagesPending: {},   // sid -> promise while loading
+    anim3d: {},          // sid -> { disease id: 1 } from batinah3d/animations/<sid>.json
+    anim3dPending: {},
     theme: null,
     loading: false,
     route: { view: 'loading' }
@@ -329,6 +335,21 @@
   function imagesFor(sid, did) {
     var m = S.images[sid] || {};
     return m[did] || [];
+  }
+  // Which diseases have a 3D animation file (batinah3d/animations/<sid>.json)
+  function loadAnim3d(sid) {
+    if (S.anim3d[sid]) return Promise.resolve(S.anim3d[sid]);
+    if (S.anim3dPending[sid]) return S.anim3dPending[sid];
+    S.anim3dPending[sid] = fetchJson('./batinah3d/animations/' + sid + '.json').then(function (a) {
+      var ids = {};
+      if (a && a.diseases) Object.keys(a.diseases).forEach(function (k) { ids[k] = 1; });
+      S.anim3d[sid] = ids;
+      return ids;
+    }).catch(function () { S.anim3d[sid] = {}; return S.anim3d[sid]; });
+    return S.anim3dPending[sid];
+  }
+  function has3d(sid, did) {
+    return !!(S.anim3d[sid] && S.anim3d[sid][did]);
   }
   function imgCaption(im) {
     if (!im || !im.caption) return '';
@@ -521,6 +542,7 @@
     html += '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / <a onclick="Batinah.go(\'#/s/' + sid + '\')">' + esc(secName(doc.section)) + '</a> / ' + esc(dName(d)) + '</div>';
     html += '<h2 class="d-title">' + esc(dName(d)) + '</h2>';
     if (dSub(d)) html += '<p class="d-en">' + esc(dSub(d)) + '</p>';
+    if (d.model3d && has3d(sid, d.id)) html += '<a class="btn-3d" href="' + esc(d.model3d) + '"><span class="ic">🧬</span><span class="t"><b>' + esc(t.view3d) + '</b><small>' + esc(t.view3dNote) + '</small></span><span class="arr">' + rowArrow() + '</span></a>';
     html += langCard();
     if (d.source) html += '<div class="source-note">' + esc(t.source) + esc(d.source) + '</div>';
     if (!d.complete) html += '<div class="card cream"><b>' + esc(t.emptyTplTitle) + '</b> ' + esc(t.emptyTplBody) + '</div>';
@@ -612,6 +634,8 @@
       html = viewDisease(r.sid, r.did, r.tab);
       if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar(t.error, '#/') + '<div class="empty">' + esc(t.loadSectionError) + '</div>'; });
       if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });
+      var d3 = findDisease(r.sid, r.did);
+      if (d3 && d3.model3d && S.anim3d[r.sid] === undefined) loadAnim3d(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
     } else if (r.view === 'search') {
       html = viewSearch(r.q);
       if (S.index && S.index.sections.some(function (s) { return !S.sections[s.id]; })) loadAllSections().then(function () { if (parseHash().view === 'search') render(); });

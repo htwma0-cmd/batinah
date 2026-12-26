@@ -164,3 +164,12 @@ mark { background: color-mix(in srgb, var(--accent) 45%, transparent); color: in
 .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); border: 0; border-radius: 10px; padding: 10px 6px; background: rgba(255,255,255,.9); color: #111; cursor: pointer; font-size: 12.5px; max-width: 40px; word-break: break-word; }
 .lb-nav.prev { inset-inline-start: 6px; }
 .lb-nav.next { inset-inline-end: 6px; }
+/* 3D anatomy button on the disease page */
+.btn-3d { display: flex; align-items: center; gap: 12px; width: 100%; text-decoration: none; background: linear-gradient(135deg, var(--brand), #0b5f59); color: #fff; border-radius: var(--radius); padding: 12px 14px; margin: 10px 0; box-shadow: var(--shadow); }
+html[data-theme="dark"] .btn-3d { background: linear-gradient(135deg, #115e59, #0b3f3b); }
+.btn-3d:active { transform: scale(.99); }
+.btn-3d .ic { font-size: 26px; line-height: 1; }
+.btn-3d .t { flex: 1; min-width: 0; }
+.btn-3d .t b { display: block; font-size: 17px; font-weight: 800; }
+.btn-3d .t small { display: block; opacity: .88; font-size: 12.5px; line-height: 1.45; }
+.btn-3d .arr { font-size: 20px; opacity: .9; }

@@ -1,5 +1,5 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.3.13';
+var VER = 'batinah-shell-v1.4.0';
 var SHELL = [
   './',
   './index.html',
@@ -52,13 +52,14 @@ self.addEventListener('fetch', function (e) {
   if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
+    var shell = new URL('./index.html', self.location.href).href, root = new URL('./', self.location.href).href;
     e.respondWith(
       fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(VER).then(function (c) { c.put('./index.html', copy); });
+        var p = req.url.split('?')[0];
+        if (res && res.ok && (p === shell || p === root)) { var copy = res.clone(); caches.open(VER).then(function (c) { c.put('./index.html', copy); }); }
         return res;
       }).catch(function () {
-        return caches.match('./index.html').then(function (r) { return r || caches.match('./'); });
+        return caches.match(req, { ignoreSearch: true }).then(function (r) { return r || caches.match('./index.html').then(function (x) { return x || caches.match('./'); }); });
       })
     );
     return;
