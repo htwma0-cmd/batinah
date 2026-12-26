@@ -1,22 +1,174 @@
 /* تطبيق الباطنة — SPA بلا مكتبات، يعمل أوفلاين */
+/* Batinah SPA — English default UI with Arabic behind the AR / EN toggle (localStorage batinah_lang) */
 (function () {
   'use strict';
 
-  var TABS = [
-    { id: 'definition', label: 'تعريف' },
-    { id: 'physiology', label: 'فسيولوجيا' },
-    { id: 'symptoms', label: 'أعراض' },
-    { id: 'exam', label: 'فحص' },
-    { id: 'investigations', label: 'فحوص' },
-    { id: 'ddx', label: 'تشخيص تفريقي' },
-    { id: 'treatment', label: 'علاج' },
-    { id: 'cases', label: 'حالات' },
-    { id: 'mcq', label: 'امتحان' }
-  ];
   var APP_VER = '1.0.0';
+  var LANG_KEY = 'batinah_lang';
+
+  var TABS = [
+    { id: 'definition', ar: 'تعريف', en: 'Definition' },
+    { id: 'physiology', ar: 'فسيولوجيا', en: 'Physiology' },
+    { id: 'symptoms', ar: 'أعراض', en: 'Symptoms' },
+    { id: 'exam', ar: 'فحص', en: 'Exam' },
+    { id: 'investigations', ar: 'فحوص', en: 'Investigations' },
+    { id: 'ddx', ar: 'تشخيص تفريقي', en: 'Differential' },
+    { id: 'treatment', ar: 'علاج', en: 'Treatment' },
+    { id: 'cases', ar: 'حالات', en: 'Cases' },
+    { id: 'mcq', ar: 'امتحان', en: 'Quiz' }
+  ];
+
+  // English descriptions for the 13 sections (data/sections.json holds the Arabic desc only)
+  var SECTION_DESC_EN = {
+    heart: 'Cardiology: coronary syndromes, heart failure, arrhythmias, valves, congenital and inflammatory disease',
+    chest: 'Asthma, COPD, pneumonia, pulmonary embolism, pleura and tuberculosis',
+    git: 'Oesophagus and stomach, bowel, liver, pancreas and biliary tract',
+    neuro: 'Stroke, epilepsy, headache, muscle and peripheral nerve disease',
+    rheum: 'Rheumatoid arthritis, lupus, gout, spondyloarthropathies and joint infections',
+    blood: 'Anaemia, thalassaemia and sickle cell, leukaemias, lymphoma and thrombosis',
+    renal: 'Kidney failure, glomerular syndromes, infections and stones',
+    endocrine: 'Diabetes and its complications, thyroid, adrenal, pituitary and calcium',
+    infectious: 'Sepsis, fevers, malaria, typhoid, brucellosis, HIV and infections',
+    oncology: 'Lung, breast and colorectal cancers, haematological, emergencies and palliative care',
+    fluids: 'Sodium, potassium, calcium, acidosis and alkalosis, and IV fluids',
+    emergency: 'Shock, resuscitation, poisoning, respiratory failure, critical illness',
+    cases: 'Integrated clinical cases linking the sections: story, exam, labs, diagnosis and plan'
+  };
+
+  var UI = {
+    en: {
+      appName: 'Batinah',
+      appTitle: 'Batinah — Internal Medicine',
+      brand: 'B',
+      back: 'Back',
+      darkMode: 'Dark mode',
+      switchLang: 'التبديل إلى العربية',
+      loading: 'Loading…',
+      loadSectionError: 'Could not load the section.',
+      loadDataError: 'Could not load the app data. Check your connection the first time.',
+      section: 'Section',
+      disease: 'Disease',
+      error: 'Error',
+      home: 'Home',
+      search: 'Search',
+      myNotes: 'My notes',
+      searchPh: 'Search a disease, symptom, drug or test…',
+      searchBtn: 'Search',
+      heroTitle: 'Internal Medicine',
+      heroDesc: '13 sections and their diseases in one unified template: definition · physiology · symptoms · exam · investigations · differential · treatment · cases · quiz',
+      statSections: 'sections',
+      statEntries: 'disease entries',
+      statComplete: 'complete diseases',
+      completeN: 'Complete: ',
+      templateOnly: 'Template only',
+      entriesWord: 'entries',
+      completeWord: 'complete',
+      badgeComplete: 'Complete',
+      badgeEmpty: 'Empty',
+      source: 'Source: ',
+      emptyTplTitle: 'Empty template.',
+      emptyTplBody: 'This disease is listed by title only and its content has not been filled yet — the fields below follow the unified template (data/_template.json).',
+      definitionHeading: 'Definition',
+      physioHeading: 'Physiology & Pathophysiology',
+      symptomsHeading: 'Symptoms',
+      ddxHeading: 'Differential diagnosis',
+      definitionMissing: 'Definition not filled yet.',
+      physiologyMissing: 'Physiology not filled yet.',
+      symptomsMissing: 'Symptoms not filled yet.',
+      fieldMissing: 'This field has not been filled yet.',
+      ddxMissing: 'Differential diagnosis not filled yet.',
+      casesMissing: 'Cases not filled yet.',
+      mcqMissing: 'Quiz questions not filled yet.',
+      story: 'Story: ',
+      findings: 'Examination & findings: ',
+      dx: 'Diagnosis: ',
+      plan: 'Plan: ',
+      correct: '✅ Correct answer. ',
+      wrong: '❌ Correct answer: ',
+      noteTitle: '📝 My notes',
+      notePh: 'Write your notes on this disease (saved on your device)',
+      prev: '‹ Previous',
+      next: 'Next ›',
+      searchHint: 'Type a word to search every section: disease name, symptom, drug or test.',
+      loadingSearch: 'Loading sections for search…',
+      noResults: 'No results for «{q}».',
+      whereName: 'Name',
+      whereContent: 'Content',
+      emptySuffix: ' · template only',
+      noNotes: 'No notes yet. Open any disease and write your note in the "My notes" card.',
+      langCardTitle: 'Language',
+      langNote: 'Display language: English is the default; Arabic stays one tap away.'
+    },
+    ar: {
+      appName: 'الباطنة',
+      appTitle: 'الباطنة — تطبيق أقسام الباطنة',
+      brand: 'ب',
+      back: 'رجوع',
+      darkMode: 'الوضع الليلي',
+      switchLang: 'Switch to English',
+      loading: 'جارٍ التحميل…',
+      loadSectionError: 'تعذّر تحميل القسم.',
+      loadDataError: 'تعذّر تحميل بيانات التطبيق. تأكد من الاتصال أول مرة.',
+      section: 'القسم',
+      disease: 'المرض',
+      error: 'خطأ',
+      home: 'الرئيسية',
+      search: 'بحث',
+      myNotes: 'ملاحظاتي',
+      searchPh: 'ابحث عن مرض، عرض، دواء، فحص…',
+      searchBtn: 'بحث',
+      heroTitle: 'الباطنة',
+      heroDesc: '١٣ قسماً وأمراضها بقوالب موحّدة: تعريف · فسيولوجيا · أعراض · فحص · فحوص · تشخيص تفريقي · علاج · حالات · امتحان',
+      statSections: 'قسماً',
+      statEntries: 'عنوان مرض',
+      statComplete: 'مرضاً مكتملاً',
+      completeN: 'مكتمل: ',
+      templateOnly: 'قالب فارغ',
+      entriesWord: 'عنواناً',
+      completeWord: 'مكتمل',
+      badgeComplete: 'مكتمل',
+      badgeEmpty: 'فارغ',
+      source: 'المصدر: ',
+      emptyTplTitle: 'قالب فارغ.',
+      emptyTplBody: 'هذا المرض مسجّل بالعنوان فقط ولم يُملأ محتواه بعد — الحقول أدناه جاهزة للتعبئة حسب القالب الموحّد (data/_template.json).',
+      definitionHeading: 'التعريف',
+      physioHeading: 'الفسيولوجيا والفيزيوباثولوجيا',
+      symptomsHeading: 'الأعراض',
+      ddxHeading: 'التشخيص التفريقي',
+      definitionMissing: 'التعريف لم يُملأ بعد.',
+      physiologyMissing: 'الفسيولوجيا لم تُملأ بعد.',
+      symptomsMissing: 'الأعراض لم تُملأ بعد.',
+      fieldMissing: 'هذا الحقل لم يُملأ بعد.',
+      ddxMissing: 'التشخيص التفريقي لم يُملأ بعد.',
+      casesMissing: 'الحالات لم تُملأ بعد.',
+      mcqMissing: 'أسئلة الامتحان لم تُملأ بعد.',
+      story: 'القصة: ',
+      findings: 'الفحص والنتائج: ',
+      dx: 'التشخيص: ',
+      plan: 'الخطة: ',
+      correct: '✅ إجابة صحيحة. ',
+      wrong: '❌ الإجابة الصحيحة: ',
+      noteTitle: '📝 ملاحظاتي',
+      notePh: 'اكتب ملاحظاتك عن هذا المرض (تُحفظ على جهازك)',
+      prev: '‹ السابق',
+      next: 'التالي ›',
+      searchHint: 'اكتب كلمة للبحث في كل الأقسام: اسم مرض، عرض، دواء أو فحص.',
+      loadingSearch: 'جارٍ تحميل الأقسام للبحث…',
+      noResults: 'لا نتائج لـ «{q}».',
+      whereName: 'الاسم',
+      whereContent: 'المحتوى',
+      emptySuffix: ' · قالب فارغ',
+      noNotes: 'لا ملاحظات بعد. افتح أي مرض واكتب ملاحظتك في بطاقة «ملاحظاتي».',
+      langCardTitle: 'اللغة',
+      langNote: 'لغة العرض: الإنجليزية افتراضياً، والعربية بزر واحد.'
+    }
+  };
+
   var S = {
+    lang: 'en',
     index: null,
-    sections: {},       // sid -> doc
+    sections: {},       // sid -> localized doc
+    raw: {},            // sid -> raw doc (kept so the language can switch without refetching)
     notes: {},
     picks: {},
     theme: null,
@@ -31,6 +183,9 @@
     });
   }
   function ar(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function T() { return UI[S.lang] || UI.en; }
+  function isAr() { return S.lang === 'ar'; }
+  function num(n) { return isAr() ? ar(n) : String(n); }
   function norm(s) {
     return String(s || '')
       .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
@@ -42,6 +197,47 @@
     try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; }
   }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  // ---------- language ----------
+  function getLang() {
+    try { var v = localStorage.getItem(LANG_KEY); return v === 'ar' ? 'ar' : 'en'; } catch (e) { return 'en'; }
+  }
+  function applyLang() {
+    var t = T();
+    try {
+      var el = document.documentElement;
+      el.setAttribute('lang', S.lang);
+      el.setAttribute('dir', isAr() ? 'rtl' : 'ltr');
+      document.title = t.appTitle;
+    } catch (e) {}
+  }
+  function relocalize() {
+    Object.keys(S.raw).forEach(function (sid) { S.sections[sid] = localizeDoc(S.raw[sid]); });
+  }
+  function tabLabel(t) { return isAr() ? t.ar : t.en; }
+  function secName(s) { return isAr() ? (s.name || s.name_en || '') : (s.name_en || s.name || ''); }
+  function secDesc(s) { return isAr() ? (s.desc || '') : (s.desc_en || SECTION_DESC_EN[s.id] || ''); }
+  function secById(sid) {
+    if (!S.index) return null;
+    for (var i = 0; i < S.index.sections.length; i++) if (S.index.sections[i].id === sid) return S.index.sections[i];
+    return null;
+  }
+  function secLabelById(sid) {
+    var s = secById(sid);
+    return s ? secName(s) : sid;
+  }
+  function dName(d) { return isAr() ? (d.name || d.name_en || '') : (d.name_en || d.name || ''); }
+  function dSub(d) { return isAr() ? (d.name_en || '') : (d.name || ''); }
+  function diseaseCountLabel(n) {
+    if (isAr()) return num(n) + ' مرضاً';
+    return num(n) + (n === 1 ? ' disease' : ' diseases');
+  }
+  function resultsLabel(n) {
+    if (isAr()) return ar(n) + ' نتيجة';
+    return n + (n === 1 ? ' result' : ' results');
+  }
+  function backArrow() { return isAr() ? '→' : '←'; }
+  function rowArrow() { return isAr() ? '‹' : '›'; }
 
   // ---------- routing ----------
   function parseHash() {
@@ -69,20 +265,34 @@
   function loadIndex() {
     return fetchJson('./data/sections.json').then(function (d) { S.index = d; });
   }
+  // Picks the active language inside every {en, ar} pair (falls back to the other language when one is missing)
   function loc(v) {
     if (Array.isArray(v)) return v.map(loc);
     if (v && typeof v === 'object') {
       var ks = Object.keys(v);
-      if (ks.length && ks.every(function (k) { return k === 'ar' || k === 'en'; })) return v.ar || v.en || '';
+      if (ks.length && ks.every(function (k) { return k === 'ar' || k === 'en'; })) {
+        return isAr() ? (v.ar || v.en || '') : (v.en || v.ar || '');
+      }
       var r = {};
       ks.forEach(function (k) { r[k] = loc(v[k]); });
       return r;
     }
     return v;
   }
+  function localizeDoc(d) {
+    var out = {};
+    Object.keys(d).forEach(function (k) {
+      out[k] = (k === 'diseases') ? (d.diseases || []).map(function (x) { return loc(x); }) : d[k];
+    });
+    return out;
+  }
   function loadSection(sid) {
     if (S.sections[sid]) return Promise.resolve(S.sections[sid]);
-    return fetchJson('./data/' + sid + '.json').then(function (d) { d.diseases = (d.diseases || []).map(loc); S.sections[sid] = d; return d; });
+    return fetchJson('./data/' + sid + '.json').then(function (d) {
+      S.raw[sid] = d;
+      S.sections[sid] = localizeDoc(d);
+      return S.sections[sid];
+    });
   }
   function loadAllSections() {
     if (!S.index) return Promise.resolve();
@@ -112,73 +322,89 @@
 
   // ---------- views ----------
   function topbar(title, backHash, actions) {
+    var t = T();
     var html = '<div class="topbar">';
-    if (backHash) html += '<button class="icon-btn" onclick="Batinah.go(\'' + backHash + '\')" aria-label="رجوع">→</button>';
-    else html += '<div class="brand-dot">ب</div>';
+    if (backHash) html += '<button class="icon-btn" onclick="Batinah.go(\'' + backHash + '\')" aria-label="' + esc(t.back) + '">' + backArrow() + '</button>';
+    else html += '<div class="brand-dot">' + esc(t.brand) + '</div>';
     html += '<h1>' + esc(title) + '</h1>';
-    html += '<button class="icon-btn" onclick="Batinah.toggleTheme()" aria-label="الوضع الليلي">' + (S.theme === 'dark' ? '☀️' : '🌙') + '</button>';
+    html += '<button class="icon-btn lang-btn" onclick="Batinah.toggleLang()" aria-label="' + esc(t.switchLang) + '" title="' + esc(t.switchLang) + '">' + (isAr() ? 'EN' : 'عربي') + '</button>';
+    html += '<button class="icon-btn" onclick="Batinah.toggleTheme()" aria-label="' + esc(t.darkMode) + '">' + (S.theme === 'dark' ? '☀️' : '🌙') + '</button>';
     if (actions) html += actions;
     html += '</div>';
     return html;
   }
   function bottomNav(active) {
+    var t = T();
     function b(id, ico, label, hash) {
       return '<button class="' + (active === id ? 'on' : '') + '" onclick="Batinah.go(\'' + hash + '\')"><span class="ico">' + ico + '</span>' + label + '</button>';
     }
-    return '<nav class="bottom-nav">' + b('home', '🏠', 'الرئيسية', '#/') + b('search', '🔍', 'بحث', '#/search') + b('notes', '📝', 'ملاحظاتي', '#/notes') + '</nav>';
+    return '<nav class="bottom-nav">' + b('home', '🏠', esc(t.home), '#/') + b('search', '🔍', esc(t.search), '#/search') + b('notes', '📝', esc(t.myNotes), '#/notes') + '</nav>';
   }
   function searchBar(q) {
-    return '<div class="searchbar"><input id="q" type="search" placeholder="ابحث عن مرض، عرض، دواء، فحص…" value="' + esc(q || '') + '" onkeydown="if(event.key===\'Enter\')Batinah.doSearch()"><button onclick="Batinah.doSearch()">بحث</button></div>';
+    var t = T();
+    return '<div class="searchbar"><input id="q" type="search" placeholder="' + esc(t.searchPh) + '" value="' + esc(q || '') + '" onkeydown="if(event.key===\'Enter\')Batinah.doSearch()"><button onclick="Batinah.doSearch()">' + esc(t.searchBtn) + '</button></div>';
+  }
+  // Language card shown on every disease page (the topbar toggle is always there too)
+  function langCard() {
+    var t = T();
+    return '<div class="card lang-card"><h3>🌐 ' + esc(t.langCardTitle) + '</h3>' +
+      '<div class="lang-seg">' +
+      '<button class="' + (!isAr() ? 'on' : '') + '" onclick="Batinah.setLang(\'en\')">English</button>' +
+      '<button class="' + (isAr() ? 'on' : '') + '" onclick="Batinah.setLang(\'ar\')">العربية</button>' +
+      '</div><p class="sub">' + esc(t.langNote) + '</p></div>';
   }
 
   function viewHome() {
-    if (!S.index) return topbar('الباطنة', null) + '<div class="empty">جارٍ التحميل…</div>' + bottomNav('home');
+    var t = T();
+    if (!S.index) return topbar(t.appName, null) + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('home');
     var secs = S.index.sections;
     var total = 0, comp = 0;
     secs.forEach(function (s) { total += s.count; comp += s.complete_count; });
-    var html = topbar('الباطنة', null) + searchBar('');
-    html += '<div class="hero"><h2>الباطنة</h2><p>١٣ قسماً وأمراضها بقوالب موحّدة: تعريف · فسيولوجيا · أعراض · فحص · فحوص · تشخيص تفريقي · علاج · حالات · امتحان</p>' +
-      '<div class="stats"><div class="stat"><b>' + ar(secs.length) + '</b>قسماً</div><div class="stat"><b>' + ar(total) + '</b>عنوان مرض</div><div class="stat"><b>' + ar(comp) + '</b>مرضاً مكتملاً</div></div></div>';
+    var html = topbar(t.appName, null) + searchBar('');
+    html += '<div class="hero"><h2>' + esc(t.heroTitle) + '</h2><p>' + esc(t.heroDesc) + '</p>' +
+      '<div class="stats"><div class="stat"><b>' + num(secs.length) + '</b>' + esc(t.statSections) + '</div><div class="stat"><b>' + num(total) + '</b>' + esc(t.statEntries) + '</div><div class="stat"><b>' + num(comp) + '</b>' + esc(t.statComplete) + '</div></div></div>';
     html += '<div class="section-grid">';
     secs.forEach(function (s) {
       var badge = s.complete_count > 0
-        ? '<span class="badge ok">مكتمل: ' + ar(s.complete_count) + '</span>'
-        : '<span class="badge wait">قالب فارغ</span>';
-      html += '<button class="sec-card" onclick="Batinah.go(\'#/s/' + s.id + '\')"><span class="ic">' + s.icon + '</span><h3>' + esc(s.name) + '</h3><p>' + esc(s.desc) + '</p><div class="meta">' + ar(s.count) + ' مرضاً ' + badge + '</div></button>';
+        ? '<span class="badge ok">' + esc(t.completeN) + num(s.complete_count) + '</span>'
+        : '<span class="badge wait">' + esc(t.templateOnly) + '</span>';
+      html += '<button class="sec-card" onclick="Batinah.go(\'#/s/' + s.id + '\')"><span class="ic">' + s.icon + '</span><h3>' + esc(secName(s)) + '</h3><p>' + esc(secDesc(s)) + '</p><div class="meta">' + esc(diseaseCountLabel(s.count)) + ' ' + badge + '</div></button>';
     });
     html += '</div>' + bottomNav('home');
     return html;
   }
 
   function viewSection(sid) {
+    var t = T();
     var doc = S.sections[sid];
-    if (!doc) return topbar('القسم', '#/') + '<div class="empty">جارٍ التحميل…</div>' + bottomNav('');
-    var html = topbar(doc.section.name, '#/') + '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">الرئيسية</a> / ' + esc(doc.section.name) + '</div>';
-    html += '<p class="source-note">' + esc(doc.section.desc) + ' — ' + ar(doc.count) + ' عنواناً · ' + ar(doc.complete_count) + ' مكتمل</p>';
+    if (!doc) return topbar(t.section, '#/') + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('');
+    var html = topbar(secName(doc.section), '#/') + '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / ' + esc(secName(doc.section)) + '</div>';
+    html += '<p class="source-note">' + esc(secDesc(doc.section)) + ' — ' + num(doc.count) + ' ' + esc(t.entriesWord) + ' · ' + num(doc.complete_count) + ' ' + esc(t.completeWord) + '</p>';
     html += '<div class="list">';
     doc.diseases.forEach(function (d, i) {
-      var badge = d.complete ? '<span class="badge ok">مكتمل</span>' : '<span class="badge wait">فارغ</span>';
-      html += '<button class="disease-row" onclick="Batinah.go(\'#/d/' + sid + '/' + d.id + '\')"><span class="num">' + ar(i + 1) + '</span><span class="t"><b>' + esc(d.name) + '</b><small>' + esc(d.name_en) + '</small></span>' + badge + '<span class="arr">‹</span></button>';
+      var badge = d.complete ? '<span class="badge ok">' + esc(t.badgeComplete) + '</span>' : '<span class="badge wait">' + esc(t.badgeEmpty) + '</span>';
+      html += '<button class="disease-row" onclick="Batinah.go(\'#/d/' + sid + '/' + d.id + '\')"><span class="num">' + num(i + 1) + '</span><span class="t"><b>' + esc(dName(d)) + '</b><small>' + esc(dSub(d)) + '</small></span> ' + badge + '<span class="arr">' + rowArrow() + '</span></button>';
     });
     html += '</div>' + bottomNav('');
     return html;
   }
 
   function tabContent(d, tab) {
+    var t = T();
     if (tab === 'definition') {
-      if (!d.definition) return '<div class="empty">التعريف لم يُملأ بعد.</div>';
-      return '<div class="card"><h3>التعريف</h3><p>' + esc(d.definition) + '</p></div>';
+      if (!d.definition) return '<div class="empty">' + esc(t.definitionMissing) + '</div>';
+      return '<div class="card"><h3>' + esc(t.definitionHeading) + '</h3><p>' + esc(d.definition) + '</p></div>';
     }
     if (tab === 'physiology' || tab === 'symptoms') {
       var arr = d[tab] || [];
-      if (!arr.length) return '<div class="empty">' + (tab === 'physiology' ? 'الفسيولوجيا' : 'الأعراض') + ' لم تُملأ بعد.</div>';
-      var h = '<div class="card"><h3>' + (tab === 'physiology' ? 'الفسيولوجيا والفيزيوباثولوجيا' : 'الأعراض') + '</h3><ul>';
+      if (!arr.length) return '<div class="empty">' + esc(tab === 'physiology' ? t.physiologyMissing : t.symptomsMissing) + '</div>';
+      var h = '<div class="card"><h3>' + esc(tab === 'physiology' ? t.physioHeading : t.symptomsHeading) + '</h3><ul>';
       arr.forEach(function (x) { h += '<li>' + esc(x) + '</li>'; });
       return h + '</ul></div>';
     }
     if (tab === 'exam' || tab === 'investigations' || tab === 'treatment') {
       var a2 = d[tab] || [];
-      if (!a2.length) return '<div class="empty">هذا الحقل لم يُملأ بعد.</div>';
+      if (!a2.length) return '<div class="empty">' + esc(t.fieldMissing) + '</div>';
       var h2 = '';
       a2.forEach(function (x) {
         h2 += '<div class="card"><h3>' + esc(x.title) + '</h3><p>' + esc(x.text) + '</p></div>';
@@ -187,28 +413,32 @@
     }
     if (tab === 'ddx') {
       var a3 = d.ddx || [];
-      if (!a3.length) return '<div class="empty">التشخيص التفريقي لم يُملأ بعد.</div>';
-      var h3 = '<div class="card"><h3>التشخيص التفريقي</h3><ul>';
+      if (!a3.length) return '<div class="empty">' + esc(t.ddxMissing) + '</div>';
+      var h3 = '<div class="card"><h3>' + esc(t.ddxHeading) + '</h3><ul>';
       a3.forEach(function (x) { h3 += '<li><b>' + esc(x.name) + '</b> — ' + esc(x.why) + '</li>'; });
       return h3 + '</ul></div>';
     }
     if (tab === 'cases') {
       var a4 = d.cases || [];
-      if (!a4.length) return '<div class="empty">الحالات لم تُملأ بعد.</div>';
+      if (!a4.length) return '<div class="empty">' + esc(t.casesMissing) + '</div>';
       var h4 = '';
       a4.forEach(function (c) {
-        h4 += '<div class="card"><h3>' + esc(c.title) + '</h3><div class="case-block"><b>القصة:</b> ' + esc(c.story) + '</div><div class="case-block"><b>الفحص والنتائج:</b> ' + esc(c.findings) + '</div><div class="case-block"><b>التشخيص:</b> ' + esc(c.dx) + '</div><div class="case-block"><b>الخطة:</b> ' + esc(c.plan) + '</div></div>';
+        h4 += '<div class="card"><h3>' + esc(c.title) + '</h3>' +
+          '<div class="case-block"><b>' + esc(t.story) + '</b>' + esc(c.story) + '</div>' +
+          '<div class="case-block"><b>' + esc(t.findings) + '</b>' + esc(c.findings) + '</div>' +
+          '<div class="case-block"><b>' + esc(t.dx) + '</b>' + esc(c.dx) + '</div>' +
+          '<div class="case-block"><b>' + esc(t.plan) + '</b>' + esc(c.plan) + '</div></div>';
       });
       return h4;
     }
     if (tab === 'mcq') {
       var a5 = d.mcq || [];
-      if (!a5.length) return '<div class="empty">أسئلة الامتحان لم تُملأ بعد.</div>';
+      if (!a5.length) return '<div class="empty">' + esc(t.mcqMissing) + '</div>';
       var h5 = '';
       a5.forEach(function (q, qi) {
         var key = d.id + ':' + qi;
         var pick = S.picks[key];
-        h5 += '<div class="card"><div class="quiz-q">' + ar(qi + 1) + '. ' + esc(q.q) + '</div>';
+        h5 += '<div class="card"><div class="quiz-q">' + num(qi + 1) + '. ' + esc(q.q) + '</div>';
         (q.options || []).forEach(function (o, oi) {
           var cls = 'opt';
           if (pick != null) {
@@ -218,7 +448,7 @@
           h5 += '<button class="' + cls + '" onclick="Batinah.pick(\'' + esc(d.id) + '\',' + qi + ',' + oi + ')">' + esc(o) + '</button>';
         });
         if (pick != null) {
-          h5 += '<div class="explain">' + (pick === q.answer ? '✅ إجابة صحيحة. ' : '❌ الإجابة الصحيحة: ' + esc(q.options[q.answer]) + '. ') + esc(q.explain) + '</div>';
+          h5 += '<div class="explain">' + (pick === q.answer ? esc(t.correct) : esc(t.wrong) + esc(q.options[q.answer]) + '. ') + esc(q.explain) + '</div>';
         }
         h5 += '</div>';
       });
@@ -228,30 +458,33 @@
   }
 
   function viewDisease(sid, did, tab) {
+    var t = T();
     var doc = S.sections[sid];
     var d = findDisease(sid, did);
-    if (!doc || !d) return topbar('المرض', '#/s/' + sid) + '<div class="empty">جارٍ التحميل…</div>' + bottomNav('');
-    if (TABS.map(function (t) { return t.id; }).indexOf(tab) < 0) tab = 'definition';
-    var html = topbar(d.name, '#/s/' + sid);
-    html += '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">الرئيسية</a> / <a onclick="Batinah.go(\'#/s/' + sid + '\')">' + esc(doc.section.name) + '</a> / ' + esc(d.name) + '</div>';
-    html += '<h2 class="d-title">' + esc(d.name) + '</h2><p class="d-en">' + esc(d.name_en) + '</p>';
-    if (d.source) html += '<div class="source-note">المصدر: ' + esc(d.source) + '</div>';
-    if (!d.complete) html += '<div class="card cream"><b>قالب فارغ.</b> هذا المرض مسجّل بالعنوان فقط ولم يُملأ محتواه بعد — الحقول أدناه جاهزة للتعبئة حسب القالب الموحّد (data/_template.json).</div>';
+    if (!doc || !d) return topbar(t.disease, '#/s/' + sid) + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('');
+    if (TABS.map(function (x) { return x.id; }).indexOf(tab) < 0) tab = 'definition';
+    var html = topbar(dName(d), '#/s/' + sid);
+    html += '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / <a onclick="Batinah.go(\'#/s/' + sid + '\')">' + esc(secName(doc.section)) + '</a> / ' + esc(dName(d)) + '</div>';
+    html += '<h2 class="d-title">' + esc(dName(d)) + '</h2>';
+    if (dSub(d)) html += '<p class="d-en">' + esc(dSub(d)) + '</p>';
+    html += langCard();
+    if (d.source) html += '<div class="source-note">' + esc(t.source) + esc(d.source) + '</div>';
+    if (!d.complete) html += '<div class="card cream"><b>' + esc(t.emptyTplTitle) + '</b> ' + esc(t.emptyTplBody) + '</div>';
     html += '<div class="tabs">';
-    TABS.forEach(function (t) {
-      html += '<button class="tab ' + (t.id === tab ? 'on' : '') + '" onclick="Batinah.go(\'#/d/' + sid + '/' + d.id + '/' + t.id + '\')">' + t.label + '</button>';
+    TABS.forEach(function (x) {
+      html += '<button class="tab ' + (x.id === tab ? 'on' : '') + '" onclick="Batinah.go(\'#/d/' + sid + '/' + d.id + '/' + x.id + '\')">' + esc(tabLabel(x)) + '</button>';
     });
     html += '</div>';
     html += tabContent(d, tab);
-    // الملاحظات
+    // Notes
     var nkey = sid + '/' + d.id;
     var note = S.notes[nkey] || '';
-    html += '<div class="card"><h3>📝 ملاحظاتي</h3><textarea class="note-area" placeholder="اكتب ملاحظاتك عن هذا المرض (تُحفظ على جهازك)" oninput="Batinah.saveNote(\'' + sid + '\',\'' + d.id + '\',this.value)">' + esc(note) + '</textarea></div>';
-    // السابق/التالي
+    html += '<div class="card"><h3>' + esc(t.noteTitle) + '</h3><textarea class="note-area" placeholder="' + esc(t.notePh) + '" oninput="Batinah.saveNote(\'' + sid + '\',\'' + d.id + '\',this.value)">' + esc(note) + '</textarea></div>';
+    // Previous / next
     var idx = doc.diseases.indexOf(d);
     html += '<div class="disease-foot">';
-    html += idx > 0 ? '<button onclick="Batinah.go(\'#/d/' + sid + '/' + doc.diseases[idx - 1].id + '\')">‹ السابق</button>' : '<button disabled>‹ السابق</button>';
-    html += idx < doc.diseases.length - 1 ? '<button onclick="Batinah.go(\'#/d/' + sid + '/' + doc.diseases[idx + 1].id + '\')">التالي ›</button>' : '<button disabled>التالي ›</button>';
+    html += idx > 0 ? '<button onclick="Batinah.go(\'#/d/' + sid + '/' + doc.diseases[idx - 1].id + '\')">' + esc(t.prev) + '</button>' : '<button disabled>' + esc(t.prev) + '</button>';
+    html += idx < doc.diseases.length - 1 ? '<button onclick="Batinah.go(\'#/d/' + sid + '/' + doc.diseases[idx + 1].id + '\')">' + esc(t.next) + '</button>' : '<button disabled>' + esc(t.next) + '</button>';
     html += '</div>' + bottomNav('');
     return html;
   }
@@ -264,13 +497,13 @@
       var doc = S.sections[s.id];
       if (!doc) return;
       doc.diseases.forEach(function (d) {
-        var hit = { sid: s.id, secName: s.name, d: d, where: '', snippet: '' };
-        if (norm(d.name).indexOf(nq) >= 0 || norm(d.name_en).indexOf(nq) >= 0) { hit.where = 'الاسم'; res.push(hit); return; }
+        var hit = { sid: s.id, d: d, where: '', snippet: '' };
+        if (norm(d.name).indexOf(nq) >= 0 || norm(d.name_en).indexOf(nq) >= 0) { hit.where = 'name'; res.push(hit); return; }
         if (!d.complete) return;
         var txt = diseaseText(d);
         var pos = norm(txt).indexOf(nq);
         if (pos >= 0) {
-          hit.where = 'المحتوى';
+          hit.where = 'content';
           var start = Math.max(0, pos - 35);
           hit.snippet = txt.slice(start, pos + nq.length + 60);
           res.push(hit);
@@ -280,29 +513,32 @@
     return res;
   }
   function viewSearch(q) {
-    var html = topbar('البحث', '#/') + searchBar(q) + bottomNav('search');
-    if (!q) return html + '<div class="empty">اكتب كلمة للبحث في كل الأقسام: اسم مرض، عرض، دواء أو فحص.</div>';
+    var t = T();
+    var html = topbar(t.search, '#/') + searchBar(q) + bottomNav('search');
+    if (!q) return html + '<div class="empty">' + esc(t.searchHint) + '</div>';
     if (!S.index || S.index.sections.some(function (s) { return !S.sections[s.id]; })) {
-      return html + '<div class="empty">جارٍ تحميل الأقسام للبحث…</div>';
+      return html + '<div class="empty">' + esc(t.loadingSearch) + '</div>';
     }
     var res = searchAll(q);
-    if (!res.length) return html + '<div class="empty">لا نتائج لـ «' + esc(q) + '».</div>';
-    html += '<p class="source-note">' + ar(res.length) + ' نتيجة</p><div class="list">';
+    if (!res.length) return html + '<div class="empty">' + esc(t.noResults.replace('{q}', q)) + '</div>';
+    html += '<p class="source-note">' + esc(resultsLabel(res.length)) + '</p><div class="list">';
     res.forEach(function (r) {
-      html += '<button class="disease-row srch-hit" onclick="Batinah.go(\'#/d/' + r.sid + '/' + r.d.id + '\')"><span class="t"><b>' + esc(r.d.name) + '</b><small>' + esc(r.secName) + ' · ' + esc(r.where) + (r.d.complete ? '' : ' · قالب فارغ') + '</small>' + (r.snippet ? '<small>' + esc(r.snippet) + '…</small>' : '') + '</span><span class="arr">‹</span></button>';
+      var whereLabel = r.where === 'name' ? t.whereName : t.whereContent;
+      html += '<button class="disease-row srch-hit" onclick="Batinah.go(\'#/d/' + r.sid + '/' + r.d.id + '\')"><span class="t"><b>' + esc(dName(r.d)) + '</b><small>' + esc(secLabelById(r.sid)) + ' · ' + esc(whereLabel) + (r.d.complete ? '' : esc(t.emptySuffix)) + '</small>' + (r.snippet ? '<small>' + esc(r.snippet) + '…</small>' : '') + '</span><span class="arr">' + rowArrow() + '</span></button>';
     });
     return html + '</div>';
   }
   function viewNotes() {
-    var html = topbar('ملاحظاتي', '#/') + bottomNav('notes');
+    var t = T();
+    var html = topbar(t.myNotes, '#/') + bottomNav('notes');
     var keys = Object.keys(S.notes).filter(function (k) { return S.notes[k] && S.notes[k].trim(); });
-    if (!keys.length) return html + '<div class="empty">لا ملاحظات بعد. افتح أي مرض واكتب ملاحظتك في بطاقة «ملاحظاتي».</div>';
+    if (!keys.length) return html + '<div class="empty">' + esc(t.noNotes) + '</div>';
     html += '<div class="list">';
     keys.forEach(function (k) {
       var p = k.split('/'), sid = p[0], did = p[1];
       var d = findDisease(sid, did);
-      var name = d ? d.name : did;
-      html += '<button class="disease-row" onclick="Batinah.go(\'#/d/' + sid + '/' + did + '\')"><span class="t"><b>' + esc(name) + '</b><small>' + esc(S.notes[k].slice(0, 120)) + '</small></span><span class="arr">‹</span></button>';
+      var name = d ? dName(d) : did;
+      html += '<button class="disease-row" onclick="Batinah.go(\'#/d/' + sid + '/' + did + '\')"><span class="t"><b>' + esc(name) + '</b><small>' + esc(S.notes[k].slice(0, 120)) + '</small></span><span class="arr">' + rowArrow() + '</span></button>';
     });
     return html + '</div>';
   }
@@ -310,20 +546,21 @@
   function render() {
     var app = $('app');
     if (!app) return;
+    var t = T();
     S.route = parseHash();
     var r = S.route, html = '';
     if (r.view === 'section') {
       html = viewSection(r.sid);
-      if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar('خطأ', '#/') + '<div class="empty">تعذّر تحميل القسم.</div>'; });
+      if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar(t.error, '#/') + '<div class="empty">' + esc(t.loadSectionError) + '</div>'; });
     } else if (r.view === 'disease') {
       html = viewDisease(r.sid, r.did, r.tab);
-      if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar('خطأ', '#/') + '<div class="empty">تعذّر تحميل القسم.</div>'; });
+      if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar(t.error, '#/') + '<div class="empty">' + esc(t.loadSectionError) + '</div>'; });
     } else if (r.view === 'search') {
       html = viewSearch(r.q);
-      if (S.index) loadAllSections().then(function () { if (parseHash().view === 'search') render(); });
+      if (S.index && S.index.sections.some(function (s) { return !S.sections[s.id]; })) loadAllSections().then(function () { if (parseHash().view === 'search') render(); });
     } else if (r.view === 'notes') {
       html = viewNotes();
-      if (S.index) loadAllSections().then(function () { if (parseHash().view === 'notes') render(); });
+      if (S.index && S.index.sections.some(function (s) { return !S.sections[s.id]; })) loadAllSections().then(function () { if (parseHash().view === 'notes') render(); });
     } else {
       html = viewHome();
     }
@@ -342,6 +579,17 @@
 
   var API = {
     go: go,
+    getLang: function () { return S.lang; },
+    setLang: function (l) {
+      var n = (l === 'ar') ? 'ar' : 'en';
+      if (n === S.lang) return;
+      S.lang = n;
+      try { localStorage.setItem(LANG_KEY, n); } catch (e) {}
+      applyLang();
+      relocalize();
+      render();
+    },
+    toggleLang: function () { API.setLang(isAr() ? 'en' : 'ar'); },
     toggleTheme: function () {
       S.theme = S.theme === 'dark' ? 'light' : 'dark';
       lsSet('batinah.theme', S.theme);
@@ -367,6 +615,8 @@
   };
 
   function boot() {
+    S.lang = getLang();
+    applyLang();
     S.notes = lsGet('batinah.notes', {}) || {};
     S.theme = lsGet('batinah.theme', null);
     if (!S.theme) {
@@ -380,7 +630,7 @@
         render();
         return loadAllSections();
       }).then(function () { render(); }).catch(function () {
-        if ($('app')) $('app').innerHTML = topbar('الباطنة', null) + '<div class="empty">تعذّر تحميل بيانات التطبيق. تأكد من الاتصال أول مرة.</div>';
+        if ($('app')) $('app').innerHTML = topbar(T().appName, null) + '<div class="empty">' + esc(T().loadDataError) + '</div>';
       });
     }
     start();
