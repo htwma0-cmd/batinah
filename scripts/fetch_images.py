@@ -36,7 +36,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "BatinahMedicalApp/1.2 (https://github.com/htwma0-cmd/batinah; educational medical app)"
+UA = "BatinahMedicalApp/1.3 (https://github.com/htwma0-cmd/batinah; educational medical app)"
 MAX_PER_DISEASE = int(os.environ.get("BATINAH_IMG_MAX", "20"))
 SEARCH_LIMIT = int(os.environ.get("BATINAH_IMG_SEARCH_LIMIT", "50"))
 WORKERS = max(1, int(os.environ.get("BATINAH_IMG_WORKERS", "5")))
@@ -93,6 +93,8 @@ EXTRA_TERMS = {
         "chronic-cough": ["chronic cough", "cough"],
         "drug-induced-lung-disease": ["drug-induced interstitial lung disease", "pneumonitis"],
     },
+    "neuro": {"delirium": ["delirium tremens", "acute confusional state", "delirium medical", "confusion assessment method", "ICU delirium"], "hiv-associated-neurocognitive-disorder": ["HIV encephalopathy", "AIDS dementia complex", "HIV-associated dementia", "HIV neurocognitive disorder"]},
+    "rheum": {"mctd": ["mixed connective tissue disease", "MCTD", "connective tissue disease overlap"], "dermatomyositis-polymyositis": ["dermatomyositis", "polymyositis", "Gottron papules", "heliotrope rash dermatomyositis"]},
 }
 
 STOP = {"of", "the", "in", "and", "with", "for", "to", "a", "an", "disease", "syndrome", "disorder"}
@@ -106,7 +108,9 @@ BAD_TEXT = re.compile(
     r"hospital building|waiting room|\bnurses\b|conference|\bposter\b|book cover|"
     r"\bcartoon\b|\bmeme\b|\bmascot\b|stethoscope|ambulance|"
     r"aircraft|boeing|airbus|airline|airport|flughafen|lufthansa|\belection|constituency|townland|parish|river|mountain|"
-    r"\bstaff sgt\b|mass communication|\bu\.?s\.? (navy|army|air force)\b|senator|senate|air base|\buss \w)", re.I)
+    r"\bstaff sgt\b|mass communication|\bu\.?s\.? (navy|army|air force)\b|senator|senate|air base|\buss \w|"
+    r"awareness ribbon|logotipo|music video|railway station|fleuron|disease tile|hospitalisierungen|ambigram|"
+    r"bill signing|signing ceremony|ceremonial bill|train alzheimer|annual report cover)", re.I)
 
 # A candidate must read like medicine/anatomy somewhere (English + a few common European terms).
 MED_CONTEXT = re.compile(
@@ -159,6 +163,8 @@ NEG_RULES = {
         "dilated-cardiomyopathy": r"in a dog|canine|CXorf",
         "mitral-stenosis": r"in a dog|canine",
     },
+    "neuro": {"delirium": "railway station|album|logotipo|logo|music video|3d animation|fleuron|poeticum|yangming|woodcut|wellcome|l0039612|l0038037|medication chart|urgencies", "hiv-associated-neurocognitive-disorder": "\\bhand(s)?\\b|\\bpalm\\b|wrist|finger|sanitiz|ambigram|bracelet|macaca|macaque|amputat|dissection|pots|dysautonomia|tanner|bone age|skin close|gripping|jeu d'enfant|power stone|speaks at|speech title|nihninds|symposium|lecture|speaker", "cluster-headache": "drug addiction|substance abuse|ginseng|panax", "migraine": "multitask|laptop|elderly woman", "huntington-disease": "slabika|neuro balance|postural stability", "alzheimer": "noun chronic|amnesia icon", "hydrocephalus": "nude man walking|muybridge|awareness ribbon|ribbon", "narcolepsy": "\\bdog\\b|canine|bear the", "status-epilepticus": "\\bdog\\b|canine", "brain-tumour": "\\bdog\\b|canine|mouse|rat\\b"},
+    "rheum": {"mctd": "awareness ribbon|ribbon|logo|flag|emu", "dermatomyositis-polymyositis": "hospitalisierungen|epidemiolog|disease tile|graphik|statistic|deutschland", "familial-mediterranean-fever": "flame lily|gloriosa|rhodamnia|plant|flower", "anca-vasculitis": "cyborg|insect", "sle": "\\bdog\\b|canine|mouse|murine", "raynaud-phenomenon": "\\bdog\\b|canine", "rheumatoid-arthritis": "\\bdog\\b|canine", "osteoarthritis": "\\bdog\\b|canine", "hypermobility-spectrum-disorder": "\\bdog\\b|canine|cat\\b"},
 }
 
 TYPE_RULES = [
@@ -274,6 +280,13 @@ def meta(info, key):
     return str(v or "")
 
 
+ACRONYM_SKIP = {
+    "HAND", "PAIN", "CARE", "RISK", "TUBE", "WALL", "CELL", "BONE", "LUNG", "FEET",
+    "HEAD", "NECK", "SKIN", "DRUG", "TEST", "SCAN", "GENE", "MIND", "CASE", "SIGN",
+    "HAIR", "NAIL", "SOLE", "ARMS", "LEGS", "JAWS",
+}
+
+
 def name_variants(en):
     """English name plus its base (no parentheses) and a >=4-letter acronym in parentheses."""
     out = []
@@ -287,7 +300,7 @@ def name_variants(en):
     add(re.sub(r"\s*\([^)]*\)\s*", " ", en).strip())
     for m in re.finditer(r"\(([^)]+)\)", en):
         inner = re.sub(r"\s+", " ", m.group(1)).strip()
-        if 4 <= len(inner) <= 7 and inner.isupper():
+        if 4 <= len(inner) <= 7 and inner.isupper() and inner not in ACRONYM_SKIP:
             add(inner)
     return out
 
