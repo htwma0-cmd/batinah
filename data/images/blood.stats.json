@@ -4,327 +4,407 @@
  "workers": 5,
  "diseases": {
   "ida": {
-   "n": 20,
-   "candidates": 25,
+   "n": 14,
    "samples": [
     "Human blood from a case of iron deficiency anemia (Giemsa stain)",
     "Spooning of the nails Picture by CHeitz",
     "A severe case of iron deficiency anemia, showing marked microcytosis, hypochroma",
-    "World map of iron deficiency anemia per country."
-   ]
+    "Peripheral blood film of a patient with iron deficiency anemia."
+   ],
+   "removed": 8,
+   "added": 2,
+   "before": 20
   },
   "thalassemia": {
-   "n": 20,
-   "candidates": 20,
+   "n": 10,
    "samples": [
     "A medical illustration depicting thalassemia.",
     "Peripheral Blood film from a patient with Delta Beta Thalassemia",
     "The picture shows one example of how beta thalassemia is inherited. The beta glo",
-    "Certificato di beta-talassemia minor rilasciato in data 30 luglio 1993 dall'allo"
-   ]
+    "A microscope image of a giemsa-stained blood film from a person with alpha thala"
+   ],
+   "removed": 10,
+   "added": 0,
+   "before": 20
   },
   "sickle-cell": {
    "n": 20,
-   "candidates": 41,
    "samples": [
     "A diagram visualizing the genotype and phenotypes associated with sickle cell di",
     "This is an image of autosomal recessive pattern of inheritance in sickle cell di",
-    "Percentage of newborns screened for sickle cell disease within Metropolitan Fran",
-    "Verónica Vergara Larrea isn’t new to troubleshooting, but a task as big as a sup"
-   ]
+    "Verónica Vergara Larrea isn’t new to troubleshooting, but a task as big as a sup",
+    "NHLBI Announces Treatment for Sickle Cell Disease. Announcing the finding are (f"
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "megaloblastic": {
-   "n": 8,
-   "candidates": 8,
+   "n": 7,
    "samples": [
-    "Fig 1. Distribution of control non-megaloblastic anemia participants & Analysis ",
     "Pedigree diagram of compound heterozygotes for DHFR deficiency from Wang et al.,",
     "This is a peripheral blood smear of a patient with megaloblastic anemia . The re",
-    "Vitamin B12 is a nutrient that helps keep the body's nerve and blood cells healt"
-   ]
+    "Vitamin B12 is a nutrient that helps keep the body's nerve and blood cells healt",
+    "As seen in the peripheral blood of a patient with megaloblastic anemia. Patholog"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 8
   },
   "aplastic-anemia": {
-   "n": 6,
-   "candidates": 6,
+   "n": 3,
    "samples": [
     "In aplastic anemia, the bone marrow often becomes replaced by fat cells, fibrous",
     "Hypocellular bone marrow showed only a little hematopoesis and many fat cells.",
-    "I’m incredibly grateful for the donor who saved my nephew Lincoln’s life. Last y",
-    "Braeden Hahn stands next to the U.S. Coast Guard Helicopter Rescue Swimmer Schoo"
-   ]
+    "I’m incredibly grateful for the donor who saved my nephew Lincoln’s life. Last y"
+   ],
+   "removed": 3,
+   "added": 0,
+   "before": 6
   },
   "aiha": {
-   "n": 2,
-   "candidates": 2,
+   "n": 4,
    "samples": [
     "Hemoglobin 6.7 g/dL, MCV 107.5 fL, positive direct Coombs test. This peripheral ",
-    "Patient had history of stable chronic lymphocytic leukemia and presented with ac"
-   ]
+    "Patient had history of stable chronic lymphocytic leukemia and presented with ac",
+    "Blood smear from a patient with warm autoimmune hemolytic anemia showing spheroc",
+    "Figure 2. Immunologic, environmental, and genetic factors involved in the pathog"
+   ],
+   "removed": 0,
+   "added": 2,
+   "before": 2
   },
   "g6pd": {
    "n": 6,
-   "candidates": 6,
    "samples": [
     "Pathway showing the pathology of G6PD deficiency",
     "Pathway showing the pathology of G6PD deficiency",
     "W ARNING! Image contains errors!Oxidised Glutathione decreases and Reduced Gluta",
     "Human X chromosome in cytogenetic view (G-banding) with annotations added. Focus"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 6
   },
   "hereditary-spherocytosis": {
    "n": 5,
-   "candidates": 5,
    "samples": [
     "Peripheral blood smear from patient with hereditary spherocytosis.",
     "Figure 3. Peripheral blood smear stained with MGG from a patient with hereditary",
     "Figure 1. Investigation of hereditary spherocytosis red blood cell shapes. Three",
     "Spherocytes are red cell that are overly round or spheroid in shape instead of b"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 5
   },
   "aml": {
-   "n": 20,
-   "candidates": 34,
+   "n": 19,
    "samples": [
     "Acute myeloid leukemia. In the cytoplasm of individual cells, you can see charac",
-    "Relative incidence of acute myeloid leukemia subtypes by genetic changes.",
     "Minimally differentiated acute myeloid leukemia cells have no specific morpholog",
-    "Acute myeloid leukemia microscopy"
-   ]
+    "Acute myeloid leukemia microscopy",
+    "Acute_myeloid_leukemia mechanism"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 20
   },
   "all": {
-   "n": 6,
-   "candidates": 6,
+   "n": 20,
    "samples": [
     "Projectional radiograph of at the level of the heart of a 12 year old female wit",
     "Projectional radiograph of at the level of the heart of a 12 year old female wit",
     "Sagittal reformat from a CT scan of the chest, performed on a 14 year-old female",
     "Aseptic osteonecrosis - sagittal MRI scan (STIR sequence) of aseptic osteonecros"
-   ]
+   ],
+   "removed": 0,
+   "added": 14,
+   "before": 6
   },
   "cml": {
-   "n": 19,
-   "candidates": 19,
+   "n": 17,
    "samples": [
     "Example of complete blood count and differential results in chronic myeloid leuk",
     "Chronic myeloid leukemia (CML): marked leucocytosis with granulocyte left shift.",
     "Diagram showing which cells CML can start in.",
     "Overview of peripheral blood stain of patient with chronic myelogenous leukemia "
-   ]
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 19
   },
   "cll": {
-   "n": 20,
-   "candidates": 40,
+   "n": 18,
    "samples": [
     "High-power magnification (1000 X) of a Wright's stained peripheral blood smear s",
     "Peripheral blood from a patient with chronic lymphocytic leukemia displaying typ",
     "Low magnification micrograph of B-cell chronic lymphocytic leukemia/small cell l",
     "Peripheral blood with chronic lymphocytic leukemia (Wright-Giemsa, 50x). Note th"
-   ]
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 20
   },
   "hodgkin": {
    "n": 20,
-   "candidates": 49,
    "samples": [
     "CT-Aufnahme eines 46jährigen Patienten mit Hodgkin-Lymphom, Bild auf Halshöhe. A",
     "CT-Aufnahme eines 46jährigen Patienten mit Hodgkin-Lymphom, Bild auf Halshöhe. A",
     "",
     "Micrograph of Hodgkin lymphoma , abbreviated HL . Lymph node FNA specimen . Fiel"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "nhl": {
    "n": 20,
-   "candidates": 29,
    "samples": [
     "CT of abdominal non-Hodgkin lymphoma",
     "Brain MRI showing primary central nervous system B-cell non-Hodgkin lymphoma of ",
     "Computed tomography of the throat in highly-malignant non-hodgkin lymphoma prese",
     "Ultrasound of the throat in highly-malignant non-hodgkin lymphoma present as lym"
-   ]
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "myeloma": {
    "n": 20,
-   "candidates": 44,
    "samples": [
     "This 59 year-old patient presented with a left facial droop and a known history ",
     "CT scan of the lower vertebral column in a 57 year old man with multiple myeloma",
     "Diagram of protein electrophoresis showing monoclonal gammopathy (paraprotein, M",
     "Diagram of protein electrophoresis showing monoclonal gammopathy (paraprotein, M"
-   ]
+   ],
+   "removed": 4,
+   "added": 4,
+   "before": 20
   },
   "mpn": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Overview of peripheral blood stain of patient with primary myelofibrosis (PMF/OM"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "itp": {
-   "n": 8,
-   "candidates": 8,
+   "n": 6,
    "samples": [
     "Giant platelets in person with immune thrombocytopenia pupura",
     "The potential pathogenesis of immune thrombocytopenia",
     "The main targeted therapeutic mechanisms for primary immune thrombocytopenia",
-    "Skeletal formula of rilzabrutinib (brand name Wayrilz )—a reversible covalent BT"
-   ]
+    "Immunostimulatory vs. immunoregulatory functions of pDCs. In both lymphoid and n"
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 8
   },
   "ttp": {
-   "n": 14,
-   "candidates": 14,
+   "n": 12,
    "samples": [
     "Thrombotic Thrombocytopenic Purpura (TTP) is a blood condition associated with t",
     "Thrombotic Thrombocytopenic Purpura (TTP) is a blood condition associated with t",
     "Intermediate magnification micrograph of thrombotic microangiopathy , abbreviate",
-    "Fisiopatologia da Púrpura Trombocitopênica Trombótica (PPT)"
-   ]
+    "High magnification micrograph of acute thrombotic microangiopathy , abbreviated "
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 14
   },
   "hemophilia": {
-   "n": 12,
-   "candidates": 12,
+   "n": 17,
    "samples": [
     "A woman suffering from Hemophilia, with an inability to form blood clots depicte",
     "Genetic transmission of hemophilia",
     "Chromosome 19: https://commons.wikimedia.org/wiki/File:Chromosome_X.svg Mysid, b",
     "Medical ultrasound image. Provided as-is. Please feel free to categorise, add de"
-   ]
+   ],
+   "removed": 2,
+   "added": 7,
+   "before": 12
   },
   "dic": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "anaemia-of-chronic-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "sideroblastic-anaemia": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Microcytosis is the presence of red cells that are smaller than normal. Normal a",
     "Microcytosis is the presence of red cells that are smaller than normal. Normal a"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "myelodysplastic-syndrome": {
-   "n": 20,
-   "candidates": 25,
+   "n": 16,
    "samples": [
     "Enlarged spleen due to myelodysplastic syndrome; CT scan coronal section. Spleen",
     "Original caption: Axial CT-image in lung window setting in a 25-year-old immunoc",
     "Dysplastic megakaryocyte in marrow of patient with myelodysplastic disorder Path",
     "BONE MARROW: THERAPY-RELATED MYELODYSPLASTIC SYNDROME Blood smear from an adult "
-   ]
+   ],
+   "removed": 4,
+   "added": 0,
+   "before": 20
   },
   "hypereosinophilic-syndrome": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Activated eosinophils in the peripheral blood of a patient with idiopathic hyper"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "eosinophilia-approach": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "mycosis-fungoides-sezary": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "langerhans-cell-histiocytosis": {
    "n": 20,
-   "candidates": 49,
    "samples": [
-    "en:Langerhans cell histiocytosis involving peri- en:orbital tissue (arrowed), I ",
     "Langerhans cell histiocytosis -1",
     "Langerhans cell histiocytosis -3",
-    "Langerhans cell histiocytosis: Mixed monuclear, histiocytic and giant cells and "
-   ]
+    "Langerhans cell histiocytosis: Mixed monuclear, histiocytic and giant cells and ",
+    "(H&E). Langerhans cell histiocytosis of the bone. Collections of eosinophils and"
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "haemophagocytic-lymphohistiocytosis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "von-willebrand-disease": {
-   "n": 17,
-   "candidates": 17,
+   "n": 1,
    "samples": [
-    "Pie chart of relative incidences of Von Willebrand disease types. Platelet-type ",
-    "The pathophysiology of acquired von Willebrand's Disease type 2A (vWD-2A) from a",
-    "Blue strand of Von Willebrand Factor protein",
-    "Blue strand of Von Willebrand Factor protein"
-   ]
+    "The pathophysiology of acquired von Willebrand's Disease type 2A (vWD-2A) from a"
+   ],
+   "removed": 16,
+   "added": 0,
+   "before": 17
   },
   "factor-xi-xiii-deficiency": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "acquired-haemophilia": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "antiphospholipid-syndrome": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Venous blood clots in legs due to Antiphospholipid syndrome.",
     "Figure 1 Summary of antiphospholipid syndrome pathogenesis and biologics treatme"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "heparin-induced-thrombocytopenia": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Heparin-induced Thrombocytopenia Pathway",
     "Pathogenesis of heparin-induced thrombocytopenia"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "febrile-neutropenia": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 1,
+   "samples": [
+    "​Initial managment of febrile episodes in neutropenic patient"
+   ],
+   "removed": 0,
+   "added": 1,
+   "before": 0
   },
   "gvhd-transplant-complications": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "transfusion-reactions": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Main symptoms of acute hemolytic reaction (See also Wikipedia:Hemolytic transfus",
     "Main symptoms of acute hemolytic reaction (See also Wikipedia:Hemolytic transfus"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "parvovirus-b19-prca": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "iron-overload-haemochromatosis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "methaemoglobinaemia": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "cryoglobulinaemia": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   }
  },
- "total": 313,
- "with_images": 27,
+ "total": 286,
+ "with_images": 28,
  "zero": [
   "dic",
   "anaemia-of-chronic-disease",
@@ -333,7 +413,6 @@
   "haemophagocytic-lymphohistiocytosis",
   "factor-xi-xiii-deficiency",
   "acquired-haemophilia",
-  "febrile-neutropenia",
   "gvhd-transplant-complications",
   "parvovirus-b19-prca",
   "iron-overload-haemochromatosis",
@@ -341,17 +420,33 @@
   "cryoglobulinaemia"
  ],
  "licenses": {
-  "CC BY-SA 3.0": 93,
+  "CC BY-SA 3.0": 95,
   "CC BY 2.0": 18,
-  "CC BY-SA 4.0": 86,
-  "CC BY-SA 2.5": 5,
-  "CC BY-SA 2.0": 6,
-  "CC0": 23,
-  "CC BY 4.0": 22,
-  "Public domain": 45,
-  "CC BY 2.5": 10,
-  "CC BY 3.0": 5
+  "CC BY-SA 4.0": 91,
+  "CC BY-SA 2.0": 7,
+  "CC BY 4.0": 18,
+  "Public domain": 20,
+  "CC BY 2.5": 9,
+  "CC0": 19,
+  "CC BY 3.0": 6,
+  "CC BY-SA 2.5": 3
  },
- "elapsed_s": 452.3,
- "generated": "2026-12-26T07:09:14Z"
+ "elapsed_s": 1710.8,
+ "generated": "2026-12-26T10:53:59Z",
+ "audit": {
+  "before": 313,
+  "removed": 62,
+  "added": 35,
+  "after": 286,
+  "reasons": {
+   "epi": 15,
+   "awareness": 1,
+   "nonmedical": 25,
+   "people_event": 7,
+   "art_history": 5,
+   "place_build": 3,
+   "animal_vet": 1,
+   "object_prod": 5
+  }
+ }
 }
