@@ -1,0 +1,396 @@
+{
+ "section": "neuro",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "ischemic-stroke": {
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "An ischemic stroke results from a clot forming in one of the brain’s arteries bl",
+    "Ischemic Stroke",
+    "Histopathology of ischemic stroke of the thalamus at approximately 24 hours, sho",
+    "Microglial cells migrate to area of ischemic inflammation."
+   ]
+  },
+  "tia": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Transient ischemic attack",
+    "High-grade stenosis of the ICA caused by FMD in a 52-year-old woman sufferning f",
+    "The string-of-beads sign with alternating regions of lumen narrowing and vessel ",
+    "HEART-GREAT VESSELS: CARDIAC MYXOMA A 71-year-old man had transient ischemic att"
+   ]
+  },
+  "ich": {
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "This image shows an Intracerebral and Intraventriclar haemorrhage of a young wom",
+    "CT scan of intracerebral hemorrhage. Caption reads, \"Pre operative CT scan. Repr",
+    "Figure 7. B10 cells labeled by β-galactosidase (β-gal) transplanted into the cor",
+    "Figure 6. Survival of B10 cells transplanted on the area overlying intracerebral"
+   ]
+  },
+  "sah": {
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "An image showing a CT scan of a subarachnoid hemorrhage, modified from Image:SAH",
+    "An image showing a subarachnoid hemorrhage",
+    "edit CT of subarachnoid hemorrhage.png. For context, see Wikipedia:Imaging in st",
+    "Image showing a subarachnoid hemorrhage."
+   ]
+  },
+  "epilepsy": {
+   "n": 20,
+   "candidates": 36,
+   "samples": [
+    "Epilepsy x-ray",
+    "Epilepsy x-ray",
+    "Euler diagram showing overlapping clinical phenotypes in genes associated with m",
+    "Epilepsy- left hippocampal seizure onset from Neuromodulation of Bilateral Hippo"
+   ]
+  },
+  "status-epilepticus": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "migraine": {
+   "n": 20,
+   "candidates": 21,
+   "samples": [
+    "Illustration from 1870, by English physician Hubert Airy, who drew one of the fi",
+    "Aura symptoms, which appear overlayed on the real world picture. The graphic str",
+    "",
+    "I've had a migraine/headache for 6 days straight. Today was so bad I couldn't co"
+   ]
+  },
+  "tension-headache": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Classification for tension-type headache."
+   ]
+  },
+  "cluster-headache": {
+   "n": 18,
+   "candidates": 19,
+   "samples": [
+    "Cluster headache symptoms in Czech language",
+    "Cluster headache symptoms",
+    "Drawing \"THE CLUSTER HEADACHE\" Subtitle: \"ANYONE WHO SUFFERS FROM CLUSTER HEADAC",
+    "cluster headache"
+   ]
+  },
+  "ms": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Acute hemorrhagic Leukoencephalitis in a patient with Multiple sclerosis.",
+    "These are axial MRI scans of a person with multiple sclerosis that have been seg",
+    "Phase-sensitive inversion recovery (PSIR) MRI in the axial plane of the brain, s",
+    "Double inversion recovery (DIR) MRI in the axial plane of the brain, showing les"
+   ]
+  },
+  "parkinson": {
+   "n": 20,
+   "candidates": 46,
+   "samples": [
+    "5 Stages of Parkinson's Disease, Hoehn & Yahr Scale",
+    "Most people with Parkinson's disease have idiopathic Parkinson's disease (having",
+    "Histological sample of Substantia nigra in Parkinson's disease. Left: SNpc neuro",
+    "This is the modern picture of a person with Parkinson's disease (3 stages)."
+   ]
+  },
+  "alzheimer": {
+   "n": 20,
+   "candidates": 24,
+   "samples": [
+    "\"a, Median hippocampal volume as the percentage of total intracranial volume (TI",
+    "\"ß indicates mean cortical thickness in mm, averaged over right and left hemisph",
+    "Histopathogic image of senile plaques seen in the cerebral cortex in a patient w",
+    "This SVG file was uploaded with Commonist . Deaths from Alzheimer's disease and "
+   ]
+  },
+  "myasthenia": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "The diagram represents the effects of antibodies binded to ACh receptor sites, r",
+    "This diagram represents the effects of antibodies binded to ACh receptors which ",
+    "Patient with Myasthenia Gravis in an article of Posey & Spiller.",
+    "Photograph of the patient showing right partial ptosis. The left lid shows compe"
+   ]
+  },
+  "gbs": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Guillain–Barré syndrome (GBS) is a rapid-onset muscle weakness as a result of da",
+    "متلازمة غيلان باريه (GBS) هي ضعف عضلي سريع البدء، يحدث نتيجة تضرر الجهاز العطبي ",
+    "Guillain-Barré syndrome outbreak in Peru 2018-2020 confirmed by MINSA and others",
+    "\"Composite outcomes consisted of cerebrovascular disorders (ischemic stroke, TIA"
+   ]
+  },
+  "bells-palsy": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Bell's Palsy effecting left side of face, left side of moth drooping and left ey",
+    "Bell's Palsy Symptoms : Closed Eyes",
+    "Bell's Palsy Symptoms : Show Your Teeth",
+    "Bell's Palsy Symptoms : Mouth Wide Open"
+   ]
+  },
+  "peripheral-neuropathy": {
+   "n": 9,
+   "candidates": 10,
+   "samples": [
+    "The Diabetic Neuropathy Device (DND), aka Dynamic Neuroscreening Device, is an a",
+    "A 47-year-old diabetic patient with profound peripheral neuropathy developed a b",
+    "\"Composite outcomes consisted of cerebrovascular disorders (ischemic stroke, TIA",
+    "\"Composite outcomes consisted of cerebrovascular disorders (ischemic stroke, TIA"
+   ]
+  },
+  "spinal-cord-compression": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Tumor causant una compressió medul·lar",
+    "Diagram showing a tumour causing spinal cord compression.",
+    "3D medical illustration of cervical spondylotic myelopathy: degenerated discs an",
+    "Spinal cord compression, status-post 2-level, anterior cervical discectomy & fus"
+   ]
+  },
+  "vertigo": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Lampert maneuver, a treatment of BPPV vertigo",
+    "Yacovino's maneuver a treatment of AC-BPPV vertigo"
+   ]
+  },
+  "brain-tumour": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "delirium": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "",
+    "Long-term exposure of the railway station Praha",
+    "Logotipo usado para la portada del álbum Delirium",
+    "This image is a frame from the 3D animation titled Delirium Tremendus by Beny Tc"
+   ]
+  },
+  "transient-global-amnesia": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Transiente globale Amnesie (TGA) in der Magnetresonanztomographie DWI axial. Man"
+   ]
+  },
+  "normal-pressure-hydrocephalus": {
+   "n": 20,
+   "candidates": 50,
+   "samples": [
+    "Normal pressure hydrocephalus",
+    "Head CT in normal pressure hydrocephalus (left image) and head MRI (right image)",
+    "Images from a patient with normal pressure hydrocephalus (NPH)",
+    "Images from a patient with normal pressure hydrocephalus (NPH)"
+   ]
+  },
+  "lewy-body-dementia": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "MRI of brain showing medial temporal lobe atrophy, particularly the hippocampus,",
+    "Cross sectional view of brain, with brighter areas indicating higher metabolism,",
+    "Map of brain surface, with the color red indicating areas of high metabolism, ob",
+    "Micrograph of a section through the neocortex of a patient with Lewy Body Diseas"
+   ]
+  },
+  "frontotemporal-dementia": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "\"Panel (a) illustrates the overlap between genes identified in transcriptome-wid",
+    "Graphical rendering of tractography of the left cingulum bundle (CB) in a repres",
+    "Biopsy specimen of a Frontotemporal dementia and parkinsonism linked to chromoso",
+    "Biopsy specimen of a Frontotemporal dementia and parkinsonism linked to chromoso"
+   ]
+  },
+  "progressive-supranuclear-palsy": {
+   "n": 7,
+   "candidates": 8,
+   "samples": [
+    "\"Normal image demonstrating PSP midbrain measurment, at the level of the superio",
+    "This patient presented with progressive dementia, ataxia and incontinence. A cli",
+    "Autopsy specimen in STEELE-RIRCHARDSON-OLZEWSKI syndrome (progressive supranucle",
+    "Autopsy specimen in STEELE-RIRCHARDSON-OLZEWSKI syndrome (progressive supranucle"
+   ]
+  },
+  "essential-tremor": {
+   "n": 6,
+   "candidates": 7,
+   "samples": [
+    "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
+    "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
+    "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound",
+    "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound"
+   ]
+  },
+  "huntington-disease": {
+   "n": 20,
+   "candidates": 22,
+   "samples": [
+    "Huntington's Disease: Autopsy case, immunohistochemical staining for ubiquitin r",
+    "Dr. Nancy Wexler is the President of the Hereditary Disease Foundation, started ",
+    "Coronal FSPGR through the brain at the level of the caudate nuclei demonstrating",
+    "Graphic showing the excessive repetitions of the cytosine-adenine-guanine (CAG) "
+   ]
+  },
+  "motor-neuron-disease": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "This figure is from the journal article \"Modelling amyotrophic lateral sclerosis",
+    "Diagram of a human highlighting the areas affected by amyotrophic lateral sclero",
+    "Illustration showing the most common types of ALS and how the upper and lower mo",
+    "Low Ca2+ buffering and excitotoxicity under physiological stress and pathophysio"
+   ]
+  },
+  "spinal-muscular-atrophy": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Governor Dannel P. Malloy ceremonial bill signing of Public Act 15-87, An Act De",
+    "Governor Dannel P. Malloy ceremonial bill signing of Public Act 15-87, An Act De",
+    "Mouse (right) with spinal muscular atrophy",
+    "Figure 1. Three periods in the history of SMA research. In 1891, Werdnig reporte"
+   ]
+  },
+  "cerebral-palsy": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "the brain was sourced from pixabay and I created the rest of the image myself.",
+    "Illustration of the different categories for the causes of cerebral palsy",
+    "Researchers in the Clinical Center's Rehabilitation Medicine Department (RMD) ar",
+    "A curable treatment invented that is bilateral cranioplasty and duraplasty whic "
+   ]
+  },
+  "hydrocephalus": {
+   "n": 20,
+   "candidates": 27,
+   "samples": [
+    "An illustration depicting the condition hydrocephalus.",
+    "MRI of a tetraventricular hydrocephalus in a 3-year-old boy with an idiopathic f",
+    "MRI Brain",
+    "CT scan of the head of a patient with neurocysticercosis showing presence of hyd"
+   ]
+  },
+  "spina-bifida": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "syringomyelia": {
+   "n": 15,
+   "candidates": 15,
+   "samples": [
+    "T2-weighted MR image of a syrinx located at C6-C7 in the cervical spine. Uploade",
+    "T2-weighted MRI of a syrinx located at C6–C7 in the cervical spine",
+    "MRI image of the sagital thoracic spine with syringomyelia",
+    "Adult male with syringomyelia, especially affecting the hands Rare Books Keyword"
+   ]
+  },
+  "neurosyphilis": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Section of human skull damaged by late stages of neurosyphilis.",
+    "Argyll Robertson pupils, a clinical feature of neurosyphilis, are characterized ",
+    "Demyelinization of the posterior columns of the spinal cord known as \"Tabes Dors",
+    "Fig. 54.-A less pronounced, but nevertheless definite facies, estimated at 60 pe"
+   ]
+  },
+  "hiv-associated-neurocognitive-disorder": {
+   "n": 20,
+   "candidates": 21,
+   "samples": [
+    "Reflexology, hand and spine illustration.",
+    "Woman's hand with 'power stone' bracelets made of gemstones, holding a box with ",
+    "Ambigram Escher with two reversible hands drawing right side up and upside-down.",
+    "Jeu d'enfant avec leurs mains"
+   ]
+  },
+  "wernicke-encephalopathy": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Axial MRI FLAIR image showing abnormal hyperintense signal in the mesial dorsal ",
+    "Axial MRI FLAIR sequence showing abnormal hyperintense signal in the periaqueduc",
+    "Axial diffusion weighted image (DWI) showing restricted diffusion in the mesial "
+   ]
+  },
+  "central-pontine-myelinolysis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "restless-legs-syndrome": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Lokalisation sensorischer Missempfindungen beim Restless-Legs-Syndrom, erstellt ",
+    "Sleep pattern of a Restless Legs Syndrome patient (red) vs. a healthy sleep patt",
+    "Sleep pattern of a Restless Legs Syndrome patient (red) vs. a healthy sleep patt",
+    "Sleep pattern of a Restless Legs Syndrome patient (red) vs. a healthy sleep patt"
+   ]
+  },
+  "narcolepsy": {
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "adaptation to exclude schizophrenia circle.",
+    "This diagram depicts the appropriate amount of sleep a person is expected to hav",
+    "Simplified diagram of a neural circuit involved in motor commands. Neurons in gr",
+    "This file is a diagram depicting the diagnostic criteria for both type 1 and typ"
+   ]
+  },
+  "idiopathic-intracranial-hypertension": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    ":The patient is a 37 y/o female who presents with complaints of two months of in"
+   ]
+  }
+ },
+ "total": 417,
+ "with_images": 36,
+ "zero": [
+  "status-epilepticus",
+  "brain-tumour",
+  "spina-bifida",
+  "central-pontine-myelinolysis"
+ ],
+ "licenses": {
+  "CC BY-SA 4.0": 110,
+  "CC BY-SA 3.0": 110,
+  "CC0": 18,
+  "CC BY 4.0": 73,
+  "Public domain": 73,
+  "CC BY 2.0": 18,
+  "CC BY 3.0": 10,
+  "CC BY 2.5": 4,
+  "CC BY-SA 2.0": 1
+ },
+ "elapsed_s": 390.3,
+ "generated": "2026-12-26T06:23:20Z"
+}
