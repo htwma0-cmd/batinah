@@ -64,7 +64,7 @@
    ]
   },
   "psoriatic-arthritis": {
-   "n": 11,
+   "n": 10,
    "candidates": 11,
    "samples": [
     "Magnetic resonance images of fingers: psoriatic arthritis. Shown are T1-weighted",
@@ -344,7 +344,7 @@
    ]
   }
  },
- "total": 384,
+ "total": 383,
  "with_images": 30,
  "zero": [
   "enteropathic-arthritis",
@@ -363,7 +363,7 @@
   "CC BY 2.0": 26,
   "CC0": 29,
   "CC BY-SA 4.0": 79,
-  "Public domain": 24,
+  "Public domain": 23,
   "CC BY-SA 3.0": 162,
   "CC BY 4.0": 37,
   "CC BY-SA 2.0": 7,
@@ -371,5 +371,6 @@
   "CC BY 2.5": 3
  },
  "elapsed_s": 569.4,
- "generated": "2026-12-26T07:01:24Z"
+ "generated": "2026-12-26T07:01:24Z",
+ "cleaned": "2026-12-26T07:02:38Z"
 }

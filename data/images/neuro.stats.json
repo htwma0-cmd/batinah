@@ -59,7 +59,7 @@
    "samples": []
   },
   "migraine": {
-   "n": 20,
+   "n": 16,
    "candidates": 20,
    "samples": [
     "Illustration from 1870, by English physician Hubert Airy, who drew one of the fi",
@@ -109,7 +109,7 @@
    ]
   },
   "alzheimer": {
-   "n": 20,
+   "n": 14,
    "candidates": 21,
    "samples": [
     "\"a, Median hippocampal volume as the percentage of total intracranial volume (TI",
@@ -182,10 +182,9 @@
    "samples": []
   },
   "delirium": {
-   "n": 4,
+   "n": 3,
    "candidates": 4,
    "samples": [
-    "Joseph Nahmad, Michael Sagato",
     "Delirium tremens. Graf Pückler-Tschirne: Ich – ich – ich sehe – Ratten – schwarz",
     "Experiencing delirium after anesthesia can be quite disconcerting. It's a state ",
     "Speculates about Sarah Maguire's ideas about marriage. Transcription: nearly all"
@@ -279,7 +278,7 @@
    ]
   },
   "cerebral-palsy": {
-   "n": 20,
+   "n": 19,
    "candidates": 28,
    "samples": [
     "Illustration of the different categories for the causes of cerebral palsy",
@@ -370,7 +369,7 @@
    ]
   }
  },
- "total": 368,
+ "total": 356,
  "with_images": 36,
  "zero": [
   "status-epilepticus",
@@ -379,15 +378,16 @@
   "restless-legs-syndrome"
  ],
  "licenses": {
-  "CC BY-SA 4.0": 91,
-  "CC BY-SA 3.0": 99,
+  "CC BY-SA 4.0": 90,
+  "CC BY-SA 3.0": 98,
   "CC0": 11,
-  "CC BY 4.0": 69,
-  "Public domain": 66,
-  "CC BY 2.0": 18,
+  "CC BY 4.0": 61,
+  "Public domain": 65,
+  "CC BY 2.0": 17,
   "CC BY 3.0": 8,
   "CC BY 2.5": 6
  },
  "elapsed_s": 632.4,
- "generated": "2026-12-26T06:51:53Z"
+ "generated": "2026-12-26T06:51:53Z",
+ "cleaned": "2026-12-26T07:02:38Z"
 }
