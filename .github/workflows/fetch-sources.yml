@@ -1,0 +1,114 @@
+name: fetch-sources
+
+on:
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: 'Space-separated section ids (e.g. "fluids" or "fluids renal")'
+        required: true
+        default: 'fluids'
+      sources:
+        description: 'Space-separated sources: openi epmc servier'
+        required: false
+        default: 'openi epmc servier'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sources
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extra image sources (Open-i, Europe PMC, Servier) - commit every source
+        env:
+          SECTIONS: ${{ github.event.inputs.sections }}
+          SOURCES: ${{ github.event.inputs.sources }}
+          OPENI_INTERVAL: '2.0'
+          OPENI_QUERIES: '5'
+          OPENI_PAGE_N: '50'
+          EPMC_INTERVAL: '0.6'
+          EPMC_ARTICLES: '6'
+          SERVIER_INTERVAL: '1.0'
+          BATINAH_MAX_SECONDS: '9000'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          set -e
+          SECS="${SECTIONS:-fluids}"
+          SRC="${SOURCES:-openi epmc servier}"
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pushretry() {
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then return 0; fi
+              sleep 8
+            done
+            return 1
+          }
+          for sid in $SECS; do
+            echo "=== $sid ($SRC) ==="
+            for s in $SRC; do
+              case "$s" in
+                openi)   python3 scripts/fetch_images_openi.py "$sid" ;;
+                epmc)    python3 scripts/fetch_images_epmc.py "$sid" ;;
+                servier) python3 scripts/fetch_images_servier.py "$sid" ;;
+                *) echo "unknown source: $s"; exit 2 ;;
+              esac
+              git add "data/images/$sid.json" "data/images/$sid.stats.json" "data/images/_direct_audit.json"
+              if ! git diff --cached --quiet; then
+                git commit -m "images sources ($s): $sid"
+                pushretry
+              fi
+            done
+          done
+      - name: Source label + service worker bump
+        run: |
+          python3 - <<'PY'
+          import re
+          p = 'app.js'
+          s = open(p, encoding='utf-8').read()
+          old_en = "imagesCount: '{n} free-licensed images · Wikimedia Commons',"
+          new_en = "imagesCount: '{n} free-licensed images · Wikimedia Commons + Open-i + Europe PMC + Servier',"
+          old_ar = "imagesCount: '{n} صورة برخصة حرة · ويكيميديا كومنز',"
+          new_ar = "imagesCount: '{n} صورة برخصة حرة · ويكيميديا كومنز ومصادر مفتوحة أخرى',"
+          changed = False
+          if old_en in s:
+              s = s.replace(old_en, new_en, 1); changed = True
+          if old_ar in s:
+              s = s.replace(old_ar, new_ar, 1); changed = True
+          if changed:
+              open(p, 'w', encoding='utf-8').write(s)
+              print('app.js image source label updated')
+          else:
+              print('app.js label already up to date or not found')
+          w = 'sw.js'
+          t = open(w, encoding='utf-8').read()
+          m = re.search(r"var VER = 'batinah-shell-v(\d+)\.(\d+)\.(\d+)'", t)
+          if m:
+              nv = 'batinah-shell-v%s.%s.%d' % (m.group(1), m.group(2), int(m.group(3)) + 1)
+              t = re.sub(r"var VER = '[^']+';", "var VER = '%s';" % nv, t, count=1)
+              open(w, 'w', encoding='utf-8').write(t)
+              print('sw ->', nv)
+          PY
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m "images: multi-source label + sw bump"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then break; fi
+              sleep 8
+            done
+          fi
