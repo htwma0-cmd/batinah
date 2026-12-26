@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<link rel="icon" href="../icons/icon-192.png">
+<title>قلب إنسان حقيقي (تجريبي)</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0b1211;color:#e7f3f0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.6;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.bar{position:fixed;inset-inline:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:#0b1211d9}
+.bar label{display:flex;gap:8px;align-items:center;flex:1 1 220px}.bar input{flex:1;min-height:44px;accent-color:#2dd4bf}
+button{font:inherit;color:inherit;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid #2b4a45;background:#16302c;cursor:pointer}button[aria-pressed=true]{background:#2dd4bf;color:#06231f}
+:focus-visible{outline:3px solid #2dd4bf;outline-offset:2px}
+.top{position:fixed;inset-inline:0;top:0;padding:10px 14px;font-size:.85rem;pointer-events:none;text-shadow:0 1px 3px #000}.top b{font-size:1rem}.top a{color:#7ff0df;pointer-events:auto}
+</style>
+</head>
+<body>
+<canvas id="gl" tabindex="0" aria-label="مجسم قلب إنسان حقيقي، اسحب للتدوير"></canvas>
+<div class="top"><b>قلب إنسان حقيقي، نسخة تجريبية</b><br><span id="msg">جاري التحميل</span><br>الشكل من تصوير HiP-CT لقلب متبرع بجسمه (LADAF-2021-17، <a href="https://doi.org/10.15151/ESRF-DC-2375249432">أطلس الأعضاء البشرية</a>، CC BY 4.0). الألوان وحركة النبض والدم توضيحية، ولم يراجعه طبيب.</div>
+<div class="bar"><span><button id="play" aria-pressed="true">النبض</button> <button id="blood" aria-pressed="true">الدم</button></span><label>القطع <input id="cut" type="range" min="0" max="100" value="0"></label><span><button data-ax="y" aria-pressed="true">أمامي</button> <button data-ax="x" aria-pressed="false">جانبي</button> <button data-ax="z" aria-pressed="false">عرضي</button></span></div>
+<script type="module">
+import * as THREE from './vendor/three.module.min.js'; import { phases, beat } from './heartbeat.js';
+const $ = q => document.querySelector(q), gz = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f + ' ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); };
+const D = [212, 185, 297], DIM = new THREE.Vector3(212, 185, 297).multiplyScalar(2);
+const GLSL = `precision highp float; precision highp sampler3D; uniform sampler3D uVol; uniform vec3 uDim; uniform vec4 uCut; uniform vec3 uEye; uniform sampler3D uDisp; uniform sampler3D uLab; uniform float uFill; const vec3 FD = vec3(424., 368., 592.);
+vec3 disp(vec3 p) { return texture(uDisp, p / FD).xyz * uFill; }
+float vol(vec3 p, float l) { return textureLod(uVol, p / uDim, l).r * 255.0; }
+vec3 tissue(float d) { vec3 c = mix(vec3(.60, .38, .17), vec3(.46, .13, .08), smoothstep(100., 150., d)); c = mix(c, vec3(.30, .035, .028), smoothstep(150., 200., d)); return mix(c, vec3(.66, .50, .38), smoothstep(222., 250., d)); }
+vec3 light(vec3 c, vec3 n, vec3 v, float ao, float wet) { vec3 L = normalize(v + vec3(.35, .3, -.55)), h = normalize(L + v); float k = max(dot(n, L), 0.); vec3 q = c * (.30 * ao + .95 * k * mix(.35, 1., ao)) + c * vec3(.25, .04, .03) * pow(1. - abs(dot(n, v)), 2.) * ao; return q + wet * ao * (.30 * pow(max(dot(n, h), 0.), 70.) + .07 * pow(max(dot(n, h), 0.), 12.)); }
+vec4 done(vec3 c) { c = c * 1.25 / (1. + c * .35); return vec4(pow(clamp(c, 0., 1.), vec3(1. / 2.2)), 1.); }
+`;
+try {
+  const [mb, vb, fb] = await Promise.all([gz('assets/heart-real.mesh'), gz('assets/heart-real.vol'), gz('assets/heart-real.field')]);
+  const h = new DataView(mb), n = h.getUint32(0, true), m = h.getUint32(4, true), src = new DataView(mb, 12), pos = new Float32Array(n * 3), nor = new Int8Array(n * 3), den = new Uint8Array(n);
+  for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) { pos[i * 3 + k] = src.getUint16(i * 10 + k * 2, true) / 100; nor[i * 3 + k] = src.getInt8(i * 10 + 6 + k); } den[i] = src.getUint8(i * 10 + 9); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3, true)); g.setAttribute('den', new THREE.BufferAttribute(den, 1)); g.setIndex(new THREE.BufferAttribute(new Uint32Array(mb.slice(12 + n * 10, 12 + n * 10 + m * 4)), 1));
+  const tex = new THREE.Data3DTexture(new Uint8Array(vb), ...D); tex.format = THREE.RedFormat; tex.minFilter = THREE.LinearMipmapLinearFilter; tex.magFilter = THREE.LinearFilter; tex.generateMipmaps = true; tex.unpackAlignment = 1; tex.needsUpdate = true;
+  const F = [106, 92, 148], NF = 106 * 92 * 148, t3 = (d, type) => { const t = new THREE.Data3DTexture(d, ...F); t.format = THREE.RGBAFormat; t.type = type; t.minFilter = t.magFilter = THREE.LinearFilter; t.unpackAlignment = 1; t.needsUpdate = true; return t; };
+  const s16 = new Int16Array(fb, NF * 4, NF * 3), hf = new Uint16Array(NF * 4); for (let i = 0; i < NF; i++) for (let k = 0; k < 3; k++) hf[i * 4 + k] = THREE.DataUtils.toHalfFloat(s16[k * NF + i] / 100);
+  const R = new THREE.WebGLRenderer({ canvas: $('#gl'), antialias: true, preserveDrawingBuffer: true }); R.setClearColor(0x0b1211); const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, 10, 6000), root = new THREE.Group(); scene.add(root);
+  const U = { uVol: { value: tex }, uDim: { value: DIM }, uCut: { value: new THREE.Vector4(0, 1, 0, 1e6) }, uEye: { value: new THREE.Vector3() }, uDisp: { value: t3(hf, THREE.HalfFloatType) }, uLab: { value: t3(new Uint8Array(fb, 0, NF * 4), THREE.UnsignedByteType) }, uFill: { value: .3 }, uBlood: { value: 1 }, uFlow: { value: new THREE.Vector2() } };
+  const wall = new THREE.ShaderMaterial({ uniforms: U, side: THREE.DoubleSide, glslVersion: THREE.GLSL3, vertexShader: `precision highp sampler3D; uniform sampler3D uDisp; uniform float uFill; in float den; out vec3 vP; out vec3 vW; out vec3 vN; out float vD; void main() { vP = position; vW = position + texture(uDisp, position / vec3(424., 368., 592.)).xyz * uFill; vN = normal; vD = den; gl_Position = projectionMatrix * modelViewMatrix * vec4(vW, 1.); }`,
+    fragmentShader: GLSL + `in vec3 vP; in vec3 vW; in vec3 vN; in float vD; out vec4 o; void main() { if (dot(vW, uCut.xyz) > uCut.w) discard; vec3 n = normalize(vN), v = normalize(uEye - vW); float ao = 1. - smoothstep(45., 150., vol(vP + n * 9., 3.2)) * .8; ao *= 1. - smoothstep(60., 170., vol(vP + n * 3.5, 1.6)) * .45; o = done(light(tissue(vD), n, v, ao, 1.)); }` });
+  root.add(new THREE.Mesh(g, wall));
+  const cap = new THREE.Mesh(new THREE.PlaneGeometry(1100, 1100), new THREE.ShaderMaterial({ uniforms: U, side: THREE.DoubleSide, transparent: true, glslVersion: THREE.GLSL3, vertexShader: `out vec3 vP; void main() { vP = (modelMatrix * vec4(position, 1.)).xyz; gl_Position = projectionMatrix * viewMatrix * vec4(vP, 1.); }`,
+    fragmentShader: GLSL + `in vec3 vP; out vec4 o; uniform float uBlood; uniform vec2 uFlow;
+float hash(vec3 p) { p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float ns(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f); return mix(mix(mix(hash(i), hash(i + vec3(1, 0, 0)), f.x), mix(hash(i + vec3(0, 1, 0)), hash(i + vec3(1, 1, 0)), f.x), f.y), mix(mix(hash(i + vec3(0, 0, 1)), hash(i + vec3(1, 0, 1)), f.x), mix(hash(i + vec3(0, 1, 1)), hash(i + vec3(1, 1, 1)), f.x), f.y), f.z); }
+float wave(vec3 p, float g, float f) { vec3 w = p * .035; w += 1.1 * vec3(ns(w + 7.), ns(w + 19.), ns(w + 31.)); return .62 * ns(vec3(w.xy + w.z, g * .11 - f)) + .38 * ns(vec3(w.yz * 2.3 + w.x, g * .25 - f * 2.1)); }
+void main() { vec3 q = vP; for (int i = 0; i < 3; i++) q = vP - disp(q); if (any(lessThan(q, vec3(2.))) || any(greaterThan(q, uDim - 4.))) discard; float d = vol(q, 0.);
+  if (d < 104.) { vec4 l = texture(uLab, q / FD); if (uBlood < .5 || l.r + l.g < .45) discard; vec3 v = normalize(uEye - vP); float len = 0.; vec3 p = q; for (int i = 0; i < 22; i++) { p -= v * 5.; vec4 k = texture(uLab, p / FD); if (vol(p, 0.) > 104. || k.r + k.g < .4) break; len += 5.; }
+    float g = l.b / max(l.r + l.g, .3) * 255., s = smoothstep(32., 44., g), e = 2.5; vec3 a = abs(uCut.x) > .5 ? vec3(0, 1, 0) : vec3(1, 0, 0), b = cross(uCut.xyz, a);
+    #define H(P) mix(wave(P, g, uFlow.x), wave(P, g, uFlow.y), s)
+    float h = H(q), hx = H(q + a * e) - h, hy = H(q + b * e) - h; vec3 n = normalize(uCut.xyz - (a * hx + b * hy) * 2.2), c = l.r > l.g ? mix(vec3(.035, .05, .20), vec3(.10, .16, .46), h) : mix(vec3(.26, .004, .006), vec3(.66, .03, .025), h); c *= mix(1., .55, smoothstep(10., 90., len));
+    o = done(light(c, n, v, 1., .55)); o.a = 1. - exp(-(len + 2.) / 15.); return; }
+  vec3 vP0 = vP, vP = q; vec3 c = tissue(d) * (.72 + .5 * smoothstep(120., 215., d)); vec3 g = vec3(vol(vP + vec3(2, 0, 0), 0.) - vol(vP - vec3(2, 0, 0), 0.), vol(vP + vec3(0, 2, 0), 0.) - vol(vP - vec3(0, 2, 0), 0.), vol(vP + vec3(0, 0, 2), 0.) - vol(vP - vec3(0, 0, 2), 0.)); o = done(light(c, normalize(uCut.xyz - g * .006), normalize(uEye - vP0), 1., .35)); }` })); cap.visible = false; scene.add(cap);
+  // scan axes: +x is the donor's left, +y is front, +z is down
+  const S = { yaw: .25, pitch: .12, dist: 1500, ax: 'y', cut: 0, roll: -.35, play: true }, C = DIM.clone().multiplyScalar(.5), AX = { x: [1, 0, 0], y: [0, 1, 0], z: [0, 0, -1] };
+  const setCut = () => { const a = new THREE.Vector3(...AX[S.ax]), k = S.ax === 'z' ? 2 : S.ax === 'x' ? 0 : 1, len = DIM.getComponent(k), t = 1 - S.cut / 100, w = S.ax === 'z' ? -len * (1 - t) : len * t; U.uCut.value.set(a.x, a.y, a.z, S.cut > 0 ? w : 1e6); cap.visible = S.cut > 0; cap.position.copy(C).addScaledVector(a, w - C.dot(a)); cap.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), a); draw(); };
+  let q = 0; const draw = () => { if (!q) q = requestAnimationFrame(render); }; function render() { q = 0; const w = innerWidth, hh = innerHeight; const pr = Math.min(devicePixelRatio, 2); if (R.domElement.width !== Math.floor(w * pr) || R.domElement.height !== Math.floor(hh * pr)) { R.setPixelRatio(pr); R.setSize(w, hh, false); } cam.aspect = w / hh; cam.updateProjectionMatrix(); const d = S.dist * Math.max(1, .8 / cam.aspect), cp = Math.cos(S.pitch);  cam.position.set(C.x + d * cp * Math.sin(S.yaw), C.y + d * cp * Math.cos(S.yaw), C.z - d * Math.sin(S.pitch)); { const f = C.clone().sub(cam.position).normalize(), up = new THREE.Vector3(0, 0, -1); if (Math.abs(f.z) > .98) up.set(0, f.z > 0 ? 1 : -1, 0); cam.up.copy(up.applyAxisAngle(f, S.roll)); } cam.lookAt(C); U.uEye.value.copy(cam.position); R.render(scene, cam); }
+  const P = new Map(), el = R.domElement; let pd = 0; el.onpointerdown = e => { el.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); pd = 0; }; el.onpointerup = el.onpointercancel = e => { P.delete(e.pointerId); pd = 0; };
+  el.onpointermove = e => { const o = P.get(e.pointerId); if (!o) return; if (P.size === 1) { S.yaw += (e.clientX - o[0]) * .008; S.pitch = Math.max(-1.5, Math.min(1.5, S.pitch + (e.clientY - o[1]) * .008)); } P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pd) S.dist = Math.max(350, Math.min(3000, S.dist * pd / l)); pd = l; } draw(); };
+  el.addEventListener('wheel', e => { e.preventDefault(); S.dist = Math.max(350, Math.min(3000, S.dist * Math.exp(e.deltaY * .001))); draw(); }, { passive: false }); el.onkeydown = e => { const k = { ArrowLeft: [-.1, 0], ArrowRight: [.1, 0], ArrowUp: [0, .1], ArrowDown: [0, -.1] }[e.key]; if (k) { S.yaw += k[0]; S.pitch = Math.max(-1.5, Math.min(1.5, S.pitch + k[1])); draw(); } };
+  $('#cut').oninput = e => { S.cut = +e.target.value; setCut(); }; document.querySelectorAll('[data-ax]').forEach(b => b.onclick = () => { S.ax = b.dataset.ax; document.querySelectorAll('[data-ax]').forEach(x => x.setAttribute('aria-pressed', x === b)); setCut(); }); addEventListener('resize', draw);
+  const pulse = phases(66), flow = { a: 0, v: 0 }; const at = t => { const n = Math.floor(t / pulse.T), B = beat(t - n * pulse.T, pulse, true); U.uFill.value = 1 - B.s; U.uFlow.value.set((n + B.fd) * 2.4, (n + B.fs) * 2.4); }; let clock = 0, last = 0; const loop = t => { if (S.play && !document.hidden) { clock += Math.min(.05, (t - last) / 1000); at(clock); draw(); } last = t; requestAnimationFrame(loop); }; if (matchMedia('(prefers-reduced-motion: reduce)').matches) S.play = false; $('#play').setAttribute('aria-pressed', S.play); $('#play').onclick = e => { S.play = !S.play; e.target.setAttribute('aria-pressed', S.play); }; $('#blood').onclick = e => { U.uBlood.value = 1 - U.uBlood.value; e.target.setAttribute('aria-pressed', U.uBlood.value === 1); draw(); }; at(0); requestAnimationFrame(loop);
+  window.__real = { at, S, setCut, render, R, U }; window.__engine = 1; $('#msg').textContent = (m / 3).toLocaleString('ar-EG') + ' مثلث، اسحب للتدوير وحرّك القطع لرؤية الداخل'; render();
+} catch (e) { console.error(e); $('#msg').textContent = 'تعذر فتح المجسم على هذا الجهاز. ' + e.message; }
+</script>
+</body>
+</html>
