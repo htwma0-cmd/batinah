@@ -53,8 +53,8 @@
    "name_en": "Hematology",
    "icon": "🩸",
    "desc": "فقر الدم، الثلاسيميا والمنجلية، اللوكيميا، اللمفوما والتخثر",
-   "count": 20,
-   "complete_count": 20
+   "count": 40,
+   "complete_count": 40
   },
   {
    "id": "renal",
