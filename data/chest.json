@@ -11,6 +11,7 @@
  "diseases": [
   {
    "id": "copd",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=copd",
    "name": "مرض الانسداد الرئوي المزمن",
    "name_en": "Chronic Obstructive Pulmonary Disease (COPD)",
    "complete": true,
@@ -468,6 +469,7 @@
   },
   {
    "id": "asthma",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=asthma",
    "name": "الربو الشعبي",
    "name_en": "Bronchial Asthma",
    "complete": true,
@@ -911,6 +913,7 @@
   },
   {
    "id": "cap",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=cap",
    "name": "الالتهاب الرئوي المكتسب من المجتمع",
    "name_en": "Community-Acquired Pneumonia (CAP)",
    "complete": true,
@@ -1354,6 +1357,7 @@
   },
   {
    "id": "hap",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=hap",
    "name": "الالتهاب الرئوي المكتسب من المستشفى",
    "name_en": "Hospital-Acquired Pneumonia (HAP / VAP)",
    "complete": true,
@@ -1763,6 +1767,7 @@
   },
   {
    "id": "tb",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=tb",
    "name": "السل الرئوي",
    "name_en": "Pulmonary Tuberculosis",
    "complete": true,
@@ -2168,6 +2173,7 @@
   },
   {
    "id": "pleural-effusion",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=pleural-effusion",
    "name": "الانصباب الجنبي",
    "name_en": "Pleural Effusion",
    "complete": true,
@@ -2563,6 +2569,7 @@
   },
   {
    "id": "pneumothorax",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=pneumothorax",
    "name": "الريح الصدرية",
    "name_en": "Pneumothorax",
    "complete": true,
@@ -2968,6 +2975,7 @@
   },
   {
    "id": "bronchiectasis",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=bronchiectasis",
    "name": "توسّع القصبات",
    "name_en": "Bronchiectasis",
    "complete": true,
@@ -3373,6 +3381,7 @@
   },
   {
    "id": "pe",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=pe",
    "name": "الانصمام الرئوي",
    "name_en": "Pulmonary Embolism (PE)",
    "complete": true,
@@ -3778,6 +3787,7 @@
   },
   {
    "id": "pulmonary-htn",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=pulmonary-htn",
    "name": "ارتفاع ضغط الشريان الرئوي",
    "name_en": "Pulmonary Hypertension (PH)",
    "complete": true,
@@ -4183,6 +4193,7 @@
   },
   {
    "id": "ipf",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=ipf",
    "name": "التليّف الرئوي المجهول السبب",
    "name_en": "Idiopathic Pulmonary Fibrosis (IPF)",
    "complete": true,
@@ -4578,6 +4589,7 @@
   },
   {
    "id": "osa",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=osa",
    "name": "انقطاع النفس الانسدادي النومي",
    "name_en": "Obstructive Sleep Apnea (OSA)",
    "complete": true,
@@ -4973,6 +4985,7 @@
   },
   {
    "id": "acute-bronchitis",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=acute-bronchitis",
    "name": "التهاب القصبات الحاد",
    "name_en": "Acute Bronchitis",
    "complete": true,
@@ -5319,6 +5332,7 @@
   },
   {
    "id": "lung-abscess",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=lung-abscess",
    "name": "خراج الرئة",
    "name_en": "Lung Abscess",
    "complete": true,
@@ -5704,6 +5718,7 @@
   },
   {
    "id": "empyema",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=empyema",
    "name": "الدُبيلة الصدرية (القَيّح الصدري)",
    "name_en": "Empyema Thoracis",
    "complete": true,
@@ -6099,6 +6114,7 @@
   },
   {
    "id": "hemoptysis",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=hemoptysis",
    "name": "نفث الدم (المقاربة)",
    "name_en": "Haemoptysis — Approach",
    "complete": true,
@@ -6524,6 +6540,7 @@
   },
   {
    "id": "respiratory-failure",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=respiratory-failure",
    "name": "الفشل التنفسي",
    "name_en": "Respiratory Failure",
    "complete": true,
@@ -6929,6 +6946,7 @@
   },
   {
    "id": "ards",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=ards",
    "name": "متلازمة الضائقة التنفسية الحادة",
    "name_en": "Acute Respiratory Distress Syndrome (ARDS)",
    "complete": true,
@@ -7324,6 +7342,7 @@
   },
   {
    "id": "lung-cancer",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=lung-cancer",
    "name": "سرطان الرئة",
    "name_en": "Lung Cancer (Bronchogenic Carcinoma)",
    "complete": true,
@@ -7729,6 +7748,7 @@
   },
   {
    "id": "sarcoidosis",
+   "model3d": "batinah3d/viewer.html?section=chest&disease=sarcoidosis",
    "name": "الساركويد",
    "name_en": "Sarcoidosis",
    "complete": true,
