@@ -13,8 +13,7 @@ Standard: each disease should have at least TARGET_DIRECT (10) direct images; th
 (up to MAX_PER_DISEASE = 20) may be related.
 
 For every disease below the target the section is re-searched on Wikimedia Commons with
-direct-focused queries (disease name/synonyms + CT/MRI/x-ray/ultrasound/ECG/histopathology/
-radiograph/biopsy/clinical sign/gross pathology/micrograph/endoscopy/angiography/radiology);
+direct-focused queries (disease name + CT/x-ray/ultrasound/histopathology/MRI/ECG);
 the weakest related images are removed and replaced by direct candidates until the target
 is met or the search is exhausted (shortfall is recorded).
 
@@ -25,12 +24,16 @@ Writes data/images/<section>.json, data/images/<section>.stats.json and
 data/images/_direct_audit.json.
 """
 import concurrent.futures as cf
+import gzip
 import json
 import os
 import re
 import sys
+import threading
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
@@ -43,8 +46,60 @@ import images_quality as Q  # noqa: E402
 TARGET_DIRECT = int(os.environ.get("BATINAH_DIRECT_TARGET", "10"))
 MAX_TOTAL = core.MAX_PER_DISEASE
 AUDIT_ONLY = os.environ.get("BATINAH_DIRECT_MODE", "repair") == "audit"
-DIRECT_QUERIES_MAX = int(os.environ.get("BATINAH_DIRECT_QUERIES", "12"))
+DIRECT_QUERIES_MAX = int(os.environ.get("BATINAH_DIRECT_QUERIES", "6"))
 CAND_CAP = 90
+MIN_GAP = float(os.environ.get("BATINAH_DIRECT_GAP", "0.9"))
+API = core.API
+UA = core.UA
+
+_API_LOCK = threading.Lock()
+_LAST_REQ = [0.0]
+
+
+def api(params):
+    """Commons API with global pacing and long backoff on 429 / cirrussearch-too-busy."""
+    params = dict(params)
+    params.setdefault("format", "json")
+    params.setdefault("formatversion", "2")
+    url = API + "?" + urllib.parse.urlencode(params)
+    last = None
+    for attempt in range(6):
+        with _API_LOCK:
+            wait = _LAST_REQ[0] + MIN_GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _LAST_REQ[0] = time.time()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
+            with urllib.request.urlopen(req, timeout=35) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+                data = json.loads(raw.decode("utf-8"))
+            if isinstance(data, dict) and data.get("error"):
+                code = str((data.get("error") or {}).get("code") or "")
+                last = "api error: " + code
+                if "too-busy" in code or "ratelimit" in code or "toomany" in code:
+                    time.sleep(min(60.0, 6.0 * (attempt + 1)))
+                else:
+                    time.sleep(2.0 * (attempt + 1))
+                continue
+            return data
+        except urllib.error.HTTPError as e:  # noqa: PERF203
+            last = e
+            wait = 4.0 * (attempt + 1)
+            try:
+                ra = e.headers.get("Retry-After")
+                if ra and ra.isdigit():
+                    wait = min(60.0, max(wait, float(ra)))
+            except Exception:  # noqa: BLE001
+                pass
+            time.sleep(wait)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(3.0 * (attempt + 1))
+    sys.stderr.write("api failed: %s\n" % last)
+    return {}
 
 
 def _title(rec):
@@ -187,9 +242,7 @@ def rec_key(rec):
 
 
 DIRECT_MODS = [
-    "CT", "MRI", "x-ray", "ultrasound", "ECG", "histopathology", "radiograph",
-    "biopsy", "clinical sign", "gross pathology", "micrograph", "endoscopy",
-    "angiography", "radiology",
+    "CT", "x-ray", "ultrasound", "histopathology", "MRI", "ECG",
 ]
 SYN_MODS = ["CT", "MRI", "x-ray", "ultrasound", "histopathology"]
 
@@ -280,7 +333,7 @@ def gather_direct(d, sid, terms_by_id, need=10):
     for cat in core.category_names(d, sid)[:1]:
         if len(cands) >= stop_at:
             break
-        res = core.api({
+        res = api({
             "action": "query", "generator": "categorymembers", "gcmtitle": cat,
             "gcmtype": "file", "gcmlimit": "100",
             "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata",
@@ -292,7 +345,7 @@ def gather_direct(d, sid, terms_by_id, need=10):
     for q in direct_queries(own_terms):
         if len(cands) >= stop_at:
             break
-        res = core.api({
+        res = api({
             "action": "query", "generator": "search", "gsrsearch": q,
             "gsrnamespace": "6", "gsrlimit": str(core.SEARCH_LIMIT),
             "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata",

@@ -34,7 +34,9 @@ jobs:
         env:
           SECTIONS: ${{ github.event.inputs.sections }}
           MODE: ${{ github.event.inputs.mode }}
-          BATINAH_IMG_WORKERS: '8'
+          BATINAH_IMG_WORKERS: '2'
+          BATINAH_DIRECT_GAP: '0.9'
+          BATINAH_DIRECT_QUERIES: '6'
         run: |
           set -e
           SECS="${SECTIONS:-fluids}"
