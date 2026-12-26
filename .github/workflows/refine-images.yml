@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: fetch-images
+  group: refine-images-${{ github.event.inputs.sections }}
   cancel-in-progress: false
 
 jobs:
@@ -34,14 +34,21 @@ jobs:
           SECS="${SECTIONS:-chest}"
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pushretry() {
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then return 0; fi
+              sleep 8
+            done
+            return 1
+          }
           for sid in $SECS; do
             echo "=== $sid ==="
             python3 scripts/refine_images.py "$sid"
             git add "data/images/$sid.json" "data/images/$sid.stats.json"
             if ! git diff --cached --quiet; then
-              git commit -m "images audit: $sid (remove off-topic, refill)}"
-              git pull --rebase origin main || true
-              git push
+              git commit -m "images audit: $sid (remove off-topic images, refill replacements)"
+              pushretry
             fi
           done
       - name: Bump service worker version
@@ -61,6 +68,9 @@ jobs:
           git add sw.js
           if ! git diff --cached --quiet; then
             git commit -m "sw: bump after image audit"
-            git pull --rebase origin main || true
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then break; fi
+              sleep 8
+            done
           fi
