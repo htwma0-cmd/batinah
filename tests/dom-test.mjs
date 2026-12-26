@@ -59,4 +59,136 @@ const manifest = readJson('manifest.webmanifest');
 for (const ic of manifest.icons) ok(fs.existsSync(path.join(ROOT, ic.src.replace('./', ''))), 'أيقونة موجودة ' + ic.src);
 const sw = read('sw.js');
 ok(sw.includes("'batinah-shell-v1.2.4'"), 'sw.js على الإصدار batinah-shell-v1.2.4');
-const shellList = [...sw.matchAll(/'(.(\/[^']*))'/g)].map(m => m[1]);
+const shellList = [...sw.matchAll(/'(\.[\/][^']*)'/g)].map(m => m[1]).filter(u => u !== './' && !u.startsWith('batinah-shell'));
+for (const u of shellList) ok(fs.existsSync(path.join(ROOT, u.replace('./', ''))), 'sw precache: ' + u);
+ok(shellList.some(u => u === './data/heart.json'), 'sw يخزّن بيانات القلب');
+const tpl = readJson('data/_template.json');
+ok(tabKeys.every(k => k in tpl), 'القالب الفارغ فيه الحقول التسعة');
+
+console.log('٣) اختبار الدوم المحاكى — الإنجليزية افتراضية');
+function makeEnv(seed) {
+  const appEl = { innerHTML: '', value: '' };
+  const cacheStore = new Map(Object.entries(seed || {}));
+  const localStorage = {
+    getItem: k => (cacheStore.has(k) ? cacheStore.get(k) : null),
+    setItem: (k, v) => cacheStore.set(k, String(v)),
+    removeItem: k => cacheStore.delete(k)
+  };
+  const listeners = {};
+  const htmlEl = {
+    attrs: {},
+    setAttribute(k, v) { this.attrs[k] = v; },
+    getAttribute(k) { return this.attrs[k]; }
+  };
+  const document = {
+    readyState: 'complete',
+    title: '',
+    documentElement: htmlEl,
+    body: { appendChild() {} },
+    createElement: () => ({ className: '', textContent: '' }),
+    getElementById: id => (id === 'app' ? appEl : null),
+    addEventListener: () => {}
+  };
+  const window = {
+    addEventListener: (ev, fn) => { listeners[ev] = fn; },
+    scrollTo() {},
+    matchMedia: () => ({ matches: false }),
+    navigator: {}
+  };
+  const location = { hash: '' };
+  const fetchShim = async (url) => {
+    const p = String(url).replace(/^\.[\/]/, '');
+    const full = path.join(ROOT, p);
+    if (!fs.existsSync(full)) return { ok: false, status: 404, json: async () => ({}) };
+    const text = fs.readFileSync(full, 'utf8');
+    return { ok: true, status: 200, json: async () => JSON.parse(text), text: async () => text };
+  };
+  const ctx = {
+    window, document, location, fetch: fetchShim, localStorage, navigator: {},
+    console, setTimeout, clearTimeout, Promise, URL, encodeURIComponent, decodeURIComponent, Date
+  };
+  vm.createContext(ctx);
+  vm.runInContext(read('app.js'), ctx);
+  return { ctx, appEl, cacheStore, listenerSet: listeners, location, htmlEl, document };
+}
+const flush = () => new Promise(r => setTimeout(r, 40));
+function nav(env, hash) { env.location.hash = hash; if (env.listenerSet.hashchange) env.listenerSet.hashchange(); }
+
+const env = makeEnv();
+const B = env.ctx.window.Batinah;
+await flush(); await flush(); await flush();
+ok(!!B, 'Batinah معرّف');
+ok(B.getLang() === 'en', 'اللغة الافتراضية إنجليزية');
+ok(env.htmlEl.attrs.lang === 'en' && env.htmlEl.attrs.dir === 'ltr', 'html lang=en dir=ltr');
+ok(env.appEl.innerHTML.includes('Cardiology') && env.appEl.innerHTML.includes('Neurology'), 'الرئيسية بالإنجليزية تعرض الأقسام');
+ok(env.appEl.innerHTML.includes('260'), 'الرئيسية تعرض 260 عنواناً');
+ok(env.appEl.innerHTML.includes('Internal Medicine'), 'عنوان الصفحة الرئيسية بالإنجليزية');
+ok(env.appEl.innerHTML.includes('عربي'), 'زر تبديل اللغة ظاهر في الشريط العلوي');
+ok(!env.appEl.innerHTML.includes('القسم'), 'لا عناوين واجهة عربية في الوضع الإنجليزي');
+
+nav(env, '#/s/heart');
+ok(env.appEl.innerHTML.includes('Acute Coronary Syndrome') && env.appEl.innerHTML.includes('Tetralogy of Fallot'), 'قسم القلب بالإنجليزية يعرض أمراضه');
+ok((env.appEl.innerHTML.match(/disease-row/g) || []).length === 20, 'قسم القلب فيه ٢٠ صفاً');
+
+nav(env, '#/d/heart/acute-coronary-syndrome/definition');
+ok(env.appEl.innerHTML.includes('Acute coronary syndrome (ACS) is the spectrum'), 'صفحة ACS: التعريف الإنجليزي يظهر');
+ok(env.appEl.innerHTML.includes('Definition') && env.appEl.innerHTML.includes('Quiz'), 'التبويبات بالإنجليزية');
+ok(env.appEl.innerHTML.includes('lang-card') && env.appEl.innerHTML.includes('English') && env.appEl.innerHTML.includes('العربية'), 'بطاقة اللغة موجودة في صفحة المرض');
+ok(env.appEl.innerHTML.includes('Write your notes'), 'بطاقة الملاحظات بالإنجليزية');
+
+nav(env, '#/d/heart/acute-coronary-syndrome/physiology');
+ok(env.appEl.innerHTML.includes('Plaque rupture'), 'تبويب الفسيولوجيا بالإنجليزية');
+nav(env, '#/d/heart/acute-coronary-syndrome/investigations');
+ok(env.appEl.innerHTML.includes('12-lead ECG'), 'تبويب الفحوص بالإنجليزية');
+nav(env, '#/d/heart/acute-coronary-syndrome/exam');
+ok(env.appEl.innerHTML.includes('General and haemodynamic assessment'), 'تبويب الفحص بالإنجليزية');
+nav(env, '#/d/heart/acute-coronary-syndrome/treatment');
+ok(env.appEl.innerHTML.includes('Immediate antithrombotic therapy'), 'تبويب العلاج بالإنجليزية');
+nav(env, '#/d/heart/acute-coronary-syndrome/cases');
+ok(env.appEl.innerHTML.includes('Case 1 — Inferior STEMI'), 'تبويب الحالات بالإنجليزية');
+
+nav(env, '#/d/heart/acute-coronary-syndrome/mcq');
+ok(env.appEl.innerHTML.includes('A 62-year-old man'), 'تبويب الامتحان بالإنجليزية');
+B.pick('acute-coronary-syndrome', 0, 0);
+ok(env.appEl.innerHTML.includes('Correct answer.'), 'الإجابة الصحيحة تُصحّح بالإنجليزية');
+B.pick('acute-coronary-syndrome', 0, 1);
+ok(env.appEl.innerHTML.includes('Correct answer:'), 'الإجابة الخاطئة تعرض الصحيح بالإنجليزية');
+
+nav(env, '#/search/Killip');
+await flush(); await flush();
+ok(env.appEl.innerHTML.includes('Acute Coronary Syndrome'), 'البحث الإنجليزي (Killip) يجد ACS');
+nav(env, '#/search/' + encodeURIComponent('تامور'));
+ok(env.appEl.innerHTML.includes('Acute Pericarditis'), 'البحث بالعربي (تامور) يجد التهاب التامور بالإنجليزية');
+
+console.log('٤) التبديل إلى العربية والحفظ');
+nav(env, '#/d/heart/acute-coronary-syndrome/definition');
+B.toggleLang();
+ok(B.getLang() === 'ar', 'التبديل غيّر اللغة إلى ar');
+ok(env.htmlEl.attrs.lang === 'ar' && env.htmlEl.attrs.dir === 'rtl', 'html lang=ar dir=rtl');
+ok(env.cacheStore.get('batinah_lang') === 'ar', "localStorage['batinah_lang'] = 'ar'");
+ok(env.appEl.innerHTML.includes('المتلازمة الإكليلية الحادة'), 'العنوان العربي ظهر بعد التبديل');
+ok(env.appEl.innerHTML.includes('نقص التروية'), 'التعريف العربي ظهر بعد التبديل');
+ok(env.appEl.innerHTML.includes('تعريف') && env.appEl.innerHTML.includes('امتحان'), 'التبويبات بالعربية');
+ok(env.appEl.innerHTML.includes('>EN<'), 'زر التبديل في العربية يعرض EN');
+nav(env, '#/');
+ok(env.appEl.innerHTML.includes('القلب') && env.appEl.innerHTML.includes('٢٦٠'), 'الرئيسية بالعربية تعرض ٢٦٠ عنواناً');
+nav(env, '#/d/heart/acute-coronary-syndrome/exam');
+ok(env.appEl.innerHTML.includes('التقييم العام والديناميكي الدموي'), 'تبويب الفحص بالعربية');
+nav(env, '#/search/' + encodeURIComponent('التامور'));
+await flush(); await flush();
+ok(env.appEl.innerHTML.includes('نتيجة'), 'عدّاد نتائج البحث بالعربية');
+ok(env.appEl.innerHTML.includes('التهاب التامور الحاد'), 'البحث العربي يجد التهاب التامور بالعربية');
+B.toggleLang();
+ok(B.getLang() === 'en' && env.cacheStore.get('batinah_lang') === 'en', 'الرجوع للإنجليزية يحفظ en');
+ok(env.appEl.innerHTML.includes('result') && env.appEl.innerHTML.includes('Acute Pericarditis'), 'نتائج البحث رجعت إنجليزية');
+
+console.log('٥) الاستمرارية بعد إعادة الفتح');
+const env2 = makeEnv({ batinah_lang: 'ar' });
+await flush(); await flush(); await flush();
+const B2 = env2.ctx.window.Batinah;
+ok(B2.getLang() === 'ar', 'إعادة الفتح باللغة المحفوظة ar');
+ok(env2.htmlEl.attrs.dir === 'rtl', 'dir=rtl محفوظ عند الإقلاع');
+ok(env2.appEl.innerHTML.includes('القلب') && env2.appEl.innerHTML.includes('٢٦٠'), 'الرئيسية تفتح بالعربية من التخزين');
+
+console.log(`\nالنتيجة: ${pass} ✅ / ${fail} ❌`);
+process.exit(fail ? 1 : 0);
