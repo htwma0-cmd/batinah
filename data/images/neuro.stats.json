@@ -54,12 +54,11 @@
    ]
   },
   "status-epilepticus": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
+   "candidates": 2,
    "samples": [
     "To show the similarity of temporal lobe epilepsy and status epilepticus model",
-    "To show the similarity of temporal lobe epilepsy and the status epileptics model",
-    "Objectnummer: PK.OP.19963 Titel: Ignatius van Loyola geneest een epilepticus Ver"
+    "To show the similarity of temporal lobe epilepsy and the status epileptics model"
    ]
   },
   "migraine": {
@@ -94,12 +93,12 @@
   },
   "ms": {
    "n": 20,
-   "candidates": 25,
+   "candidates": 43,
    "samples": [
-    "Phase-sensitive inversion recovery (PSIR) MRI in the axial plane of the brain, s",
-    "Double inversion recovery (DIR) MRI in the axial plane of the brain, showing les",
     "Acute hemorrhagic Leukoencephalitis in a patient with Multiple sclerosis.",
-    "These are axial MRI scans of a person with multiple sclerosis that have been seg"
+    "These are axial MRI scans of a person with multiple sclerosis that have been seg",
+    "Phase-sensitive inversion recovery (PSIR) MRI in the axial plane of the brain, s",
+    "Double inversion recovery (DIR) MRI in the axial plane of the brain, showing les"
    ]
   },
   "parkinson": {
@@ -113,8 +112,8 @@
    ]
   },
   "alzheimer": {
-   "n": 15,
-   "candidates": 15,
+   "n": 14,
+   "candidates": 14,
    "samples": [
     "\"a, Median hippocampal volume as the percentage of total intracranial volume (TI",
     "\"ß indicates mean cortical thickness in mm, averaged over right and left hemisph",
@@ -182,22 +181,22 @@
   },
   "brain-tumour": {
    "n": 20,
-   "candidates": 40,
+   "candidates": 65,
    "samples": [
-    "",
-    "CT scan of a metastasis -suspected space-occupying brain tumor in the left tempo",
-    "Space-occupying lesion correlating with left temporo-parietal metastatic infiltr",
-    "This is a figure from a open-access research paper that shows several different "
+    "Magnetic resonance imaging characteristics (MRI) of pediatric diffuse midline gl",
+    "Two MRI images of my brain (rear view on left, top view on right) showing a low ",
+    "Low Grade brain glioma.",
+    "False color Brain MRI, Glioma"
    ]
   },
   "delirium": {
-   "n": 20,
-   "candidates": 30,
+   "n": 17,
+   "candidates": 17,
    "samples": [
-    "photo from Panini Cantanti '72 (1972)",
-    "Delirium tremens shaft in the cave Skalarjevo brezno, Slovenia. Photo was taken ",
-    "Integrantes, de izquierda a derecha: Juanse Laínez, Tino Martínez, Fernando Leza",
-    "Delirium (film) still"
+    "Delirium Tremens (bière)",
+    "Delirium tremens (belgisches Bier der Privatbrauerei Huyghe) Datum: 19.09.2012 U",
+    "A bottle of Delirium Tremens beer, with its contents poured into a glass.",
+    "Delirium tremens beer glass"
    ]
   },
   "transient-global-amnesia": {
@@ -228,29 +227,29 @@
    ]
   },
   "frontotemporal-dementia": {
-   "n": 1,
-   "candidates": 1,
+   "n": 13,
+   "candidates": 13,
    "samples": [
-    "\"Panel (a) illustrates the overlap between genes identified in transcriptome-wid"
+    "Frontotemporal dementia mechanism",
+    "General view of the meeting",
+    "Michael McGrath",
+    "Jordan Adams, Michael McGrath, Cian Adams, Nina Carberry, from left to right"
    ]
   },
   "progressive-supranuclear-palsy": {
-   "n": 8,
-   "candidates": 8,
+   "n": 1,
+   "candidates": 1,
    "samples": [
-    "\"Normal image demonstrating PSP midbrain measurment, at the level of the superio",
-    "This patient presented with progressive dementia, ataxia and incontinence. A cli",
-    "Autopsy specimen in STEELE-RIRCHARDSON-OLZEWSKI syndrome (progressive supranucle",
-    "Autopsy specimen in STEELE-RIRCHARDSON-OLZEWSKI syndrome (progressive supranucle"
+    "\"Normal image demonstrating PSP midbrain measurment, at the level of the superio"
    ]
   },
   "essential-tremor": {
    "n": 5,
-   "candidates": 5,
+   "candidates": 6,
    "samples": [
     "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
-    "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound",
     "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
+    "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound",
     "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound"
    ]
   },
@@ -285,13 +284,13 @@
    ]
   },
   "cerebral-palsy": {
-   "n": 15,
-   "candidates": 15,
+   "n": 11,
+   "candidates": 11,
    "samples": [
     "Illustration of the different categories for the causes of cerebral palsy",
     "the brain was sourced from pixabay and I created the rest of the image myself.",
-    "A curable treatment invented that is bilateral cranioplasty and duraplasty whic ",
-    "Fatema was suffering from cp, features were , excessive salivation, repeated pne"
+    "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "Physical Therapy is used to treat Spastic Hemiplegia"
    ]
   },
   "hydrocephalus": {
@@ -386,20 +385,20 @@
    ]
   }
  },
- "total": 451,
+ "total": 447,
  "with_images": 40,
  "zero": [],
  "licenses": {
-  "CC BY-SA 4.0": 112,
-  "CC BY-SA 3.0": 135,
-  "CC0": 24,
-  "CC BY 4.0": 64,
-  "Public domain": 87,
-  "CC BY 2.0": 14,
-  "CC BY 3.0": 9,
-  "CC BY 2.5": 5,
+  "CC BY-SA 4.0": 103,
+  "CC BY-SA 3.0": 138,
+  "CC0": 15,
+  "CC BY 4.0": 71,
+  "Public domain": 88,
+  "CC BY 2.0": 15,
+  "CC BY 3.0": 12,
+  "CC BY 2.5": 4,
   "CC BY-SA 2.0": 1
  },
- "elapsed_s": 350.2,
- "generated": "2026-12-26T07:41:40Z"
+ "elapsed_s": 317.0,
+ "generated": "2026-12-26T08:04:10Z"
 }
