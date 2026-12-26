@@ -1,0 +1,47 @@
+name: import-research-doc
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify batinah-research.md
+        run: |
+          set -e
+          curl -fsSL --retry 3 -o /tmp/research.md "[[file-download-link-Y5KG]]"
+          echo "165cd3aac211abf19aecffbc75d922a4c724c5ec419e1dc4ce6138dff69f8b02  /tmp/research.md" | sha256sum -c -
+          mkdir -p docs
+          cp /tmp/research.md docs/batinah-research.md
+          wc -c docs/batinah-research.md
+      - name: Add docs section to README
+        run: |
+          python3 - <<'PY'
+          p = 'README.md'
+          s = open(p, encoding='utf-8').read()
+          if '## التوثيق (docs/)' not in s:
+              s = s.rstrip() + '''
+
+## التوثيق (docs/)
+- `docs/batinah-research.md` — البحث التأصيلي الكامل: ١٣ قسماً × ٢٠ مرضاً (مراجع التصنيفات · العلامات · الفحوص · العلاج) + مواصفات 3D لكل عضو ومصادر التراخيص.
+- `docs/PROJECT-STATE.md` — حالة المشروع المختصرة: البنية · ٦٠٠ مرض · الصور · 3D وربط `model3d` · الأصول المحمية.
+'''
+              open(p, 'w', encoding='utf-8').write(s)
+              print('README updated')
+          else:
+              print('README already has docs section')
+          PY
+      - name: Commit docs
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/batinah-research.md README.md
+          git commit -m "docs: add batinah-research.md and docs section in README" || echo "nothing to commit"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-research-doc.yml
+          git commit -m "chore: remove import-research-doc workflow"
+          git push
