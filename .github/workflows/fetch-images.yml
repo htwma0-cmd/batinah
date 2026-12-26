@@ -4,47 +4,54 @@ on:
   workflow_dispatch:
     inputs:
       sections:
-        description: 'Space-separated section ids (e.g. "heart" or "heart chest")'
+        description: 'Space-separated section ids (e.g. "heart" or "chest git renal endocrine")'
         required: false
         default: 'heart'
-  push:
-    paths:
-      - 'scripts/fetch_images.py'
-      - 'scripts/apply_ui_images.py'
-      - '.github/workflows/fetch-images.yml'
 
 permissions:
   contents: write
 
 concurrency:
   group: fetch-images
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Apply disease image gallery UI (idempotent)
         run: python3 scripts/apply_ui_images.py
-      - name: Fetch free-licensed images from Wikimedia Commons
-        run: |
-          SECTIONS="${{ github.event.inputs.sections }}"
-          if [ -z "$SECTIONS" ]; then SECTIONS="heart"; fi
-          echo "sections: $SECTIONS"
-          python3 scripts/fetch_images.py $SECTIONS
-      - name: Commit gallery UI and data/images
+      - name: Commit gallery UI patch
         run: |
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add app.js style.css sw.js README.md tests/dom-test.mjs data/images
-          if git diff --cached --quiet; then
-            echo "no changes"
-          else
-            git commit -m "images: Wikimedia Commons gallery (Images tab + lightbox) for ${SECTIONS:-heart}"
+          git add app.js style.css sw.js README.md tests/dom-test.mjs
+          if ! git diff --cached --quiet; then
+            git commit -m "images: gallery UI patch (Images tab, lightbox, sw bump)"
             git pull --rebase origin main || true
             git push
           fi
+      - name: Fetch free-licensed images (commit each section)
+        env:
+          SECTIONS: ${{ github.event.inputs.sections }}
+        run: |
+          set -e
+          SECS="${SECTIONS:-heart}"
+          echo "sections: $SECS"
+          for sid in $SECS; do
+            echo "=== $sid ==="
+            python3 scripts/fetch_images.py "$sid"
+            git add "data/images/$sid.json" "data/images/$sid.stats.json"
+            if ! git diff --cached --quiet; then
+              git commit -m "images: $sid gallery (data/images/$sid.json)"
+              git pull --rebase origin main || true
+              git push
+            fi
+          done
