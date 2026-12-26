@@ -15,7 +15,7 @@
   },
   "breast-cancer": {
    "n": 20,
-   "candidates": 48,
+   "candidates": 47,
    "samples": [
     "X-ray of ultrasound-guided marked of breast cancer. 42-year-old woman. Ultrasoun",
     "X-ray of ultrasound-guided marked of breast cancer. 42-year-old woman. Ultrasoun",
@@ -277,11 +277,13 @@
    ]
   },
   "gallbladder-cancer": {
-   "n": 2,
-   "candidates": 2,
+   "n": 20,
+   "candidates": 27,
    "samples": [
-    "Adenocarcinoma of the gallbladder with satellite foci in the liver, which, like ",
-    "Title Digestive Tract (Upper) Description Line drawing showing large intestine, "
+    "Diagram showing stage T3 gallbladder cancer",
+    "Diagram showing stage T2 gallbladder cancer",
+    "Diagram showing stage T4 gallbladder cancer",
+    "Diagram showing stage T1a and T1b gallbladder cancer"
    ]
   },
   "small-bowel-cancer": {
@@ -295,13 +297,11 @@
    ]
   },
   "anal-cancer": {
-   "n": 11,
-   "candidates": 11,
+   "n": 2,
+   "candidates": 2,
    "samples": [
-    "Diagram showing stage 1 anal cancer.",
-    "Diagram showing stage 4 anal cancer.",
-    "Diagram showing stage 3 anal cancer.",
-    "Diagram showing stage 2 anal cancer."
+    ":This 56 year old smoker with a history of HIV and anal cancer presents with com",
+    ":This 56 year old smoker with a history of HIV and anal cancer presents with com"
    ]
   },
   "vulvar-cancer": {
@@ -365,7 +365,7 @@
    "samples": []
   }
  },
- "total": 520,
+ "total": 529,
  "with_images": 33,
  "zero": [
   "tumour-lysis-syndrome",
@@ -377,17 +377,17 @@
   "cancer-pain-palliative"
  ],
  "licenses": {
-  "CC0": 53,
-  "CC BY-SA 4.0": 180,
-  "CC BY 4.0": 65,
+  "CC0": 51,
+  "CC BY-SA 4.0": 190,
+  "CC BY 4.0": 68,
   "CC BY-SA 3.0": 116,
-  "Public domain": 45,
-  "CC BY 3.0": 17,
+  "Public domain": 47,
+  "CC BY 3.0": 14,
   "CC BY 2.0": 28,
-  "CC BY-SA 2.0": 9,
+  "CC BY-SA 2.0": 8,
   "CC BY-SA 2.5": 2,
   "CC BY 2.5": 5
  },
- "elapsed_s": 342.9,
- "generated": "2026-12-26T07:21:21Z"
+ "elapsed_s": 238.3,
+ "generated": "2026-12-26T08:38:22Z"
 }
