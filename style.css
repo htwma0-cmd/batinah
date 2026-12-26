@@ -55,10 +55,11 @@ button, input, textarea { font-family: inherit; font-size: inherit; color: inher
   padding: 10px 2px; margin: 0 -14px 6px; padding-inline: 14px;
   border-bottom: 1px solid var(--border);
 }
-.topbar h1 { font-size: 20px; margin: 0; flex: 1; font-weight: 800; letter-spacing: 0; }
+.topbar h1 { font-size: 20px; margin: 0; flex: 1; font-weight: 800; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .topbar .brand-dot { width: 34px; height: 34px; border-radius: 11px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); display: grid; place-items: center; color: #fff; font-size: 18px; }
 .icon-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; min-width: 42px; height: 42px; padding: 0 10px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
 .icon-btn:active { transform: scale(.97); }
+.icon-btn.lang-btn { font-weight: 700; font-size: 13px; padding: 0 8px; min-width: 46px; }
 
 .searchbar { display: flex; gap: 8px; margin: 10px 0 16px; }
 .searchbar input {
@@ -77,7 +78,7 @@ html[data-theme="dark"] .hero { background: linear-gradient(135deg, #115e59, #0b
 .hero .stat b { display: block; font-size: 18px; }
 
 .section-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 12px; }
-.sec-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; cursor: pointer; text-align: right; box-shadow: var(--shadow); transition: transform .12s ease, border-color .12s; display: flex; flex-direction: column; gap: 6px; }
+.sec-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; cursor: pointer; text-align: start; box-shadow: var(--shadow); transition: transform .12s ease, border-color .12s; display: flex; flex-direction: column; gap: 6px; }
 .sec-card:active { transform: scale(.98); }
 .sec-card .ic { font-size: 26px; line-height: 1; }
 .sec-card h3 { margin: 0; font-size: 17px; }
@@ -93,13 +94,13 @@ html[data-theme="dark"] .hero { background: linear-gradient(135deg, #115e59, #0b
 .disease-row .num { width: 28px; height: 28px; border-radius: 9px; background: var(--surface-2); display: grid; place-items: center; font-size: 12.5px; color: var(--muted); flex: none; }
 .disease-row .t { flex: 1; min-width: 0; }
 .disease-row .t b { display: block; font-size: 15.5px; font-weight: 700; }
-.disease-row .t small { color: var(--muted); font-size: 12.5px; display: block; direction: ltr; text-align: right; }
+.disease-row .t small { color: var(--muted); font-size: 12.5px; display: block; unicode-bidi: plaintext; text-align: start; }
 .disease-row .arr { color: var(--muted); font-size: 18px; }
 
 .crumbs { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 13px; margin: 6px 2px 10px; flex-wrap: wrap; }
 .crumbs a { color: var(--brand); text-decoration: none; cursor: pointer; }
 .d-title { margin: 0 0 2px; font-size: 22px; line-height: 1.35; }
-.d-en { direction: ltr; text-align: right; color: var(--muted); font-size: 13.5px; margin: 0 0 8px; }
+.d-en { unicode-bidi: plaintext; text-align: start; color: var(--muted); font-size: 13.5px; margin: 0 0 8px; }
 .source-note { font-size: 12px; color: var(--muted); background: var(--surface-2); border-radius: 10px; padding: 8px 10px; margin: 8px 0 12px; }
 
 .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 8px; margin: 4px -2px 10px; scrollbar-width: none; }
@@ -113,11 +114,17 @@ html[data-theme="dark"] .hero { background: linear-gradient(135deg, #115e59, #0b
 .card ul { margin: 4px 0; padding-inline-start: 18px; }
 .card li { margin-bottom: 3px; }
 .card .sub { color: var(--muted); font-size: 13.5px; }
+.lang-card { padding: 10px 14px; }
+.lang-card h3 { margin: 0 0 8px; }
+.lang-seg { display: flex; gap: 8px; }
+.lang-seg button { flex: 1; border: 1px solid var(--border); background: var(--bg); border-radius: 10px; padding: 8px 10px; cursor: pointer; font-weight: 600; }
+.lang-seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+html[dir="ltr"] body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
 .cream { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 40%, var(--border)); }
 .empty { color: var(--muted); font-size: 14px; text-align: center; padding: 26px 10px; }
 .note-area { width: 100%; min-height: 110px; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; background: var(--bg); resize: vertical; }
 .quiz-q { font-weight: 700; margin-bottom: 8px; }
-.opt { display: block; width: 100%; text-align: right; border: 1px solid var(--border); background: var(--bg); border-radius: 12px; padding: 10px 12px; margin: 6px 0; cursor: pointer; }
+.opt { display: block; width: 100%; text-align: start; border: 1px solid var(--border); background: var(--bg); border-radius: 12px; padding: 10px 12px; margin: 6px 0; cursor: pointer; }
 .opt.ok { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, var(--bg)); }
 .opt.bad { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, var(--bg)); }
 .explain { font-size: 13.5px; margin-top: 6px; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); }
