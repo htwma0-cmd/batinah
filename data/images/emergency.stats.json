@@ -1,0 +1,332 @@
+{
+ "section": "emergency",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "anaphylaxis": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "Anaphylaxis and the remedial effects of atropin",
+    "A rash on the chest of a person with anaphylaxis.",
+    "Signs and symptoms of anaphylaxis . References and further description is found ",
+    "Signs and symptoms of anaphylaxis . References and further description is found "
+   ]
+  },
+  "cardiac-arrest-acls": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Chief Petty Officer Jim F. Ward, Robert M. Casey Medical and Dental Clinic medic"
+   ]
+  },
+  "shock": {
+   "n": 20,
+   "candidates": 21,
+   "samples": [
+    "This Chandra image of the Tycho supernova remnant contains new evidence for what",
+    "Bow Shock Illustration",
+    "Source: Pathophysiology of Disease Software: yEd",
+    "Re-produced and modfied from Alexander, M.F., Fawcett, J.N., Runciman, P.J. (200"
+   ]
+  },
+  "acute-coronary-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypertensive-emergency": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-severe-asthma": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "aecopd": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Chest X-ray of an 81 year old man with chronic obstructive pulmonary disease (CO",
+    "Chest X-ray of an 81 year old man with chronic obstructive pulmonary disease (CO"
+   ]
+  },
+  "coma-gcs": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "drowning": {
+   "n": 20,
+   "candidates": 38,
+   "samples": [
+    "Stevie Benton, the bass guitarist for Drowning Pool, sings during a concert for ",
+    "",
+    "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "SVG-version of File:Drowing chain.jpg"
+   ]
+  },
+  "hypothermia": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "An example of an Osborn J wave in a hypothermic person.",
+    "black and white illustration of a patient wrapped with emergency blankets laying",
+    "From the 17th Annual Maryland State Police Polar Bear Plunge at Sandy Point Stat",
+    "Coast Guard Aviation Survival Technician 2nd Class Nick Gardner instructs a grou"
+   ]
+  },
+  "heat-stroke": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "500px provided description: Heat Stroke [#nature ,#flower ,#summer ,#brown ,#clo",
+    "TSgt Roger Butterfield, with the 259 Air Traffic Control Squadron, Louisiana Air",
+    "Phenomena: Extreme Heat Satellite: Joint Polar Satellite System (Suomi-NPP, NOAA",
+    "The British Army in the Middle East 1943 One of a series of photographs demonstr"
+   ]
+  },
+  "electrical-injury": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Intracavitary ECG (lead V1) showing the cardiac electrical activity when the EC ",
+    "Illustration of motor neuron stimulation. (a) The cell nucleus is responsible fo",
+    "A person who was affected by a nearby lightning strike. Note the slight branchin",
+    "When skin is wounded, an electrical change occurs. The electric field lines reor"
+   ]
+  },
+  "trauma-atls": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "major-burns": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Outdoor portrait of Ruth Burns. Date unknown, but must be between 1952 (when the",
+    "The integrated Boston pursuit team of 1897, left to right: Frank Butler, Burns P",
+    "Major General H J MacAndrew KCB DSO, General Officer Commanding, 5th Cavalry Div"
+   ]
+  },
+  "rapid-sequence-intubation": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "tension-pneumothorax": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "illustration of a tension pneumothorax showing deviated trachea and collapsed lu",
+    "Pneumocystis pneumonia : Chest X-ray and computed tomography show a left-sided g",
+    "Pneumocystis pneumonia : Chest X-ray and computed tomography show a left-sided g",
+    "Left pneumothorax. This X-ray is used on clinicalcases.org to illustrate a ficti"
+   ]
+  },
+  "cardiac-tamponade": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Illustration of cardiac tamponade. X-ray used as background is of a neonate with",
+    "Illustration of cardiac tamponade. X-ray used as background is of a neonate with",
+    "Inflammation of the pericardium membrane causing pericardial effusion.",
+    ":62 year old male presents with a history of HIV and chronic pericardial effusio"
+   ]
+  },
+  "aortic-dissection": {
+   "n": 20,
+   "candidates": 34,
+   "samples": [
+    "Axial and coronal CT of the chest with IV contrast demonstrating a descending (T",
+    "An echocardiogram of the descending aorta (in longitudinal view) displaying an a",
+    "",
+    "Studierfenster is an Open Science client/server-based Medical Imaging Processing"
+   ]
+  },
+  "acute-pulmonary-oedema": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "AP portable CXR of a patient in acute pulmonary oedema. Image from Radiopaedia.o",
+    "This patient presented with acute onset of dyspnoea. The frontal chest radiograp"
+   ]
+  },
+  "status-epilepticus": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "To show the similarity of temporal lobe epilepsy and status epilepticus model",
+    "To show the similarity of temporal lobe epilepsy and the status epileptics model",
+    "Case D. — A. H. Boy; middle-grade; 10 years old. Pleasant face, brown hair and e",
+    "Objectnummer: PK.OP.19963 Titel: Ignatius van Loyola geneest een epilepticus Ver"
+   ]
+  },
+  "acute-ischaemic-stroke": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "septic-shock": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Historical SIRS-based classification of sepsis, severe sepsis and septic shock, "
+   ]
+  },
+  "diabetic-ketoacidosis": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Total Ion Chromatogram of a urine sample in a patient with diabetic ketoacidosis",
+    "1. Lack of Insulin leads to the release of amino acids from the muscle fiber. 2.",
+    "This model is a representation of the process of Diabetic Ketoacidosis. A: Muscl",
+    "Concept map that explains diabetic ketoacidosis causes, pathophysiology, diagnos"
+   ]
+  },
+  "hyperosmolar-hyperglycaemic-state": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "severe-hyperkalaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-upper-gi-bleed": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "massive-haemoptysis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "upper-airway-obstruction": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "raised-intracranial-pressure": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-spinal-cord-injury": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acute-limb-ischaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "unstable-tachyarrhythmia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "bradycardia-temporary-pacing": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "ards-ventilation": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Stress Index for different values of PEEP in an ARDS patient"
+   ]
+  },
+  "crush-syndrome": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Crush syndrome of right extermity, with rhabdomyolysis and fascetomy."
+   ]
+  },
+  "snake-bite-envenomation": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "eclampsia": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Fig. 464 from A Text-Book of Obstetrics by Barton Cooke Hirst (1898), W. B. Saun",
+    "Watercolour drawing of the liver of a woman who died of puerpal eclampsia. The o",
+    "Fig. 4. From a dissection of a uterus at term. The woman died of eclampsia.",
+    "Eclampsia symptoms"
+   ]
+  },
+  "paediatric-resuscitation": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "",
+    "Pals (Girona, Spain)",
+    "Pals",
+    "Pals (Girona, Spain)"
+   ]
+  },
+  "acute-liver-failure": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Figure 3. Characteristics of human pro-restorative monocytes and macrophages in ",
+    "Figure 1. Monocytes and macrophages in the immunopathology of acute and acute-on",
+    "classification for acute hepatic insufficiency",
+    "Figure 2. Murine monocyte and liver macrophage subsets and targeted therapeutic "
+   ]
+  }
+ },
+ "total": 159,
+ "with_images": 21,
+ "zero": [
+  "acute-coronary-syndrome",
+  "hypertensive-emergency",
+  "acute-severe-asthma",
+  "coma-gcs",
+  "acute-poisoning",
+  "trauma-atls",
+  "rapid-sequence-intubation",
+  "acute-ischaemic-stroke",
+  "hyperosmolar-hyperglycaemic-state",
+  "severe-hyperkalaemia",
+  "acute-upper-gi-bleed",
+  "massive-haemoptysis",
+  "upper-airway-obstruction",
+  "raised-intracranial-pressure",
+  "acute-spinal-cord-injury",
+  "acute-limb-ischaemia",
+  "unstable-tachyarrhythmia",
+  "bradycardia-temporary-pacing",
+  "snake-bite-envenomation"
+ ],
+ "licenses": {
+  "Public domain": 45,
+  "CC BY-SA 3.0": 26,
+  "CC0": 15,
+  "CC BY 3.0": 8,
+  "CC BY-SA 4.0": 32,
+  "CC BY 2.5": 3,
+  "CC BY 4.0": 24,
+  "CC BY 2.0": 4,
+  "CC BY-SA 2.5": 1,
+  "CC BY-SA 2.0": 1
+ },
+ "elapsed_s": 409.5,
+ "generated": "2026-12-26T07:35:33Z"
+}
