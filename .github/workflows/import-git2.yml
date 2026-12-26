@@ -1,0 +1,56 @@
+name: import-git2
+on:
+  push:
+    paths:
+      - '.github/workflows/import-git2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify merged GIT section
+        run: |
+          curl -sSL -o /tmp/git-merged.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/git-merged.json
+          echo "a84641ed6cc65900c3b70ad0a85b1646262feb902e416e883535b10299307e08  /tmp/git-merged.json" | sha256sum -c -
+      - name: Install data/git.json, bump sections.json and sw.js
+        run: |
+          python3 - <<'PY'
+          import json, re
+          d = json.load(open('/tmp/git-merged.json', encoding='utf-8'))
+          assert d['count'] == 40 and d['complete_count'] == 40, 'count mismatch'
+          assert len(d['diseases']) == 40, 'diseases length mismatch'
+          ids = [x['id'] for x in d['diseases']]
+          assert len(set(ids)) == 40, 'duplicate ids'
+          assert all(x.get('complete') for x in d['diseases']), 'incomplete disease'
+          assert all(x.get('section') == 'git' for x in d['diseases']), 'wrong section'
+          open('data/git.json', 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+          s = json.load(open('data/sections.json', encoding='utf-8'))
+          hit = 0
+          for sec in s['sections']:
+              if sec['id'] == 'git':
+                  sec['count'] = 40
+                  sec['complete_count'] = 40
+                  hit += 1
+          assert hit == 1, 'git section not found in sections.json'
+          open('data/sections.json', 'w', encoding='utf-8').write(json.dumps(s, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          sw2, n = re.subn(r"var VER = 'batinah-shell-[^']+';", "var VER = 'batinah-shell-v1.2.7';", sw, count=1)
+          assert n == 1, 'sw VER anchor missing'
+          open('sw.js', 'w', encoding='utf-8').write(sw2)
+          print('installed git 40/40, sw v1.2.7')
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/git.json data/sections.json sw.js
+          git commit -m "git: merged 40 diseases (EN+AR) + sections git 40/40 + sw v1.2.7" || echo "nothing to commit"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-git2.yml
+          git commit -m "chore: remove import-git2 workflow" || echo "nothing to commit"
+          git push
