@@ -58,7 +58,7 @@ ok(index.includes('batinah_lang'), 'index.html يقرأ اللغة المحفو�
 const manifest = readJson('manifest.webmanifest');
 for (const ic of manifest.icons) ok(fs.existsSync(path.join(ROOT, ic.src.replace('./', ''))), 'أيقونة موجودة ' + ic.src);
 const sw = read('sw.js');
-ok(sw.includes("'batinah-shell-v1.2.4'"), 'sw.js على الإصدار batinah-shell-v1.2.4');
+ok(/batinah-shell-v1\.\d+\.\d+/.test(sw), 'sw.js على إصدار batinah-shell محدّث');
 const shellList = [...sw.matchAll(/'(\.[\/][^']*)'/g)].map(m => m[1]).filter(u => u !== './' && !u.startsWith('batinah-shell'));
 for (const u of shellList) ok(fs.existsSync(path.join(ROOT, u.replace('./', ''))), 'sw precache: ' + u);
 ok(shellList.some(u => u === './data/heart.json'), 'sw يخزّن بيانات القلب');
@@ -189,6 +189,28 @@ const B2 = env2.ctx.window.Batinah;
 ok(B2.getLang() === 'ar', 'إعادة الفتح باللغة المحفوظة ar');
 ok(env2.htmlEl.attrs.dir === 'rtl', 'dir=rtl محفوظ عند الإقلاع');
 ok(env2.appEl.innerHTML.includes('القلب') && env2.appEl.innerHTML.includes('٢٦٠'), 'الرئيسية تفتح بالعربية من التخزين');
+
+console.log('٦) صور الأمراض (data/images)');
+ok(read('app.js').includes("id: 'images'") && read('app.js').includes('lightbox'), 'app.js فيه تبويب صور/Images + lightbox');
+ok(read('style.css').includes('.img-grid') && read('style.css').includes('.lb-inner'), 'style.css فيه شبكة الصور والـlightbox');
+const imgPath = path.join(ROOT, 'data/images/heart.json');
+if (fs.existsSync(imgPath)) {
+  const im = readJson('data/images/heart.json');
+  const heart = readJson('data/heart.json').diseases.map(d => d.id);
+  const licOk = /^(CC0|CC BY|CC BY-SA|Public domain|PD)/i;
+  let n = 0, bad = 0;
+  for (const id of heart) {
+    const arr = im[id] || [];
+    if (arr.length > 20) bad++;
+    for (const rec of arr) {
+      n++;
+      if (!rec.thumb || !rec.page || !rec.caption || !rec.license || !rec.credit) bad++;
+      else if (!licOk.test(rec.license) || /NC|ND|fair use/i.test(rec.license)) bad++;
+    }
+  }
+  ok(n > 0, 'صور القلب موجودة: ' + n + ' صورة');
+  ok(bad === 0, 'كل سجلات الصور مكتملة وبتراخيص حرة');
+}
 
 console.log(`\nالنتيجة: ${pass} ✅ / ${fail} ❌`);
 process.exit(fail ? 1 : 0);

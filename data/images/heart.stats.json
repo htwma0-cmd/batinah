@@ -1,0 +1,182 @@
+{
+ "section": "heart",
+ "max": 20,
+ "diseases": {
+  "acute-coronary-syndrome": {
+   "n": 16,
+   "queries": 26,
+   "samples": [
+    "Myocardial infarction ECG",
+    "Electrocardiogram at presentation demonstrating ST elevation myocardial infarcti",
+    "Posterior Infarct shown as anterior ST depression. The ECG has been printed onto",
+    "ECG diagram showing STEMI"
+   ]
+  },
+  "heart-failure": {
+   "n": 11,
+   "queries": 26,
+   "samples": [
+    "Part A: The bi-phasic CCM signal is shown with the three signal parameters: ampl",
+    "A chronic progressive condition in which damage to the heart muscle affects the ",
+    "Depiction of a person suffering from heart failure. The typical symptoms of hear",
+    "A depiction of heart enlargement during heart failure."
+   ]
+  },
+  "atrial-fibrillation": {
+   "n": 0,
+   "queries": 16,
+   "samples": []
+  },
+  "aortic-stenosis": {
+   "n": 5,
+   "queries": 21,
+   "samples": [
+    "Aortic stenosis: Pulmonary arteria 7 mm ((Foetus 26 weeks)",
+    "Aortic stenosis: Narrowed aorta 3mm ((Foetus 26 weeks)",
+    "Aortic stenosis: Four chamber view ((Foetus 26 weeks)",
+    "Gross pathology of rheumatic heart disease: aortic stenosis . Aorta has been rem"
+   ]
+  },
+  "infective-endocarditis": {
+   "n": 6,
+   "queries": 21,
+   "samples": [
+    "Vegetation on tricuspid valve by echocardiography. Arrow denotes the vegetation.",
+    "Gross pathology of a small vegetation of infective endocarditis, seen as a granu",
+    "ID#: 851 Description: Gross pathology of subacute bacterial endocarditis involvi",
+    "Endocarditis"
+   ]
+  },
+  "acute-pericarditis": {
+   "n": 1,
+   "queries": 26,
+   "samples": [
+    "Electrical alternans, tachycardia and low voltage in a person with a large peric"
+   ]
+  },
+  "rheumatic-fever": {
+   "n": 0,
+   "queries": 21,
+   "samples": []
+  },
+  "kawasaki-disease": {
+   "n": 2,
+   "queries": 16,
+   "samples": [
+    "Aneurysmatische Erweiterung der Herzkranzgefäße im Rahmen eines Kawasakisyndroms",
+    "LAD is ectatic; largest aneurysm = 6.5 mm in diameter. Not shown is a similar si"
+   ]
+  },
+  "vsd": {
+   "n": 2,
+   "queries": 16,
+   "samples": [
+    "",
+    "Farzad Rahimi, a local Afghan child located in the Kabul area, is examined by Ma"
+   ]
+  },
+  "tetralogy-of-fallot": {
+   "n": 0,
+   "queries": 16,
+   "samples": []
+  },
+  "hypertension": {
+   "n": 2,
+   "queries": 21,
+   "samples": [
+    "An illustration depicting pulmonary hypertension.",
+    "This patient presented with acute onset of dyspnoea. The frontal chest radiograp"
+   ]
+  },
+  "dyslipidaemia": {
+   "n": 8,
+   "queries": 31,
+   "samples": [
+    "CT image of atherosclerosis of the abdominal aorta. Woman of 70 years old with h",
+    "Ultrasound image of Aorta",
+    "Ultrasound image of Aorta",
+    "CT image of common iliac artery stents. 72-year-old man with ischemic heart dise"
+   ]
+  },
+  "dilated-cardiomyopathy": {
+   "n": 10,
+   "queries": 16,
+   "samples": [
+    "Right lateral thoracic radiograph showing an enlarged cardiac silhouette in a do",
+    "Echocardiographic image of dilated cardiomyopathy in a dog, right parasternal, l",
+    "",
+    "CXorf66 Protein Presence in Dilated Cardiomyopathy Septum Tissue."
+   ]
+  },
+  "hypertrophic-cardiomyopathy": {
+   "n": 3,
+   "queries": 16,
+   "samples": [
+    "An intraventricular pressure tracing in an individual with hypertrophic cardiomy",
+    "FIGURE 1. Schematic diagram of potential sarcomere gene mutations involved in HC",
+    "An image showing hypertrophic cardiomyopathy as the likely cause of heart failur"
+   ]
+  },
+  "myocarditis": {
+   "n": 0,
+   "queries": 16,
+   "samples": []
+  },
+  "mitral-stenosis": {
+   "n": 14,
+   "queries": 21,
+   "samples": [
+    "Source: Hammer's Pathophysiology of Disease and Kumar and Clarke's Clinical Medi",
+    "ID#: 849 Description: Gross pathology of heart showing mitral stenosis. Left atr",
+    "Mitral stenosis",
+    "H.G. Soutter: Surgical treatment of mitral stenosis General Collections Keywords"
+   ]
+  },
+  "mitral-regurgitation": {
+   "n": 8,
+   "queries": 21,
+   "samples": [
+    "A medical monitor displaying an echocardiogram using Continuous Wave (CW) Dopple",
+    "Acute mitral regurgitation",
+    "Chronic mitral regurgitation",
+    "echocardiogram of severe mitral regurgitation"
+   ]
+  },
+  "aortic-regurgitation": {
+   "n": 0,
+   "queries": 21,
+   "samples": []
+  },
+  "pulmonary-stenosis": {
+   "n": 5,
+   "queries": 21,
+   "samples": [
+    "The diagram shows a healthy heart and one suffering from Pulmonary valve stenosi",
+    "(Converted to a PNG with gimp. The TIFF on the CDC website won't upload for some",
+    "the diagram shows a healthy heart and one suffering from Pulmonary valve stenosi",
+    ""
+   ]
+  },
+  "coarctation-of-aorta": {
+   "n": 2,
+   "queries": 21,
+   "samples": [
+    "Aortic coarctation. A. 'Black-blood' oblique sagittal view showing discrete, tig",
+    "coarctation of the aorta by CMR"
+   ]
+  }
+ },
+ "total": 95,
+ "licenses": {
+  "CC BY-SA 3.0": 36,
+  "CC BY 4.0": 7,
+  "CC BY-SA 4.0": 19,
+  "Public domain": 17,
+  "CC BY-SA 2.5": 2,
+  "CC0": 5,
+  "CC BY 2.0": 2,
+  "CC BY 3.0": 6,
+  "CC BY 2.5": 1
+ },
+ "generated": "2026-12-26T03:44:35Z"
+}

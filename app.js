@@ -3,11 +3,12 @@
 (function () {
   'use strict';
 
-  var APP_VER = '1.0.0';
+  var APP_VER = '1.0.1';
   var LANG_KEY = 'batinah_lang';
 
   var TABS = [
     { id: 'definition', ar: 'تعريف', en: 'Definition' },
+    { id: 'images', ar: 'صور', en: 'Images' },
     { id: 'physiology', ar: 'فسيولوجيا', en: 'Physiology' },
     { id: 'symptoms', ar: 'أعراض', en: 'Symptoms' },
     { id: 'exam', ar: 'فحص', en: 'Exam' },
@@ -97,7 +98,17 @@
       emptySuffix: ' · template only',
       noNotes: 'No notes yet. Open any disease and write your note in the "My notes" card.',
       langCardTitle: 'Language',
-      langNote: 'Display language: English is the default; Arabic stays one tap away.'
+      langNote: 'Display language: English is the default; Arabic stays one tap away.',
+      imagesLoading: 'Loading images…',
+      imagesEmpty: 'No images for this disease yet.',
+      imagesCount: '{n} free-licensed images · Wikimedia Commons',
+      imgCredit: 'Credit: ',
+      imgLicense: 'Licence: ',
+      imgSource: 'Source page',
+      imgClose: 'Close',
+      imgPrev: '‹ Previous',
+      imgNext: 'Next ›',
+      imgAlt: 'Medical image: '
     },
     ar: {
       appName: 'الباطنة',
@@ -160,7 +171,17 @@
       emptySuffix: ' · قالب فارغ',
       noNotes: 'لا ملاحظات بعد. افتح أي مرض واكتب ملاحظتك في بطاقة «ملاحظاتي».',
       langCardTitle: 'اللغة',
-      langNote: 'لغة العرض: الإنجليزية افتراضياً، والعربية بزر واحد.'
+      langNote: 'لغة العرض: الإنجليزية افتراضياً، والعربية بزر واحد.',
+      imagesLoading: 'جارٍ تحميل الصور…',
+      imagesEmpty: 'لا صور لهذا المرض بعد.',
+      imagesCount: '{n} صورة برخصة حرة · ويكيميديا كومنز',
+      imgCredit: 'المصدر: ',
+      imgLicense: 'الرخصة: ',
+      imgSource: 'صفحة المصدر',
+      imgClose: 'إغلاق',
+      imgPrev: '‹ السابق',
+      imgNext: 'التالي ›',
+      imgAlt: 'صورة طبية: '
     }
   };
 
@@ -171,6 +192,8 @@
     raw: {},            // sid -> raw doc (kept so the language can switch without refetching)
     notes: {},
     picks: {},
+    images: {},          // sid -> { disease id: [image records] }
+    imagesPending: {},   // sid -> promise while loading
     theme: null,
     loading: false,
     route: { view: 'loading' }
@@ -294,6 +317,24 @@
       return S.sections[sid];
     });
   }
+  function loadImages(sid) {
+    if (S.images[sid]) return Promise.resolve(S.images[sid]);
+    if (S.imagesPending[sid]) return S.imagesPending[sid];
+    S.imagesPending[sid] = fetchJson('./data/images/' + sid + '.json').then(function (m) {
+      S.images[sid] = (m && typeof m === 'object' && !Array.isArray(m)) ? m : {};
+      return S.images[sid];
+    }).catch(function () { S.images[sid] = {}; return S.images[sid]; });
+    return S.imagesPending[sid];
+  }
+  function imagesFor(sid, did) {
+    var m = S.images[sid] || {};
+    return m[did] || [];
+  }
+  function imgCaption(im) {
+    if (!im || !im.caption) return '';
+    return isAr() ? (im.caption.ar || im.caption.en || '') : (im.caption.en || im.caption.ar || '');
+  }
+
   function loadAllSections() {
     if (!S.index) return Promise.resolve();
     var todo = S.index.sections.filter(function (s) { return !S.sections[s.id]; });
@@ -389,8 +430,19 @@
     return html;
   }
 
-  function tabContent(d, tab) {
+  function tabContent(d, tab, sid) {
     var t = T();
+    if (tab === 'images') {
+      if (S.images[sid] === undefined) return '<div class="empty">' + esc(t.imagesLoading) + '</div>';
+      var imgs = imagesFor(sid, d.id);
+      if (!imgs.length) return '<div class="empty">' + esc(t.imagesEmpty) + '</div>';
+      var hi = '<p class="source-note">' + esc(t.imagesCount.replace('{n}', num(imgs.length))) + '</p><div class="img-grid">';
+      imgs.forEach(function (im, i) {
+        var cap = imgCaption(im);
+        hi += '<button class="img-cell" onclick="Batinah.lightbox(\'' + sid + '\',\'' + d.id + '\',' + i + ')" title="' + esc(cap) + '"><img loading="lazy" src="' + esc(im.thumb) + '" alt="' + esc(t.imgAlt + cap) + '"></button>';
+      });
+      return hi + '</div>';
+    }
     if (tab === 'definition') {
       if (!d.definition) return '<div class="empty">' + esc(t.definitionMissing) + '</div>';
       return '<div class="card"><h3>' + esc(t.definitionHeading) + '</h3><p>' + esc(d.definition) + '</p></div>';
@@ -463,6 +515,8 @@
     var d = findDisease(sid, did);
     if (!doc || !d) return topbar(t.disease, '#/s/' + sid) + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('');
     if (TABS.map(function (x) { return x.id; }).indexOf(tab) < 0) tab = 'definition';
+    var imgs = imagesFor(sid, d.id);
+    if (tab === 'images' && S.images[sid] !== undefined && !imgs.length) tab = 'definition';
     var html = topbar(dName(d), '#/s/' + sid);
     html += '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / <a onclick="Batinah.go(\'#/s/' + sid + '\')">' + esc(secName(doc.section)) + '</a> / ' + esc(dName(d)) + '</div>';
     html += '<h2 class="d-title">' + esc(dName(d)) + '</h2>';
@@ -471,11 +525,13 @@
     if (d.source) html += '<div class="source-note">' + esc(t.source) + esc(d.source) + '</div>';
     if (!d.complete) html += '<div class="card cream"><b>' + esc(t.emptyTplTitle) + '</b> ' + esc(t.emptyTplBody) + '</div>';
     html += '<div class="tabs">';
+    var showImagesTab = imgs.length > 0 || (S.images[sid] === undefined && tab === 'images');
     TABS.forEach(function (x) {
+      if (x.id === 'images' && !showImagesTab) return;
       html += '<button class="tab ' + (x.id === tab ? 'on' : '') + '" onclick="Batinah.go(\'#/d/' + sid + '/' + d.id + '/' + x.id + '\')">' + esc(tabLabel(x)) + '</button>';
     });
     html += '</div>';
-    html += tabContent(d, tab);
+    html += tabContent(d, tab, sid);
     // Notes
     var nkey = sid + '/' + d.id;
     var note = S.notes[nkey] || '';
@@ -555,6 +611,7 @@
     } else if (r.view === 'disease') {
       html = viewDisease(r.sid, r.did, r.tab);
       if (!S.sections[r.sid]) loadSection(r.sid).then(render).catch(function () { $('app').innerHTML = topbar(t.error, '#/') + '<div class="empty">' + esc(t.loadSectionError) + '</div>'; });
+      if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });
     } else if (r.view === 'search') {
       html = viewSearch(r.q);
       if (S.index && S.index.sections.some(function (s) { return !S.sections[s.id]; })) loadAllSections().then(function () { if (parseHash().view === 'search') render(); });
@@ -577,8 +634,45 @@
     toastTimer = setTimeout(function () { t.className = 'toast'; }, 1600);
   }
 
+  var LB = null;
+  function lbRender() {
+    if (!LB) { var x0 = $('lightbox'); if (x0 && x0.parentNode) x0.parentNode.removeChild(x0); return; }
+    var t = T();
+    var imgs = imagesFor(LB.sid, LB.did);
+    var im = imgs[LB.i];
+    if (!im) { LB = null; var x1 = $('lightbox'); if (x1 && x1.parentNode) x1.parentNode.removeChild(x1); return; }
+    var cap = imgCaption(im);
+    var meta = '';
+    if (im.credit) meta += esc(t.imgCredit) + esc(im.credit) + ' · ';
+    if (im.license) {
+      if (im.licenseUrl) meta += '<a href="' + esc(im.licenseUrl) + '" target="_blank" rel="noopener">' + esc(im.license) + '</a>';
+      else meta += esc(t.imgLicense) + esc(im.license);
+    }
+    if (im.page) meta += (meta ? ' · ' : '') + '<a href="' + esc(im.page) + '" target="_blank" rel="noopener">' + esc(t.imgSource) + '</a>';
+    var nav = imgs.length > 1
+      ? '<button class="lb-nav prev" onclick="Batinah.lightboxStep(-1)" aria-label="' + esc(t.imgPrev) + '">' + esc(t.imgPrev) + '</button><button class="lb-nav next" onclick="Batinah.lightboxStep(1)" aria-label="' + esc(t.imgNext) + '">' + esc(t.imgNext) + '</button>'
+      : '';
+    var el = $('lightbox');
+    if (!el) { el = document.createElement('div'); el.id = 'lightbox'; el.setAttribute('role', 'dialog'); document.body.appendChild(el); }
+    el.className = 'lb open';
+    el.innerHTML = '<div class="lb-back" onclick="Batinah.lightboxClose()"></div>' +
+      '<div class="lb-inner"><button class="lb-close" onclick="Batinah.lightboxClose()" aria-label="' + esc(t.imgClose) + '">✕</button>' +
+      '<img class="lb-img" src="' + esc(im.thumb) + '" alt="' + esc(cap) + '">' +
+      '<div class="lb-bar"><div class="lb-cap">' + esc(cap) + '</div><div class="lb-meta">' + meta + '</div>' +
+      '<div class="lb-count">' + num(LB.i + 1) + ' / ' + num(imgs.length) + '</div></div>' + nav + '</div>';
+  }
+
   var API = {
     go: go,
+    lightbox: function (sid, did, i) { LB = { sid: sid, did: did, i: i }; lbRender(); },
+    lightboxClose: function () { LB = null; lbRender(); },
+    lightboxStep: function (d) {
+      if (!LB) return;
+      var imgs = imagesFor(LB.sid, LB.did);
+      if (imgs.length < 2) return;
+      LB.i = (LB.i + d + imgs.length) % imgs.length;
+      lbRender();
+    },
     getLang: function () { return S.lang; },
     setLang: function (l) {
       var n = (l === 'ar') ? 'ar' : 'en';
@@ -624,6 +718,12 @@
     }
     try { document.documentElement.setAttribute('data-theme', S.theme); } catch (e) {}
     if (window.addEventListener) window.addEventListener('hashchange', render);
+    if (document.addEventListener) document.addEventListener('keydown', function (e) {
+      if (!LB) return;
+      if (e.key === 'Escape') API.lightboxClose();
+      else if (e.key === 'ArrowRight') API.lightboxStep(isAr() ? -1 : 1);
+      else if (e.key === 'ArrowLeft') API.lightboxStep(isAr() ? 1 : -1);
+    });
     function start() {
       render();
       loadIndex().then(function () {

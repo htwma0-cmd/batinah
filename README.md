@@ -40,3 +40,9 @@
 
 ## الإصدار
 v1.0.0 — 2026-12-25 (shell `batinah-shell-v1.2.4` — 2026-12-26: English default + Arabic toggle)
+
+## صور الأمراض (Images — Wikimedia Commons)
+- `data/images/<section>.json` — معرض صور كل مرض: `{"<disease-id>": [{"thumb","page","caption":{"en","ar"},"credit","license","licenseUrl"}]}` (حتى 20 صورة لكل مرض، مصغّرات 800px، تراخيص CC0 / CC BY / CC BY-SA / Public domain فقط).
+- `scripts/fetch_images.py` — خط الجلب (بحث ويكيميديا كومنز بعدة استعلامات لكل مرض + تحقق من الترخيص والملاءمة) ويكتب أيضاً `<section>.stats.json` للإحصاءات.
+- `.github/workflows/fetch-images.yml` — يشغّل الخط (يدوياً أو عند تعديل السكربت) ويرفع الناتج. مثال: `python3 scripts/fetch_images.py heart chest`.
+- الواجهة: تبويب «صور / Images» في صفحة كل مرض يظهر فقط إن كانت له صور — شبكة مصغّرات + lightbox (تنقّل، credit، الترخيص، رابط صفحة المصدر).
