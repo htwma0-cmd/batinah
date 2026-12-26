@@ -14,10 +14,12 @@ Usage (from the repository root):
 Rules:
   * licences accepted: CC0, CC BY, CC BY-SA, Public domain (anything else is rejected,
     including Fair use, GFDL, CC BY-NC, CC BY-ND).
-  * every image is checked for relevance against the disease (English name + synonyms);
-    the search runs several queries per disease: the name alone plus the name with
-    radiograph / x-ray / CT / MRI / ultrasound / ECG / histology / clinical sign /
-    illustration / diagram / anatomy / angiography / microscopy / pathology.
+  * per disease: Commons category members first (Category:<name_en> + synonyms), then several
+    searches: the name alone plus the name with radiograph / x-ray / CT / MRI / ultrasound /
+    ECG / histology / clinical sign / illustration / diagram / anatomy / angiography /
+    microscopy / pathology / echocardiogram.
+  * relevance scored against the disease (English name + synonyms), other diseases in the
+    section, non-medical blacklist, animal studies penalty and per-disease exclusions.
   * up to 20 images per disease (BATINAH_IMG_MAX), max 800px thumbnails.
 """
 import html
@@ -26,6 +28,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -48,22 +51,22 @@ EXTRA_TERMS = {
     "heart": {
         "acute-coronary-syndrome": ["acute coronary syndrome", "myocardial infarction", "STEMI"],
         "heart-failure": ["heart failure", "congestive heart failure", "cardiomegaly"],
-        "atrial-fibrillation": ["atrial fibrillation"],
+        "atrial-fibrillation": ["atrial fibrillation", "atrial fibrillation ECG"],
         "aortic-stenosis": ["aortic stenosis", "aortic valve stenosis"],
         "infective-endocarditis": ["infective endocarditis", "endocarditis"],
-        "acute-pericarditis": ["pericarditis", "pericardial effusion"],
-        "rheumatic-fever": ["rheumatic fever", "rheumatic heart disease"],
+        "acute-pericarditis": ["pericarditis", "pericardial effusion", "electrical alternans"],
+        "rheumatic-fever": ["rheumatic fever", "rheumatic heart disease", "erythema marginatum", "Sydenham chorea"],
         "kawasaki-disease": ["Kawasaki disease"],
         "vsd": ["ventricular septal defect"],
         "tetralogy-of-fallot": ["tetralogy of Fallot"],
-        "hypertension": ["hypertension", "hypertensive heart disease"],
+        "hypertension": ["hypertension", "hypertensive retinopathy", "sphygmomanometer"],
         "dyslipidaemia": ["dyslipidemia", "hypercholesterolemia", "atherosclerosis"],
         "dilated-cardiomyopathy": ["dilated cardiomyopathy"],
         "hypertrophic-cardiomyopathy": ["hypertrophic cardiomyopathy"],
-        "myocarditis": ["myocarditis"],
+        "myocarditis": ["myocarditis", "myocardial inflammation"],
         "mitral-stenosis": ["mitral stenosis", "mitral valve stenosis"],
         "mitral-regurgitation": ["mitral regurgitation", "mitral valve prolapse"],
-        "aortic-regurgitation": ["aortic regurgitation", "aortic insufficiency"],
+        "aortic-regurgitation": ["aortic regurgitation", "aortic insufficiency", "aortic valve regurgitation"],
         "pulmonary-stenosis": ["pulmonary stenosis", "pulmonic stenosis"],
         "coarctation-of-aorta": ["coarctation of the aorta", "coarctation of aorta"],
     },
@@ -79,6 +82,19 @@ BAD_TEXT = re.compile(
     r"\bstamp\b|\bcoin\b|\bbanknote\b|\bcemetery\b|\bgrave\b|\btomb\b|\bstreet\b|"
     r"hospital building|waiting room|\bnurses\b|conference|\bposter\b|book cover|"
     r"\bcartoon\b|\bmeme\b|\bmascot\b|stethoscope|ambulance)", re.I)
+
+ANIMAL_RE = re.compile(
+    r"\b(dog|dogs|canine|puppy|mouse|mice|murine|rat|rats|zebrafish|drosophila|"
+    r"bovine|cow|calf|equine|horse|feline|cat|kitten|rabbit|pig|porcine|sheep|ovine|monkey|primate)\b", re.I)
+
+NEG_RULES = {
+    "heart": {
+        "hypertension": r"pulmonary (arterial )?hypertension|portal hypertension|preeclampsia|pregnancy",
+        "heart-failure": r"veterinary|in a dog|canine",
+        "dilated-cardiomyopathy": r"in a dog|canine|CXorf",
+        "mitral-stenosis": r"in a dog|canine",
+    },
+}
 
 ALLOW_LICENSE = re.compile(
     r"^(cc0|cc[ -]?zero|cc[ -]?by([ -]?sa)?([ -]?\d(\.\d)?)?|public domain|pd([ -][a-z0-9. +-]+)?)$", re.I)
@@ -156,7 +172,7 @@ def api(params):
     params.setdefault("maxlag", "5")
     url = API + "?" + urllib.parse.urlencode(params)
     last = None
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -164,11 +180,27 @@ def api(params):
                 if r.headers.get("Content-Encoding") == "gzip":
                     import gzip
                     raw = gzip.decompress(raw)
-                return json.loads(raw.decode("utf-8"))
+                data = json.loads(raw.decode("utf-8"))
+            if isinstance(data, dict) and data.get("error"):
+                code = str((data.get("error") or {}).get("code") or "")
+                last = "api error: " + code
+                time.sleep(3.0 * (attempt + 1))
+                continue
+            return data
+        except urllib.error.HTTPError as e:  # noqa: PERF203
+            last = e
+            wait = 3.0 * (attempt + 1)
+            try:
+                ra = e.headers.get("Retry-After")
+                if ra and ra.isdigit():
+                    wait = min(30.0, max(wait, float(ra)))
+            except Exception:  # noqa: BLE001
+                pass
+            time.sleep(wait)
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(1.5 * (attempt + 1))
-    sys.stderr.write("api error: %s\n" % last)
+            time.sleep(2.0 * (attempt + 1))
+    sys.stderr.write("api failed: %s\n" % last)
     return {}
 
 
@@ -255,6 +287,19 @@ def title_key(title):
     return k.strip()
 
 
+def category_names(d, sid):
+    """Candidate Commons categories for a disease (name_en title-cased + synonyms)."""
+    names = []
+    for term in [d.get("name_en") or ""] + EXTRA_TERMS.get(sid, {}).get(d.get("id"), []):
+        t = term.strip()
+        if not t:
+            continue
+        t = t[0].upper() + t[1:]
+        if t.lower() not in [x.lower() for x in names]:
+            names.append(t)
+    return ["Category:" + n for n in names]
+
+
 def fetch_section(sid):
     base = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
     doc = json.load(open(os.path.join(base, "data", sid + ".json"), encoding="utf-8"))
@@ -269,18 +314,82 @@ def fetch_section(sid):
         did = d["id"]
         ar_name = d.get("name") or did
         own_terms = terms_by_id[did]
+        neg_re = NEG_RULES.get(sid, {}).get(did)
+        neg_rx = re.compile(neg_re, re.I) if neg_re else None
         names = [t[0] for t in own_terms]
-        queries = []
         primary = names[0] if names else did
-        queries.append(primary)
+
+        cands = {}
+        calls = [0]
+
+        def consider(title, info, idx):
+            key = title_key(title)
+            if not key or key in cands:
+                return
+            mime = (info.get("mime") or "").lower()
+            if not mime.startswith("image/") or mime in ("image/vnd.djvu", "image/x-icon"):
+                return
+            if not info.get("thumburl") or not info.get("descriptionurl"):
+                return
+            lic_name = re.sub(r"\s+", " ", clean(meta(info, "LicenseShortName")))
+            if not license_ok(lic_name):
+                return
+            desc = clean(meta(info, "ImageDescription"))
+            text = (re.sub(r"^File:", "", title).replace("_", " ") + " " + desc + " " +
+                    clean(meta(info, "Categories")))
+            title_l = re.sub(r"^File:", "", title).replace("_", " ").lower()
+            if BAD_TEXT.search(text):
+                return
+            if neg_rx and neg_rx.search(text):
+                return
+            sc, matched = score_text(text.lower(), title_l, own_terms)
+            if not matched or sc < MIN_SCORE:
+                return
+            other_best = 0.0
+            for oid, oterms in terms_by_id.items():
+                if oid == did:
+                    continue
+                osc, _ = score_text(text.lower(), title_l, oterms)
+                other_best = max(other_best, osc)
+            if other_best > sc + 1.0:
+                return
+            bonus = 0.0
+            if re.search(r"\b(ecg|ekg|radiograph|x-ray|ct|mri|ultrasound|echocardiogra|histolog|microscop|angiogra|diagram|illustration)\b", text, re.I):
+                bonus += 1.5
+            if re.search(r"\b(ecg|ekg|x-ray|radiograph|ct|mri|ultrasound|histolog)\b", title_l):
+                bonus += 1.0
+            if ANIMAL_RE.search(text):
+                bonus -= 5.0
+            cands[key] = (sc + bonus, idx, info)
+
+        # 1) category members first (high precision)
+        for cat in category_names(d, sid):
+            res = api({
+                "action": "query", "generator": "categorymembers", "gcmtitle": cat,
+                "gcmtype": "file", "gcmlimit": "50",
+                "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata",
+                "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|ImageDescription|Credit|Categories",
+                "iiurlwidth": "800",
+            })
+            calls[0] += 1
+            pages = ((res.get("query") or {}).get("pages")) or []
+            for p in pages:
+                infos = p.get("imageinfo") or []
+                if not infos:
+                    continue
+                consider(p.get("title") or infos[0].get("title") or "", infos[0], p.get("index") or 500)
+            if len(cands) >= MAX_PER_DISEASE * 2:
+                break
+            time.sleep(SLEEP)
+
+        # 2) text searches: the name alone + the name with imaging/science modifiers
+        queries = [primary]
         for m in MODIFIERS:
             queries.append(primary + " " + m)
         for syn in names[1:]:
             for m in SYN_MODS:
                 queries.append(syn + " " + m)
 
-        cands = {}
-        calls = 0
         for q in queries:
             if len(cands) >= MAX_PER_DISEASE * 2:
                 break
@@ -291,50 +400,13 @@ def fetch_section(sid):
                 "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|ImageDescription|Credit|Categories",
                 "iiurlwidth": "800",
             })
-            calls += 1
+            calls[0] += 1
             pages = ((res.get("query") or {}).get("pages")) or []
             for p in pages:
                 infos = p.get("imageinfo") or []
                 if not infos:
                     continue
-                info = infos[0]
-                title = p.get("title") or info.get("title") or ""
-                key = title_key(title)
-                if not key or key in cands:
-                    continue
-                mime = (info.get("mime") or "").lower()
-                if not mime.startswith("image/") or mime in ("image/vnd.djvu", "image/x-icon"):
-                    continue
-                if not info.get("thumburl") or not info.get("descriptionurl"):
-                    continue
-                lic_name = re.sub(r"\s+", " ", clean(meta(info, "LicenseShortName")))
-                if not license_ok(lic_name):
-                    continue
-                desc = clean(meta(info, "ImageDescription"))
-                text = (re.sub(r"^File:", "", title).replace("_", " ") + " " + desc + " " +
-                        clean(meta(info, "Categories")))
-                title_l = re.sub(r"^File:", "", title).replace("_", " ").lower()
-                if BAD_TEXT.search(text):
-                    continue
-                sc, matched = score_text(text.lower(), title_l, own_terms)
-                if not matched or sc < MIN_SCORE:
-                    continue
-                # skip if another disease in the section matches this file clearly better
-                other_best = 0.0
-                for oid, oterms in terms_by_id.items():
-                    if oid == did:
-                        continue
-                    osc, _ = score_text(text.lower(), title_l, oterms)
-                    other_best = max(other_best, osc)
-                if other_best > sc + 1.0:
-                    continue
-                # modality bonus
-                bonus = 0.0
-                if re.search(r"\b(ecg|ekg|radiograph|x-ray|ct|mri|ultrasound|echocardiogra|histolog|microscop|angiogra|diagram|illustration)\b", text, re.I):
-                    bonus += 1.5
-                if re.search(r"\b(ecg|ekg|x-ray|radiograph|ct|mri|ultrasound|histolog)\b", title_l):
-                    bonus += 1.0
-                cands[key] = (sc + bonus, p.get("index") or 999, info)
+                consider(p.get("title") or infos[0].get("title") or "", infos[0], p.get("index") or 999)
             time.sleep(SLEEP)
 
         ranked = sorted(cands.items(), key=lambda kv: (-kv[1][0], kv[1][1]))
@@ -355,10 +427,10 @@ def fetch_section(sid):
             lic_hist[r["license"]] = lic_hist.get(r["license"], 0) + 1
         stats["diseases"][did] = {
             "n": len(out[did]),
-            "queries": calls,
+            "queries": calls[0],
             "samples": [r["caption"]["en"][:80] for r in out[did][:4]],
         }
-        print("%-34s %2d images (%d queries, %d candidates)" % (did, len(out[did]), calls, len(cands)))
+        print("%-34s %2d images (%d queries, %d candidates)" % (did, len(out[did]), calls[0], len(cands)), flush=True)
 
     out_dir = os.path.join(base, "data", "images")
     os.makedirs(out_dir, exist_ok=True)
@@ -371,7 +443,7 @@ def fetch_section(sid):
     with open(os.path.join(out_dir, sid + ".stats.json"), "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print("wrote %s.json: %d images for %d diseases" % (sid, stats["total"], len(out)))
+    print("wrote %s.json: %d images for %d diseases" % (sid, stats["total"], len(out)), flush=True)
 
 
 def main():
