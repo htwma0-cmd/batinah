@@ -89,8 +89,8 @@
    "name_en": "Oncology",
    "icon": "🎗️",
    "desc": "سرطانات الرئة والثدي والقولون، الدم، الطوارئ والرعاية التلطيفية",
-   "count": 20,
-   "complete_count": 20
+   "count": 40,
+   "complete_count": 40
   },
   {
    "id": "fluids",
