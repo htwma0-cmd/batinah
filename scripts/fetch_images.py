@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Batinah image pipeline v4 — Wikimedia Commons.
+"""Batinah image pipeline v6 — Wikimedia Commons.
 
 Fetches free-licensed medical images for every disease of a section and writes
 data/images/<section>.json as:
@@ -22,6 +22,9 @@ Rules:
     (BATINAH_IMG_WORKERS, default 5), fewer queries, robust retry on 429/5xx.
   * v4: medical-context gate (drops aircraft/place-name/photo-of-people junk) and extra
     non-medical blacklist entries.
+  * v5/v6: neuro/rheum cleanup — delirium, HIV neurocognitive, MCTD (bus fleet),
+    CPPD, viral arthritis, Sjogren, erythema nodosum, fibromyalgia, Paget, Takayasu
+    exclusions plus extra synonyms for diseases that had zero images.
 """
 import concurrent.futures as cf
 import html
@@ -93,8 +96,43 @@ EXTRA_TERMS = {
         "chronic-cough": ["chronic cough", "cough"],
         "drug-induced-lung-disease": ["drug-induced interstitial lung disease", "pneumonitis"],
     },
-    "neuro": {"delirium": ["delirium tremens", "acute confusional state", "delirium medical", "confusion assessment method", "ICU delirium"], "hiv-associated-neurocognitive-disorder": ["HIV encephalopathy", "AIDS dementia complex", "HIV-associated dementia", "HIV neurocognitive disorder"]},
-    "rheum": {"mctd": ["mixed connective tissue disease", "MCTD", "connective tissue disease overlap"], "dermatomyositis-polymyositis": ["dermatomyositis", "polymyositis", "Gottron papules", "heliotrope rash dermatomyositis"]},
+    "neuro": {
+        "delirium": ["delirium", "delirium tremens", "acute confusional state", "confusion assessment method", "CAM-ICU", "delirium encephalopathy", "ICU delirium"],
+        "hiv-associated-neurocognitive-disorder": ["HIV encephalopathy", "HIV encephalitis", "AIDS dementia complex", "HIV-associated dementia", "HIV neurocognitive disorder", "HIV brain MRI"],
+        "migraine": ["migraine", "migraine aura", "hemiplegic migraine", "migraine headache"],
+        "tension-headache": ["tension-type headache", "tension headache", "chronic tension headache"],
+        "status-epilepticus": ["status epilepticus", "nonconvulsive status epilepticus", "status epilepticus EEG", "convulsive status epilepticus"],
+        "brain-tumour": ["brain tumor", "brain tumour", "brain tumour MRI", "glioma", "glioblastoma", "brain metastasis", "meningioma"],
+        "spina-bifida": ["spina bifida", "myelomeningocele", "meningomyelocele", "neural tube defect", "spina bifida occulta"],
+        "restless-legs-syndrome": ["restless legs syndrome", "Willis-Ekbom disease", "periodic limb movement disorder"],
+        "huntington-disease": ["Huntington disease", "Huntington's disease", "Huntington chorea"],
+        "cerebral-palsy": ["cerebral palsy", "spastic diplegia", "spastic hemiplegia", "cerebral palsy MRI"],
+        "essential-tremor": ["essential tremor", "essential tremor spiral", "orthostatic tremor"],
+        "lewy-body-dementia": ["dementia with Lewy bodies", "Lewy body dementia", "Lewy body pathology"],
+        "spinal-muscular-atrophy": ["spinal muscular atrophy", "SMN1 spinal muscular atrophy", "Werdnig-Hoffmann disease"],
+        "motor-neuron-disease": ["motor neuron disease", "amyotrophic lateral sclerosis", "ALS motor neuron"],
+        "narcolepsy": ["narcolepsy", "narcolepsy cataplexy", "hypocretin narcolepsy", "multiple sleep latency test"],
+    },
+    "rheum": {
+        "mctd": ["mixed connective tissue disease", "anti-U1 RNP antibody", "overlap connective tissue disease", "scleroderma myositis overlap"],
+        "dermatomyositis-polymyositis": ["dermatomyositis", "polymyositis", "Gottron papules", "heliotrope rash dermatomyositis", "dermatomyositis muscle biopsy"],
+        "cppd": ["calcium pyrophosphate deposition disease", "pseudogout", "chondrocalcinosis", "CPPD crystals", "crowned dens syndrome"],
+        "viral-arthritis": ["viral arthritis", "viral arthropathy", "chikungunya arthritis", "parvovirus arthritis", "Ross River virus arthritis"],
+        "enteropathic-arthritis": ["enteropathic arthritis", "enteropathic arthropathy", "arthritis inflammatory bowel disease", "Crohn arthritis", "ulcerative colitis arthritis"],
+        "polymyalgia-rheumatica": ["polymyalgia rheumatica", "polymyalgia rheumatica ultrasound", "PMR bursitis"],
+        "antisynthetase-syndrome": ["antisynthetase syndrome", "anti-synthetase syndrome", "mechanic hands dermatomyositis", "Jo-1 antibody"],
+        "adult-still-disease": ["adult-onset Still's disease", "adult Still disease", "AOSD rash", "Still disease adult"],
+        "cryoglobulinemic-vasculitis": ["cryoglobulinemic vasculitis", "cryoglobulinemia vasculitis", "mixed cryoglobulinemia", "cryoglobulins purpura"],
+        "sapho-syndrome": ["SAPHO syndrome", "SAPHO hyperostosis", "pustulosis palmoplantar hyperostosis"],
+        "palindromic-rheumatism": ["palindromic rheumatism", "palindromic arthritis"],
+        "rs3pe-syndrome": ["RS3PE syndrome", "remitting seronegative symmetrical synovitis pitting oedema", "pitting edema hands arthritis"],
+        "hypermobility-spectrum-disorder": ["hypermobility spectrum disorder", "joint hypermobility", "Beighton score", "hypermobile Ehlers-Danlos"],
+        "haemochromatosis-arthropathy": ["hemochromatosis arthropathy", "haemochromatosis arthropathy", "hemochromatosis arthritis", "hemochromatosis joints"],
+        "sjogren-syndrome": ["Sjogren syndrome", "Sjögren syndrome", "sicca syndrome", "Sjogren salivary gland biopsy"],
+        "erythema-nodosum": ["erythema nodosum", "erythema nodosum legs", "erythema nodosum sarcoidosis"],
+        "takayasu-arteritis": ["Takayasu arteritis", "Takayasu disease", "pulseless disease", "aortic arch syndrome", "Takayasu angiography"],
+        "fibromyalgia": ["fibromyalgia", "fibromyalgia pain sites", "fibromyalgia tender points"],
+    },
 }
 
 STOP = {"of", "the", "in", "and", "with", "for", "to", "a", "an", "disease", "syndrome", "disorder"}
@@ -110,7 +148,9 @@ BAD_TEXT = re.compile(
     r"aircraft|boeing|airbus|airline|airport|flughafen|lufthansa|\belection|constituency|townland|parish|river|mountain|"
     r"\bstaff sgt\b|mass communication|\bu\.?s\.? (navy|army|air force)\b|senator|senate|air base|\buss \w|"
     r"awareness ribbon|logotipo|music video|railway station|fleuron|disease tile|hospitalisierungen|ambigram|"
-    r"bill signing|signing ceremony|ceremonial bill|train alzheimer|annual report cover)", re.I)
+    r"bill signing|signing ceremony|ceremonial bill|train alzheimer|annual report cover|"
+    r"manchester corporation|logoazenta|gobihadros|hadrosaur|\bdinosaur\b|\bfossil\b|crystallograph|"
+    r"\bbuses?\b|\bpoultry\b|\bflock\b)", re.I)
 
 # A candidate must read like medicine/anatomy somewhere (English + a few common European terms).
 MED_CONTEXT = re.compile(
@@ -134,7 +174,9 @@ MED_CONTEXT = re.compile(
     r"blood|blut|anemia|anaemia|platelet|thromb|"
     r"muscle|joint|gelenk|bone|knochen|skin|\bhaut\b|eye|\bauge\b|brain|gehirn|"
     r"lesion|hipertrof|hypertroph|zapalen|chorob|nowotw|tętnic|niedokrw|tomograf|"
-    r"untersuchung|darstellung|aufnahme|\bscan\b|imaging| ultrasound|مريض|مرض|تشريح|علاج|صورة", re.I)
+    r"untersuchung|darstellung|aufnahme|\bscan\b|imaging| ultrasound|مريض|مرض|تشريح|علاج|صورة|"
+    r"eeg|electroencephalogra|epilep|seizure|encephalopathy|delirium|dementia|cognitive|"
+    r"spinal|spine|arthritis|arthrit|rheumat|autoimmune|newborn|infant", re.I)
 
 ALLOW_LICENSE = re.compile(
     r"^(cc0|cc[ -]?zero|cc[ -]?by([ -]?sa)?([ -]?\d(\.\d)?)?|public domain|pd([ -][a-z0-9. +-]+)?)$", re.I)
@@ -163,8 +205,46 @@ NEG_RULES = {
         "dilated-cardiomyopathy": r"in a dog|canine|CXorf",
         "mitral-stenosis": r"in a dog|canine",
     },
-    "neuro": {"delirium": "railway station|album|logotipo|logo|music video|3d animation|fleuron|poeticum|yangming|woodcut|wellcome|l0039612|l0038037|medication chart|urgencies", "hiv-associated-neurocognitive-disorder": "\\bhand(s)?\\b|\\bpalm\\b|wrist|finger|sanitiz|ambigram|bracelet|macaca|macaque|amputat|dissection|pots|dysautonomia|tanner|bone age|skin close|gripping|jeu d'enfant|power stone|speaks at|speech title|nihninds|symposium|lecture|speaker", "cluster-headache": "drug addiction|substance abuse|ginseng|panax", "migraine": "multitask|laptop|elderly woman", "huntington-disease": "slabika|neuro balance|postural stability", "alzheimer": "noun chronic|amnesia icon", "hydrocephalus": "nude man walking|muybridge|awareness ribbon|ribbon", "narcolepsy": "\\bdog\\b|canine|bear the", "status-epilepticus": "\\bdog\\b|canine", "brain-tumour": "\\bdog\\b|canine|mouse|rat\\b"},
-    "rheum": {"mctd": "awareness ribbon|ribbon|logo|flag|emu", "dermatomyositis-polymyositis": "hospitalisierungen|epidemiolog|disease tile|graphik|statistic|deutschland", "familial-mediterranean-fever": "flame lily|gloriosa|rhodamnia|plant|flower", "anca-vasculitis": "cyborg|insect", "sle": "\\bdog\\b|canine|mouse|murine", "raynaud-phenomenon": "\\bdog\\b|canine", "rheumatoid-arthritis": "\\bdog\\b|canine", "osteoarthritis": "\\bdog\\b|canine", "hypermobility-spectrum-disorder": "\\bdog\\b|canine|cat\\b"},
+    "neuro": {
+        "delirium": r"railway station|album|logotipo|logo|music video|3d animation|fleuron|poeticum|yangming|woodcut|wellcome|l0039612|l0038037|medication chart|urgencies|lustige|blaetter|wellner|gunn|diaries|diary|11-22-23|caricature|satire|postcard|souvenir|\bicon\b",
+        "hiv-associated-neurocognitive-disorder": r"\bhand(s)?\b|\bpalm\b|wrist|finger|sanitiz|ambigram|bracelet|macaca|macaque|amputat|dissection|pots|dysautonomia|tanner|bone age|skin close|gripping|jeu d'enfant|power stone|speaks at|speech title|nihninds|symposium|lecture|speaker|gene expression|upf0488",
+        "cluster-headache": r"drug addiction|substance abuse|ginseng|panax",
+        "migraine": r"multitask|laptop|elderly woman|cyborg|artificial eye|prosthetic|living room|indoor setting|couch|depressed woman|stressed woman|middle-aged woman",
+        "huntington-disease": r"slabika|neuro balance|postural stability|nancy wexler|landwehrmeyer|neurologist|scientist",
+        "alzheimer": r"noun chronic|amnesia icon|world map|death rates|review article|book cover|1ere-couv|yockey|glowing emptiness|trajectories of repeated",
+        "hydrocephalus": r"nude man walking|muybridge|awareness ribbon|ribbon",
+        "narcolepsy": r"\bdog\b|canine|bear the|crystallograph|empty bottle|pemoline|ritalin",
+        "status-epilepticus": r"\bdog\b|canine",
+        "brain-tumour": r"\bdog\b|canine|mouse|rat\b",
+        "ms": r"animal locomotion|muybridge|plate 541",
+        "epilepsy": r"autism spectrum|overlapping clinical phenotypes|headline|newspaper",
+        "cerebral-palsy": r"faridul|prof|monzoor|muhit|ceremony|world cerebral palsy day|maa sarada|clinic",
+        "spinal-muscular-atrophy": r"\bmouse\b|\bmice\b|murine",
+        "essential-tremor": r"\bmouse\b|\bmice\b|purkinje neurons of wt",
+        "ich": r"\bmouse\b|\bmice\b|transplanted|b10 cells",
+        "peripheral-neuropathy": r"postacute covid|covid-19 composite|risks and 12-month|cancer pain|tissue regeneration|exercise-induced",
+        "lewy-body-dementia": r"niaid|scientists|memantine",
+    },
+    "rheum": {
+        "mctd": r"awareness ribbon|ribbon|logo|flag|emu|manchester corporation|\bbuses?\b|transport",
+        "dermatomyositis-polymyositis": r"hospitalisierung|epidemiolog|disease tile|graphik|statistic|deutschland",
+        "familial-mediterranean-fever": r"flame lily|gloriosa|rhodamnia|plant|flower",
+        "anca-vasculitis": r"cyborg|insect",
+        "sle": r"\bdog\b|canine|mouse|murine",
+        "raynaud-phenomenon": r"\bdog\b|canine",
+        "rheumatoid-arthritis": r"\bdog\b|canine",
+        "osteoarthritis": r"\bdog\b|canine",
+        "hypermobility-spectrum-disorder": r"\bdog\b|canine|cat\b",
+        "cppd": r"gobihadros|hadrosaur|dinosaur|fossil",
+        "viral-arthritis": r"\bflock\b|poultry|\bchicken\b|avian|bovine|bubblegram|purified viruses|virus structure|cryo-electron|djonturite",
+        "sjogren-syndrome": r"larsson|pbb_ge|gene chip|affymetrix",
+        "erythema-nodosum": r"leprosy|lepra|multiforme|thalidomide",
+        "fibromyalgia": r"logo|autophagy|monocite",
+        "paget-disease": r"lymphoma",
+        "takayasu-arteritis": r"on_?legs|on the legs",
+        "gout": r"porcelain|meissen",
+        "osteoporosis": r"morbus fabry",
+    },
 }
 
 TYPE_RULES = [
