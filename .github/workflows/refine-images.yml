@@ -1,0 +1,66 @@
+name: refine-images
+
+on:
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: 'Space-separated section ids (e.g. "chest" or "chest git")'
+        required: true
+        default: 'chest'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images
+  cancel-in-progress: false
+
+jobs:
+  refine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refine sections (prune + refill)
+        env:
+          SECTIONS: ${{ github.event.inputs.sections }}
+        run: |
+          set -e
+          SECS="${SECTIONS:-chest}"
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for sid in $SECS; do
+            echo "=== $sid ==="
+            python3 scripts/refine_images.py "$sid"
+            git add "data/images/$sid.json" "data/images/$sid.stats.json"
+            if ! git diff --cached --quiet; then
+              git commit -m "images audit: $sid (remove off-topic, refill)}"
+              git pull --rebase origin main || true
+              git push
+            fi
+          done
+      - name: Bump service worker version
+        run: |
+          python3 - <<'PY'
+          import re
+          s = open('sw.js', encoding='utf-8').read()
+          m = re.search(r"var VER = 'batinah-shell-v(\d+)\.(\d+)\.(\d+)'", s)
+          if m:
+              nv = 'batinah-shell-v%s.%s.%d' % (m.group(1), m.group(2), int(m.group(3)) + 1)
+              s = re.sub(r"var VER = '[^']+';", "var VER = '%s';" % nv, s, count=1)
+              open('sw.js', 'w', encoding='utf-8').write(s)
+              print('sw ->', nv)
+          PY
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m "sw: bump after image audit"
+            git pull --rebase origin main || true
+            git push
+          fi
