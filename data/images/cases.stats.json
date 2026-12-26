@@ -4,418 +4,512 @@
  "workers": 5,
  "diseases": {
   "syncope": {
-   "n": 20,
-   "candidates": 43,
+   "n": 14,
    "samples": [
-    "Woodcut illustration (leaf [m]7v, f. cvij) of Pompey stained by the blood of his",
     "Description : Syncope et changement de mesure Source : Personnelle Licence : GFD",
     "Description : Syncopes et contretemps Source : Personnelle Licence : GFDL",
-    "A Red Coffee-Snake trying its iconic pretend-fainting maneuvre. They're not veno"
-   ]
+    "Bradycardia (Fainting). See a related animation of this medical topic.",
+    ":This is a 65 y/o WM who has a history of paroxysmal atrial fibrillation and CHF"
+   ],
+   "removed": 8,
+   "added": 2,
+   "before": 20
   },
   "falls-elderly": {
-   "n": 17,
-   "candidates": 17,
+   "n": 2,
    "samples": [
-    "A residential construction worker uses fall prevention equipment.",
-    "A residential construction worker on a ladder uses a fall prevention system",
     "Fall prevention fences installed at connection part of JR EAST 101 series one-ma",
-    "Residential construction workers performing framing use fall prevention equipmen"
-   ]
+    "McWay Falls in Julia Pfeiffer Burns State Park , Big Sur , California ."
+   ],
+   "removed": 15,
+   "added": 0,
+   "before": 17
   },
   "polypharmacy": {
-   "n": 20,
-   "candidates": 37,
+   "n": 12,
    "samples": [
     "This is an image with the theme \" Health and Wellness in Africa \" from:",
-    "This is an image with the theme \" Health and Wellness in Africa \" from:",
-    "A veterinary doctor giving medication to cows",
-    "Wrapped box of Widow Welch's Pills Archives & Manuscripts Keywords: Medicine; Pi"
-   ]
+    "Old pharmacy pill filler with pills material in exposition History of pharmacies",
+    "Old pharmacy pills exposition in exposition History of pharmacies in Kuks Hospit",
+    "A glass half-filled with various medicinal tablets and pills."
+   ],
+   "removed": 14,
+   "added": 6,
+   "before": 20
   },
   "fever-unknown-origin": {
-   "n": 20,
-   "candidates": 32,
+   "n": 11,
    "samples": [
-    "Fever tree. Illustration form a work by Prof. Torti of Modena University, Therap",
     "Images showing individual symptoms of Ebola",
-    "Fire Controller and Forward Artillery Observer of PzGrenBtl 102 (Bundeswehr)",
-    "This map highlights the countries requiring mandatory yellow fever vaccination f"
-   ]
+    "Symptoms-fever_annotated. Created by Image Annotation Tool .",
+    "This is a visual depiction of the different fever patterns typically observed in",
+    "The spread of typhoid fever poison"
+   ],
+   "removed": 9,
+   "added": 0,
+   "before": 20
   },
   "unintentional-weight-loss": {
-   "n": 20,
-   "candidates": 40,
+   "n": 16,
    "samples": [
     "Diagram displaying common causes of cachexia",
     "Processes and mechanisms associated with cancer-associated cachexia",
-    "\"CONSORT flow diagram illustrating the procedures for enrolment, intervention al",
-    "How cancer affects the body"
-   ]
+    "How combined treatment of cancer cachexia can lead to increased survival",
+    "The problem of \"Lose Weight\" can be deconstructed by cleaving it (along the line"
+   ],
+   "removed": 8,
+   "added": 4,
+   "before": 20
   },
   "diabetic-foot-infection": {
    "n": 20,
-   "candidates": 52,
    "samples": [
     "Medical illustration of a diabetes induced foot ulcer.",
     "Diabetic foot syndrome",
     "An old patient with Vascular disease due to Diabetes mellitus . Necrosis in toe ",
     "Diabetic foot"
-   ]
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "preoperative-assessment": {
-   "n": 13,
-   "candidates": 13,
+   "n": 12,
    "samples": [
     "Preoperative contrasted CT scans of the patient, showing multiple bilateral kidn",
     "Preoperative T2 axial MRI image showing a heterogenous, subfascial mass (a) comp",
     "3D printed model of pulmonary arteries, used in European Health Centre in Otwock",
     "Child being prepped for surgery"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 13
   },
   "postoperative-fever": {
    "n": 3,
-   "candidates": 3,
    "samples": [
     "Well-healed finger after finger felon surgery",
     "2 years after minimal-invasive LVAD implantation",
     "Possible evolution of postoperative cognitive dysfunction. Image based on figure"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 3
   },
   "obesity-metabolic-syndrome": {
    "n": 20,
-   "candidates": 46,
    "samples": [
     "Illustration of obesity and waist circumference. From left to right, as labeled ",
     "Explaining the Fermi paradox: Evolution of intelligence will always lead to a dr",
-    "2ond International Congress on Prediabetes and Metabolic Syndrome,Barcelona,Cata",
-    "A GEO profile of a study conducted on LOC644249 influence on a saturated fatty a"
-   ]
+    "A workflow for the diagnosis of preclinical and clinical obesity",
+    "man with metabolic syndrome factsheet"
+   ],
+   "removed": 8,
+   "added": 8,
+   "before": 20
   },
   "alcohol-use-disorder": {
-   "n": 20,
-   "candidates": 84,
+   "n": 2,
    "samples": [
-    "alcohol disorders Variable time span 1990 2019 Data published by Global Burden o",
-    ": Number with an alcohol use disorder Total number of people with an alcohol use",
-    ": Share of population with alcohol use disorder vs. drug use disorder Share of t",
-    ": Share of population with alcohol use disorder vs. alcohol consumption Age-stan"
-   ]
+    "Share with alcohol use disorders UK",
+    "alcohol use"
+   ],
+   "removed": 19,
+   "added": 1,
+   "before": 20
   },
   "geriatric-syndromes": {
-   "n": 20,
-   "candidates": 44,
+   "n": 17,
    "samples": [
     "Elderly Gambian woman's face surrounded by yellow and orange hijab . January 200",
     "Tibet: An elderly Tibetan women holding a prayer wheel on the Lhasa's pilgrimage",
-    "Demerdash Geriatrics female OPD booking 5-2014",
-    "Demerdash Geriatrics male OPD booking 5-2014"
-   ]
+    "The photograph shows an official information sign reading \"Mjesto za starije oso",
+    "Italian, Naples; Crèche figure; Crèche"
+   ],
+   "removed": 7,
+   "added": 4,
+   "before": 20
   },
   "frailty": {
    "n": 3,
-   "candidates": 4,
    "samples": [
-    "",
     "One Fear illustration from Book of Fears",
-    "Muscle contractures in terminal neurological condition"
-   ]
+    "Muscle contractures in terminal neurological condition",
+    "Frail elderly patient receiving dental care"
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 3
   },
   "palliative-care": {
-   "n": 20,
-   "candidates": 28,
+   "n": 16,
    "samples": [
     "Treatment plan for a 16-year-old female with a diffuse intrinsic pontine glioma.",
     "High-grade diffuse intrinsic pontine glioma in a 16-year-old female. Sagittal (A",
-    "Figure 1. Palliative care team components. Ford, 2021.",
-    "Princess of Wales Hospital, palliative care unit"
-   ]
+    "High-grade diffuse intrinsic pontine glioma in a 16-year-old female. Magnetic re",
+    "Biopsy of a diffuse intrinsic pontine glioma. (A) Hematoxylin and eosin (H&E) st"
+   ],
+   "removed": 11,
+   "added": 7,
+   "before": 20
   },
   "chronic-pain": {
    "n": 20,
-   "candidates": 41,
    "samples": [
-    "Epione Pain Management",
-    "Pain Management Clinic - King Cross Road",
+    "03.05.2024 Conferința internațională cu genericul „National policy platform on p",
+    "03.05.2024 Conferința internațională cu genericul „National policy platform on p",
     "03.05.2024 Conferința internațională cu genericul „National policy platform on p",
     "03.05.2024 Conferința internațională cu genericul „National policy platform on p"
-   ]
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "peri-procedure-anticoagulation": {
-   "n": 20,
-   "candidates": 25,
+   "n": 9,
    "samples": [
     "CT scan showing hemothorax caused by warfarin use",
     "CT scan of the chest showing hemothorax caused by warfarin use.",
-    "ID Number 2579 Description In 2007, the FDA modified warfarin's label to indicat",
-    "Prescriptions chart for Warfarin . Keywords: Warfarin Potassium, Warfarin Sodium"
-   ]
+    "Heparin-induced Thrombocytopenia Pathway",
+    "A drop of blood now allows you to test your INR yourself and adjust the anticoag"
+   ],
+   "removed": 11,
+   "added": 0,
+   "before": 20
   },
   "vte-prophylaxis": {
-   "n": 13,
-   "candidates": 13,
+   "n": 9,
    "samples": [
     "Stockings for Compression Therapy",
-    "Types of Compression stockings in different colours",
-    "Applying the compression stocking with an aid",
-    "Gliders for Compression therapy"
-   ]
+    "Gliders for Compression therapy",
+    "Compression Stockings for Compression therapy",
+    "Socks for preventing diabetic foot ulcer"
+   ],
+   "removed": 4,
+   "added": 0,
+   "before": 13
   },
   "malnutrition": {
-   "n": 20,
-   "candidates": 36,
+   "n": 9,
    "samples": [
-    "End Malnutrition Initiative - a flagship programme of CHD Group in India",
-    "Paku Alam VIII at centre for treating kwashiorkor, Daerah Istimewa Jogjakarta (1",
-    "Identifying malnutrition",
-    "Suprapubic aspiration catheter modified into a peritoneal dialysis catheter by c"
-   ]
+    "The baby is lacking the proper nutrients it needs to grow into a proper infant r",
+    "Depiction of children suffering from two types of malnutrition. The typical symp",
+    "malnutrition free children lack of proper nutrition, caused by not having enough",
+    "Measuring Rectus femoris muscle thickness for clinical nutrition assessment in a"
+   ],
+   "removed": 16,
+   "added": 5,
+   "before": 20
   },
   "peripheral-arterial-disease": {
-   "n": 17,
-   "candidates": 17,
+   "n": 16,
    "samples": [
     "The illustration shows how P.A.D. can affect arteries in the legs. Figure A show",
     "The illustration shows how P.A.D. can affect arteries in the legs. Left figure s",
     "Medical illustration of peripheral artery disease of the lower extremities.",
     "Enfermedad vascular periférica"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 17
   },
   "pressure-ulcers": {
-   "n": 17,
-   "candidates": 17,
+   "n": 11,
    "samples": [
     "An illustration depicting pressure ulcer sites.",
-    "Sheep skin like plus gel pad",
     "Position to adopt in an armchair to avoid pressure ulcers",
-    "Stage 2 pressure injury on a patient's sacrum."
-   ]
+    "Stage 2 pressure injury on a patient's sacrum.",
+    "Medicine. Pressure ulcers. Bedsore ulcer."
+   ],
+   "removed": 7,
+   "added": 1,
+   "before": 17
   },
   "systemic-amyloidosis": {
    "n": 20,
-   "candidates": 60,
    "samples": [
     "This illustration shows slit-lamp examination of the patient with hereditary gel",
     "Nodular pulmonary amyloidosis is usually localized and an incidental finding on ",
     "Amyloid deposition in prostate tumor tissue. Amyloid is anomalous protein deposi",
     "Nodular deposits of amyloid on the pleural surfaces from a case of primary amylo"
-   ]
+   ],
+   "removed": 2,
+   "added": 2,
+   "before": 20
   },
   "chest-pain-approach": {
    "n": 20,
-   "candidates": 29,
    "samples": [
     "An illustration depicting a heart attack and chest pain.",
     "A wide esophagus due to trapped air. This is common in RCPD and causes chest pai",
-    "Management of chest pain and possible acute coronary syndrome (simplified).",
-    "This is a graph of the percentages of the causes of chest pain in children and a"
-   ]
+    ":This is a 50 year old female who presents with sudden onset retrosternal chest ",
+    ":The patient is a 56 y/o female who presents with sudden onset substernal chest "
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "dyspnoea-approach": {
-   "n": 18,
-   "candidates": 20,
+   "n": 8,
    "samples": [
     "Frontliner Heroes. 24 high-quality Covid illustrations",
     "CT scan of the chest of a 59-year-old with four months of progressive weight los",
     ":This is a 36 year old female who presents with complaints of 1 month of gradual",
     ":78 y/o female with a history of CAD, cirrhosis, DM, and HTN presents with left "
-   ]
+   ],
+   "removed": 10,
+   "added": 0,
+   "before": 18
   },
   "palpitations-approach": {
    "n": 20,
-   "candidates": 45,
    "samples": [
     "illustration pour s:fr:Les Misérables",
     "24-hour-ECG holter: is recommended at baseline and during follow-up of enzyme re",
     "What jostles me, seduces me, disturbs me, touches me, hurts me and elevates me i",
-    "Recette du baume charitable dit \"eau rouge\" par l'apothicaire Poirson d'Illkirch"
-   ]
+    "ECG of a 29-year-old female with sinus tachycardia. Heart rate 125 bpm QT/QTc 31"
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "jaundice-approach": {
    "n": 20,
-   "candidates": 31,
    "samples": [
     "Newborn infant undergoing phototherapy to treat neonatal jaundice",
     "This 6-week-old female is presented with symptoms of jaundice, which was proven ",
     "Organ available for use in the Häggström diagrams",
     "Blood moon view from Canada"
-   ]
+   ],
+   "removed": 4,
+   "added": 4,
+   "before": 20
   },
   "ascites-approach": {
    "n": 20,
-   "candidates": 33,
    "samples": [
     "Ultrasound image demonstrating a cirrhotic liver and ascites. Investigation was ",
     "CT of peritoneal carcinomatosis with ascites and ovarian mass. For context, see ",
     "Diagram showing fluid (ascites) being drained from the abdomen.",
     "Diagram showing fluid (ascites) being drained from the abdomen."
-   ]
+   ],
+   "removed": 4,
+   "added": 4,
+   "before": 20
   },
   "oedema-approach": {
    "n": 20,
-   "candidates": 41,
    "samples": [
     "Illustration from Anatomy & Physiology, Connexions Web site. https://cnx.org/con",
     "Oedema",
     "Oedema",
     "Oedema formation"
-   ]
+   ],
+   "removed": 2,
+   "added": 2,
+   "before": 20
   },
   "anaemia-approach": {
    "n": 20,
-   "candidates": 61,
    "samples": [
     "Anemia in the blood where some of the red blood cells are crescent-shaped.",
     "Blood smear of a patient with Iron deficiency anemia at 40x enhancement",
-    "A Parisian seamstress suffering from anaemia is pale and weary at her sewing mac",
-    "Pernicious anaemia, graph. General Collections Keywords: non infectious diseases"
-   ]
+    "Human blood from a case of iron deficiency anemia (Giemsa stain)",
+    "Number of women of reproductive age (15-49) with anemia per 100,000 population b"
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "bleeding-bruising-approach": {
    "n": 20,
-   "candidates": 62,
    "samples": [
     "Bleeding wound on finger Bleed",
     "Bilateral periorbital ecchymosis also known as \"raccoon eyes\". Bilateral = \"both",
     "Excessive bleeding after leech bite, a side effect",
     "bruising after umbilical and inguinal hernia surgery"
-   ]
+   ],
+   "removed": 8,
+   "added": 8,
+   "before": 20
   },
   "lymphadenopathy": {
    "n": 20,
-   "candidates": 42,
    "samples": [
     "Pneumocystis pneumonia : Chest X-ray and computed tomography show a left-sided g",
     "Retroperitoneal and bilateral lymphadenopathies of left testicular seminoma, com",
     "CT scan of axillary lymphadenopathy in a 57 year old man with multiple myeloma .",
     "Snowball like hyperechogenic axillary lymph nodes with posterior enhancement in "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "splenomegaly": {
    "n": 20,
-   "candidates": 45,
    "samples": [
     "Spleen as seen on abdominal ultrasound. Device: Toshiba Aplio XG",
     "Splenomegaly due to mononucleosis resulting in a subcapsular hematoma",
     "Splenomegaly due to mononucleosis resulting in a subcapsular hematoma",
     "Splenomegaly due to mononucleosis resulting in a subcapsular hematoma"
-   ]
+   ],
+   "removed": 6,
+   "added": 6,
+   "before": 20
   },
   "dizziness-approach": {
    "n": 20,
-   "candidates": 35,
    "samples": [
     "MRI data showing cochlea and vestibular system",
     "Inner ear. Cochlea and vestibular system from MRI data.",
     "Illustration that appears to be CCBY",
-    "Illustration that appears to be CCBY"
-   ]
+    "vestibular schwannoma"
+   ],
+   "removed": 2,
+   "added": 2,
+   "before": 20
   },
   "headache-red-flags": {
-   "n": 20,
-   "candidates": 28,
+   "n": 19,
    "samples": [
     "Classification for tension-type headache.",
     "Illustration of a person with a headache, massaging the sides of their head.",
     "Illustration from 1870, by English physician Hubert Airy, who drew one of the fi",
     "Schematic game board for the game Headache"
-   ]
+   ],
+   "removed": 5,
+   "added": 4,
+   "before": 20
   },
   "back-pain-red-flags": {
    "n": 20,
-   "candidates": 43,
    "samples": [
     "CT Spine Imaging – Diagnostic Evaluation for Back Pain (Navi Mumbai) High-resolu",
     "Medical illustration of sciatica ; pain going down the leg from the lower back.",
     "Illustration of a man with upper back pain at various spots. Highlighted areas i",
     "Illustration of a man with upper back pain."
-   ]
+   ],
+   "removed": 5,
+   "added": 5,
+   "before": 20
   },
   "weakness-approach": {
-   "n": 20,
-   "candidates": 29,
+   "n": 9,
    "samples": [
-    "Zhongfeng, 'wind stroke' refers in Chinese nosology to stroke or cerebral infarc",
-    "Hemiparesis",
     "Facial paralysis following surgical removal of acoustic neuroma without nerve mo",
-    "Patients in Special Paralysis Ward, University Hospital 1930 University of Alber"
-   ]
+    "PROGRESSIVE PARALYSIS. BOY 12 YEARS OF AGE.",
+    "FIG. 20. FACIAL EXPRESSION IN THE TERMINAL STAGE OF GENERAL PARALYSIS. The patie",
+    "Microfilmed for preservation Subjects:"
+   ],
+   "removed": 13,
+   "added": 2,
+   "before": 20
   },
   "tremor-approach": {
-   "n": 20,
-   "candidates": 21,
+   "n": 15,
    "samples": [
     "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
     "Sagittal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasoun",
     "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound",
     "Frontal MRI four days after MRgFUS (MRI-guided high-intensity focused ultrasound"
-   ]
+   ],
+   "removed": 5,
+   "added": 0,
+   "before": 20
   },
   "chronic-fatigue": {
    "n": 20,
-   "candidates": 60,
    "samples": [
     "Fatigue limit diagram(Goodman line et al.)",
     "the diagram showing typical reversed stress cycles (sine wave) and term of fatig",
     "",
     "Sufferers of chronic fatigue syndrome experience tiredness and unrefreshing slee"
-   ]
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "insomnia": {
-   "n": 20,
-   "candidates": 45,
+   "n": 13,
    "samples": [
-    "Illustration humoristique (plume et encre de chine) montrant une Salle d’hôpital",
     "Girl with a bandage around her head in a bed, head in hands",
     "Connections of polysomnography wires on an adult patient",
-    "Polysomnography in a patient with obstructive sleep apnea"
-   ]
+    "Polysomnography in a patient with obstructive sleep apnea",
+    "Main complications of insomnia (See Wikipedia:Insomnia ). To discuss image, plea"
+   ],
+   "removed": 8,
+   "added": 1,
+   "before": 20
   },
   "resistant-hypertension": {
    "n": 20,
-   "candidates": 41,
    "samples": [
     "Quadruple therapy indicated in essential/primary resistant hypertension, censore",
-    "Automatic brachial sphygmomanometer showing grade 2 arterial hypertension (systo",
-    "Flowchart describes how increased blood pressure causes various systemic changes",
-    "Pharmacologic treatment and combination strategies"
-   ]
+    "Pharmacologic treatment and combination strategies",
+    "Simulation of an artery in systole and diastole with idea pressures",
+    "Widoczne koncentryczne włóknienie warstwy wewnętrznej naczynia krwionośnego."
+   ],
+   "removed": 7,
+   "added": 7,
+   "before": 20
   },
   "polyuria-polydipsia": {
    "n": 3,
-   "candidates": 3,
    "samples": [
     "All of my medical pictures are in the public domaine to aid nursing and medical ",
     "The patient was a 4 1/2-year-old male who looked about 2 1/2 years old at his fi",
     "A) Polyhydramnios B) Hypevolemia C) Polyuria D) Oligohydramnios E) Oliguria F) H"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 3
   },
   "haematuria-approach": {
-   "n": 7,
-   "candidates": 7,
+   "n": 20,
    "samples": [
     "Gross hematuria due to kidney trauma.",
     "Source of Hematuria by anatomic location",
     "Microphotography - sample of urine with hematuria",
     "Microscopic hematuria: Red blood cells in a urine sample seen under the microsco"
-   ]
+   ],
+   "removed": 0,
+   "added": 13,
+   "before": 7
   }
  },
- "total": 711,
+ "total": 589,
  "with_images": 40,
  "zero": [],
  "licenses": {
-  "CC BY 2.0": 26,
-  "CC BY-SA 3.0": 145,
-  "Public domain": 95,
-  "CC0": 46,
-  "CC BY 4.0": 125,
-  "CC BY 3.0": 44,
-  "CC BY-SA 4.0": 200,
-  "CC BY-SA 2.0": 25,
-  "CC BY-SA 2.5": 2,
-  "CC BY 2.5": 3
+  "CC BY-SA 3.0": 138,
+  "CC BY 3.0": 34,
+  "CC BY-SA 4.0": 187,
+  "CC0": 43,
+  "Public domain": 76,
+  "CC BY 4.0": 66,
+  "CC BY 2.0": 25,
+  "CC BY-SA 2.0": 16,
+  "CC BY-SA 2.5": 3,
+  "CC BY 2.5": 1
  },
- "elapsed_s": 354.6,
- "generated": "2026-12-26T08:34:21Z"
+ "elapsed_s": 1658.7,
+ "generated": "2026-12-26T10:53:08Z",
+ "audit": {
+  "before": 711,
+  "removed": 235,
+  "added": 113,
+  "after": 589,
+  "reasons": {
+   "art_history": 44,
+   "object_prod": 11,
+   "nonmedical": 76,
+   "place_build": 24,
+   "awareness": 3,
+   "icon_symbol": 3,
+   "animal_vet": 8,
+   "epi": 62,
+   "people_event": 3,
+   "sport_misc": 1
+  }
+ }
 }
