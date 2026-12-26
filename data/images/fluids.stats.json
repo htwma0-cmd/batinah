@@ -12,9 +12,14 @@
    ]
   },
   "hypernatraemia": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "This educational nursing infographic (from https://GoodNurse.com ) visually pres",
+    "This is a case of bronchopulmonary aspiration of calcium polystyrene sulfonate i",
+    "Kayexalate (sodium polystyrene sulfonate) is an ion exchange resin that is given",
+    "Infographic summarizing key nursing interventions for hyponatremia, including se"
+   ]
   },
   "hyperkalaemia": {
    "n": 1,
@@ -27,36 +32,50 @@
    "n": 2,
    "candidates": 2,
    "samples": [
-    "A 22 year old woman with prolonged vomiting. Hypokalaemia The following changes ",
-    "A 45 year old lady with palpitations and history of chronic renal failure Polymo"
+    "A 45 year old lady with palpitations and history of chronic renal failure Polymo",
+    "A 22 year old woman with prolonged vomiting. Hypokalaemia The following changes "
    ]
   },
   "hypocalcaemia": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Schematic rappresentation of Chvostek points.",
+    "Osso por Descalcificação – HE – 40x Legenda: 1. Canal de Volkmann 2. Canal de Ha",
+    "Osso por descalcificação – HE – 100x Legenda: 1. Canal de Havers 2. Lamelas 3.La",
+    "Osso por descalcificação – HE – 100x Legenda: 1. Canal de Havers 2. Lamelas 3.La"
+   ]
   },
   "hypercalcaemia": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 24,
+   "samples": [
+    "Low magnification micrograph of bone in hypercalcemia . H&E stain . Brown tumour",
+    "Intermediate magnification micrograph of bone in hypercalcemia . H&E stain . Bro",
+    "Very high magnification micrograph of bone in hypercalcemia . H&E stain . Brown ",
+    "High magnification micrograph of bone in hypercalcemia . H&E stain . Brown tumou"
+   ]
   },
   "hypomagnesaemia": {
-   "n": 0,
-   "candidates": 1,
-   "samples": []
+   "n": 2,
+   "candidates": 3,
+   "samples": [
+    "This nursing infographic (from https://GoodNurse.com ) provides an overview of h",
+    "A model of transport mechanisms in the distal convoluted tubule. Sodium-chloride"
+   ]
   },
   "hypophosphataemia": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "This educational infographic from GoodNurse ( https://www.GoodNurse.com ) summar",
+    "Timeline from 1975 showing the successful development of therapeutic antibodies "
+   ]
+  },
+  "metabolic-acidosis-hagma": {
    "n": 0,
    "candidates": 0,
    "samples": []
-  },
-  "metabolic-acidosis-hagma": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "Causes of high anion-gap metabolic acidosis Mnemonic \"CAT MUDPILES\": Carbon mono"
-   ]
   },
   "normal-ag-acidosis-rta": {
    "n": 0,
@@ -78,19 +97,19 @@
    ]
   },
   "respiratory-alkalosis": {
-   "n": 5,
-   "candidates": 5,
-   "samples": [
-    "Davenport diagram",
-    "علاج القُلاء التنفسي",
-    "Acid-base nomogram shows confidence bands for simple acid-base disturbances. Con",
-    "آلية الحُدوث القُلاء التَنَفُسي"
-   ]
-  },
-  "fluid-therapy": {
    "n": 0,
    "candidates": 0,
    "samples": []
+  },
+  "fluid-therapy": {
+   "n": 20,
+   "candidates": 51,
+   "samples": [
+    "Picture of my left hand and arm. Taken September 13, 2007 at Singapore Raffles H",
+    "Intravenous therapy oxcytocin pitocin in epidoral",
+    "A patient receiving an intravenous drip (Illustration)",
+    "Intravenous charge up"
+   ]
   },
   "refeeding-syndrome": {
    "n": 0,
@@ -98,18 +117,23 @@
    "samples": []
   },
   "paracetamol-overdose": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 23,
+   "samples": [
+    "Schematic of the metabolism of acetaminophen ( paracetamol ) by the hepatocyte. ",
+    "Generic paracetamol (acetaminophen for the US), Russian market, Pharmstandard Ku",
+    "Generic paracetamol (acetaminophen for the US), Russian market, Pharmstandard Ku",
+    "Generic paracetamol (acetaminophen for the US), Russian market, Pharmstandard Ku"
+   ]
   },
   "acetylcysteine": {
-   "n": 8,
-   "candidates": 8,
+   "n": 6,
+   "candidates": 6,
    "samples": [
     "Graphic illustration",
-    "Schematic of the metabolism of acetaminophen ( paracetamol ) by the hepatocyte. ",
     "Overview of the MD in the clinical and pharmacological contexts. The patients wi",
-    "Acetylcysteine Bromhexine Common cold drugs‎ Loratadine Medicine in the Philippi"
+    "Acetylcysteine Bromhexine Common cold drugs‎ Loratadine Medicine in the Philippi",
+    "Acetylcysteinamide 3D chemical structure"
    ]
   },
   "opioid-overdose": {
@@ -118,14 +142,19 @@
    "samples": [
     ": Death rate from opioid overdoses Death rates from opioid use disorders are mea",
     "Share of deaths from opioid use disorders, AND",
-    "Share of deaths from opioid use disorders, ARE",
-    "Share of deaths from opioid use disorders, RUS"
+    "Share of deaths from opioid use disorders, RUS",
+    "Share of deaths from opioid use disorders, KGZ"
    ]
   },
   "organophosphate-poisoning": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 6,
+   "candidates": 6,
+   "samples": [
+    "Chemical diagram for phosphopantothenate-cysteine (4-phospho-N-pantothenoylcyste",
+    "Chemical diagram for pyranopterin",
+    "Chemical diagram for tolvaptan phosphate",
+    "Zhang H, Wang Y, Wang Y, Li X, Wang S, Wang Z. Recent advance on carbamate-based"
+   ]
   },
   "carbon-monoxide-poisoning": {
    "n": 4,
@@ -138,51 +167,87 @@
    ]
   },
   "salicylate-poisoning": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 29,
+   "samples": [
+    "Benzyl salicylate molecule based on the diagram at [1] and drawn in en:ChemDraw ",
+    "Diagram of aspirin synthesis from salicylic acid and acetic anhydride.",
+    "Antiplatelet effect aspirin",
+    "Main symptoms of aspirin overdose (See Wikipedia:Aspirin poisoning)."
+   ]
   },
   "tricyclic-antidepressant-overdose": {
-   "n": 0,
-   "candidates": 1,
-   "samples": []
+   "n": 9,
+   "candidates": 10,
+   "samples": [
+    "QRS widening seen in a person who has overdosed on TCAs",
+    "Dr-Ing Kurt Stach, DE1211630 (1966 to Roche Diagnostics GmbH). Dr Kurt Stach, et",
+    "Chemical diagram for monometacrine",
+    "Chemical diagram for amezepine"
+   ]
   },
   "beta-blocker-ccb-overdose": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 18,
+   "candidates": 18,
+   "samples": [
+    "Ball-and-stick model of the propranolol molecule. X-ray diffraction data from H.",
+    "Space-filling model of the propranolol molecule. X-ray diffraction data from H. ",
+    "Stick model of the propranolol molecule. X-ray diffraction data from H. L. Ammon",
+    "depiction of propranolol metabolism in the liver showing candidate pharmacogenes"
+   ]
   },
   "iron-poisoning": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "Sorbifer durules, Iron(II) sulfate supplement, Egis Hungary made for the Russian",
+    "Ferrous sulfate (FeSO4) tablets are used to combat anemia, being one of the most",
+    "FesO4 (iron vitriol, ferrous sulphate) has the form of large light green crystal",
+    "The ∩-rails are more easily manufactured than the ɪ-rails, the difficulty of fil"
+   ]
   },
   "methanol-ethylene-glycol-poisoning": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Chemical diagram for ethylene glycol diethyl ether (1,2-diethoxyethane)",
+    "Chemical diagram for ethylene glycol diacetate",
+    "This conceptual locomotive using a reformed methanol fuel cell (PEM), generating",
+    "Schema der industriellen Methanolsynthese aus Synthesegas"
+   ]
   },
   "lithium-toxicity": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "Diagram of lithium cycle",
+    "a simple illustration of lithium-7. The electrons are assumed to be on a same li",
+    "Raies spectrales du Lithium",
+    "Solubility diagram of Lithium carbonate. Numeric data from: R. Abegg, F. Auerbac"
+   ]
   },
   "digoxin-toxicity": {
-   "n": 2,
-   "candidates": 2,
+   "n": 3,
+   "candidates": 3,
    "samples": [
     "This is an electrocardiogram from a woman in her 70's. This patient has had a mi",
-    "This is an electrocardiogram from a woman in her 70's. This patient has had a mi"
+    "This is an electrocardiogram from a woman in her 70's. This patient has had a mi",
+    "Oleandrin is a cardiac glycoside found in the poisonous plant oleander (Nerium o"
    ]
   },
   "cyanide-poisoning": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Hydroxocobalamin injection USP (1000 mcg/mL) is a clear red liquid which is avai",
+    "Hydroxocobalamin 1mg in 1ml ampoule for administration by injection. The liquid ",
+    "3D Ball-and-stick model of Calcium cyanide",
+    "Space-filling model of a cyanide ion showing rapid rotational disorder, as found"
+   ]
   },
   "lead-poisoning": {
    "n": 20,
-   "candidates": 27,
+   "candidates": 26,
    "samples": [
     "Identifier : leadpoisoningins00hami ( find matches ) Title : Lead poisoning in t",
     "Identifier : leadpoisoningins00hami ( find matches ) Title : Lead poisoning in t",
@@ -191,20 +256,23 @@
    ]
   },
   "alcohol-withdrawal-delirium-tremens": {
+   "n": 20,
+   "candidates": 23,
+   "samples": [
+    "Delirium tremens shaft in the cave Skalarjevo brezno, Slovenia. Photo was taken ",
+    "Delirium Tremens (bière)",
+    "Delirium tremens (belgisches Bier der Privatbrauerei Huyghe) Datum: 19.09.2012 U",
+    "A bottle of Delirium Tremens beer, with its contents poured into a glass."
+   ]
+  },
+  "snake-bite-envenomation": {
    "n": 0,
    "candidates": 0,
    "samples": []
   },
-  "snake-bite-envenomation": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "The saw-scaled viper is a venomous viper that lives in parts of the Middle-East "
-   ]
-  },
   "scorpion-sting": {
-   "n": 12,
-   "candidates": 12,
+   "n": 8,
+   "candidates": 8,
    "samples": [
     "While painful, scorpion stings are rarely fatal. The two groups most at risk for",
     "Title: Plantain shown with snake and scorpion to indicate plant is antidote for ",
@@ -213,93 +281,99 @@
    ]
   },
   "diuretic-pharmacology": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Image shows where each type of diuretic acts, and what it does.",
+    "Diagrammatic representation of candidate genes involved in the pharmacodynamics ",
+    "Diagrama que muestra en color dónde actúan diversos tipos de diuréticos",
+    "Large aggregation of calcium, proteins and starches induced by diuretic treatmen"
+   ]
   },
   "potassium-sparing-diuretics": {
+   "n": 0,
+   "candidates": 1,
+   "samples": []
+  },
+  "hf-ckd-fluid-management": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "This 28 year old woman presented with congestive heart failure secondary to her ",
+    "This patient presented with acute onset of dyspnoea. The frontal chest radiograp",
+    "End-stage chronic kidney disease with increased echogenicity, homogenous archite",
+    "A chronic progressive condition in which damage to the heart muscle affects the "
+   ]
+  },
+  "parenteral-nutrition": {
    "n": 2,
    "candidates": 2,
    "samples": [
-    "Diagrammatic representation of candidate genes involved in the pharmacodynamics ",
-    "image showing action of potassium sparing diuretics on ion channels in the renal"
-   ]
-  },
-  "hf-ckd-fluid-management": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
-  },
-  "parenteral-nutrition": {
-   "n": 4,
-   "candidates": 4,
-   "samples": [
     "Přístupové cesty PV",
-    "Image of bag of prescription lipid HPN formulation.",
-    "Intermediate magnification micrograph of periportal steatosis of the liver , als",
-    "Low magnification micrograph of periportal steatosis of the liver , also zone I "
+    "Image of bag of prescription lipid HPN formulation."
    ]
   },
   "acid-base-interpretation": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 22,
+   "samples": [
+    "Diagram of acid-base titration with stand, clamp, buret, Erlenmeyer flask, magne",
+    "Impact of arterial blood gases on alveolar ventilation",
+    "A acid-base nomograph of human serum, commonly used in physiology and medicine. ",
+    "A acid-base nomograph of human serum, commonly used in physiology and medicine. "
+   ]
   },
   "anion-osmolal-gap-guide": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Schematic diagram of plasma anion gap",
+    "Causes of high anion-gap metabolic acidosis Mnemonic \"CAT MUDPILES\": Carbon mono",
+    "Inherited calf hypertrophy since early childhood due to an undiagnosed myopathy "
+   ]
   },
   "sodium-bicarbonate": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "Ball-and-stick model of part of the crystal structure of sodium bicarbonate , Na",
+    "Sodium bicarbonate",
+    "This is page 1046 of 1052, in Volume 14 of the German illustrated encyclopedia M",
+    "File name : 10_03_000308a Binder label : Baking Title : Arm and Hammer brand. Be"
+   ]
   },
   "dialysis-indications": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 51,
+   "samples": [
+    "APD photo",
+    "Dialysis diagram",
+    "Patient receiving dialysis.",
+    "Simplified hemodialysis circuit."
+   ]
   }
  },
- "total": 87,
- "with_images": 15,
+ "total": 339,
+ "with_images": 33,
  "zero": [
-  "hypernatraemia",
-  "hypocalcaemia",
-  "hypercalcaemia",
-  "hypomagnesaemia",
-  "hypophosphataemia",
+  "metabolic-acidosis-hagma",
   "normal-ag-acidosis-rta",
   "metabolic-alkalosis",
-  "fluid-therapy",
+  "respiratory-alkalosis",
   "refeeding-syndrome",
-  "paracetamol-overdose",
-  "organophosphate-poisoning",
-  "salicylate-poisoning",
-  "tricyclic-antidepressant-overdose",
-  "beta-blocker-ccb-overdose",
-  "iron-poisoning",
-  "methanol-ethylene-glycol-poisoning",
-  "lithium-toxicity",
-  "cyanide-poisoning",
-  "alcohol-withdrawal-delirium-tremens",
-  "diuretic-pharmacology",
-  "hf-ckd-fluid-management",
-  "acid-base-interpretation",
-  "anion-osmolal-gap-guide",
-  "sodium-bicarbonate",
-  "dialysis-indications"
+  "snake-bite-envenomation",
+  "potassium-sparing-diuretics"
  ],
  "licenses": {
-  "Public domain": 17,
-  "CC BY 4.0": 26,
-  "CC BY-SA 3.0": 15,
-  "CC0": 8,
-  "CC BY-SA 4.0": 17,
-  "CC BY 3.0": 2,
-  "CC BY 2.0": 1,
-  "CC BY 2.5": 1
+  "Public domain": 99,
+  "CC BY 4.0": 52,
+  "CC BY-SA 2.0": 5,
+  "CC BY-SA 3.0": 61,
+  "CC BY-SA 4.0": 79,
+  "CC BY 3.0": 16,
+  "CC BY 2.0": 6,
+  "CC0": 21
  },
- "elapsed_s": 437.7,
- "generated": "2026-12-26T07:28:41Z"
+ "elapsed_s": 372.6,
+ "generated": "2026-12-26T08:16:10Z"
 }
