@@ -5,7 +5,7 @@
  "diseases": {
   "rheumatoid-arthritis": {
    "n": 20,
-   "candidates": 43,
+   "candidates": 56,
    "samples": [
     "X-ray of rheumatoid arthritis of the shoulder of a 28 year old woman. There are ",
     "Signs of destruction and inflammation on ultrasonography and MRI in second metac",
@@ -25,7 +25,7 @@
   },
   "systemic-sclerosis": {
    "n": 20,
-   "candidates": 55,
+   "candidates": 58,
    "samples": [
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
     "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
@@ -35,37 +35,32 @@
   },
   "sjogren-syndrome": {
    "n": 20,
-   "candidates": 24,
+   "candidates": 28,
    "samples": [
-    "Histopathologic image of focal lymphoid infiltration in the minor salivary gland",
-    "Histopathologic image of focal lymphoplasmacytic infiltration in the minor saliv",
-    "Signs and symptoms of Sjögren syndrome or \"dryness\"",
-    "A 63-year-old native American male presented with a subpleural nodule in the lin"
+    "Figure 1. Schematic representation of the pathogenetic mechanisms at the basis o",
+    "Marinesco-Sjogren Syndrome",
+    "Marinesco-Sjogren Syndrome",
+    "Marinesco-Sjogren Syndrome"
    ]
   },
   "mctd": {
-   "n": 5,
-   "candidates": 5,
-   "samples": [
-    "MCTD 3145 JND 646 2007-10-20",
-    "MCTD 3460 PND 360 2007-10-21",
-    "MCTD 4632 4632 VM 2007-10-20",
-    "MCTD 3229 JND 629 3245 JND 646 2007-10-20"
-   ]
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "ankylosing-spondylitis": {
-   "n": 20,
-   "candidates": 42,
+   "n": 12,
+   "candidates": 12,
    "samples": [
-    "Lateral Lumbar Spine X-Ray demonstrating Ankylosing spondylitis",
-    "[1] This patient with well known ankylosing spondylitis had a fall. CT at the ti",
-    "Ankylosing spondylitis of lumbosacral spine of a 52 year old lady. There is bila",
-    "Bamboo spine in a patient with ankylosing spondylitis."
+    "The blue circles indicate where ankylosing spondylitis primarily affects the spi",
+    "Cover of Leonard Trask - The wonderful invalid",
+    "The ankylosis, made by Senseiwa, with an image of the spine from Gray's Anatomy.",
+    "Le processus d'ankylose, fait par Senseiwa à partir d'une image tirée du Gray's "
    ]
   },
   "psoriatic-arthritis": {
-   "n": 10,
-   "candidates": 11,
+   "n": 13,
+   "candidates": 13,
    "samples": [
     "Magnetic resonance images of fingers: psoriatic arthritis. Shown are T1-weighted",
     "Sagittal magnetic resonance images of ankle region: psoriatic arthritis. (a) Sho",
@@ -84,33 +79,36 @@
    ]
   },
   "enteropathic-arthritis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Crusts around the ankles and feet in a patient with Crohn's disease and bowel-as",
+    "Pustules and crusts around the elbows in a patient with Crohn's disease and bowe"
+   ]
   },
   "gout": {
    "n": 20,
-   "candidates": 40,
+   "candidates": 50,
    "samples": [
     "Resolution of tophi after exposure to pegloticase. Three-dimensional dual-energy",
-    "Exhibit in the Wadsworth Atheneum - Hartford, Connecticut, USA. This work is old",
     "Gout signs: a double contour signs and b tophus. CPP signs: c linear hyperechoic",
-    "Squash prep of pasty white material that exuded from foot wound. Compensated pol"
+    "Tophaceous gout affecting the right great toe and finger interphalangeal joints.",
+    "gouty tophi on elbow of middle aged male nurse"
    ]
   },
   "cppd": {
-   "n": 8,
-   "candidates": 8,
+   "n": 20,
+   "candidates": 20,
    "samples": [
-    "Bandförmige Verkalkung Ligamentum transversum atlantis. Ansonsten wenig Manifest",
-    "Bandförmige Verkalkung Ligamentum transversum atlantis. Ansonsten wenig Manifest",
-    "So genanntes \"crowned dens syndrome\" bei einer 95 jährigen Frau: Ablagerungen vo",
-    "So genanntes \"crowned dens syndrome\" bei einer 95 jährigen Frau: Ablagerungen vo"
+    "Gout, chondrocalcinosis ultrasound",
+    "X-ray of a knee with chondrocalcinosis .",
+    "X-ray of a knee with chondrocalcinosis .",
+    "Pseudogout crystals, or calcium pyrophosphate dihydrate crystals"
    ]
   },
   "osteoarthritis": {
    "n": 20,
-   "candidates": 48,
+   "candidates": 60,
    "samples": [
     "X-ray of metacarpophalangeal osteoarthritis, 2nd finger, bilateral and right pre",
     "X-ray of metacarpophalangeal subluxation of the thumb, due to rhizarthrosis and ",
@@ -120,32 +118,35 @@
   },
   "osteoporosis": {
    "n": 20,
-   "candidates": 60,
+   "candidates": 59,
    "samples": [
     "Dual-energy X-ray absorptiometry image of femoral neck with osteoporosis. Woman ",
-    "Bone magnetic resonance imaging in a Fabry patient with severe osteoporosis: A (",
     "An illustration depicting osteoporosis.",
-    "An illustration depicting osteoporosis osteocyte."
+    "An illustration depicting osteoporosis osteocyte.",
+    "Bone structure - Osteoporosis"
    ]
   },
   "paget-disease": {
    "n": 20,
-   "candidates": 40,
+   "candidates": 42,
    "samples": [
-    "High magnification micrograph of Paget's disease of the bone . H&E stain . There",
     "Intermediate magnification micrograph of Paget's disease of the bone . H&E stain",
+    "High magnification micrograph of Paget's disease of the bone . H&E stain . There",
     "Very high magnification micrograph of Paget's disease of the bone . H&E stain . ",
-    "CT scan following bone scan in this patient shows diffuse cortical and trabecula"
+    "X-ray of mandible with Paget's disease (Reeve 71413), National Museum of Health "
    ]
   },
   "polymyalgia-rheumatica": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Polymyalgia rheumatica, man",
+    "Polimialgia reumatyczna"
+   ]
   },
   "giant-cell-arteritis": {
-   "n": 20,
-   "candidates": 35,
+   "n": 8,
+   "candidates": 8,
    "samples": [
     "Histopathology of giant cell arteritis",
     "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
@@ -184,13 +185,13 @@
    ]
   },
   "fibromyalgia": {
-   "n": 18,
-   "candidates": 18,
+   "n": 20,
+   "candidates": 26,
    "samples": [
     "Sagittal, coronal, and axial sections of regions of gray matter reduction in fib",
-    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and",
-    "Common signs and symptoms of fibromyalgia. (See Wikipedia:Fibromyalgia#Signs and",
-    "線維筋痛症の症状"
+    "The location of the nine paired tender points that comprise the 1990 American Co",
+    "線維筋痛症の症状",
+    "Figure 12. BOLD activation weighted by suggestion to reduce or increase fibromya"
    ]
   },
   "dermatomyositis-polymyositis": {
@@ -231,8 +232,8 @@
    ]
   },
   "takayasu-arteritis": {
-   "n": 10,
-   "candidates": 10,
+   "n": 11,
+   "candidates": 11,
    "samples": [
     "\"15 year-old female patient with known Takayasu arteritis presented for MRI to i",
     "Blood flow pulse wave in the central retinal artery (red) and vein (blue), measu",
@@ -251,9 +252,11 @@
    ]
   },
   "cryoglobulinemic-vasculitis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Sural nerve biopsy in a case of cryoglobulinaemic neuropathy showing vasculitis."
+   ]
   },
   "iga-vasculitis": {
    "n": 1,
@@ -277,13 +280,13 @@
    "samples": []
   },
   "erythema-nodosum": {
-   "n": 16,
-   "candidates": 16,
+   "n": 9,
+   "candidates": 9,
    "samples": [
-    "Identificatie Titel(s): Patiënten lijdend aan de huidziekte 'erythema exsudativu",
     "Erythema nodosum (red nodules) is an inflammation of the fat cells under the ski",
     "Watercolour drawing of the left arm of a woman, aged 38, said to suffer from ery",
-    "Erythema nodosum (EN) associated with systemic lupus erythematosus (SLE). Visit "
+    "Erythema nodosum (EN) associated with systemic lupus erythematosus (SLE). Visit ",
+    "L'érythème nodosum est une maladie qui provoque des bosses rouges douloureuses s"
    ]
   },
   "raynaud-phenomenon": {
@@ -297,11 +300,12 @@
    ]
   },
   "septic-arthritis": {
-   "n": 3,
-   "candidates": 3,
+   "n": 4,
+   "candidates": 4,
    "samples": [
     "For context, see: en:Hip pain",
     "Melioidosis with septic arthritis and left hip joint destruction",
+    "Septic arthritis of the ankle as seen in a 3 month old",
     "BioFix Hüftspacer aus Acryl-Knochenzement bei septischer Pfannenlockerung. Der P"
    ]
   },
@@ -326,9 +330,14 @@
    "samples": []
   },
   "hypermobility-spectrum-disorder": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 39,
+   "samples": [
+    "Hypermobility Spectrum Disorder symptom and comorbidity by body system",
+    "Beighton Score - thumb reaches forearm",
+    "A: Hyperelastic skin in a case of Ehlers-Danlos syndrome. B: Hypermobile finger ",
+    "These 3 pictures depict 4 hyper-mobility traits: the ability to put hands in the"
+   ]
   },
   "haemochromatosis-arthropathy": {
    "n": 0,
@@ -336,41 +345,36 @@
    "samples": []
   },
   "viral-arthritis": {
-   "n": 2,
-   "candidates": 2,
+   "n": 1,
+   "candidates": 1,
    "samples": [
-    "Hock enlargement (right) in a parent flock, about 12-weeks-old probably due to a",
-    "In the background, cryo-electron micrographs of purified viruses with their inne"
+    "Fifth disease, erythema infectiosum, \"slapped cheek\". It must have been parvovir"
    ]
   }
  },
- "total": 383,
- "with_images": 30,
+ "total": 394,
+ "with_images": 33,
  "zero": [
-  "enteropathic-arthritis",
-  "polymyalgia-rheumatica",
+  "mctd",
   "antisynthetase-syndrome",
   "adult-still-disease",
-  "cryoglobulinemic-vasculitis",
   "sapho-syndrome",
   "palindromic-rheumatism",
   "rs3pe-syndrome",
-  "hypermobility-spectrum-disorder",
   "haemochromatosis-arthropathy"
  ],
  "licenses": {
-  "CC BY 3.0": 15,
-  "CC BY 2.0": 26,
-  "CC0": 29,
-  "CC BY-SA 4.0": 79,
-  "Public domain": 23,
-  "CC BY-SA 3.0": 162,
-  "CC BY 4.0": 37,
-  "CC BY-SA 2.0": 7,
-  "CC BY 1.0": 2,
-  "CC BY 2.5": 3
+  "CC BY 3.0": 14,
+  "CC BY 2.0": 23,
+  "CC0": 36,
+  "CC BY-SA 4.0": 75,
+  "Public domain": 28,
+  "CC BY-SA 3.0": 170,
+  "CC BY 4.0": 38,
+  "CC BY-SA 2.0": 3,
+  "CC BY 2.5": 5,
+  "CC BY 1.0": 2
  },
- "elapsed_s": 569.4,
- "generated": "2026-12-26T07:01:24Z",
- "cleaned": "2026-12-26T07:02:38Z"
+ "elapsed_s": 320.0,
+ "generated": "2026-12-26T07:47:02Z"
 }
