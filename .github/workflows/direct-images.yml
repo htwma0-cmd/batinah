@@ -1,0 +1,91 @@
+name: direct-images
+
+on:
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: 'Space-separated section ids (e.g. "fluids renal")'
+        required: true
+        default: 'fluids'
+      mode:
+        description: 'audit (classify only) or repair (search + replace)'
+        required: true
+        default: 'repair'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: direct-images
+  cancel-in-progress: false
+
+jobs:
+  direct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Direct-image audit / repair
+        env:
+          SECTIONS: ${{ github.event.inputs.sections }}
+          MODE: ${{ github.event.inputs.mode }}
+          BATINAH_IMG_WORKERS: '2'
+          BATINAH_DIRECT_GAP: '0.9'
+          BATINAH_DIRECT_QUERIES: '6'
+        run: |
+          set -e
+          SECS="${SECTIONS:-fluids}"
+          MODE="${MODE:-repair}"
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pushretry() {
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then return 0; fi
+              sleep 8
+            done
+            return 1
+          }
+          for sid in $SECS; do
+            echo "=== $sid ($MODE) ==="
+            if [ "$MODE" = "audit" ]; then
+              BATINAH_DIRECT_MODE=audit python3 scripts/direct_images.py "$sid"
+              git add "data/images/_direct_audit.json"
+            else
+              python3 scripts/direct_images.py "$sid"
+              git add "data/images/$sid.json" "data/images/$sid.stats.json" "data/images/_direct_audit.json"
+            fi
+            if ! git diff --cached --quiet; then
+              git commit -m "images direct standard ($MODE): $sid"
+              pushretry
+            fi
+          done
+      - name: Bump service worker version
+        if: ${{ github.event.inputs.mode != 'audit' }}
+        run: |
+          python3 - <<'PY'
+          import re
+          s = open('sw.js', encoding='utf-8').read()
+          m = re.search(r"var VER = 'batinah-shell-v(\d+)\.(\d+)\.(\d+)'", s)
+          if m:
+              nv = 'batinah-shell-v%s.%s.%d' % (m.group(1), m.group(2), int(m.group(3)) + 1)
+              s = re.sub(r"var VER = '[^']+';", "var VER = '%s';" % nv, s, count=1)
+              open('sw.js', 'w', encoding='utf-8').write(s)
+              print('sw ->', nv)
+          PY
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m "sw: bump after direct-image pass"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then break; fi
+              sleep 8
+            done
+          fi

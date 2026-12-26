@@ -1,6 +1,6 @@
-/* Batinah 3D engine. WebGL2, one pinned ESM import, on-demand rendering.
+/* Batinah 3D engine. WebGL2, local vendored three.js r170 (offline), on-demand rendering.
    World units are centimetres: +x patient's left, +y up, +z front. */
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js';
+import * as THREE from './vendor/three.module.min.js';
 
 export const VERSION = '1.0.0';
 const MAXS = 6;            // lesion spots per part
