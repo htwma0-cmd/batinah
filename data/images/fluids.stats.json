@@ -1,0 +1,305 @@
+{
+ "section": "fluids",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "hyponatraemia": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Causes of hyponatraemia: Hyponatraemia Dehydration Urinary Na+ Oedematous Renal ",
+    "Osmotic demyelination syndrome mechanism"
+   ]
+  },
+  "hypernatraemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hyperkalaemia": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "A 58 year old man on haemodialysis presents with profound weakness after a weeke"
+   ]
+  },
+  "hypokalaemia": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "A 22 year old woman with prolonged vomiting. Hypokalaemia The following changes ",
+    "A 45 year old lady with palpitations and history of chronic renal failure Polymo"
+   ]
+  },
+  "hypocalcaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypercalcaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypomagnesaemia": {
+   "n": 0,
+   "candidates": 1,
+   "samples": []
+  },
+  "hypophosphataemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "metabolic-acidosis-hagma": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Causes of high anion-gap metabolic acidosis Mnemonic \"CAT MUDPILES\": Carbon mono"
+   ]
+  },
+  "normal-ag-acidosis-rta": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "metabolic-alkalosis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "respiratory-acidosis": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    ":4 month old previously healthy male presents with respiratory distress. He had ",
+    "General symptoms of acidosis. (See also Wikipedia:Acidosis ). These usually acco",
+    "Major symptoms of mitochondrial complex I deficiency are Leigh syndrome, seizure"
+   ]
+  },
+  "respiratory-alkalosis": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "Davenport diagram",
+    "علاج القُلاء التنفسي",
+    "Acid-base nomogram shows confidence bands for simple acid-base disturbances. Con",
+    "آلية الحُدوث القُلاء التَنَفُسي"
+   ]
+  },
+  "fluid-therapy": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "refeeding-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "paracetamol-overdose": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acetylcysteine": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Graphic illustration",
+    "Schematic of the metabolism of acetaminophen ( paracetamol ) by the hepatocyte. ",
+    "Overview of the MD in the clinical and pharmacological contexts. The patients wi",
+    "Acetylcysteine Bromhexine Common cold drugs‎ Loratadine Medicine in the Philippi"
+   ]
+  },
+  "opioid-overdose": {
+   "n": 20,
+   "candidates": 36,
+   "samples": [
+    ": Death rate from opioid overdoses Death rates from opioid use disorders are mea",
+    "Share of deaths from opioid use disorders, AND",
+    "Share of deaths from opioid use disorders, ARE",
+    "Share of deaths from opioid use disorders, RUS"
+   ]
+  },
+  "organophosphate-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "carbon-monoxide-poisoning": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Generator safety label from the United States",
+    "Generator safety label from the United States",
+    "Symptoms of carbon monoxide poisoning",
+    "Symptoms and risks of carbon monoxide acute poisoning."
+   ]
+  },
+  "salicylate-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "tricyclic-antidepressant-overdose": {
+   "n": 0,
+   "candidates": 1,
+   "samples": []
+  },
+  "beta-blocker-ccb-overdose": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "iron-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "methanol-ethylene-glycol-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "lithium-toxicity": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "digoxin-toxicity": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "This is an electrocardiogram from a woman in her 70's. This patient has had a mi",
+    "This is an electrocardiogram from a woman in her 70's. This patient has had a mi"
+   ]
+  },
+  "cyanide-poisoning": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "lead-poisoning": {
+   "n": 20,
+   "candidates": 27,
+   "samples": [
+    "Identifier : leadpoisoningins00hami ( find matches ) Title : Lead poisoning in t",
+    "Identifier : leadpoisoningins00hami ( find matches ) Title : Lead poisoning in t",
+    "Identifier : leadpoisoningins00hami ( find matches ) Title : Lead poisoning in t",
+    "Dense metaphyseal lines from lead poisoning"
+   ]
+  },
+  "alcohol-withdrawal-delirium-tremens": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "snake-bite-envenomation": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "The saw-scaled viper is a venomous viper that lives in parts of the Middle-East "
+   ]
+  },
+  "scorpion-sting": {
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "While painful, scorpion stings are rarely fatal. The two groups most at risk for",
+    "Title: Plantain shown with snake and scorpion to indicate plant is antidote for ",
+    "Scorpion anatomy labelled on image of Cheloctonus jonesii.jpg 1 = Cephalothorax ",
+    "From Lankester , Journ. Linn. Soc. Drawing from life of the Italian scorpion Eus"
+   ]
+  },
+  "diuretic-pharmacology": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "potassium-sparing-diuretics": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Diagrammatic representation of candidate genes involved in the pharmacodynamics ",
+    "image showing action of potassium sparing diuretics on ion channels in the renal"
+   ]
+  },
+  "hf-ckd-fluid-management": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "parenteral-nutrition": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Přístupové cesty PV",
+    "Image of bag of prescription lipid HPN formulation.",
+    "Intermediate magnification micrograph of periportal steatosis of the liver , als",
+    "Low magnification micrograph of periportal steatosis of the liver , also zone I "
+   ]
+  },
+  "acid-base-interpretation": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "anion-osmolal-gap-guide": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "sodium-bicarbonate": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "dialysis-indications": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  }
+ },
+ "total": 87,
+ "with_images": 15,
+ "zero": [
+  "hypernatraemia",
+  "hypocalcaemia",
+  "hypercalcaemia",
+  "hypomagnesaemia",
+  "hypophosphataemia",
+  "normal-ag-acidosis-rta",
+  "metabolic-alkalosis",
+  "fluid-therapy",
+  "refeeding-syndrome",
+  "paracetamol-overdose",
+  "organophosphate-poisoning",
+  "salicylate-poisoning",
+  "tricyclic-antidepressant-overdose",
+  "beta-blocker-ccb-overdose",
+  "iron-poisoning",
+  "methanol-ethylene-glycol-poisoning",
+  "lithium-toxicity",
+  "cyanide-poisoning",
+  "alcohol-withdrawal-delirium-tremens",
+  "diuretic-pharmacology",
+  "hf-ckd-fluid-management",
+  "acid-base-interpretation",
+  "anion-osmolal-gap-guide",
+  "sodium-bicarbonate",
+  "dialysis-indications"
+ ],
+ "licenses": {
+  "Public domain": 17,
+  "CC BY 4.0": 26,
+  "CC BY-SA 3.0": 15,
+  "CC0": 8,
+  "CC BY-SA 4.0": 17,
+  "CC BY 3.0": 2,
+  "CC BY 2.0": 1,
+  "CC BY 2.5": 1
+ },
+ "elapsed_s": 437.7,
+ "generated": "2026-12-26T07:28:41Z"
+}
