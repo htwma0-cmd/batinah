@@ -43,7 +43,7 @@
    "before": 2
   },
   "hypocalcaemia": {
-   "n": 4,
+   "n": 8,
    "samples": [
     "Schematic rappresentation of Chvostek points.",
     "Osso por Descalcificação – HE – 40x Legenda: 1. Canal de Volkmann 2. Canal de Ha",
@@ -67,7 +67,7 @@
    "before": 20
   },
   "hypomagnesaemia": {
-   "n": 1,
+   "n": 3,
    "samples": [
     "A model of transport mechanisms in the distal convoluted tubule. Sodium-chloride"
    ],
@@ -83,7 +83,7 @@
    "before": 2
   },
   "metabolic-acidosis-hagma": {
-   "n": 0,
+   "n": 4,
    "samples": [],
    "removed": 0,
    "added": 0,
@@ -97,14 +97,14 @@
    "before": 0
   },
   "metabolic-alkalosis": {
-   "n": 0,
+   "n": 1,
    "samples": [],
    "removed": 0,
    "added": 0,
    "before": 0
   },
   "respiratory-acidosis": {
-   "n": 3,
+   "n": 4,
    "samples": [
     ":4 month old previously healthy male presents with respiratory distress. He had ",
     "General symptoms of acidosis. (See also Wikipedia:Acidosis ). These usually acco",
@@ -115,7 +115,7 @@
    "before": 3
   },
   "respiratory-alkalosis": {
-   "n": 1,
+   "n": 4,
    "samples": [
     "Davenport diagram"
    ],
@@ -155,7 +155,7 @@
    "before": 20
   },
   "acetylcysteine": {
-   "n": 1,
+   "n": 3,
    "samples": [
     "Overview of the MD in the clinical and pharmacological contexts. The patients wi"
    ],
@@ -164,7 +164,7 @@
    "before": 6
   },
   "opioid-overdose": {
-   "n": 6,
+   "n": 8,
    "samples": [
     "US yearly opioid overdose deaths involving psychostimulants",
     "US yearly opioid overdose deaths involving cocaine",
@@ -176,7 +176,7 @@
    "before": 20
   },
   "organophosphate-poisoning": {
-   "n": 4,
+   "n": 8,
    "samples": [
     "Chemical diagram for phosphopantothenate-cysteine (4-phospho-N-pantothenoylcyste",
     "Chemical diagram for pyranopterin",
@@ -188,7 +188,7 @@
    "before": 6
   },
   "carbon-monoxide-poisoning": {
-   "n": 3,
+   "n": 4,
    "samples": [
     "Generator safety label from the United States",
     "Symptoms of carbon monoxide poisoning",
@@ -256,7 +256,7 @@
    "before": 10
   },
   "lithium-toxicity": {
-   "n": 6,
+   "n": 7,
    "samples": [
     "Diagram of lithium cycle",
     "a simple illustration of lithium-7. The electrons are assumed to be on a same li",
@@ -268,7 +268,7 @@
    "before": 9
   },
   "digoxin-toxicity": {
-   "n": 3,
+   "n": 11,
    "samples": [
     "This is an electrocardiogram from a woman in her 70's. This patient has had a mi",
     "This is an electrocardiogram from a woman in her 70's. This patient has had a mi",
@@ -279,7 +279,7 @@
    "before": 3
   },
   "cyanide-poisoning": {
-   "n": 3,
+   "n": 5,
    "samples": [
     "Hydroxocobalamin injection USP (1000 mcg/mL) is a clear red liquid which is avai",
     "Hydroxocobalamin 1mg in 1ml ampoule for administration by injection. The liquid ",
@@ -407,13 +407,11 @@
    "before": 20
   }
  },
- "total": 222,
- "with_images": 31,
+ "total": 257,
+ "with_images": 33,
  "zero": [
   "hypophosphataemia",
-  "metabolic-acidosis-hagma",
   "normal-ag-acidosis-rta",
-  "metabolic-alkalosis",
   "refeeding-syndrome",
   "snake-bite-envenomation",
   "scorpion-sting",
@@ -430,8 +428,8 @@
   "CC BY 2.0": 3,
   "CC0": 15
  },
- "elapsed_s": 1820.8,
- "generated": "2026-12-26T15:24:22Z",
+ "elapsed_s": 0.1,
+ "generated": "2026-12-26T19:49:56Z",
  "audit": {
   "before": 339,
   "removed": 136,
@@ -452,11 +450,12 @@
   "target": 10,
   "diseases_total": 40,
   "diseases_below_target_before": 38,
-  "diseases_improved_to_target": 0,
-  "diseases_still_below_target": 38,
+  "diseases_improved_to_target": 1,
+  "diseases_still_below_target": 37,
   "images_direct_before": 37,
-  "images_direct_after": 37,
-  "images_total": 222,
+  "images_direct_after": 72,
+  "images_total": 257,
+  "last_source": "openi",
   "per_disease": {
    "hyponatraemia": {
     "n_before": 2,
@@ -465,7 +464,7 @@
     "direct_after": 0,
     "related_after": 2,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hypernatraemia": {
     "n_before": 2,
@@ -474,7 +473,7 @@
     "direct_after": 1,
     "related_after": 1,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hyperkalaemia": {
     "n_before": 1,
@@ -483,7 +482,7 @@
     "direct_after": 1,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hypokalaemia": {
     "n_before": 2,
@@ -492,16 +491,16 @@
     "direct_after": 1,
     "related_after": 1,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hypocalcaemia": {
     "n_before": 4,
     "direct_before": 0,
-    "n_after": 4,
-    "direct_after": 0,
+    "n_after": 8,
+    "direct_after": 4,
     "related_after": 4,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 4,
+    "added_related": 0
    },
    "hypercalcaemia": {
     "n_before": 20,
@@ -510,16 +509,16 @@
     "direct_after": 13,
     "related_after": 7,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hypomagnesaemia": {
     "n_before": 1,
     "direct_before": 0,
-    "n_after": 1,
-    "direct_after": 0,
+    "n_after": 3,
+    "direct_after": 2,
     "related_after": 1,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 2,
+    "added_related": 0
    },
    "hypophosphataemia": {
     "n_before": 0,
@@ -528,16 +527,16 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "metabolic-acidosis-hagma": {
     "n_before": 0,
     "direct_before": 0,
-    "n_after": 0,
-    "direct_after": 0,
+    "n_after": 4,
+    "direct_after": 4,
     "related_after": 0,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 4,
+    "added_related": 0
    },
    "normal-ag-acidosis-rta": {
     "n_before": 0,
@@ -546,34 +545,34 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "metabolic-alkalosis": {
     "n_before": 0,
     "direct_before": 0,
-    "n_after": 0,
-    "direct_after": 0,
+    "n_after": 1,
+    "direct_after": 1,
     "related_after": 0,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 1,
+    "added_related": 0
    },
    "respiratory-acidosis": {
     "n_before": 3,
     "direct_before": 0,
-    "n_after": 3,
-    "direct_after": 0,
+    "n_after": 4,
+    "direct_after": 1,
     "related_after": 3,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 1,
+    "added_related": 0
    },
    "respiratory-alkalosis": {
     "n_before": 1,
     "direct_before": 0,
-    "n_after": 1,
-    "direct_after": 0,
+    "n_after": 4,
+    "direct_after": 3,
     "related_after": 1,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 3,
+    "added_related": 0
    },
    "fluid-therapy": {
     "n_before": 20,
@@ -582,7 +581,7 @@
     "direct_after": 0,
     "related_after": 20,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "refeeding-syndrome": {
     "n_before": 0,
@@ -591,7 +590,7 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "paracetamol-overdose": {
     "n_before": 18,
@@ -600,43 +599,43 @@
     "direct_after": 1,
     "related_after": 17,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "acetylcysteine": {
     "n_before": 1,
     "direct_before": 0,
-    "n_after": 1,
-    "direct_after": 0,
+    "n_after": 3,
+    "direct_after": 2,
     "related_after": 1,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 2,
+    "added_related": 0
    },
    "opioid-overdose": {
     "n_before": 6,
     "direct_before": 0,
-    "n_after": 6,
-    "direct_after": 0,
+    "n_after": 8,
+    "direct_after": 2,
     "related_after": 6,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 2,
+    "added_related": 0
    },
    "organophosphate-poisoning": {
     "n_before": 4,
     "direct_before": 0,
-    "n_after": 4,
-    "direct_after": 0,
+    "n_after": 8,
+    "direct_after": 4,
     "related_after": 4,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 4,
+    "added_related": 0
    },
    "carbon-monoxide-poisoning": {
     "n_before": 3,
     "direct_before": 0,
-    "n_after": 3,
-    "direct_after": 0,
+    "n_after": 4,
+    "direct_after": 1,
     "related_after": 3,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 1,
+    "added_related": 0
    },
    "salicylate-poisoning": {
     "n_before": 12,
@@ -645,7 +644,7 @@
     "direct_after": 0,
     "related_after": 12,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "tricyclic-antidepressant-overdose": {
     "n_before": 7,
@@ -654,7 +653,7 @@
     "direct_after": 1,
     "related_after": 6,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "beta-blocker-ccb-overdose": {
     "n_before": 11,
@@ -663,7 +662,7 @@
     "direct_after": 0,
     "related_after": 11,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "iron-poisoning": {
     "n_before": 1,
@@ -672,7 +671,7 @@
     "direct_after": 1,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "methanol-ethylene-glycol-poisoning": {
     "n_before": 8,
@@ -681,34 +680,34 @@
     "direct_after": 0,
     "related_after": 8,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "lithium-toxicity": {
     "n_before": 6,
     "direct_before": 0,
-    "n_after": 6,
-    "direct_after": 0,
+    "n_after": 7,
+    "direct_after": 1,
     "related_after": 6,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 1,
+    "added_related": 0
    },
    "digoxin-toxicity": {
     "n_before": 3,
     "direct_before": 2,
-    "n_after": 3,
-    "direct_after": 2,
+    "n_after": 11,
+    "direct_after": 10,
     "related_after": 1,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 8,
+    "added_related": 0
    },
    "cyanide-poisoning": {
     "n_before": 3,
     "direct_before": 0,
-    "n_after": 3,
-    "direct_after": 0,
+    "n_after": 5,
+    "direct_after": 2,
     "related_after": 3,
-    "added_direct": 0,
-    "removed_related": 0
+    "added_direct": 2,
+    "added_related": 0
    },
    "lead-poisoning": {
     "n_before": 15,
@@ -717,7 +716,7 @@
     "direct_after": 2,
     "related_after": 13,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "alcohol-withdrawal-delirium-tremens": {
     "n_before": 2,
@@ -726,7 +725,7 @@
     "direct_after": 0,
     "related_after": 2,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "snake-bite-envenomation": {
     "n_before": 0,
@@ -735,7 +734,7 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "scorpion-sting": {
     "n_before": 0,
@@ -744,7 +743,7 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "diuretic-pharmacology": {
     "n_before": 8,
@@ -753,7 +752,7 @@
     "direct_after": 1,
     "related_after": 7,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "potassium-sparing-diuretics": {
     "n_before": 0,
@@ -762,7 +761,7 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "hf-ckd-fluid-management": {
     "n_before": 20,
@@ -771,7 +770,7 @@
     "direct_after": 10,
     "related_after": 10,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "parenteral-nutrition": {
     "n_before": 0,
@@ -780,7 +779,7 @@
     "direct_after": 0,
     "related_after": 0,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "acid-base-interpretation": {
     "n_before": 15,
@@ -789,7 +788,7 @@
     "direct_after": 0,
     "related_after": 15,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "anion-osmolal-gap-guide": {
     "n_before": 2,
@@ -798,7 +797,7 @@
     "direct_after": 1,
     "related_after": 1,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "sodium-bicarbonate": {
     "n_before": 1,
@@ -807,7 +806,7 @@
     "direct_after": 0,
     "related_after": 1,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    },
    "dialysis-indications": {
     "n_before": 20,
@@ -816,8 +815,12 @@
     "direct_after": 2,
     "related_after": 18,
     "added_direct": 0,
-    "removed_related": 0
+    "added_related": 0
    }
   }
+ },
+ "sources": {
+  "wikimedia": 222,
+  "openi": 35
  }
 }

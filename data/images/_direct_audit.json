@@ -5,13 +5,13 @@
  "sections": {
   "fluids": {
    "diseases": 40,
-   "images": 222,
+   "images": 257,
    "direct_before": 37,
-   "direct_after": 37,
+   "direct_after": 72,
    "related_after": 185,
    "below10_before": 38,
-   "improved": 0,
-   "still_below": 38,
+   "improved": 1,
+   "still_below": 37,
    "still_below_ids": [
     "hyponatraemia",
     "hypernatraemia",
@@ -38,7 +38,6 @@
     "iron-poisoning",
     "methanol-ethylene-glycol-poisoning",
     "lithium-toxicity",
-    "digoxin-toxicity",
     "cyanide-poisoning",
     "lead-poisoning",
     "alcohol-withdrawal-delirium-tremens",
@@ -52,37 +51,38 @@
     "sodium-bicarbonate",
     "dialysis-indications"
    ],
-   "added_direct": 0,
+   "added_direct": 35,
+   "added_related": 0,
    "removed_related": 0,
    "per_disease_direct_after": {
     "hyponatraemia": 0,
     "hypernatraemia": 1,
     "hyperkalaemia": 1,
     "hypokalaemia": 1,
-    "hypocalcaemia": 0,
+    "hypocalcaemia": 4,
     "hypercalcaemia": 13,
-    "hypomagnesaemia": 0,
+    "hypomagnesaemia": 2,
     "hypophosphataemia": 0,
-    "metabolic-acidosis-hagma": 0,
+    "metabolic-acidosis-hagma": 4,
     "normal-ag-acidosis-rta": 0,
-    "metabolic-alkalosis": 0,
-    "respiratory-acidosis": 0,
-    "respiratory-alkalosis": 0,
+    "metabolic-alkalosis": 1,
+    "respiratory-acidosis": 1,
+    "respiratory-alkalosis": 3,
     "fluid-therapy": 0,
     "refeeding-syndrome": 0,
     "paracetamol-overdose": 1,
-    "acetylcysteine": 0,
-    "opioid-overdose": 0,
-    "organophosphate-poisoning": 0,
-    "carbon-monoxide-poisoning": 0,
+    "acetylcysteine": 2,
+    "opioid-overdose": 2,
+    "organophosphate-poisoning": 4,
+    "carbon-monoxide-poisoning": 1,
     "salicylate-poisoning": 0,
     "tricyclic-antidepressant-overdose": 1,
     "beta-blocker-ccb-overdose": 0,
     "iron-poisoning": 1,
     "methanol-ethylene-glycol-poisoning": 0,
-    "lithium-toxicity": 0,
-    "digoxin-toxicity": 2,
-    "cyanide-poisoning": 0,
+    "lithium-toxicity": 1,
+    "digoxin-toxicity": 10,
+    "cyanide-poisoning": 2,
     "lead-poisoning": 2,
     "alcohol-withdrawal-delirium-tremens": 0,
     "snake-bite-envenomation": 0,
@@ -96,8 +96,73 @@
     "sodium-bicarbonate": 0,
     "dialysis-indications": 2
    },
-   "samples_added": [],
-   "samples_removed": []
+   "samples_added": [
+    {
+     "disease": "hypocalcaemia",
+     "caption": "A summary of mechanisms for increased risk of hypocalcaemia with denosumab in patients wit",
+     "source": "openi"
+    },
+    {
+     "disease": "hypocalcaemia",
+     "caption": "Computed tomography on admission (panel A) and 2 weeks later (panel B). White arrows indic",
+     "source": "openi"
+    },
+    {
+     "disease": "hypocalcaemia",
+     "caption": "Two-dimensional echocardiogram showing evidence of dilated cardiomyopathy",
+     "source": "openi"
+    },
+    {
+     "disease": "hypocalcaemia",
+     "caption": "Showing evidence of basal ganglia calcifications in noncontrast computed tomography of the",
+     "source": "openi"
+    },
+    {
+     "disease": "hypomagnesaemia",
+     "caption": "a MRI (axial), FLAIR sequence showing hyperintesity at left cerebellum. b MRI (axial), FLA",
+     "source": "openi"
+    },
+    {
+     "disease": "hypomagnesaemia",
+     "caption": "Imaging of renal tract in the proband. a. Plain abdominal radiograph showing bilateral nep",
+     "source": "openi"
+    },
+    {
+     "disease": "metabolic-acidosis-hagma",
+     "caption": "Right femoral pathological fracture",
+     "source": "openi"
+    },
+    {
+     "disease": "metabolic-acidosis-hagma",
+     "caption": "reduced bone density, loosers zones, and pathological fracture compatible with osteomalaci",
+     "source": "openi"
+    },
+    {
+     "disease": "metabolic-acidosis-hagma",
+     "caption": "X ray lumbosacral spine showing diffuse osteosclerosis",
+     "source": "openi"
+    },
+    {
+     "disease": "metabolic-acidosis-hagma",
+     "caption": "X ray lumbosacral spine showing diffuse osteosclerosis",
+     "source": "openi"
+    },
+    {
+     "disease": "metabolic-alkalosis",
+     "caption": "Radiologic and histologic findings characteristic of the patient's diagnosis of megacystis",
+     "source": "openi"
+    },
+    {
+     "disease": "respiratory-acidosis",
+     "caption": "Pedigrees and radiological features. A: Pedigrees and electropherograms of the MTO1 genomi",
+     "source": "openi"
+    }
+   ],
+   "sources": {
+    "wikimedia": 222,
+    "openi": 35
+   },
+   "last_source": "openi"
   },
   "renal": {
    "diseases": 60,
@@ -1342,5 +1407,5 @@
    "samples_removed": []
   }
  },
- "updated": "2026-12-26T15:34:57Z"
+ "updated": "2026-12-26T19:49:56Z"
 }
