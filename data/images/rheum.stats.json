@@ -1,0 +1,370 @@
+{
+ "section": "rheum",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "rheumatoid-arthritis": {
+   "n": 20,
+   "candidates": 43,
+   "samples": [
+    "X-ray of rheumatoid arthritis of the shoulder of a 28 year old woman. There are ",
+    "Signs of destruction and inflammation on ultrasonography and MRI in second metac",
+    "X-ray of right fourth proximal interphalangeal (PIP) joint with bone erosions by",
+    "X-ray of the wrist of a then 58 year old woman with rheumatoid arthritis , showi"
+   ]
+  },
+  "sle": {
+   "n": 20,
+   "candidates": 43,
+   "samples": [
+    "Intermediate magnification micrograph of histomorphologic changes in a lymph nod",
+    "High magnification micrograph of histomorphologic changes in a lymph node due to",
+    "Very high magnification micrograph of histomorphologic changes in a lymph node d",
+    "Manifestations cérébrales d'un lupus érythémateux systémique"
+   ]
+  },
+  "systemic-sclerosis": {
+   "n": 20,
+   "candidates": 58,
+   "samples": [
+    "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
+    "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
+    "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a",
+    "Systemic sclerosis HRCT image. Provided as-is. Please feel free to categorise, a"
+   ]
+  },
+  "sjogren-syndrome": {
+   "n": 20,
+   "candidates": 24,
+   "samples": [
+    "Histopathologic image of focal lymphoid infiltration in the minor salivary gland",
+    "Histopathologic image of focal lymphoplasmacytic infiltration in the minor saliv",
+    "Signs and symptoms of Sjögren syndrome or \"dryness\"",
+    "A 63-year-old native American male presented with a subpleural nodule in the lin"
+   ]
+  },
+  "mctd": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Mixed Connective Tissue Disease (MCTD) Awareness Ribbon"
+   ]
+  },
+  "ankylosing-spondylitis": {
+   "n": 20,
+   "candidates": 42,
+   "samples": [
+    "Lateral Lumbar Spine X-Ray demonstrating Ankylosing spondylitis",
+    "[1] This patient with well known ankylosing spondylitis had a fall. CT at the ti",
+    "Ankylosing spondylitis of lumbosacral spine of a 52 year old lady. There is bila",
+    "Bamboo spine in a patient with ankylosing spondylitis."
+   ]
+  },
+  "psoriatic-arthritis": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Magnetic resonance images of fingers: psoriatic arthritis. Shown are T1-weighted",
+    "Sagittal magnetic resonance images of ankle region: psoriatic arthritis. (a) Sho",
+    "Magnetic resonance image of index finger: psoriatic arthritis (mutilans form). S",
+    "Magnetic resonance images of fingers: psoriatic arthritis with dactylitis due to"
+   ]
+  },
+  "reactive-arthritis": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "La kératodermie blennorrhagicum est le principal symptôme de l'arthrite réactive",
+    "A differential diagnosis revealed that the rash on the bottom of this individual",
+    "",
+    "Reiter's Syndrome. Ueber eine bisher unerkannte spirochateniafekkon. [Spirochaet"
+   ]
+  },
+  "enteropathic-arthritis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "gout": {
+   "n": 20,
+   "candidates": 50,
+   "samples": [
+    "Resolution of tophi after exposure to pegloticase. Three-dimensional dual-energy",
+    "Gout signs: a double contour signs and b tophus. CPP signs: c linear hyperechoic",
+    "Tophaceous gout affecting the right great toe and finger interphalangeal joints.",
+    "gouty tophi on elbow of middle aged male nurse"
+   ]
+  },
+  "cppd": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Calcium pyrophosphate dihydrate crystals without (left) and with (right) condens",
+    "Calcium pyrophosphate dihydrate crystals without (left) and with (right) condens"
+   ]
+  },
+  "osteoarthritis": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "Bilateral joint space narrowing and osteophytes in varus knees with osteoarthrit",
+    "Fig. 2. Morphological characterization of synovial multinucleated giant cell sub",
+    "Additional File 1. Morphological multinucleated giant cell foam subtype and CD68",
+    "Figure 1 Synovial joint architecture and stressors contributing to osteoarthriti"
+   ]
+  },
+  "osteoporosis": {
+   "n": 20,
+   "candidates": 60,
+   "samples": [
+    "Dual-energy X-ray absorptiometry image of femoral neck with osteoporosis. Woman ",
+    "Bone magnetic resonance imaging in a Fabry patient with severe osteoporosis: A (",
+    "An illustration depicting osteoporosis.",
+    "An illustration depicting osteoporosis osteocyte."
+   ]
+  },
+  "paget-disease": {
+   "n": 20,
+   "candidates": 42,
+   "samples": [
+    "Intermediate magnification micrograph of Paget's disease of the bone . H&E stain",
+    "High magnification micrograph of Paget's disease of the bone . H&E stain . There",
+    "Very high magnification micrograph of Paget's disease of the bone . H&E stain . ",
+    "X-ray of mandible with Paget's disease (Reeve 71413), National Museum of Health "
+   ]
+  },
+  "polymyalgia-rheumatica": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Polimialgia reumatyczna"
+   ]
+  },
+  "giant-cell-arteritis": {
+   "n": 20,
+   "candidates": 35,
+   "samples": [
+    "Histopathology of giant cell arteritis",
+    "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
+    "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
+    "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a"
+   ]
+  },
+  "antiphospholipid-syndrome": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "Venous blood clots in legs due to Antiphospholipid syndrome.",
+    "Figure 1 Summary of antiphospholipid syndrome pathogenesis and biologics treatme",
+    "Very high magnification micrograph of thrombotic microangiopathy , abbreviated T",
+    "Very high magnification micrograph of acute thrombotic microangiopathy , abbrevi"
+   ]
+  },
+  "behcet-disease": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Principali manifestazioni cliniche della Sindrome di Behçet",
+    "Magnetic resonance venogram demonstrating occlusion of the left sigmoid and tran",
+    "Axial section computed tomography scan demonstrating hyperdensity in the left si",
+    "Abdominal computed tomographic scan showing a common iliac vein thrombosis."
+   ]
+  },
+  "anca-vasculitis": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Case series detailing the misdiagnosis of ANCA-associated vasculitis in patients",
+    "\"a Schematic cross-sectional illustration of abdominal segments with thin films ",
+    "Intermediate magnification micrograph of Granulomatosis with polyangiitis and AN",
+    "Very high magnification micrograph of Granulomatosis with polyangiitis and ANCA-"
+   ]
+  },
+  "fibromyalgia": {
+   "n": 20,
+   "candidates": 28,
+   "samples": [
+    "Sagittal, coronal, and axial sections of regions of gray matter reduction in fib",
+    "線維筋痛症の症状",
+    "Figure 12. BOLD activation weighted by suggestion to reduce or increase fibromya",
+    "線維筋痛症の症状"
+   ]
+  },
+  "dermatomyositis-polymyositis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Die Graphik (sog. disease tile) dient der epidemiologischen Information. Die dar"
+   ]
+  },
+  "antisynthetase-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "adult-still-disease": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "relapsing-polychondritis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Ear inflammation with sparing of ear lobe in a person with relapsing polychondri"
+   ]
+  },
+  "igg4-related-disease": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Low power view of IgG4-related prostatitis . The prostatic stroma shows a dense ",
+    "IgG4-assoziierte Autoimmunerkrankung: Organbeteiligung. Deutsche Legende. Für da",
+    "IgG4-related orbital inflammatory lesions: Swelling of the left superior and lat",
+    "IgG4-related orbital inflammatory lesions: Bilateral supraorbital nerve enlargem"
+   ]
+  },
+  "takayasu-arteritis": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "\"15 year-old female patient with known Takayasu arteritis presented for MRI to i",
+    "Blood flow pulse wave in the central retinal artery (red) and vein (blue), measu",
+    "DSA (AP/oblique) from right ICA injections confirms aneurysm of the distal A1 AC",
+    "A case of vasculitis on legs"
+   ]
+  },
+  "polyarteritis-nodosa": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Microscopic skin biopsy sample, stained with hematoxylin/eosin. The figures at d",
+    "Nodular lesion seen in a case of cutaneous polyarteritis nodosa",
+    "Polyarteriitis nodosa: Makroskopisches Präparat des Herzens mit in reichlich Fet",
+    "Periarteritis nodosa renis"
+   ]
+  },
+  "cryoglobulinemic-vasculitis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Sural nerve biopsy in a case of cryoglobulinaemic neuropathy showing vasculitis."
+   ]
+  },
+  "iga-vasculitis": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis",
+    "en:Henoch–Schönlein purpura"
+   ]
+  },
+  "familial-mediterranean-fever": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "Patients with Familial Mediterranean Fever also present with erysipeloid skin ra",
+    "Symptoms found in 3454 children with Familial Mediterranean fever",
+    "Gender and age distribution of people diagnosed with Familial Mediterranean feve",
+    "Rhodamnia cinerea. Common names: Flame lily, bunga songsang. Distributed from Af"
+   ]
+  },
+  "sapho-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "erythema-nodosum": {
+   "n": 16,
+   "candidates": 16,
+   "samples": [
+    "Identificatie Titel(s): Patiënten lijdend aan de huidziekte 'erythema exsudativu",
+    "Erythema nodosum (red nodules) is an inflammation of the fat cells under the ski",
+    "Watercolour drawing of the left arm of a woman, aged 38, said to suffer from ery",
+    "Erythema nodosum (EN) associated with systemic lupus erythematosus (SLE). Visit "
+   ]
+  },
+  "raynaud-phenomenon": {
+   "n": 20,
+   "candidates": 24,
+   "samples": [
+    "Montage of Raynaud's Syndrome in 25 yo Male with SLE",
+    "Raynaud's Phenomenon in my right ring finger, viewed from the front of my hand. ",
+    "A good illustration of what Raynaud's looks like.",
+    "Oblique X-rays of the hands of a 72 year old woman with CREST syndrome in the fo"
+   ]
+  },
+  "septic-arthritis": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "For context, see: en:Hip pain",
+    "Melioidosis with septic arthritis and left hip joint destruction",
+    "Kingella kingae is a Gram-negative bacterium known to be a part of the human mic",
+    "BioFix Hüftspacer aus Acryl-Knochenzement bei septischer Pfannenlockerung. Der P"
+   ]
+  },
+  "osteonecrosis": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Nuclear magnetic resonance of avascular necrosis of left femoral head. Man of 45",
+    "Radiography of total avascular necrosis of right humeral head. Woman of 81 years",
+    "Radiography of avascular necrosis of left femoral head. Man of 45 years old with",
+    "A 74-year-old Nigerian woman was referred to our surgical outpatients department"
+   ]
+  },
+  "palindromic-rheumatism": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "rs3pe-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypermobility-spectrum-disorder": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "haemochromatosis-arthropathy": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "viral-arthritis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  }
+ },
+ "total": 349,
+ "with_images": 31,
+ "zero": [
+  "enteropathic-arthritis",
+  "antisynthetase-syndrome",
+  "adult-still-disease",
+  "sapho-syndrome",
+  "palindromic-rheumatism",
+  "rs3pe-syndrome",
+  "hypermobility-spectrum-disorder",
+  "haemochromatosis-arthropathy",
+  "viral-arthritis"
+ ],
+ "licenses": {
+  "CC BY 3.0": 15,
+  "CC BY 2.0": 25,
+  "CC0": 34,
+  "CC BY-SA 4.0": 74,
+  "Public domain": 25,
+  "CC BY-SA 3.0": 134,
+  "CC BY 4.0": 37,
+  "CC BY-SA 2.0": 2,
+  "CC BY 2.5": 1,
+  "CC BY 1.0": 2
+ },
+ "elapsed_s": 332.5,
+ "generated": "2026-12-26T06:28:54Z"
+}
