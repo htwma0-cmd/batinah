@@ -98,8 +98,8 @@
    "name_en": "Fluids, Electrolytes & Acid-Base",
    "icon": "💧",
    "desc": "الصوديوم، البوتاسيوم، الكالسيوم، الحماض والقلاء والسوائل الوريدية",
-   "count": 20,
-   "complete_count": 20
+   "count": 40,
+   "complete_count": 40
   },
   {
    "id": "emergency",
