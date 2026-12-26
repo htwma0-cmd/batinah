@@ -1,0 +1,383 @@
+{
+ "section": "infectious",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "cap": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Lungs post treatment for Community-acquired Pneumonia",
+    "Lungs with Community-acquired Pneumonia pretreatment",
+    "This 2005 colorized scanning electron micrograph (SEM) depicted numerous clumps ",
+    "ID#: 7821 Description: This 2005 scanning electron micrograph (SEM) depicted num"
+   ]
+  },
+  "sepsis": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Historical SIRS-based classification of sepsis, severe sepsis and septic shock, ",
+    "Patient with severe septic shock & ischemia zones on the skin in microthrombs.",
+    "This image is excerpted from a U.S. GAO report: www.gao.gov/products/GAO-25-1073"
+   ]
+  },
+  "infective-endocarditis": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Gross pathology of a small vegetation of infective endocarditis, seen as a granu",
+    "Basic information on infective endocarditis and injection drug use",
+    "Black and white photograph of the left leg of a man aged 75 years, in a conditio"
+   ]
+  },
+  "bacterial-meningitis": {
+   "n": 15,
+   "candidates": 15,
+   "samples": [
+    "a) Vein inflammation and abnormal accumulation of cerebrospinal fluid b) Inflamm",
+    "Cytospin slide of cerebrospinal fluid from a patient with bacterial meningitis, ",
+    "Bakterielle Meningitis; T1w-Kernspinaufnahme mit Kontrastmittel",
+    "Histopathology of bacterial Meningitis: autopsy case of a patient with pneumococ"
+   ]
+  },
+  "encephalitis": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Brain CT scan without contrast enhancement of a patient, female, 8 years old, wi",
+    "Brain MRI of a patient, female, 8 years old, with Rasmussen's encephalitis. A. D",
+    "Influenza encephalitis MRI",
+    "\"This 33 year-old female patient presented with agitation, confusion, mutism, an"
+   ]
+  },
+  "hiv": {
+   "n": 20,
+   "candidates": 29,
+   "samples": [
+    "NO. OF NEW HIV INFECTIONS, AIDS CASES AND AIDS DEATHS BY GENDER PER YEAR REPORTE",
+    "Number of people living with HIV in the United States, and the total cumulative ",
+    "Diagram of the average annual number of newly detected HIV infections in the yea",
+    "Prevalence of HIV infection, according to medical surveillance data, in regions "
+   ]
+  },
+  "tuberculosis": {
+   "n": 20,
+   "candidates": 48,
+   "samples": [
+    "An anteroposterior X-ray of a patient diagnosed with advanced bilateral pulmonar",
+    "Cavitary tuberculosis - CT scan",
+    "Large apical cavity with extensive tuberculous bronchopneumonia. Note the thicke",
+    "Mycobacterium tuberculosis rough, buff and tough colonies on Löwenstein-Jensen m"
+   ]
+  },
+  "malaria": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "Electron micrograph of red blood cells infected with Plasmodium falciparum, the ",
+    "Overview of peripheral blood stain of patient with Malaria tropica. Significant ",
+    "Overview of peripheral blood stain of patient with Malaria tertiana. Few single ",
+    "ID#: 1381 Description: Histopathology of malaria exoerythrocytic forms in liver."
+   ]
+  },
+  "typhoid": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "Charts of enteric and typhoid fever General Collections Keywords: Diagnosis; Wun",
+    "Rose spots on the chest of a patient with typhoid fever due to the bacterium Sal",
+    "Cells through a microscope of Typhoid Fever",
+    "Watercolour drawing showing ulceration of the small intestine, pharynx and vagin"
+   ]
+  },
+  "brucellosis": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Disease incidence map of Swine brucellosis infections in wild swine in the Unite",
+    "A graph of the cases of Brucellosis in humans in the United States from the year",
+    "Swelling of joints due to hygroma which is a clinical sign of cattle brucellosis",
+    "Map of bovine brucellosis free area (green) in Indonesia."
+   ]
+  },
+  "dengue": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "The rash of dengue fever in the acute stage of the infection",
+    "Main symptoms of dengue fever . Croatian translation.",
+    "2019-2020 dengue fever epidemic",
+    "Creative layout featuring cryoelectron microscopy renderings of mature dengue vi"
+   ]
+  },
+  "hepatitis-ae": {
+   "n": 20,
+   "candidates": 32,
+   "samples": [
+    "Approximate time course of acute hepatitis E virus infection",
+    "Electron micrograph of Hepatitis E viruses (HEV). Formerly a member of the en:Ca",
+    "Hepatitis E Proposed life cycle of virus",
+    "microscopy of liver,H&E stain, showing evidence of Alcoholic Hepatitis: fatty ch"
+   ]
+  },
+  "tetanus": {
+   "n": 20,
+   "candidates": 45,
+   "samples": [
+    "3D X-ray diffraction structure of the heavy chain C terminal fragment of tetanus",
+    "Locked jaw in tetanus condition",
+    "This figure shows a vesicle full of the neurotransmitter Glycine at the postsyna",
+    "number new tetanus infections by world region"
+   ]
+  },
+  "rabies": {
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "A patient with rabies , in 1959.",
+    "Colorized transmission electron micrograph of rabies virus particles (gold) repl",
+    "Colorized transmission electron micrograph of rabies virus particles (blue) repl",
+    "Colorized transmission electron micrograph of rabies virus particles (pink) repl"
+   ]
+  },
+  "infective-diarrhoea": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "ssti-cellulitis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "osteomyelitis-septic-arthritis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "leptospirosis": {
+   "n": 20,
+   "candidates": 28,
+   "samples": [
+    "Adapted from: Lau, Smythe, Craig, & Weinstein. (2010). Climate change, flooding,",
+    "",
+    "Diffuse pulmonary haemorrhages of the lungs infected by leptospirosis",
+    "In July 2014, Indonesia FETP residents worked with the Boyolali District Health "
+   ]
+  },
+  "covid-19": {
+   "n": 20,
+   "candidates": 49,
+   "samples": [
+    "X-ray photograph of lungs tissue involved by COVID-19. Chernivtsi, Ukraine.",
+    "X-ray photograph of lungs tissue involved by COVID-19 virus. Chernivtsi, Ukraine",
+    "\"a(i), A 3D reconstruction from HiP-CT scanning at 25 µm per voxel of the intact",
+    "Röntgenbild (Bettlunge) einer COVID-19-Pneumonie. Zu diesem Fall sind auch CT-Bi"
+   ]
+  },
+  "c-difficile": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "pathogenesis",
+    "Multidrug-resistant Clostridioides difficile ribotypes"
+   ]
+  },
+  "viral-meningitis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "When the Great War broke out in the latter part of 1914, Kitchener was appointed"
+   ]
+  },
+  "brain-abscess": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Brain CT (Plain): showing dilated ventricles and right parietal low-density area",
+    "Hirnabszess in der MRT (axial T1w nach Kontrastmittel) mit klassischer ringförmi",
+    "MRI (T1 + contrast): showing a small ring-enhancing lesion with mild surrounding",
+    "Brain abscess showing irregular borders"
+   ]
+  },
+  "subdural-empyema": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Adult male presented with meningism and seizures. MRI demonstrates extensive sub",
+    "An abscess that has let to an intracranial subdural empyema as seen on CT"
+   ]
+  },
+  "q-fever": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Q fever management diagram, from Morbidity and Mortality Weekly Report (MMWR),",
+    "Figure 1. . . Immunohistochemical detection of Coxiella burnetii in resected car",
+    "\"Chloropleth map of Q fever outbreaks reported globally that were included in a ",
+    "A dry fracture of a Vero cell exposing the contents of a vacuole where Coxiella "
+   ]
+  },
+  "rickettsial-infections": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "syphilis": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "X-ray showing the effects of syphilis in an Alaskan Inuit (Eskimo) skull. The bo",
+    "Illustration to article: 'Notes of Cases on an Outbreak of Syphilis following on",
+    "This photograph depicts the destruction of a patient’s left knee joint, which wa",
+    "Congenital #syphilis occurs when a mother with syphilis passes it on to her baby"
+   ]
+  },
+  "gonorrhoea-chlamydia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "pid": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "Typical Sites for Pelvic Inflammatory Disease. See a related animation of this m",
+    "المواقع النمطيَّة لِمرض التهاب الحوض. انظر مقطعًا مُشابهًا لِهذا الموضوع الطبي.",
+    "Mucopurulent cervical discharge",
+    "Brief explanation of pelvic inflammatory disease management."
+   ]
+  },
+  "invasive-candidiasis": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "During invasive candidiasis (a systemic mycosis caused by Candida spp.), the hum",
+    "During invasive candidiasis (a systemic mycosis caused by Candida spp.), the hum"
+   ]
+  },
+  "invasive-aspergillosis": {
+   "n": 11,
+   "candidates": 11,
+   "samples": [
+    "Some species of Aspergillus produce oxalic acid which combines with calcium to f",
+    "Some species of Aspergillus produce oxalic acid which combines with calcium to f",
+    "Original caption: Axial CT-image in lung window setting in a 25-year-old immunoc",
+    "Histopathologic image of pulmonary invasive aspergillosis."
+   ]
+  },
+  "mucormycosis": {
+   "n": 14,
+   "candidates": 14,
+   "samples": [
+    "Large, irregular, non-septate hyphae; some with 90 degree angle branching. Some ",
+    "Zygomycosis/mucormycosis Large, irregular, non-septate hyphae; some with 90 degr",
+    "Zygomycosis/mucormycosis Large, irregular, non-septate hyphae; some with 90 degr",
+    "Mucormycosis: Diagnosis and treatment-Dr Piyush Kumar"
+   ]
+  },
+  "cryptococcal-meningitis": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Image of a sample of cerebrospinal fluid (CSF) from patients with cryptococcal m",
+    "Cryptococcus is a type of yeast-like fungus that can cause infections in humans,"
+   ]
+  },
+  "toxoplasmosis": {
+   "n": 20,
+   "candidates": 46,
+   "samples": [
+    "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
+    "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
+    "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
+    "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-"
+   ]
+  },
+  "amoebic-liver-abscess": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Histopathology of the liver: amoebic abscess This is a low power view of a whole",
+    "Histopathology of the liver: amoebic abscess This is a medium power view of live",
+    "Histopathology of the liver: amoebic abscess This is a high power view of liver ",
+    "Histopathology of the liver: amoebic abscess This is a low power view of liver. "
+   ]
+  },
+  "giardiasis": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "Multiple pear shaped trophozoites within intestinal crypt resembling ‘tumpling l",
+    "High magnification micrograph of a small bowel mucosa ( duodenum ) biopsy with g",
+    "Histopathology of giardiasis",
+    "Incidence of Giardia lamblia infection reported to the US Centers for Disease Co"
+   ]
+  },
+  "schistosomiasis": {
+   "n": 20,
+   "candidates": 30,
+   "samples": [
+    "Life Cycle of Schistosoma mansoni",
+    "Schistosome dermatitis, or \"swimmers itch” occurs when skin is penetrated by a f",
+    "Histopathology of schistosomiasis haematobia, bladder Histopathology of bladder ",
+    "Experiment of infection route of schistosomiasis japonica. June 20, 1909."
+   ]
+  },
+  "hydatid-disease": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "viral-haemorrhagic-fever": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "varicella-zoster": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "Electron micrograph of a Varicella (Chickenpox) Virus. Varicella or Chickenpox, ",
+    "Firey-looking electron micrograph of herpes simplex virus. Credit: NIAID",
+    "infection caused by the varicella-zoster virus, which is the same virus that cau",
+    "Various viruses from the Herpesviridae family seen using an electron microscope "
+   ]
+  },
+  "measles-mumps-rubella": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Priorix - Powder and solvent for solution for injection in a pre-filled syringe ",
+    "Commercial vaccine for the prevention of measles, epidemic mumps and rubella. Th",
+    "\"Measles is a highly infectious febrile rash illness and was declared eliminated"
+   ]
+  }
+ },
+ "total": 384,
+ "with_images": 33,
+ "zero": [
+  "infective-diarrhoea",
+  "ssti-cellulitis",
+  "osteomyelitis-septic-arthritis",
+  "rickettsial-infections",
+  "gonorrhoea-chlamydia",
+  "hydatid-disease",
+  "viral-haemorrhagic-fever"
+ ],
+ "licenses": {
+  "CC BY-SA 3.0": 62,
+  "Public domain": 83,
+  "CC BY-SA 4.0": 96,
+  "CC0": 27,
+  "CC BY 4.0": 66,
+  "CC BY-SA 2.0": 18,
+  "CC BY 3.0": 11,
+  "CC BY 2.5": 4,
+  "CC BY 2.0": 15,
+  "CC BY-SA 2.5": 2
+ },
+ "elapsed_s": 381.1,
+ "generated": "2026-12-26T07:15:37Z"
+}
