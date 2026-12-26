@@ -1,0 +1,56 @@
+name: vendor-three
+
+# One-time: download the pinned three.js module build into batinah3d/vendor so the
+# 3D viewer works offline (no CDN). Removes itself after a successful commit.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download three.js r170 (module build + licence)
+        run: |
+          set -euo pipefail
+          mkdir -p batinah3d/vendor
+          curl -fsSL --retry 3 -o batinah3d/vendor/three.module.min.js https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js
+          curl -fsSL --retry 3 -o batinah3d/vendor/three.LICENSE.txt https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE
+          ls -l batinah3d/vendor
+          bytes=$(wc -c < batinah3d/vendor/three.module.min.js)
+          echo "three.module.min.js bytes=$bytes"
+          test "$bytes" -gt 400000
+          head -c 400 batinah3d/vendor/three.module.min.js; echo
+          sha256sum batinah3d/vendor/three.module.min.js batinah3d/vendor/three.LICENSE.txt
+          grep -q "170" batinah3d/vendor/three.module.min.js
+      - name: Commit vendor files
+        run: |
+          set -euo pipefail
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add batinah3d/vendor
+          if git diff --cached --quiet; then echo "nothing to commit"; else
+            git commit -m "batinah3d: vendor three.js r170 module build locally (3D works offline)"
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+              if git push; then break; fi
+              sleep 8
+            done
+          fi
+      - name: Remove this one-time workflow
+        run: |
+          set -euo pipefail
+          git rm -q .github/workflows/vendor-three.yml
+          git commit -m "chore: remove one-time vendor-three workflow"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+            if git push; then break; fi
+            sleep 8
+          done
