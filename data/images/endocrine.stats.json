@@ -1,0 +1,507 @@
+{
+ "section": "endocrine",
+ "max": 20,
+ "workers": 5,
+ "diseases": {
+  "t1dm": {
+   "n": 20,
+   "candidates": 22,
+   "samples": [
+    "The Beta Cells (orange in the lower left cell bundle) are part the insulin-produ",
+    "Mechanism of the suppressive action of Treg lymphocytes in type 1 diabetes melli",
+    "ER stress and other factors induce insulin resistance in peripheral cells. This ",
+    "Medical illustration of diabetes' affect on the body."
+   ]
+  },
+  "t2dm": {
+   "n": 15,
+   "candidates": 25,
+   "samples": [
+    "Figure 5 The role of macrophage polarization in obesity and type 2 diabetes mell",
+    "Mechanism of normal Blood Sugar (white crystals) absorption (Left) Vs. insulin r",
+    "This map shows the Global Prevalence of Diabetes from 2014 utilizing data from 1",
+    "Evolution of the prevalence of diabetes in Australia, age-standardized. Source: "
+   ]
+  },
+  "dka": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Total Ion Chromatogram of a urine sample in a patient with diabetic ketoacidosis",
+    "1. Lack of Insulin leads to the release of amino acids from the muscle fiber. 2.",
+    "This model is a representation of the process of Diabetic Ketoacidosis. A: Muscl",
+    "Concept map that explains diabetic ketoacidosis causes, pathophysiology, diagnos"
+   ]
+  },
+  "hhs": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypoglycaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "thyroid-nodule": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "thyroid gland with diffuse nodules (goitre). Intraoperative picture. Policlinic "
+   ]
+  },
+  "hypothyroidism": {
+   "n": 20,
+   "candidates": 29,
+   "samples": [
+    "Signs and symptoms of hypothyroidism . Reference: Longo, DL; Fauci, AS; Kasper, ",
+    "Modified from: https://commons.wikimedia.org/wiki/File:Hypothyroidism.svg Author",
+    "Hypothyroidism",
+    "Thyroid affect by hypothyroidism"
+   ]
+  },
+  "hyperthyroidism": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Histopathology of Graves' disease - low magnification: exuberant papillary hyper",
+    "FIGURE 1. Pathogenesis of Graves’ hyperthyroidism and Graves’ orbitopathy."
+   ]
+  },
+  "thyroiditis": {
+   "n": 20,
+   "candidates": 48,
+   "samples": [
+    "For context, see Computed tomography of the thyroid .",
+    "For context, see Computed tomography of the thyroid .",
+    "For context, see Computed tomography of the thyroid .",
+    "hashimoto thyroiditis"
+   ]
+  },
+  "thyroid-cancer": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "Illustration of thyroid cancer to the article written by E. Liadov. Published in",
+    "Anaplastic thyroid cancer (path confirmed)March 2014",
+    "Diagram showing stage T1a thyroid cancer.",
+    "Diagram showing stage T1b thyroid cancer."
+   ]
+  },
+  "cushing": {
+   "n": 20,
+   "candidates": 39,
+   "samples": [
+    "Diagnostic algorithm of suspected Cushing's syndrome: ACTH=adrenocorticotropic h",
+    "Symptoms of Cushing's syndrome . Reference: Cushing syndrome . Mayo Clinic ( Mar",
+    "The common symptoms of Cushing's syndrome",
+    "Symptoms of Cushing's syndrome . In Serbian language . Reference: Hormoni i pona"
+   ]
+  },
+  "addison": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "conn": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Adrenal Adenoma in Clinical Conn's Syndrome Adrenal adenoma, aldosterone produci"
+   ]
+  },
+  "phaeochromocytoma": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "acromegaly": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Pituitary macroadenoma with suprasellar extension, compressing the optic chiasm.",
+    "Tumeur hypophysaire",
+    "Site of action of the different therapeutic tools in acromegaly. Surgery, radiot",
+    "Site of action of the different therapeutic tools in acromegaly. Surgery, radiot"
+   ]
+  },
+  "prolactinoma": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Prolactinoma on MRI",
+    "The pituitary gland sits in the sella turcica.",
+    "垂体位于蝶鞍。",
+    "Histology biopsy specimen of a prolactin producing pituitary adenoma"
+   ]
+  },
+  "hypopituitarism": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Magnetresonanztomographie bei einem wenige Tage alten Säugling mit multiplen Hor",
+    "Ektope Neurohypophyse bei Hypophyseninsuffizienz: Der Befund ist ein leichtesten"
+   ]
+  },
+  "diabetes-insipidus": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "siadh": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hyperparathyroidism": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "congenital-adrenal-hyperplasia": {
+   "n": 13,
+   "candidates": 13,
+   "samples": [
+    "Fluorodeoxyglucose Positron Emission Tomography–CT scan shows enlarged adrenals ",
+    "Congenital adrenal hyperplasia",
+    "Urogenital sinus anatomy: vagina and urethra join and exit as common channel. Hi",
+    "Post-mortem examination of a baby showing adrenal hyperplasia."
+   ]
+  },
+  "adrenal-incidentaloma": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "adrenocortical-carcinoma": {
+   "n": 20,
+   "candidates": 23,
+   "samples": [
+    "Histopathology of adrenocortical carcinoma",
+    "adrenocortical carcinoma after operative resection",
+    "ADRENAL GLAND: ADRENAL CORTICAL CARCINOMA Cell block preparation from a fine-nee",
+    "Low magnification micrograph of an adrenal cortical carcinoma , also adrenocorti"
+   ]
+  },
+  "hypoparathyroidism": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "(a–c) 4a Type x: blood supply by the superior thyroid artery (STA), 4b blood sup",
+    "Thyroid ima artery (TIA) and parathyroids (PG)",
+    "Skeletal formula of palopegteriparatide (brand name Yorvipath )—a parathyroid ho",
+    "This chart explains the relation between calcium and parathyroid hormone in diff"
+   ]
+  },
+  "pseudohypoparathyroidism": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "The patient was a 45-year-old male who had been in the hospital multiple times w",
+    "Albrights Hereditary Osteodystrophy",
+    "Albrights Hereditary Osteodystrophy",
+    "Albrights Hereditary Osteodystrophy"
+   ]
+  },
+  "vitamin-d-deficiency-rickets-osteomalacia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "thyroid-disease-pregnancy": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "gestational-diabetes": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Medical Management of Gestational Diabetes Mellitus"
+   ]
+  },
+  "pcos": {
+   "n": 16,
+   "candidates": 16,
+   "samples": [
+    "Schematic representation of the mechanisms involved in the prenatal thyroid mode",
+    "A medical illustration depicting PCOS.",
+    "A medical illustration depicting PCOS.",
+    "Disruption in PCOS on the hypothalamus-pituitary-ovarian axis. Increased gonadot"
+   ]
+  },
+  "male-hypogonadism": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Adult Micropenis with hypogonadism"
+   ]
+  },
+  "klinefelter-syndrome": {
+   "n": 20,
+   "candidates": 44,
+   "samples": [
+    "An infographic showing nondisjunction in paternal meiosis I during spermatogenes",
+    "This image comes from the archive of Josef Reischig and is part of the 384 pictu",
+    "This image comes from the archive of Josef Reischig and is part of the 384 pictu",
+    "Postnatal diagnoses of Klinefelter Syndrome divided by age group."
+   ]
+  },
+  "turner-syndrome": {
+   "n": 20,
+   "candidates": 33,
+   "samples": [
+    "Eighteen Asian girls and women with Turner syndrome , a condition marked by mono",
+    "Fifteen black girls and women with Turner syndrome , a condition marked by a sin",
+    "Five Hispanic girls and women with Turner syndrome , a condition marked by a sin",
+    "Turner Syndrome (Male)"
+   ]
+  },
+  "multiple-endocrine-neoplasia": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Neoplàsia endocrina múltiple",
+    "Micrograph showing C-cell hyperplasia in the context of multiple endocrine neopl",
+    "Micrograph showing C-cell hyperplasia in the context of multiple endocrine neopl",
+    "Micrograph showing C-cell hyperplasia in the context of multiple endocrine neopl"
+   ]
+  },
+  "craniopharyngioma": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "CT of a craniopharyngioma. This unenhanced CT shows a calcified cystic structure",
+    "Enhanced T1 weighted MRI's of craniopharyngiomas. a. Apredominantly solid sellar",
+    "Histology of papillary craniopharyngioma"
+   ]
+  },
+  "pituitary-apoplexy": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Pituitary apoplexy in 43-year old man with headache and blindness. In center of ",
+    "Hypophyseninfarkt mit Einblutung und Ausbildung einer zystoiden Struktur mit Spi",
+    "Hypophyseninfarkt mit Einblutung und Ausbildung einer zystoiden Struktur mit Spi"
+   ]
+  },
+  "carcinoid-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "diabetic-retinopathy": {
+   "n": 20,
+   "candidates": 32,
+   "samples": [
+    "Animation showing progression of diabetic retinopathy.",
+    "A scene as it might be viewed by a person with diabetic retinopathy.",
+    "",
+    "Diabetic retinopathy laser surgery."
+   ]
+  },
+  "diabetic-neuropathy": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "The Diabetic Neuropathy Device (DND), aka Dynamic Neuroscreening Device, is an a",
+    "A 47-year-old diabetic patient with profound peripheral neuropathy developed a b"
+   ]
+  },
+  "insulinoma": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "",
+    "",
+    "",
+    "Gross histological appearance of insulinoma showing typical red-brown appearance"
+   ]
+  },
+  "sheehan-syndrome": {
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "White-nose Syndrome Communications Coordinator Catherine Hibbard, USFWS Principa",
+    "White-nose Syndrome Communications Coordinator Catherine Hibbard, USFWS Principa",
+    "USFWS National White-nose Syndrome Coordinator Jeremy Coleman, USFWS Principal D"
+   ]
+  },
+  "gigantism": {
+   "n": 19,
+   "candidates": 19,
+   "samples": [
+    "Illustration from Talbot's \"Degeneracy: its causes, signs and results\" (1898)",
+    "A child suffering from local gigantism of 2nd toe of left foot, taken with the p",
+    "Cerebral gigantism",
+    "Istituto di anatomia patologica, museo, scheletri 06 gigantismo"
+   ]
+  },
+  "empty-sella-syndrome": {
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "False color MRI of Empty Sella. Red t1 se Green pd+t2 tse e0 Blue pd+t2 tse e1, ",
+    "Empty sella in der Magnetresonanztomographie als Zufallsbefund. T2 sagittal",
+    "Empty sella in der Magnetresonanztomographie als Zufallsbefund. T1KM coronar",
+    "Empty sella in der Magnetresonanztomographie als Zufallsbefund. T2 axial"
+   ]
+  },
+  "hypothalamic-obesity": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "\"The discovery of leptin in 1994 was an “eureka moment” in the field of neuromet"
+   ]
+  },
+  "kallmann-syndrome": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "Digitial photo of Kallmann syndrome patient at 19 years old in final year of sen",
+    "Small Penis of 30 years old patient with Kallman Syndrome",
+    "Kallmann syndrome 30 years old patient",
+    "Impaired hormonal control and sexual development in people with Kallmann syndrom"
+   ]
+  },
+  "precocious-puberty": {
+   "n": 6,
+   "candidates": 6,
+   "samples": [
+    "Fig. 17. - Sexual precocity: Girl, aged 3 1/2 years, with sexual development usu",
+    "Fig. 16. - Dr. Abram's case of sexual precocity: Aged 8 years. The characteristi",
+    "Fig. 15. - Sexual precocity: Aged 3 1/2 years. His height is that usual of boys ",
+    "Семенники: влияние кастрации на взрослый организм и преждевременное половое созр"
+   ]
+  },
+  "delayed-puberty": {
+   "n": 4,
+   "candidates": 4,
+   "samples": [
+    "A 19-year-old man with XXXXY syndrome. The apparently younger appearance is caus",
+    "X-ray of the hand of a 16 year old male, for automatic calculation of bone age b",
+    "X-ray of the hand of a 16.27 year old male, with automatic calculation of bone a",
+    "FGM shown on a 21-year-old Sudanese patient, described as a \"karyotypic male pre"
+   ]
+  },
+  "premature-ovarian-insufficiency": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "polyglandular-autoimmune-syndrome": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypophysitis": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "CD3 immunohistochemistry showing T-cells (brown) in lymphocytic hyophysitis.",
+    ""
+   ]
+  },
+  "subclinical-hypothyroidism": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hashimoto-encephalopathy": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "thyroid-eye-disease": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "amiodarone-thyroid": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "hypophosphataemic-rickets": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "factitious-hypoglycaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "glucagonoma": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "vipoma": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  },
+  "lipodystrophy": {
+   "n": 5,
+   "candidates": 5,
+   "samples": [
+    "\"The pictorial representations of the main features of HIV-associated lipodystro",
+    "Subject 1 (aged 15 years), demonstrating prominent lipodystrophy, small nose, 'p",
+    "Structure of tesamorelin (trade name Egrifta ) — an GHRG analog indicated for th",
+    "Fettgewebewucherung im Bauchnabelbereich als Reaktion auf Insulininjektionen"
+   ]
+  },
+  "familial-hypercholesterolaemia": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "The structure of ligand-binding repeat 5 (LR5) of the en:LDL receptor , which co"
+   ]
+  },
+  "hypertriglyceridaemia": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
+  }
+ },
+ "total": 366,
+ "with_images": 38,
+ "zero": [
+  "hhs",
+  "hypoglycaemia",
+  "addison",
+  "phaeochromocytoma",
+  "diabetes-insipidus",
+  "siadh",
+  "hyperparathyroidism",
+  "adrenal-incidentaloma",
+  "vitamin-d-deficiency-rickets-osteomalacia",
+  "thyroid-disease-pregnancy",
+  "carcinoid-syndrome",
+  "premature-ovarian-insufficiency",
+  "polyglandular-autoimmune-syndrome",
+  "subclinical-hypothyroidism",
+  "hashimoto-encephalopathy",
+  "thyroid-eye-disease",
+  "amiodarone-thyroid",
+  "hypophosphataemic-rickets",
+  "factitious-hypoglycaemia",
+  "glucagonoma",
+  "vipoma",
+  "hypertriglyceridaemia"
+ ],
+ "licenses": {
+  "CC BY-SA 4.0": 82,
+  "CC BY 4.0": 48,
+  "CC BY-SA 3.0": 87,
+  "CC BY 3.0": 12,
+  "CC0": 23,
+  "CC BY 2.0": 24,
+  "Public domain": 82,
+  "CC BY 2.5": 5,
+  "CC BY-SA 2.0": 3
+ },
+ "elapsed_s": 415.6,
+ "generated": "2026-12-26T05:27:38Z"
+}
