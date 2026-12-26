@@ -16,11 +16,17 @@ const sections = readJson('data/sections.json');
 ok(sections.sections.length === 13, 'عدد الأقسام ١٣');
 ok(new Set(sections.sections.map(s => s.id)).size === 13, 'معرّفات الأقسام فريدة');
 const tabKeys = ['definition', 'physiology', 'symptoms', 'exam', 'investigations', 'ddx', 'treatment', 'cases', 'mcq'];
+// التوزيع الحي: heart 40 · chest/git/renal/endocrine 60 · الباقي 40 (الإجمالي 600)
+const EXPECTED_COUNTS = { heart: 40, chest: 60, git: 60, renal: 60, endocrine: 60 };
+const expectedCount = id => EXPECTED_COUNTS[id] || 40;
+const EXPECTED_TOTAL = 600;
 let total = 0, totalComplete = 0, allIds = new Set();
 for (const s of sections.sections) {
   const doc = readJson('data/' + s.id + '.json');
-  ok(doc.diseases.length === 20, `قسم ${s.id}: ٢٠ مرضاً`);
-  ok(doc.count === 20 && doc.complete_count === s.complete_count, `قسم ${s.id}: العدّادات متطابقة`);
+  const want = expectedCount(s.id);
+  ok(doc.diseases.length === want, `قسم ${s.id}: ${want} مرضاً`);
+  ok(s.count === want, `قسم ${s.id}: عدّاد القسم ${want}`);
+  ok(doc.count === want && doc.complete_count === s.complete_count, `قسم ${s.id}: العدّادات متطابقة`);
   total += doc.diseases.length;
   for (const d of doc.diseases) {
     const key = s.id + '/' + d.id;
@@ -46,9 +52,9 @@ for (const s of sections.sections) {
     }
   }
 }
-ok(total === 260, 'إجمالي العناوين ٢٦٠');
-ok(totalComplete === 260, 'كل الأمراض مكتملة (٢٦٠)');
-ok(readJson('data/heart.json').complete_count === 20, 'heart.json فيه ٢٠ مكتملاً');
+ok(total === EXPECTED_TOTAL, 'إجمالي العناوين ٦٠٠');
+ok(totalComplete === EXPECTED_TOTAL, 'كل الأمراض مكتملة (٦٠٠)');
+ok(readJson('data/heart.json').complete_count === 40, 'heart.json فيه ٤٠ مكتملاً');
 
 console.log('٢) الروابط والأصول واللغة');
 const index = read('index.html');
@@ -121,14 +127,14 @@ ok(!!B, 'Batinah معرّف');
 ok(B.getLang() === 'en', 'اللغة الافتراضية إنجليزية');
 ok(env.htmlEl.attrs.lang === 'en' && env.htmlEl.attrs.dir === 'ltr', 'html lang=en dir=ltr');
 ok(env.appEl.innerHTML.includes('Cardiology') && env.appEl.innerHTML.includes('Neurology'), 'الرئيسية بالإنجليزية تعرض الأقسام');
-ok(env.appEl.innerHTML.includes('260'), 'الرئيسية تعرض 260 عنواناً');
+ok(env.appEl.innerHTML.includes('600'), 'الرئيسية تعرض 600 عنواناً');
 ok(env.appEl.innerHTML.includes('Internal Medicine'), 'عنوان الصفحة الرئيسية بالإنجليزية');
 ok(env.appEl.innerHTML.includes('عربي'), 'زر تبديل اللغة ظاهر في الشريط العلوي');
 ok(!env.appEl.innerHTML.includes('القسم'), 'لا عناوين واجهة عربية في الوضع الإنجليزي');
 
 nav(env, '#/s/heart');
 ok(env.appEl.innerHTML.includes('Acute Coronary Syndrome') && env.appEl.innerHTML.includes('Tetralogy of Fallot'), 'قسم القلب بالإنجليزية يعرض أمراضه');
-ok((env.appEl.innerHTML.match(/disease-row/g) || []).length === 20, 'قسم القلب فيه ٢٠ صفاً');
+ok((env.appEl.innerHTML.match(/disease-row/g) || []).length === 40, 'قسم القلب فيه ٤٠ صفاً');
 
 nav(env, '#/d/heart/acute-coronary-syndrome/definition');
 ok(env.appEl.innerHTML.includes('Acute coronary syndrome (ACS) is the spectrum'), 'صفحة ACS: التعريف الإنجليزي يظهر');
@@ -149,9 +155,11 @@ ok(env.appEl.innerHTML.includes('Case 1 — Inferior STEMI'), 'تبويب الح
 
 nav(env, '#/d/heart/acute-coronary-syndrome/mcq');
 ok(env.appEl.innerHTML.includes('A 62-year-old man'), 'تبويب الامتحان بالإنجليزية');
-B.pick('acute-coronary-syndrome', 0, 0);
+const acsMcq = readJson('data/heart.json').diseases.find(d => d.id === 'acute-coronary-syndrome').mcq[0];
+const rightIdx = acsMcq.answer, wrongIdx = (acsMcq.answer + 1) % acsMcq.options.length;
+B.pick('acute-coronary-syndrome', 0, rightIdx);
 ok(env.appEl.innerHTML.includes('Correct answer.'), 'الإجابة الصحيحة تُصحّح بالإنجليزية');
-B.pick('acute-coronary-syndrome', 0, 1);
+B.pick('acute-coronary-syndrome', 0, wrongIdx);
 ok(env.appEl.innerHTML.includes('Correct answer:'), 'الإجابة الخاطئة تعرض الصحيح بالإنجليزية');
 
 nav(env, '#/search/Killip');
@@ -171,7 +179,7 @@ ok(env.appEl.innerHTML.includes('نقص التروية'), 'التعريف الع
 ok(env.appEl.innerHTML.includes('تعريف') && env.appEl.innerHTML.includes('امتحان'), 'التبويبات بالعربية');
 ok(env.appEl.innerHTML.includes('>EN<'), 'زر التبديل في العربية يعرض EN');
 nav(env, '#/');
-ok(env.appEl.innerHTML.includes('القلب') && env.appEl.innerHTML.includes('٢٦٠'), 'الرئيسية بالعربية تعرض ٢٦٠ عنواناً');
+ok(env.appEl.innerHTML.includes('القلب') && env.appEl.innerHTML.includes('٦٠٠'), 'الرئيسية بالعربية تعرض ٦٠٠ عنواناً');
 nav(env, '#/d/heart/acute-coronary-syndrome/exam');
 ok(env.appEl.innerHTML.includes('التقييم العام والديناميكي الدموي'), 'تبويب الفحص بالعربية');
 nav(env, '#/search/' + encodeURIComponent('التامور'));
@@ -188,7 +196,7 @@ await flush(); await flush(); await flush();
 const B2 = env2.ctx.window.Batinah;
 ok(B2.getLang() === 'ar', 'إعادة الفتح باللغة المحفوظة ar');
 ok(env2.htmlEl.attrs.dir === 'rtl', 'dir=rtl محفوظ عند الإقلاع');
-ok(env2.appEl.innerHTML.includes('القلب') && env2.appEl.innerHTML.includes('٢٦٠'), 'الرئيسية تفتح بالعربية من التخزين');
+ok(env2.appEl.innerHTML.includes('القلب') && env2.appEl.innerHTML.includes('٦٠٠'), 'الرئيسية تفتح بالعربية من التخزين');
 
 console.log('٦) صور الأمراض (data/images)');
 ok(read('app.js').includes("id: 'images'") && read('app.js').includes('lightbox'), 'app.js فيه تبويب صور/Images + lightbox');
