@@ -322,23 +322,23 @@
      },
      "options": [
       {
-       "en": "EGFR, ALK and other driver mutations plus PD-L1",
-       "ar": "EGFR وALK وغيرهما من المحرّكات مع PD-L1"
-      },
-      {
-       "en": "Sputum acid-fast bacilli only",
-       "ar": "عصيات مقاومة للحمض في البلغم فقط"
+       "en": "Serum CEA level",
+       "ar": "مستوى CEA في الدم"
       },
       {
        "en": "Serum neuron-specific enolase",
        "ar": "إنزيم العصبونات النوعي في الدم"
       },
       {
-       "en": "Serum CEA level",
-       "ar": "مستوى CEA في الدم"
+       "en": "Sputum acid-fast bacilli only",
+       "ar": "عصيات مقاومة للحمض في البلغم فقط"
+      },
+      {
+       "en": "EGFR, ALK and other driver mutations plus PD-L1",
+       "ar": "EGFR وALK وغيرهما من المحرّكات مع PD-L1"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "In non-squamous NSCLC, driver mutation testing (EGFR, ALK, ROS1 and others) and PD-L1 dictate first-line targeted or immunotherapy; CEA and NSE do not guide therapy.",
       "ar": "في NSCLC غير الحرْشي تحدّد فحوص المحرّكات (EGFR وALK وROS1 وغيرها) وPD-L1 العلاج الأول الموجّه أو المناعي؛ وCEA وNSE لا يوجّهان العلاج."
@@ -388,15 +388,15 @@
        "ar": "إشعاع دماغي وقائي"
       },
       {
-       "en": "Consolidation durvalumab",
-       "ar": "تثبيت بالدورفالوماب"
-      },
-      {
        "en": "Immediate surgery regardless of response",
        "ar": "جراحة فورية بغض النظر عن الاستجابة"
+      },
+      {
+       "en": "Consolidation durvalumab",
+       "ar": "تثبيت بالدورفالوماب"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "The PACIFIC trial established durvalumab consolidation for up to 12 months after chemoradiotherapy in unresectable stage III NSCLC without progression.",
       "ar": "أثبتت دراسة PACIFIC تثبيت الدورفالوماب حتى 12 شهراً بعد الكيماوي الإشعاعي في المرحلة III غير القابلة للاستئصال بلا تقدّم."
@@ -409,23 +409,23 @@
      },
      "options": [
       {
-       "en": "Adrenal crisis with hyperkalaemia",
-       "ar": "أزمة كظرية مع فرط بوتاسيوم"
-      },
-      {
        "en": "Hyperglycaemia",
        "ar": "فرط سكر الدم"
+      },
+      {
+       "en": "SIADH",
+       "ar": "متلازمة إفراز ADH غير الملائم"
       },
       {
        "en": "Hypercalcaemia",
        "ar": "فرط الكالسيوم"
       },
       {
-       "en": "SIADH",
-       "ar": "متلازمة إفراز ADH غير الملائم"
+       "en": "Adrenal crisis with hyperkalaemia",
+       "ar": "أزمة كظرية مع فرط بوتاسيوم"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "Small cell lung cancer commonly causes ectopic ADH secretion with euvolemic hyponatremia, low serum osmolality and high urine sodium; treat with fluid restriction and consider tolvaptan.",
       "ar": "سرطان الرئة صغير الخلايا يسبب شائعاً إفراز ADH خارج الرئة مع نقص صوديوم بحجم سائل طبيعي وأسمولية مصل منخفضة وصوديوم بول مرتفع؛ ويعالج بتقييد السوائل ويُفكّر في تولفابتان."
@@ -752,23 +752,23 @@
      },
      "options": [
       {
-       "en": "Multigene expression assay (Oncotype DX)",
-       "ar": "فحص التعبير متعدد الجينات (Oncotype DX)"
-      },
-      {
-       "en": "Bone scan",
-       "ar": "مسح العظام"
-      },
-      {
        "en": "Serum HER2 extracellular domain",
        "ar": "النطاق خارج الخلوي لـHER2 في الدم"
       },
       {
        "en": "Serum CA 15-3",
        "ar": "واسم CA 15-3 في الدم"
+      },
+      {
+       "en": "Bone scan",
+       "ar": "مسح العظام"
+      },
+      {
+       "en": "Multigene expression assay (Oncotype DX)",
+       "ar": "فحص التعبير متعدد الجينات (Oncotype DX)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Multigene assays quantify recurrence risk in HR-positive, HER2-negative early breast cancer and identify patients who can safely avoid chemotherapy.",
       "ar": "الفحوص متعددة الجينات تقيس خطر الانتكاس في سرطان الثدي المبكر إيجابي الهرمون سالب HER2 وتحدد من يمكنه تجنّب الكيماوي بأمان."
@@ -781,6 +781,10 @@
      },
      "options": [
       {
+       "en": "Microcalcifications only on screening mammography",
+       "ar": "تكلّسات دقيقة فقط في الماموغرافيا"
+      },
+      {
        "en": "A smooth mobile fibroadenoma-like lump",
        "ar": "كتلة ملساء متحركة شبيهة بالورم الغدي الليفي"
       },
@@ -791,13 +795,9 @@
       {
        "en": "A single bloody nipple discharge with a normal breast examination",
        "ar": "نزول دموي من حلمة واحدة مع فحص ثدي طبيعي"
-      },
-      {
-       "en": "Microcalcifications only on screening mammography",
-       "ar": "تكلّسات دقيقة فقط في الماموغرافيا"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Inflammatory breast cancer is staged T4d and is diagnosed clinically by diffuse erythema and oedema with dermal lymphatic invasion on skin biopsy; it needs neoadjuvant systemic therapy first.",
       "ar": "سرطان الثدي الالتهابي يُدرّج T4d ويُشخّص سريرياً بحمّة ووذمة منتشرتين مع غزو أدمي لمفاوي في خزعة الجلد؛ ويحتاج علاجاً جهازياً قبل الجراحة أولاً."
@@ -843,12 +843,12 @@
        "ar": "أي امرأة لديها ورم غدي ليفي حميد"
       },
       {
-       "en": "Only women with a strong family history of colon cancer",
-       "ar": "النساء ذوات التاريخ العائلي القوي لسرطان القولون فقط"
-      },
-      {
        "en": "All women with stage I ER-positive breast cancer",
        "ar": "كل النساء بسرطان ثدي المرحلة I إيجابي ER"
+      },
+      {
+       "en": "Only women with a strong family history of colon cancer",
+       "ar": "النساء ذوات التاريخ العائلي القوي لسرطان القولون فقط"
       },
       {
        "en": "A 35-year-old with triple-negative breast cancer",
@@ -1182,23 +1182,23 @@
      },
      "options": [
       {
-       "en": "Cetuximab or panitumumab",
-       "ar": "سيتوكسيماب أو بانيتوموماب"
+       "en": "Bevacizumab regardless of side",
+       "ar": "بيفاسيزوماب بغض النظر عن الجانب"
       },
       {
-       "en": "Trastuzumab",
-       "ar": "تراستوزوماب"
+       "en": "Cetuximab or panitumumab",
+       "ar": "سيتوكسيماب أو بانيتوموماب"
       },
       {
        "en": "Pembrolizumab monotherapy regardless of MSI",
        "ar": "بيمبروليزوماب وحده بغض النظر عن MSI"
       },
       {
-       "en": "Bevacizumab regardless of side",
-       "ar": "بيفاسيزوماب بغض النظر عن الجانب"
+       "en": "Trastuzumab",
+       "ar": "تراستوزوماب"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Anti-EGFR antibodies improve survival only in RAS/BRAF wild-type, left-sided tumours; bevacizumab is an alternative but does not add the same benefit in left-sided RAS wild-type disease.",
       "ar": "أجسام EGFR المضادة تحسّن البقاء فقط في أورام الجانب الأيسر البرية من RAS/BRAF؛ وبيفاسيزوماب بديل لكنه لا يضيف النفع ذاته في الجانب الأيسر البري من RAS."
@@ -1211,23 +1211,23 @@
      },
      "options": [
       {
-       "en": "Serum AFP",
-       "ar": "ألفا فيتوبروتين في الدم"
-      },
-      {
        "en": "Mismatch repair or MSI testing",
        "ar": "فحص إصلاح عدم التزاوج أو MSI"
       },
       {
-       "en": "Serum CA 19-9",
-       "ar": "واسم CA 19-9 في الدم"
-      },
-      {
        "en": "Bone scan",
        "ar": "مسح العظام"
+      },
+      {
+       "en": "Serum AFP",
+       "ar": "ألفا فيتوبروتين في الدم"
+      },
+      {
+       "en": "Serum CA 19-9",
+       "ar": "واسم CA 19-9 في الدم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "All colorectal cancers need MMR/MSI testing to identify Lynch syndrome and to guide immunotherapy; RAS/BRAF is added for metastatic disease.",
       "ar": "تحتاج كل سرطانات القولون فحص إصلاح عدم التزاوج/MSI لكشف متلازمة لينش وتوجيه العلاج المناعي؛ ويُضاف RAS/BRAF في المرض المنتشر."
@@ -1240,10 +1240,6 @@
      },
      "options": [
       {
-       "en": "Discharge with laxatives",
-       "ar": "الخروج بملينات"
-      },
-      {
        "en": "Elective colonoscopy for biopsy",
        "ar": "تنظير قولون اختياري لأخذ خزعة"
       },
@@ -1254,9 +1250,13 @@
       {
        "en": "Start bevacizumab",
        "ar": "بدء بيفاسيزوماب"
+      },
+      {
+       "en": "Discharge with laxatives",
+       "ar": "الخروج بملينات"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "Obstructing colorectal cancer with signs of peritonitis or perforation needs urgent surgical assessment, diversion or resection; stenting is an option in selected left-sided obstruction.",
       "ar": "السرطان المسدّ مع علامات التهاب بريتوني أو انثقاب يحتاج تقييماً جراحياً عاجلاً وتحويلاً أو استئصالاً؛ والدعامة خيار في انسداد الجانب الأيسر المختار."
@@ -1269,23 +1269,23 @@
      },
      "options": [
       {
-       "en": "Ramucirumab monotherapy",
-       "ar": "راموسيروماب وحده"
-      },
-      {
-       "en": "Radiotherapy to the primary only",
-       "ar": "إشعاع للورم الأولي فقط"
-      },
-      {
        "en": "Chemotherapy with FOLFOX alone",
        "ar": "الكيماوي بـFOLFOX وحده"
       },
       {
        "en": "Pembrolizumab",
        "ar": "بيمبروليزوماب"
+      },
+      {
+       "en": "Ramucirumab monotherapy",
+       "ar": "راموسيروماب وحده"
+      },
+      {
+       "en": "Radiotherapy to the primary only",
+       "ar": "إشعاع للورم الأولي فقط"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "MSI-high/dMMR tumors are highly immunogenic and have high response rates to PD-1 blockade (pembrolizumab or nivolumab with ipilimumab) across lines of therapy.",
       "ar": "الأورام عالية عدم استقرار السواتل شديدة المناعة وذات نسب استجابة عالية لحجب PD-1 (بيمبروليزوماب أو نيفولوماب مع إيبيليموماب) في خطوط العلاج المختلفة."
@@ -1612,23 +1612,23 @@
      },
      "options": [
       {
-       "en": "MRI-targeted prostate biopsy plus systematic cores",
-       "ar": "خزعة بروستات مستهدفة بالرنين مع لبب منهجية"
+       "en": "Repeat PSA in 5 years",
+       "ar": "إعادة PSA بعد 5 سنوات"
       },
       {
-       "en": "Immediate radical prostatectomy",
-       "ar": "استئصال جذري فوري"
+       "en": "MRI-targeted prostate biopsy plus systematic cores",
+       "ar": "خزعة بروستات مستهدفة بالرنين مع لبب منهجية"
       },
       {
        "en": "Bone scan only",
        "ar": "مسح العظام فقط"
       },
       {
-       "en": "Repeat PSA in 5 years",
-       "ar": "إعادة PSA بعد 5 سنوات"
+       "en": "Immediate radical prostatectomy",
+       "ar": "استئصال جذري فوري"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "PI-RADS 4–5 lesions need targeted biopsy combined with systematic cores for histological diagnosis and grading before any treatment decision.",
       "ar": "آفات PI-RADS 4–5 تحتاج خزعة مستهدفة مع لبب منهجية للتشخيص النسيجي والتدريج قبل أي قرار علاجي."
@@ -1645,19 +1645,19 @@
        "ar": "PSA 0.05 نغ/مل"
       },
       {
-       "en": "PSA ≥0.2 ng/mL on two measurements",
-       "ar": "PSA ≥0.2 نغ/مل في قياسين"
-      },
-      {
        "en": "PSA 0.1 ng/mL once",
        "ar": "PSA 0.1 نغ/مل مرة واحدة"
       },
       {
        "en": "Any detectable PSA at 3 months",
        "ar": "أي PSA قابل للكشف بعد 3 أشهر"
+      },
+      {
+       "en": "PSA ≥0.2 ng/mL on two measurements",
+       "ar": "PSA ≥0.2 نغ/مل في قياسين"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Biochemical recurrence after radical prostatectomy is defined as a rising PSA of 0.2 ng/mL or more confirmed on repeat testing; after radiotherapy it is nadir plus 2 ng/mL.",
       "ar": "يُعرَّف الانتكاس الكيميائي الحيوي بعد الاستئصال الجذري بارتفاع PSA إلى 0.2 نغ/مل فأكثر مؤكداً بإعادة الفحص؛ وبعد الإشعاع يكون nadir زائد 2 نغ/مل."
@@ -1670,20 +1670,20 @@
      },
      "options": [
       {
-       "en": "Imatinib",
-       "ar": "إيماتينيب"
+       "en": "Trastuzumab",
+       "ar": "تراستوزوماب"
       },
       {
-       "en": "Tamoxifen",
-       "ar": "تاموكسيفين"
+       "en": "Imatinib",
+       "ar": "إيماتينيب"
       },
       {
        "en": "Olaparib",
        "ar": "أولاباريب"
       },
       {
-       "en": "Trastuzumab",
-       "ar": "تراستوزوماب"
+       "en": "Tamoxifen",
+       "ar": "تاموكسيفين"
       }
      ],
      "answer": 2,
@@ -1699,8 +1699,8 @@
      },
      "options": [
       {
-       "en": "Pembrolizumab regardless of MSI",
-       "ar": "بيمبروليزوماب بغض النظر عن MSI"
+       "en": "Radium-223",
+       "ar": "الراديوم-223"
       },
       {
        "en": "Everolimus",
@@ -1711,11 +1711,11 @@
        "ar": "بيفاسيزوماب"
       },
       {
-       "en": "Radium-223",
-       "ar": "الراديوم-223"
+       "en": "Pembrolizumab regardless of MSI",
+       "ar": "بيمبروليزوماب بغض النظر عن MSI"
       }
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": {
       "en": "Radium-223 is a bone-seeking alpha emitter that improves overall survival and bone pain in symptomatic bone-predominant castration-resistant disease and is given after ARPI or taxane.",
       "ar": "الراديوم-223 باعث ألفا موجّه للعظام يحسّن البقاء الكلي وألم العظام في المرض المقاوم للخصي العظمي السائد العرضي، ويُعطى بعد مثبط مسار الأندروجين أو التاكسان."
@@ -2046,12 +2046,12 @@
        "ar": "تراستوزوماب"
       },
       {
-       "en": "Cetuximab",
-       "ar": "سيتوكسيماب"
-      },
-      {
        "en": "Bevacizumab",
        "ar": "بيفاسيزوماب"
+      },
+      {
+       "en": "Cetuximab",
+       "ar": "سيتوكسيماب"
       },
       {
        "en": "Imatinib",
@@ -2071,23 +2071,23 @@
      },
      "options": [
       {
-       "en": "T2 tumour confined to muscularis propria",
-       "ar": "ورم T2 محصور في العضلية"
-      },
-      {
-       "en": "Positive peritoneal cytology on laparoscopy",
-       "ar": "خلوية بريتونية موجبة في تنظير البطن"
-      },
-      {
        "en": "Two perigastric nodes",
        "ar": "عقدتان حول المعدة"
       },
       {
+       "en": "T2 tumour confined to muscularis propria",
+       "ar": "ورم T2 محصور في العضلية"
+      },
+      {
        "en": "Tumour in the antrum",
        "ar": "ورم في الغار"
+      },
+      {
+       "en": "Positive peritoneal cytology on laparoscopy",
+       "ar": "خلوية بريتونية موجبة في تنظير البطن"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Positive peritoneal lavage cytology is M1 disease and contraindicates curative gastrectomy; staging laparoscopy detects occult peritoneal spread missed on CT.",
       "ar": "الخلوية البريتونية الموجبة في الغسيل هي مرض M1 وتمنع استئصال المعدة الشافي؛ وتنظير البطن التدريجي يكشف الانتشار البريتوني الخفي الذي يفوت المقطعية."
@@ -2100,10 +2100,6 @@
      },
      "options": [
       {
-       "en": "Give a proton pump inhibitor alone for years",
-       "ar": "مثبط مضخة البروتون وحده لسنوات"
-      },
-      {
        "en": "Start steroids",
        "ar": "بدء الستيرويدات"
       },
@@ -2112,11 +2108,15 @@
        "ar": "علاج المَلْوِيَة البوابية بالإبادة"
       },
       {
+       "en": "Give a proton pump inhibitor alone for years",
+       "ar": "مثبط مضخة البروتون وحده لسنوات"
+      },
+      {
        "en": "Ignore it because cancer is already present",
        "ar": "تجاهله لأن السرطان موجود أصلاً"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "H. pylori eradication is recommended in all infected patients, reduces metachronous cancer after resection and improves atrophic gastritis in relatives and survivors.",
       "ar": "تُوصى إبادة المَلْوِيَة البوابية لكل المصابين، وتقلل السرطان المتزامن بعد الاستئصال وتحسّن التهاب المعدة الضموري في الأقارب والناجين."
@@ -2129,16 +2129,16 @@
      },
      "options": [
       {
-       "en": "A single polyp in the fundus",
-       "ar": "سلعة واحدة في قاع المعدة"
+       "en": "A clean ulcer base with smooth margins",
+       "ar": "قاعدة قرحة نظيفة بحواف ملساء"
       },
       {
        "en": "Erythema limited to the antrum",
        "ar": "حمّة محدودة في الغار"
       },
       {
-       "en": "A clean ulcer base with smooth margins",
-       "ar": "قاعدة قرحة نظيفة بحواف ملساء"
+       "en": "A single polyp in the fundus",
+       "ar": "سلعة واحدة في قاع المعدة"
       },
       {
        "en": "A rigid thickened stomach wall with loss of distensibility",
@@ -2476,12 +2476,12 @@
        "ar": "تنظير الجهاز الهضمي العلوي مع خزعة"
       },
       {
-       "en": "Serum CEA only",
-       "ar": "واسم CEA في الدم فقط"
-      },
-      {
        "en": "Abdominal ultrasound",
        "ar": "سونار البطن"
+      },
+      {
+       "en": "Serum CEA only",
+       "ar": "واسم CEA في الدم فقط"
       },
       {
        "en": "Barium swallow alone",
@@ -2501,23 +2501,23 @@
      },
      "options": [
       {
-       "en": "Tamoxifen",
-       "ar": "تاموكسيفين"
-      },
-      {
-       "en": "Carboplatin and paclitaxel with concurrent radiotherapy (CROSS)",
-       "ar": "كاربوبلاتين وباكليتاكسيل مع إشعاع متزامن (CROSS)"
-      },
-      {
        "en": "Imatinib alone",
        "ar": "إيماتينيب وحده"
       },
       {
        "en": "Pembrolizumab monotherapy",
        "ar": "بيمبروليزوماب وحده"
+      },
+      {
+       "en": "Tamoxifen",
+       "ar": "تاموكسيفين"
+      },
+      {
+       "en": "Carboplatin and paclitaxel with concurrent radiotherapy (CROSS)",
+       "ar": "كاربوبلاتين وباكليتاكسيل مع إشعاع متزامن (CROSS)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The CROSS trial showed improved survival with neoadjuvant carboplatin and paclitaxel plus 41.4 Gy before oesophagectomy; perioperative FLOT is an alternative for adenocarcinoma.",
       "ar": "أظهرت تجربة CROSS تحسّن البقاء بالكاربوبلاتين والباكليتاكسيل مع 41.4 غراي قبل الجراحة؛ وFLOT حول الجراحة بديل للسرطان الغدي."
@@ -2530,20 +2530,20 @@
      },
      "options": [
       {
-       "en": "Barrett oesophagus",
-       "ar": "مريء باريت"
+       "en": "Achalasia",
+       "ar": "أكالازيا"
       },
       {
-       "en": "Reflux oesophagitis",
-       "ar": "التهاب المريء الارتجاعي"
+       "en": "Barrett oesophagus",
+       "ar": "مريء باريت"
       },
       {
        "en": "Tracheoesophageal fistula with aspiration",
        "ar": "ناسور رغامي مريئي مع شفط"
       },
       {
-       "en": "Achalasia",
-       "ar": "أكالازيا"
+       "en": "Reflux oesophagitis",
+       "ar": "التهاب المريء الارتجاعي"
       }
      ],
      "answer": 2,
@@ -2559,16 +2559,16 @@
      },
      "options": [
       {
+       "en": "BCR-ABL",
+       "ar": "BCR-ABL"
+      },
+      {
        "en": "PSA",
        "ar": "PSA"
       },
       {
        "en": "CA 125 only",
        "ar": "CA 125 فقط"
-      },
-      {
-       "en": "BCR-ABL",
-       "ar": "BCR-ABL"
       },
       {
        "en": "HER2 and PD-L1",
@@ -2902,23 +2902,23 @@
      },
      "options": [
       {
-       "en": "Endoscopic ultrasound-guided FNA of the pancreatic mass",
-       "ar": "شفط بالإبرة موجّه بالمنظار فوق الصوتي للكتلة البنكرياسية"
+       "en": "Bone marrow biopsy",
+       "ar": "خزعة نقي العظم"
       },
       {
        "en": "Serum CA 19-9 alone",
        "ar": "واسم CA 19-9 في الدم فقط"
       },
       {
-       "en": "Bone marrow biopsy",
-       "ar": "خزعة نقي العظم"
+       "en": "Endoscopic ultrasound-guided FNA of the pancreatic mass",
+       "ar": "شفط بالإبرة موجّه بالمنظار فوق الصوتي للكتلة البنكرياسية"
       },
       {
        "en": "Percutaneous liver biopsy of normal liver",
        "ar": "خزعة كبدية عبر الجلد لكبد طبيعي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "EUS-guided FNA of the pancreatic mass gives histological confirmation with high accuracy and low risk; CA 19-9 supports but cannot diagnose cancer.",
       "ar": "الشفط بالإبرة الموجّه بالمنظار فوق الصوتي للكتلة البنكرياسية يعطي تأكيداً نسيجياً بدقة عالية وخطر منخفض؛ وCA 19-9 يدعم لكنه لا يشخّص السرطان."
@@ -2931,10 +2931,6 @@
      },
      "options": [
       {
-       "en": "Single-agent 5-FU for 2 weeks",
-       "ar": "5-فلورويوراسيل وحده أسبوعين"
-      },
-      {
        "en": "Modified FOLFIRINOX for 6 months",
        "ar": "FOLFIRINOX المعدّل 6 أشهر"
       },
@@ -2943,11 +2939,15 @@
        "ar": "تاموكسيفين 5 سنوات"
       },
       {
+       "en": "Single-agent 5-FU for 2 weeks",
+       "ar": "5-فلورويوراسيل وحده أسبوعين"
+      },
+      {
        "en": "Imatinib for 3 years",
        "ar": "إيماتينيب 3 سنوات"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "The PRODIGE-24 trial showed modified FOLFIRINOX improved survival compared with gemcitabine after resection; gemcitabine plus capecitabine is an alternative.",
       "ar": "أظهرت تجربة PRODIGE-24 أن FOLFIRINOX المعدّل حسّن البقاء مقارنة بالجيمسيتابين بعد الاستئصال؛ وجيمسيتابين مع كابيسيتابين بديل."
@@ -2960,10 +2960,6 @@
      },
      "options": [
       {
-       "en": "Peritoneal carcinomatosis",
-       "ar": "سرطنة بريتونية"
-      },
-      {
        "en": "A 2 cm tumour confined to the pancreatic head",
        "ar": "ورم 2 سم محصور في رأس البنكرياس"
       },
@@ -2974,9 +2970,13 @@
       {
        "en": "Distant liver metastasis",
        "ar": "نقيلة كبدية بعيدة"
+      },
+      {
+       "en": "Peritoneal carcinomatosis",
+       "ar": "سرطنة بريتونية"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "Limited venous contact with a reconstructible vein or limited arterial abutment defines borderline resectable disease, usually treated with neoadjuvant chemotherapy; liver metastases or peritoneal disease are metastatic.",
       "ar": "التماس وريدي محدود بقناة قابلة للإصلاح أو ملاصقة شريانية محدودة يعرّف المرض حدّي القابلية، ويعالج عادة بكيماوي قبل الجراحة؛ ونقائل الكبد أو المرض البريتوني منتشر."
@@ -2989,23 +2989,23 @@
      },
      "options": [
       {
-       "en": "Trastuzumab",
-       "ar": "تراستوزوماب"
-      },
-      {
        "en": "Interferon alfa",
        "ar": "إنترفيرون ألفا"
       },
       {
-       "en": "Tamoxifen",
-       "ar": "تاموكسيفين"
+       "en": "Trastuzumab",
+       "ar": "تراستوزوماب"
       },
       {
        "en": "Olaparib",
        "ar": "أولاباريب"
+      },
+      {
+       "en": "Tamoxifen",
+       "ar": "تاموكسيفين"
       }
      ],
-     "answer": 3,
+     "answer": 2,
      "explain": {
       "en": "Olaparib maintenance improves progression-free survival in germline BRCA-mutated metastatic pancreatic cancer after platinum response (POLO trial).",
       "ar": "أولاباريب صيانة يحسّن البقاء بلا تقدّم في سرطان البنكرياس المنتشر بطفرة BRCA الجرثومية بعد الاستجابة للبلاتين (تجربة POLO)."
@@ -3332,23 +3332,23 @@
      },
      "options": [
       {
-       "en": "Diagnose HCC by imaging (LI-RADS 5) and plan treatment",
-       "ar": "تشخيص HCC بالتصوير (LI-RADS 5) وتخطيط العلاج"
+       "en": "Reassure and repeat ultrasound in 1 year",
+       "ar": "طمأنة وإعادة السونار بعد سنة"
       },
       {
        "en": "Biopsy the lesion before any decision",
        "ar": "خزعة الآفة قبل أي قرار"
       },
       {
-       "en": "Start sorafenib immediately",
-       "ar": "بدء سورافينيب فوراً"
+       "en": "Diagnose HCC by imaging (LI-RADS 5) and plan treatment",
+       "ar": "تشخيص HCC بالتصوير (LI-RADS 5) وتخطيط العلاج"
       },
       {
-       "en": "Reassure and repeat ultrasound in 1 year",
-       "ar": "طمأنة وإعادة السونار بعد سنة"
+       "en": "Start sorafenib immediately",
+       "ar": "بدء سورافينيب فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "In a cirrhotic liver, a lesion above 1 cm with arterial hyperenhancement and washout is diagnostic of HCC by LI-RADS 5 and needs no biopsy; treatment is decided by BCLC stage and liver reserve.",
       "ar": "في الكبد المتشمّع تكون آفة أكبر من 1 سم بتعزيز شرياني وغسل تشخيصية لـHCC بمعيار LI-RADS 5 ولا تحتاج خزعة؛ ويُقرّر العلاج بمرحلة BCLC والاحتياط الكبدي."
@@ -3365,19 +3365,19 @@
        "ar": "إيماتينيب مع ستيرويدات"
       },
       {
-       "en": "Atezolizumab plus bevacizumab",
-       "ar": "أتيزوليزوماب مع بيفاسيزوماب"
-      },
-      {
        "en": "FOLFOX plus cetuximab",
        "ar": "FOLFOX مع سيتوكسيماب"
+      },
+      {
+       "en": "Atezolizumab plus bevacizumab",
+       "ar": "أتيزوليزوماب مع بيفاسيزوماب"
       },
       {
        "en": "Trastuzumab plus pertuzumab",
        "ar": "تراستوزوماب مع بيرتوزوماب"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "IMbrave150 established atezolizumab plus bevacizumab as a first-line standard in unresectable HCC with Child-Pugh A and no high bleeding risk from varices; durvalumab plus tremelimumab is an alternative.",
       "ar": "أثبتت IMbrave150 أن أتيزوليزوماب مع بيفاسيزوماب معيار خط أول في HCC غير القابل للاستئصال مع Child-Pugh A وبلا خطر نزف عالٍ من الدوالي؛ ودورفالوماب مع تريماليموماب بديل."
@@ -3390,23 +3390,23 @@
      },
      "options": [
       {
-       "en": "Portal vein tumour thrombus extending into the main vein",
-       "ar": "خثرة ورمية في الوريد البابي تمتد للوريد الرئيسي"
+       "en": "Single 3 cm tumour without vascular invasion and within Milan criteria",
+       "ar": "ورم وحيد 3 سم بلا غزو وعائي وضمن معايير ميلان"
       },
       {
        "en": "Child-Pugh C with uncontrolled sepsis",
        "ar": "Child-Pugh C مع إنتان غير مضبوط"
       },
       {
-       "en": "Single 3 cm tumour without vascular invasion and within Milan criteria",
-       "ar": "ورم وحيد 3 سم بلا غزو وعائي وضمن معايير ميلان"
+       "en": "Portal vein tumour thrombus extending into the main vein",
+       "ar": "خثرة ورمية في الوريد البابي تمتد للوريد الرئيسي"
       },
       {
        "en": "HCC with extrahepatic bone metastases",
        "ar": "HCC مع نقائل عظمية خارج كبدية"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Milan criteria (single tumour ≤5 cm or up to three nodules ≤3 cm without vascular invasion or extrahepatic spread) define acceptable oncological limits for transplantation.",
       "ar": "معايير ميلان (ورم وحيد ≤5 سم أو حتى ثلاث عقيدات ≤3 سم بلا غزو وعائي أو انتشار خارج كبدي) تحدّد الحدود السرطانية المقبولة للزرع."
@@ -3419,8 +3419,8 @@
      },
      "options": [
       {
-       "en": "Stopping all surveillance after surgery",
-       "ar": "إيقاف كل المتابعة بعد الجراحة"
+       "en": "Antiviral therapy for hepatitis B with nucleos(t)ide analogues",
+       "ar": "علاج مضاد لالتهاب الكبد B بنظائر النيوكليوسيد/التيد"
       },
       {
        "en": "Starting long-term steroids",
@@ -3431,11 +3431,11 @@
        "ar": "تجنّب فحص التهاب الكبد B"
       },
       {
-       "en": "Antiviral therapy for hepatitis B with nucleos(t)ide analogues",
-       "ar": "علاج مضاد لالتهاب الكبد B بنظائر النيوكليوسيد/التيد"
+       "en": "Stopping all surveillance after surgery",
+       "ar": "إيقاف كل المتابعة بعد الجراحة"
       }
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": {
       "en": "Suppressing hepatitis B viral replication with tenofovir or entecavir reduces recurrence and improves survival after resection or ablation.",
       "ar": "كبت تكاثر التهاب الكبد B بالتينوفوفير أو الإنتيكافير يقلل الانتكاس ويحسّن البقاء بعد الاستئصال أو الكيّ."
@@ -3762,10 +3762,6 @@
      },
      "options": [
       {
-       "en": "Partial nephrectomy",
-       "ar": "استئصال جزئي للكلية"
-      },
-      {
        "en": "Radical nephrectomy with adrenalectomy",
        "ar": "استئصال جذري للكلية مع الكظر"
       },
@@ -3774,11 +3770,15 @@
        "ar": "علاج مناعي جهازي فوري"
       },
       {
+       "en": "Partial nephrectomy",
+       "ar": "استئصال جزئي للكلية"
+      },
+      {
        "en": "Observation with no follow-up",
        "ar": "مراقبة بلا متابعة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Partial nephrectomy is the standard for T1a (≤4 cm) tumours, preserving renal function with equivalent oncological outcomes to radical nephrectomy.",
       "ar": "الاستئصال الجزئي هو المعيار لأورام T1a (≤4 سم)، ويحفظ وظيفة الكلى بنتائج سرطانية مكافئة للاستئصال الجذري."
@@ -3791,23 +3791,23 @@
      },
      "options": [
       {
-       "en": "Hyperthyroidism",
-       "ar": "فرط نشاط الدرقية"
+       "en": "Carcinoid syndrome",
+       "ar": "متلازمة السرطانية"
       },
       {
-       "en": "Polycythaemia from erythropoietin production",
-       "ar": "كثرة حمر من إنتاج الإريثروبويتين"
+       "en": "Hyperthyroidism",
+       "ar": "فرط نشاط الدرقية"
       },
       {
        "en": "Hypoglycaemia from insulinoma",
        "ar": "نقص سكر من الإنسولينوما"
       },
       {
-       "en": "Carcinoid syndrome",
-       "ar": "متلازمة السرطانية"
+       "en": "Polycythaemia from erythropoietin production",
+       "ar": "كثرة حمر من إنتاج الإريثروبويتين"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "RCC can secrete erythropoietin causing polycythaemia, PTHrP causing hypercalcaemia and renin causing hypertension; these are classic paraneoplastic features.",
       "ar": "يمكن لـRCC أن يفرز الإريثروبويتين مسبباً كثرة الحمر وPTHrP مسبباً فرط الكالسيوم والرينين مسبباً ارتفاع الضغط؛ وهذه سمات كلاسيكية جانب الورم."
@@ -3820,6 +3820,10 @@
      },
      "options": [
       {
+       "en": "FOLFOX plus bevacizumab",
+       "ar": "FOLFOX مع بيفاسيزوماب"
+      },
+      {
        "en": "Trastuzumab plus pertuzumab",
        "ar": "تراستوزوماب مع بيرتوزوماب"
       },
@@ -3830,13 +3834,9 @@
       {
        "en": "Ipilimumab plus nivolumab",
        "ar": "إيبيليموماب مع نيفولوماب"
-      },
-      {
-       "en": "FOLFOX plus bevacizumab",
-       "ar": "FOLFOX مع بيفاسيزوماب"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "CheckMate 214 showed ipilimumab plus nivolumab improves survival in intermediate and poor risk metastatic RCC; VEGF-TKI combinations are alternatives.",
       "ar": "أثبتت CheckMate 214 أن إيبيليموماب مع نيفولوماب يحسّن البقاء في سرطان الكلى المنتشر متوسط وسيئ الخطر؛ وتوليفات VEGF-TKI بدائل."
@@ -3849,12 +3849,12 @@
      },
      "options": [
       {
-       "en": "A 70-year-old with a single clear cell tumour",
-       "ar": "مسنّ 70 سنة بورم وحيد صافي الخلايا"
-      },
-      {
        "en": "A patient with a simple renal cyst",
        "ar": "مريض بكيس كلوي بسيط"
+      },
+      {
+       "en": "A 70-year-old with a single clear cell tumour",
+       "ar": "مسنّ 70 سنة بورم وحيد صافي الخلايا"
       },
       {
        "en": "A patient with a history of kidney stones",
@@ -4192,23 +4192,23 @@
      },
      "options": [
       {
-       "en": "Cystoscopy with upper tract imaging (CT urography)",
-       "ar": "تنظير المثانة مع تصوير المسالك العلوية (مقطعية المسالك)"
-      },
-      {
        "en": "Abdominal ultrasound only",
        "ar": "سونار البطن فقط"
       },
       {
-       "en": "Urine culture and antibiotics alone",
-       "ar": "مزرعة بول ومضادات حيوية فقط"
+       "en": "Cystoscopy with upper tract imaging (CT urography)",
+       "ar": "تنظير المثانة مع تصوير المسالك العلوية (مقطعية المسالك)"
       },
       {
        "en": "Serum PSA",
        "ar": "واسم PSA في الدم"
+      },
+      {
+       "en": "Urine culture and antibiotics alone",
+       "ar": "مزرعة بول ومضادات حيوية فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Painless gross haematuria in an adult is bladder cancer until proven otherwise; cystoscopy plus CT urography evaluates the bladder and upper tracts.",
       "ar": "البيلة الدموية الصريحة غير المؤلمة عند البالغ تعني سرطان المثانة حتى يثبت العكس؛ وتنظير المثانة مع مقطعية المسالك يقيّم المثانة والمسالك العلوية."
@@ -4221,23 +4221,23 @@
      },
      "options": [
       {
-       "en": "Presence of benign prostatic tissue",
-       "ar": "وجود نسيج بروستاتي حميد"
-      },
-      {
        "en": "Presence of muscularis propria (detrusor muscle)",
        "ar": "وجود العضلية الملساء (العضلة المتصرفة)"
       },
       {
-       "en": "Presence of only urothelium",
-       "ar": "وجود الظهارة البولية فقط"
+       "en": "Presence of benign prostatic tissue",
+       "ar": "وجود نسيج بروستاتي حميد"
       },
       {
        "en": "Presence of perivesical fat only",
        "ar": "وجود شحم حول المثانة فقط"
+      },
+      {
+       "en": "Presence of only urothelium",
+       "ar": "وجود الظهارة البولية فقط"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "The presence of detrusor muscle in the specimen is the quality criterion for TURBT; absence makes it impossible to exclude muscle invasion and a repeat resection is needed.",
       "ar": "وجود العضلية الملساء في العينة هو معيار جودة TURBT؛ وغيابها يمنع استبعاد غزو العضلة ويستلزم إعادة الاستئصال."
@@ -4250,20 +4250,20 @@
      },
      "options": [
       {
-       "en": "CD20",
-       "ar": "CD20"
-      },
-      {
        "en": "BCR-ABL",
        "ar": "BCR-ABL"
+      },
+      {
+       "en": "HER2",
+       "ar": "HER2"
       },
       {
        "en": "Nectin-4",
        "ar": "نكتين-4"
       },
       {
-       "en": "HER2",
-       "ar": "HER2"
+       "en": "CD20",
+       "ar": "CD20"
       }
      ],
      "answer": 2,
@@ -4279,8 +4279,8 @@
      },
      "options": [
       {
-       "en": "Cigarette smoking only",
-       "ar": "تدخين السجائر فقط"
+       "en": "Schistosoma haematobium infection",
+       "ar": "عدوى البلهارسيا المنسونية"
       },
       {
        "en": "Human papillomavirus",
@@ -4291,11 +4291,11 @@
        "ar": "فيروس إبشتاين-بار"
       },
       {
-       "en": "Schistosoma haematobium infection",
-       "ar": "عدوى البلهارسيا المنسونية"
+       "en": "Cigarette smoking only",
+       "ar": "تدخين السجائر فقط"
       }
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": {
       "en": "Chronic Schistosoma haematobium infection causes squamous metaplasia and squamous cell carcinoma of the bladder in endemic areas; smoking is linked mainly to urothelial carcinoma.",
       "ar": "عدوى البلهارسيا المنسونية المزمنة تسبب حؤول حرشفي وسرطان خلايا حرشفية في المثانة في المناطق الموبوءة؛ والتدخين مرتبط أساساً بسرطان الظهارة البولية."
@@ -4626,16 +4626,16 @@
        "ar": "ورم خلوي جرثومي غير سيمينومي"
       },
       {
-       "en": "Leydig cell tumour",
-       "ar": "ورم خلايا ليديج"
-      },
-      {
        "en": "Hydrocele",
        "ar": "قيلة مائية"
       },
       {
        "en": "Pure seminoma",
        "ar": "سيمينوما نقي"
+      },
+      {
+       "en": "Leydig cell tumour",
+       "ar": "ورم خلايا ليديج"
       }
      ],
      "answer": 0,
@@ -4651,16 +4651,16 @@
      },
      "options": [
       {
-       "en": "Fine needle aspiration",
-       "ar": "شفط بالإبرة الدقيقة"
+       "en": "Transscrotal biopsy",
+       "ar": "خزعة عبر الصفن"
       },
       {
        "en": "Radical inguinal orchidectomy with high cord ligation",
        "ar": "استئصال الخصية الإربي الجذري مع ربط الحبل عالياً"
       },
       {
-       "en": "Transscrotal biopsy",
-       "ar": "خزعة عبر الصفن"
+       "en": "Fine needle aspiration",
+       "ar": "شفط بالإبرة الدقيقة"
       },
       {
        "en": "Partial scrotal excision",
@@ -4688,15 +4688,15 @@
        "ar": "تاموكسيفين 5 سنوات"
       },
       {
-       "en": "BEP (bleomycin, etoposide, cisplatin) for 3 cycles",
-       "ar": "BEP (بليوميسين وإيتوبوسيد وسيسبلاتين) لثلاث دورات"
-      },
-      {
        "en": "CHOP for 6 cycles",
        "ar": "CHOP لست دورات"
+      },
+      {
+       "en": "BEP (bleomycin, etoposide, cisplatin) for 3 cycles",
+       "ar": "BEP (بليوميسين وإيتوبوسيد وسيسبلاتين) لثلاث دورات"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "BEP for 3 cycles (or etoposide plus cisplatin for 4 cycles) cures about 90% of good-risk metastatic germ cell tumours; 4 cycles of BEP are used for intermediate and poor risk.",
       "ar": "BEP لثلاث دورات (أو إيتوبوسيد مع سيسبلاتين لأربع دورات) يشفي نحو 90% من أورام الخلايا الجرثومية المنتشرة جيدة الخطر؛ وتُستخدم 4 دورات BEP للخطر المتوسط والسيئ."
@@ -4709,23 +4709,23 @@
      },
      "options": [
       {
-       "en": "Thyroid storm",
-       "ar": "عاصفة درقية"
-      },
-      {
        "en": "Cataract only",
        "ar": "ساد فقط"
+      },
+      {
+       "en": "Pulmonary fibrosis",
+       "ar": "التليّف الرئوي"
       },
       {
        "en": "Diabetes insipidus",
        "ar": "البوالة التفهة"
       },
       {
-       "en": "Pulmonary fibrosis",
-       "ar": "التليّف الرئوي"
+       "en": "Thyroid storm",
+       "ar": "عاصفة درقية"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "Bleomycin causes dose-dependent pulmonary toxicity and fibrosis, especially with high cumulative doses, age over 40, renal impairment and oxygen exposure; monitor pulmonary function.",
       "ar": "البليوميسين يسبب سمية رئوية وتليّفاً معتمدين على الجرعة، خاصة مع الجرعات التراكمية العالية والعمر فوق 40 وضعف الكلى والتعرّض للأكسجين؛ وراقب وظائف الرئة."
@@ -5052,10 +5052,6 @@
      },
      "options": [
       {
-       "en": "Transvaginal ultrasound with CA-125",
-       "ar": "سونار المهبل مع CA-125"
-      },
-      {
        "en": "Serum AFP and PSA",
        "ar": "AFP وPSA في الدم"
       },
@@ -5066,9 +5062,13 @@
       {
        "en": "Thyroid function tests",
        "ar": "فحوص وظائف الدرقية"
+      },
+      {
+       "en": "Transvaginal ultrasound with CA-125",
+       "ar": "سونار المهبل مع CA-125"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Transvaginal ultrasound characterises the adnexal mass and CA-125 supports the diagnosis; CT then stages the disease and a biopsy or surgery provides histology.",
       "ar": "سونار المهبل يوصّف الكتلة الملحقة وCA-125 يدعم التشخيص؛ ثم تدريج المرض بالمقطعية وتوفّر الخزعة أو الجراحة النسيج."
@@ -5081,23 +5081,23 @@
      },
      "options": [
       {
-       "en": "Urine catecholamines",
-       "ar": "كاتيكولامينات البول"
-      },
-      {
-       "en": "Germline and somatic BRCA1/2 testing",
-       "ar": "فحص BRCA1/2 الجرثومي والجسدي"
-      },
-      {
        "en": "Serum CA 19-9 only",
        "ar": "CA 19-9 في الدم فقط"
       },
       {
+       "en": "Urine catecholamines",
+       "ar": "كاتيكولامينات البول"
+      },
+      {
        "en": "PSA",
        "ar": "PSA"
+      },
+      {
+       "en": "Germline and somatic BRCA1/2 testing",
+       "ar": "فحص BRCA1/2 الجرثومي والجسدي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "All high-grade serous ovarian cancers should have germline and somatic BRCA1/2 and HRD testing because it guides PARP inhibitor maintenance and family counselling.",
       "ar": "يجب فحص BRCA1/2 الجرثومي والجسدي وعوز إعادة التركيب المتماثل لكل السرطانات المصلية عالية الدرجة لأنه يوجّه صيانة مثبط PARP والإرشاد العائلي."
@@ -5110,6 +5110,10 @@
      },
      "options": [
       {
+       "en": "Immediate radiotherapy to the pelvis",
+       "ar": "إشعاع حوضي فوري"
+      },
+      {
        "en": "Tamoxifen alone",
        "ar": "تاموكسيفين وحده"
       },
@@ -5120,13 +5124,9 @@
       {
        "en": "Neoadjuvant carboplatin and paclitaxel then interval debulking surgery",
        "ar": "كاربوبلاتين وباكليتاكسيل قبل الجراحة ثم جراحة تقليل الورم الفاصلة"
-      },
-      {
-       "en": "Immediate radiotherapy to the pelvis",
-       "ar": "إشعاع حوضي فوري"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Neoadjuvant chemotherapy followed by interval debulking surgery is the standard when complete primary resection is not feasible; chemotherapy is continued after surgery to 6 cycles.",
       "ar": "الكيماوي قبل الجراحة ثم جراحة تقليل الورم الفاصلة هو المعيار عندما لا يكون الاستئصال الأولي الكامل ممكناً؛ ويستمر الكيماوي بعد الجراحة إلى 6 دورات."
@@ -5139,16 +5139,16 @@
      },
      "options": [
       {
+       "en": "A dermoid cyst with calcification",
+       "ar": "كيس مسخي بتكلّس"
+      },
+      {
        "en": "A unilateral serous cystadenoma",
        "ar": "ورم مصلي كيسي غدي وحيد الجانب"
       },
       {
        "en": "An elevated CA-125 with ascites",
        "ar": "ارتفاع CA-125 مع حبن"
-      },
-      {
-       "en": "A dermoid cyst with calcification",
-       "ar": "كيس مسخي بتكلّس"
       },
       {
        "en": "Bilateral ovarian masses with signet-ring cells and a gastric primary",
@@ -5482,12 +5482,12 @@
      },
      "options": [
       {
-       "en": "LLETZ excision of the transformation zone",
-       "ar": "استئصال منطقة التحوّل بـLLETZ"
-      },
-      {
        "en": "Reassurance and repeat cytology in 10 years",
        "ar": "طمأنة وإعادة الخلوية بعد 10 سنوات"
+      },
+      {
+       "en": "LLETZ excision of the transformation zone",
+       "ar": "استئصال منطقة التحوّل بـLLETZ"
       },
       {
        "en": "Simple hysterectomy",
@@ -5498,7 +5498,7 @@
        "ar": "استئصال رحم جذري فوري"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Excision of the transformation zone (LLETZ or cone biopsy) is diagnostic and therapeutic for high-grade CIN with margin assessment and follow-up.",
       "ar": "استئصال منطقة التحوّل (LLETZ أو خزعة مخروطية) تشخيصي وعلاجي لـCIN عالي الدرجة مع تقييم الهوامش والمتابعة."
@@ -5515,19 +5515,19 @@
        "ar": "تاموكسيفين فموي"
       },
       {
-       "en": "Concurrent chemoradiotherapy with weekly cisplatin and brachytherapy",
-       "ar": "كيماوي إشعاعي متزامن بسيسبلاتين أسبوعي وإشعاع داخلي"
-      },
-      {
        "en": "Radical hysterectomy alone",
        "ar": "استئصال رحم جذري وحده"
+      },
+      {
+       "en": "Concurrent chemoradiotherapy with weekly cisplatin and brachytherapy",
+       "ar": "كيماوي إشعاعي متزامن بسيسبلاتين أسبوعي وإشعاع داخلي"
       },
       {
        "en": "Palliative chemotherapy alone",
        "ar": "كيماوي تلطيفي وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Weekly cisplatin with external beam radiotherapy followed by brachytherapy is the standard of care for locally advanced cervical cancer and achieves cure in many patients.",
       "ar": "السيسبلاتين الأسبوعي مع الإشعاع الخارجي ثم الإشعاع الداخلي هو المعيار لسرطان عنق الرحم المتقدم موضعياً ويحقق الشفاء في كثير من المرضى."
@@ -5540,10 +5540,6 @@
      },
      "options": [
       {
-       "en": "Tumour larger than 4 cm confined to the cervix",
-       "ar": "ورم أكبر من 4 سم محصور في العنق"
-      },
-      {
        "en": "Parametrial invasion",
        "ar": "غزو البارامتريوم"
       },
@@ -5554,9 +5550,13 @@
       {
        "en": "Upper vaginal involvement",
        "ar": "إصابة الثلث العلوي من المهبل"
+      },
+      {
+       "en": "Tumour larger than 4 cm confined to the cervix",
+       "ar": "ورم أكبر من 4 سم محصور في العنق"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "In FIGO 2018, nodal metastasis (pelvic IIIC1, para-aortic IIIC2) defines stage IIIC regardless of tumour size; parametrial invasion is IIB and tumour >4 cm confined is IB3.",
       "ar": "في FIGO 2018، تحدد النقيلة العقدية (الحوضية IIIC1 والأبهرية IIIC2) المرحلة IIIC بغض النظر عن حجم الورم؛ وغزو البارامتريوم IIB والورم الأكبر من 4 سم المحصور IB3."
@@ -5569,6 +5569,10 @@
      },
      "options": [
       {
+       "en": "Persistent high-risk HPV infection",
+       "ar": "عدوى HPV عالية الخطورة المستمرة"
+      },
+      {
        "en": "Herpes simplex type 2",
        "ar": "الهربس البسيط النمط 2"
       },
@@ -5579,13 +5583,9 @@
       {
        "en": "Trichomonas infection",
        "ar": "عدوى المشعّرات"
-      },
-      {
-       "en": "Persistent high-risk HPV infection",
-       "ar": "عدوى HPV عالية الخطورة المستمرة"
       }
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": {
       "en": "Persistent high-risk HPV (especially 16 and 18) is the necessary cause of cervical cancer; HIV testing is also indicated to assess immunosuppression and prognosis.",
       "ar": "فيروس الورم الحليمي البشري عالي الخطورة المستمر (خاصة 16 و18) هو السبب الضروري لسرطان عنق الرحم؛ وفحص HIV مستطب أيضاً لتقييم الكبت المناعي والإنذار."
@@ -5912,23 +5912,23 @@
      },
      "options": [
       {
-       "en": "Endometrial biopsy",
-       "ar": "خزعة بطانة الرحم"
+       "en": "Reassess after menopause",
+       "ar": "إعادة التقييم بعد الإياس"
       },
       {
        "en": "Reassure and follow up in 1 year",
        "ar": "طمأنة ومتابعة بعد سنة"
       },
       {
-       "en": "Start antibiotics",
-       "ar": "بدء مضادات حيوية"
+       "en": "Endometrial biopsy",
+       "ar": "خزعة بطانة الرحم"
       },
       {
-       "en": "Reassess after menopause",
-       "ar": "إعادة التقييم بعد الإياس"
+       "en": "Start antibiotics",
+       "ar": "بدء مضادات حيوية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Postmenopausal bleeding with endometrial thickness above 4 mm requires endometrial biopsy (Pipelle or hysteroscopic) to exclude endometrial cancer or hyperplasia.",
       "ar": "النزف بعد الإياس مع سماكة بطانة أكثر من 4 مم يستلزم خزعة بطانة الرحم (بالشفط أو التنظير) لاستبعاد السرطان أو فرط التنسّج."
@@ -5941,23 +5941,23 @@
      },
      "options": [
       {
-       "en": "MMR-deficient with advanced stage",
-       "ar": "عوز إصلاح عدم التزاوج بمرحلة متقدمة"
-      },
-      {
-       "en": "POLE ultramutated",
-       "ar": "POLE فائق الطفرات"
-      },
-      {
        "en": "p53-abnormal",
        "ar": "p53 غير طبيعي"
       },
       {
        "en": "No specific molecular profile",
        "ar": "بلا ملف جزيئي محدد"
+      },
+      {
+       "en": "MMR-deficient with advanced stage",
+       "ar": "عوز إصلاح عدم التزاوج بمرحلة متقدمة"
+      },
+      {
+       "en": "POLE ultramutated",
+       "ar": "POLE فائق الطفرات"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "POLE ultramutated tumours have an excellent prognosis, while p53-abnormal tumours have the worst; MMR status also guides immunotherapy decisions.",
       "ar": "أورام POLE فائقة الطفرات لها إنذار ممتاز، بينما أورام p53 غير الطبيعية لها أسوأ إنذار؛ وحالة إصلاح عدم التزاوج توجّه أيضاً قرارات العلاج المناعي."
@@ -5978,15 +5978,15 @@
        "ar": "مريضة بنقيلة عقدية أبهرية"
       },
       {
-       "en": "A 30-year-old with grade 1 endometrioid cancer confined to the endometrium",
-       "ar": "شابة 30 سنة بسرطان غدي شبيه بالبطانة درجة 1 محصور في البطانة"
-      },
-      {
        "en": "A 65-year-old with serous carcinoma",
        "ar": "مسنّة 65 سنة بسرطان مصلي"
+      },
+      {
+       "en": "A 30-year-old with grade 1 endometrioid cancer confined to the endometrium",
+       "ar": "شابة 30 سنة بسرطان غدي شبيه بالبطانة درجة 1 محصور في البطانة"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Progestin therapy with close hysteroscopic and biopsy surveillance is an option for young women with grade 1 endometrioid cancer limited to the endometrium who desire fertility; hysterectomy is advised after childbearing or if treatment fails.",
       "ar": "العلاج بالبروجستين مع متابعة لصيقة بالتنظير والخزعة خيار للشابات بسرطان غدي شبيه بالبطانة درجة 1 محدود في البطانة ويرغبن في الخصوبة؛ ويُنصح باستئصال الرحم بعد الإنجاب أو عند فشل العلاج."
@@ -5999,23 +5999,23 @@
      },
      "options": [
       {
-       "en": "Trastuzumab",
-       "ar": "تراستوزوماب"
+       "en": "Pembrolizumab or dostarlimab",
+       "ar": "بيمبروليزوماب أو دوستارليماب"
       },
       {
        "en": "Tamoxifen alone",
        "ar": "تاموكسيفين وحده"
       },
       {
-       "en": "Radiotherapy only",
-       "ar": "إشعاع فقط"
+       "en": "Trastuzumab",
+       "ar": "تراستوزوماب"
       },
       {
-       "en": "Pembrolizumab or dostarlimab",
-       "ar": "بيمبروليزوماب أو دوستارليماب"
+       "en": "Radiotherapy only",
+       "ar": "إشعاع فقط"
       }
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": {
       "en": "Mismatch repair deficient/MSI-high endometrial cancers respond well to PD-1 blockade (pembrolizumab or dostarlimab); pembrolizumab plus lenvatinib is used for proficient tumours.",
       "ar": "سرطانات بطانة الرحم بعوز إصلاح عدم التزاوج/MSI العالية تستجيب جيداً لحجب PD-1 (بيمبروليزوماب أو دوستارليماب)؛ ويُستخدم بيمبروليزوماب مع لينفاتينيب في الأورام السليمة."
@@ -6346,12 +6346,12 @@
        "ar": "خزعة استئصالية بهوامش ضيقة"
       },
       {
-       "en": "Superficial shave biopsy",
-       "ar": "خزعة سطحية"
-      },
-      {
        "en": "Punch biopsy of the centre only",
        "ar": "خزعة لكمة من المركز فقط"
+      },
+      {
+       "en": "Superficial shave biopsy",
+       "ar": "خزعة سطحية"
       },
       {
        "en": "Freezing the lesion",
@@ -6400,20 +6400,20 @@
      },
      "options": [
       {
-       "en": "VEGF trap",
-       "ar": "مصيدة VEGF"
+       "en": "Anti-PD-1 antibody",
+       "ar": "جسم مضاد لـPD-1"
       },
       {
-       "en": "mTOR inhibitor",
-       "ar": "مثبط mTOR"
+       "en": "VEGF trap",
+       "ar": "مصيدة VEGF"
       },
       {
        "en": "Combined BRAF and MEK inhibition of the MAPK pathway",
        "ar": "تثبيط BRAF وMEK معاً في مسار MAPK"
       },
       {
-       "en": "Anti-PD-1 antibody",
-       "ar": "جسم مضاد لـPD-1"
+       "en": "mTOR inhibitor",
+       "ar": "مثبط mTOR"
       }
      ],
      "answer": 2,
@@ -6429,23 +6429,23 @@
      },
      "options": [
       {
-       "en": "A smooth skin-coloured papule on the face",
-       "ar": "حطاطة ملساء بلون الجلد في الوجه"
-      },
-      {
        "en": "A tender erythematous nodule with fever",
        "ar": "عقدة حمراء مؤلمة مع حمّى"
       },
       {
-       "en": "A Soft, mobile subcutaneous lump",
-       "ar": "كتلة تحت جلدية رخوة متحركة"
-      },
-      {
        "en": "A changing pigmented patch on the sole or under a nail",
        "ar": "لطخة مصطبغة متغيّرة في الأخمص أو تحت الظفر"
+      },
+      {
+       "en": "A smooth skin-coloured papule on the face",
+       "ar": "حطاطة ملساء بلون الجلد في الوجه"
+      },
+      {
+       "en": "A Soft, mobile subcutaneous lump",
+       "ar": "كتلة تحت جلدية رخوة متحركة"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "Acral lentiginous melanoma arises on palms, soles and subungual sites, often in dark-skinned patients, and may be mistaken for a bruise or fungal infection; any changing acral pigmentation needs biopsy.",
       "ar": "الميلانوما الطرفية الشمّاء تنشأ في الراحتين والأخمصين وتحت الأظافر، غالباً عند أصحاب البشرة الداكنة، وقد تُشتبه برضح أو عدوى فطرية؛ وأي تصبّغ طرفي متغيّر يحتاج خزعة."
@@ -6776,12 +6776,12 @@
        "ar": "الكيمياء النسيجية p16 لحالة HPV"
       },
       {
-       "en": "PSA",
-       "ar": "PSA"
-      },
-      {
        "en": "CA-125",
        "ar": "CA-125"
+      },
+      {
+       "en": "PSA",
+       "ar": "PSA"
       },
       {
        "en": "Serum AFP",
@@ -6801,16 +6801,16 @@
      },
      "options": [
       {
-       "en": "Adjuvant imatinib",
-       "ar": "إيماتينيب مساعد"
+       "en": "Observation only",
+       "ar": "مراقبة فقط"
       },
       {
        "en": "Postoperative chemoradiotherapy with cisplatin",
        "ar": "كيماوي إشعاعي بعد الجراحة بالسيسبلاتين"
       },
       {
-       "en": "Observation only",
-       "ar": "مراقبة فقط"
+       "en": "Adjuvant imatinib",
+       "ar": "إيماتينيب مساعد"
       },
       {
        "en": "Adjuvant tamoxifen",
@@ -6830,20 +6830,20 @@
      },
      "options": [
       {
-       "en": "A persistent oral ulcer in a smoker",
-       "ar": "قرحة فموية مستمرة عند مدخّن"
+       "en": "Hoarseness with a laryngeal mass",
+       "ar": "بحّة مع كتلة حنجرية"
       },
       {
-       "en": "Epistaxis with a nasopharyngeal mass",
-       "ar": "رعاف مع كتلة بالبلعوم الأنفي"
+       "en": "A persistent oral ulcer in a smoker",
+       "ar": "قرحة فموية مستمرة عند مدخّن"
       },
       {
        "en": "A cystic neck node in a non-smoking younger adult",
        "ar": "عقدة رقبية كيسية عند شاب غير مدخّن"
       },
       {
-       "en": "Hoarseness with a laryngeal mass",
-       "ar": "بحّة مع كتلة حنجرية"
+       "en": "Epistaxis with a nasopharyngeal mass",
+       "ar": "رعاف مع كتلة بالبلعوم الأنفي"
       }
      ],
      "answer": 2,
@@ -6863,12 +6863,12 @@
        "ar": "إيماتينيب وحده"
       },
       {
-       "en": "Tamoxifen",
-       "ar": "تاموكسيفين"
-      },
-      {
        "en": "BCG instillation",
        "ar": "إدخال BCG"
+      },
+      {
+       "en": "Tamoxifen",
+       "ar": "تاموكسيفين"
       },
       {
        "en": "Pembrolizumab with or without platinum and 5-fluorouracil",
@@ -7202,23 +7202,23 @@
      },
      "options": [
       {
-       "en": "A 60-year-old with leukaemia, MASCC 14, hypotension",
-       "ar": "مريض 60 سنة بابيضاض الدم، MASCC 14، وهبوط ضغط"
+       "en": "A 45-year-old with breast cancer, MASCC 24, no comorbidity",
+       "ar": "مريضة 45 سنة بسرطان الثدي، MASCC 24، بلا أمراض مصاحبة"
       },
       {
        "en": "A 50-year-old with solid tumour and mild fever only",
        "ar": "مريض 50 سنة بورم صلب وحمّى خفيفة فقط"
       },
       {
-       "en": "A 40-year-old with no symptoms after chemotherapy",
-       "ar": "مريض 40 سنة بلا أعراض بعد الكيماوي"
+       "en": "A 60-year-old with leukaemia, MASCC 14, hypotension",
+       "ar": "مريض 60 سنة بابيضاض الدم، MASCC 14، وهبوط ضغط"
       },
       {
-       "en": "A 45-year-old with breast cancer, MASCC 24, no comorbidity",
-       "ar": "مريضة 45 سنة بسرطان الثدي، MASCC 24، بلا أمراض مصاحبة"
+       "en": "A 40-year-old with no symptoms after chemotherapy",
+       "ar": "مريض 40 سنة بلا أعراض بعد الكيماوي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Haematological malignancy, high-risk MASCC score (under 21), hypotension and organ dysfunction mandate admission and intravenous anti-pseudomonal beta-lactam therapy.",
       "ar": "الخباثة الدموية ونتيجة MASCC عالية الخطر (أقل من 21) وهبوط الضغط وخلل الأعضاء تستلزم التنويم والعلاج الوريدي بمضاد بيتا-لاكتام مضاد للزائفة."
@@ -7231,12 +7231,12 @@
      },
      "options": [
       {
-       "en": "No antibiotics with follow-up only",
-       "ar": "بلا مضادات مع متابعة فقط"
-      },
-      {
        "en": "Ciprofloxacin plus amoxicillin-clavulanate",
        "ar": "سيفبروكساسين مع أموكسيسيلين-كلافولانيك"
+      },
+      {
+       "en": "No antibiotics with follow-up only",
+       "ar": "بلا مضادات مع متابعة فقط"
       },
       {
        "en": "Vancomycin alone",
@@ -7247,7 +7247,7 @@
        "ar": "ميترونيدازول وحده"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Oral ciprofloxacin plus amoxicillin-clavulanate is recommended for low-risk outpatients who can take oral drugs and have no gastrointestinal or social contraindications.",
       "ar": "سيفبروكساسين الفموي مع أموكسيسيلين-كلافولانيك موصى به لمنخفضي الخطر العياديين القادرين على تناول الفمويات وبلا موانع هضمية أو اجتماعية."
@@ -7293,19 +7293,19 @@
        "ar": "مضادات حيوية وقائية لكل المرضى بغض النظر عن الخطر"
       },
       {
+       "en": "Primary prophylaxis with G-CSF",
+       "ar": "وقاية أولية بـG-CSF"
+      },
+      {
        "en": "Delaying all chemotherapy indefinitely",
        "ar": "تأجيل كل الكيماوي بلا نهاية"
       },
       {
        "en": "Avoiding blood counts",
        "ar": "تجنّب تعداد الدم"
-      },
-      {
-       "en": "Primary prophylaxis with G-CSF",
-       "ar": "وقاية أولية بـG-CSF"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "G-CSF prophylaxis is recommended when the regimen FN risk exceeds 20% (or exceeds 10% with patient risk factors) and shortens the duration of neutropenia.",
       "ar": "تُوصى وقاية G-CSF عندما يتجاوز خطر النظام 20% (أو 10% مع عوامل خطر المريض) وتقصّر مدة نقص العدلات."
@@ -7632,6 +7632,10 @@
      },
      "options": [
       {
+       "en": "A patient with a small localised lung nodule",
+       "ar": "مريض بعقدة رئوية صغيرة محدودة"
+      },
+      {
        "en": "A patient with Burkitt lymphoma and WBC 60 × 10⁹/L",
        "ar": "مريض بلمفوما بيركيت وكريات بيض 60 × 10⁹/ل"
       },
@@ -7640,15 +7644,11 @@
        "ar": "مريضة بسرطان ثدي مبكر بعد الجراحة"
       },
       {
-       "en": "A patient with a small localised lung nodule",
-       "ar": "مريض بعقدة رئوية صغيرة محدودة"
-      },
-      {
        "en": "A patient with a benign thyroid nodule",
        "ar": "مريض بعقدة درقية حميدة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "High cell turnover tumours — Burkitt lymphoma, high-count acute leukaemia and bulky aggressive lymphoma — are at highest risk; prevention with hydration and rasburicase is essential.",
       "ar": "الأورام عالية تجدّد الخلايا — لمفوما بيركيت والابيضاض الحاد عالي العدد واللمفوما العدوانية الضخمة — الأعلى خطراً؛ والوقاية بالسوائل والراسبوريكاز أساسية."
@@ -7661,16 +7661,16 @@
      },
      "options": [
       {
-       "en": "Furosemide",
-       "ar": "فوروسيميد"
+       "en": "Allopurinol alone",
+       "ar": "ألوبيورينول وحده"
       },
       {
        "en": "Rasburicase",
        "ar": "راسبوريكاز"
       },
       {
-       "en": "Allopurinol alone",
-       "ar": "ألوبيورينول وحده"
+       "en": "Furosemide",
+       "ar": "فوروسيميد"
       },
       {
        "en": "Colchicine",
@@ -7690,10 +7690,6 @@
      },
      "options": [
       {
-       "en": "Give high-dose vitamin D",
-       "ar": "أعطِ فيتامين د بجرعة عالية"
-      },
-      {
        "en": "Ignore all electrolytes",
        "ar": "تجاهل كل الشوارد"
       },
@@ -7704,9 +7700,13 @@
       {
        "en": "Give intravenous calcium immediately regardless of symptoms",
        "ar": "أعطِ كالسيوم وريدياً فوراً بغض النظر عن الأعراض"
+      },
+      {
+       "en": "Give high-dose vitamin D",
+       "ar": "أعطِ فيتامين د بجرعة عالية"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "Asymptomatic hypocalcaemia in TLS should not be treated routinely because calcium administration with hyperphosphataemia risks calcium phosphate precipitation; treat phosphate and give calcium only for symptoms or ECG changes.",
       "ar": "لا يُعالج نقص الكالسيوم اللاعرضي في متلازمة تحلّل الورم روتينياً لأن إعطاء الكالسيوم مع فرط الفوسفات يخاطر بترسّب فوسفات الكالسيوم؛ عالج الفوسفات وأعطِ الكالسيوم فقط للأعراض أو تغيّرات التخطيط."
@@ -8062,23 +8062,23 @@
      },
      "options": [
       {
-       "en": "Start dexamethasone and arrange urgent MRI of the whole spine",
-       "ar": "ابدأ ديكساميثازون ورتّب رنيناً عاجلاً للعمود كاملاً"
-      },
-      {
-       "en": "Reassure and give simple analgesics only",
-       "ar": "طمأنة وإعطاء مسكّنات بسيطة فقط"
-      },
-      {
        "en": "Wait for outpatient neurology review in 6 weeks",
        "ar": "انتظار مراجعة عصبية عيادية بعد 6 أسابيع"
       },
       {
+       "en": "Start dexamethasone and arrange urgent MRI of the whole spine",
+       "ar": "ابدأ ديكساميثازون ورتّب رنيناً عاجلاً للعمود كاملاً"
+      },
+      {
        "en": "Start radiotherapy without imaging",
        "ar": "بدء الإشعاع بلا تصوير"
+      },
+      {
+       "en": "Reassure and give simple analgesics only",
+       "ar": "طمأنة وإعطاء مسكّنات بسيطة فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Suspected MSCC is an emergency: give dexamethasone immediately and obtain urgent whole-spine MRI within 24 hours (sooner if deficits progress) while referring to the spinal surgical service.",
       "ar": "الاشتباه بالانضغاط طارئ: أعطِ الديكساميثازون فوراً واحصل على رنين عاجل للعمود كاملاً خلال 24 ساعة (أسرع إن تقدّم العجز) مع الإحالة لخدمة جراحة العمود."
@@ -8091,10 +8091,6 @@
      },
      "options": [
       {
-       "en": "Patient's age alone",
-       "ar": "العمر وحده"
-      },
-      {
        "en": "Ambulatory status at diagnosis",
        "ar": "القدرة على المشي عند التشخيص"
       },
@@ -8105,9 +8101,13 @@
       {
        "en": "Tumour marker level",
        "ar": "مستوى واسم الورم"
+      },
+      {
+       "en": "Patient's age alone",
+       "ar": "العمر وحده"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Patients who are ambulatory at diagnosis have a much better chance of retaining or recovering walking than those already paraplegic; treatment must start before deficits become irreversible.",
       "ar": "المرضى القادرون على المشي عند التشخيص فرصتهم أفضل بكثير في الحفاظ على المشي أو استعادته من المصابين بالشلل؛ ويجب بدء العلاج قبل أن يصبح العجز غير قابل للعكس."
@@ -8120,23 +8120,23 @@
      },
      "options": [
       {
-       "en": "Melanoma",
-       "ar": "الميلانوما"
-      },
-      {
-       "en": "Sarcomatoid sarcoma",
-       "ar": "الساركومة الساركومية"
-      },
-      {
        "en": "Lymphoma or myeloma",
        "ar": "اللمفوما أو الورم النقوي"
       },
       {
+       "en": "Melanoma",
+       "ar": "الميلانوما"
+      },
+      {
        "en": "Renal cell carcinoma",
        "ar": "سرطان الخلية الكلوية"
+      },
+      {
+       "en": "Sarcomatoid sarcoma",
+       "ar": "الساركومة الساركومية"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Lymphoma, myeloma, breast, prostate and lung cancers are radiosensitive; renal cell, thyroid, melanoma and sarcoma are radioresistant and usually need surgical decompression first.",
       "ar": "اللمفوما والورم النقوي وسرطان الثدي والبروستات والرئة حسّاسة للإشعاع؛ وسرطان الكلية والدرقية والميلانوما والساركومة مقاومة للإشعاع وتحتاج عادة تفريغاً جراحياً أولاً."
@@ -8149,23 +8149,23 @@
      },
      "options": [
       {
-       "en": "Oral prednisolone 5 mg for 1 week",
-       "ar": "بريدنيزولون فموي 5 مغ لأسبوع"
-      },
-      {
-       "en": "Intravenous dexamethasone 100 mg daily",
-       "ar": "ديكساميثازون وريدي 100 مغ يومياً"
-      },
-      {
        "en": "No steroid at all",
        "ar": "بلا ستيرويد إطلاقاً"
       },
       {
        "en": "Dexamethasone 16 mg daily (with or without a loading dose)",
        "ar": "ديكساميثازون 16 مغ يومياً (مع أو بدون جرعة تحميل)"
+      },
+      {
+       "en": "Oral prednisolone 5 mg for 1 week",
+       "ar": "بريدنيزولون فموي 5 مغ لأسبوع"
+      },
+      {
+       "en": "Intravenous dexamethasone 100 mg daily",
+       "ar": "ديكساميثازون وريدي 100 مغ يومياً"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "Dexamethasone 16 mg daily is standard for MSCC and reduces oedema; higher doses are not clearly better and add toxicity.",
       "ar": "ديكساميثازون 16 مغ يومياً هو القياسي للانضغاط ويقلل الوذمة؛ والجرعات الأعلى ليست أفضل بوضوح وتضيف سمية."
@@ -8492,23 +8492,23 @@
      },
      "options": [
       {
-       "en": "Small cell lung cancer",
-       "ar": "سرطان الرئة صغير الخلايا"
-      },
-      {
-       "en": "Colorectal cancer",
-       "ar": "سرطان القولون والمستقيم"
-      },
-      {
        "en": "Prostate cancer",
        "ar": "سرطان البروستات"
       },
       {
        "en": "Thyroid cancer",
        "ar": "سرطان الدرقية"
+      },
+      {
+       "en": "Small cell lung cancer",
+       "ar": "سرطان الرئة صغير الخلايا"
+      },
+      {
+       "en": "Colorectal cancer",
+       "ar": "سرطان القولون والمستقيم"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Small cell lung cancer is the classic cause of ectopic ADH secretion; other causes include other lung cancers, CNS tumours and drugs.",
       "ar": "سرطان الرئة صغير الخلايا هو السبب الكلاسيكي لإفراز ADH خارج الرئة؛ ومن الأسباب الأخرى سرطانات الرئة الأخرى وأورام الجهاز العصبي المركزي والأدوية."
@@ -8521,20 +8521,20 @@
      },
      "options": [
       {
-       "en": "Milk-alkali syndrome",
-       "ar": "متلازمة الحليب والقلويات"
+       "en": "Vitamin D toxicity",
+       "ar": "سمية فيتامين د"
       },
       {
        "en": "PTHrP secretion by the tumour",
        "ar": "إفراز PTHrP من الورم"
       },
       {
-       "en": "Vitamin D toxicity",
-       "ar": "سمية فيتامين د"
-      },
-      {
        "en": "Primary hyperparathyroidism",
        "ar": "فرط جارات الدرق الأولي"
+      },
+      {
+       "en": "Milk-alkali syndrome",
+       "ar": "متلازمة الحليب والقلويات"
       }
      ],
      "answer": 1,
@@ -8550,23 +8550,23 @@
      },
      "options": [
       {
-       "en": "Anti-Yo antibody",
-       "ar": "جسم anti-Yo"
+       "en": "Anti-acetylcholine receptor antibody",
+       "ar": "جسم مضاد لمستقبل الأسيتيل كولين"
       },
       {
        "en": "Anti-VGCC antibody",
        "ar": "جسم anti-VGCC"
       },
       {
-       "en": "Anti-acetylcholine receptor antibody",
-       "ar": "جسم مضاد لمستقبل الأسيتيل كولين"
-      },
-      {
        "en": "Anti-Hu antibody",
        "ar": "جسم anti-Hu"
+      },
+      {
+       "en": "Anti-Yo antibody",
+       "ar": "جسم anti-Yo"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Thymoma is associated with myasthenia gravis; anti-AChR antibodies are positive in most cases. Lambert-Eaton is associated with anti-VGCC and small cell lung cancer.",
       "ar": "الورم التيموسي مرتبط بالوهن العضلي الشديد؛ وأجسام anti-AChR موجبة في معظم الحالات. ولامبرت-إيتون مرتبط بـanti-VGCC وسرطان الرئة صغير الخلايا."
@@ -8579,23 +8579,23 @@
      },
      "options": [
       {
-       "en": "Paraneoplastic cerebellar degeneration with anti-Yo",
-       "ar": "التنكّس المخيخي جانب الورم مع anti-Yo"
-      },
-      {
-       "en": "Lambert-Eaton syndrome with severe axonal loss",
-       "ar": "متلازمة لامبرت-إيتون مع فقد محواري شديد"
-      },
-      {
        "en": "Chronic paraneoplastic encephalitis with anti-Hu",
        "ar": "التهاب دماغ جانب ورم مزمن مع anti-Hu"
       },
       {
+       "en": "Paraneoplastic cerebellar degeneration with anti-Yo",
+       "ar": "التنكّس المخيخي جانب الورم مع anti-Yo"
+      },
+      {
        "en": "SIADH from ectopic ADH production",
        "ar": "SIADH من إفراز ADH خارج الرئة"
+      },
+      {
+       "en": "Lambert-Eaton syndrome with severe axonal loss",
+       "ar": "متلازمة لامبرت-إيتون مع فقد محواري شديد"
       }
      ],
-     "answer": 3,
+     "answer": 2,
      "explain": {
       "en": "Endocrine and metabolic syndromes such as SIADH or hypercalcaemia often resolve when the tumour is controlled, whereas immune-mediated neurological syndromes may persist and need immunosuppression.",
       "ar": "المتلازمات الصمّية والأيضية كـSIADH أو فرط الكالسيوم غالباً تتراجع بضبط الورم، بينما العصبية المناعية قد تستمر وتحتاج كبت مناعة."
@@ -8902,23 +8902,23 @@
      },
      "options": [
       {
-       "en": "Glioblastoma, IDH-wildtype, WHO grade 4",
-       "ar": "أرومة دبقية، IDH بريئة، درجة 4"
+       "en": "Oligodendroglioma, IDH-mutant, grade 2",
+       "ar": "ورم قلواني طافر IDH، درجة 2"
       },
       {
        "en": "Astrocytoma, IDH-mutant, grade 2",
        "ar": "ورم نجمي طافر IDH، درجة 2"
       },
       {
-       "en": "Oligodendroglioma, IDH-mutant, grade 2",
-       "ar": "ورم قلواني طافر IDH، درجة 2"
-      },
-      {
        "en": "Pilocytic astrocytoma, grade 1",
        "ar": "ورم نجمي شعري، درجة 1"
+      },
+      {
+       "en": "Glioblastoma, IDH-wildtype, WHO grade 4",
+       "ar": "أرومة دبقية، IDH بريئة، درجة 4"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "In WHO 2021 an adult diffuse astrocytic glioma that is IDH-wildtype and carries any of TERT promoter mutation, EGFR amplification, +7/−10 or necrosis/microvascular proliferation is glioblastoma grade 4; here necrosis and molecular features secure the diagnosis even if the sampled tissue lacks necrosis.",
       "ar": "في تصنيف 2021 الورم النجمي المنتشر عند البالغين الذي يكون IDH بريئاً ويحمل أيّاً من طفرة محفّز TERT أو تضخيم EGFR أو +7/−10 أو نخر أو تكاثراً وعائياً دقيقاً هو أرومة دبقية درجة 4؛ وهنا يحسم النخر والسمات الجزيئية التشخيص ولو خلا النسيج المأخوذ منه."
@@ -8931,23 +8931,23 @@
      },
      "options": [
       {
-       "en": "MGMT promoter methylation",
-       "ar": "مثيلة محفّز MGMT"
-      },
-      {
-       "en": "EGFR amplification",
-       "ar": "تضخيم EGFR"
+       "en": "CDKN2A/B homozygous deletion",
+       "ar": "حذف CDKN2A/B المتماثل"
       },
       {
        "en": "TERT promoter mutation",
        "ar": "طفرة محفّز TERT"
       },
       {
-       "en": "CDKN2A/B homozygous deletion",
-       "ar": "حذف CDKN2A/B المتماثل"
+       "en": "EGFR amplification",
+       "ar": "تضخيم EGFR"
+      },
+      {
+       "en": "MGMT promoter methylation",
+       "ar": "مثيلة محفّز MGMT"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MGMT promoter methylation silences the DNA repair enzyme that removes temozolomide adducts, so methylated tumours respond better to alkylator therapy and have longer survival.",
       "ar": "مثيلة محفّز MGMT تُخرس إنزيم إصلاح الحمض النووي الذي يزيل إضافات التيموزولاميد، لذا تستجيب الأورام الممثيلة أفضل للعلاج المؤلكل وتبقى أطول."
@@ -8960,23 +8960,23 @@
      },
      "options": [
       {
-       "en": "Active surveillance with serial MRI and seizure control",
-       "ar": "مراقبة نشطة برنين متسلسل وضبط النوبات"
-      },
-      {
-       "en": "Whole-brain radiotherapy alone",
-       "ar": "إشعاع كامل الدماغ وحده"
+       "en": "High-dose methotrexate",
+       "ar": "ميثوتريكسات عالي الجرعة"
       },
       {
        "en": "Temozolomide with bevacizumab",
        "ar": "تيموزولاميد مع بيفاسيزوماب"
       },
       {
-       "en": "High-dose methotrexate",
-       "ar": "ميثوتريكسات عالي الجرعة"
+       "en": "Whole-brain radiotherapy alone",
+       "ar": "إشعاع كامل الدماغ وحده"
+      },
+      {
+       "en": "Active surveillance with serial MRI and seizure control",
+       "ar": "مراقبة نشطة برنين متسلسل وضبط النوبات"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Young patients after complete resection of low-grade IDH-mutant glioma without high-risk features can be observed with serial MRI; radiotherapy and chemotherapy are deferred until progression to limit neurocognitive late effects.",
       "ar": "يمكن مراقبة المرضى الشباب بعد الاستئصال الكامل لورم دبقي منخفض الدرجة طافر IDH بلا عوامل خطر عالي بالرنين المتسلسل؛ ويؤجَّل الإشعاع والكيميائي حتى التقدّم لتقليل الآثار العصبية المتأخرة."
@@ -8997,12 +8997,12 @@
        "ar": "نكس الورم الحقيقي"
       },
       {
-       "en": "Brain abscess",
-       "ar": "خراج الدماغ"
-      },
-      {
        "en": "Radiation-induced meningioma",
        "ar": "ورم سحائي إشعاعي"
+      },
+      {
+       "en": "Brain abscess",
+       "ar": "خراج الدماغ"
       }
      ],
      "answer": 0,
@@ -9316,16 +9316,16 @@
        "ar": "قد يجعل تحلّل الورم بالستيرويد الخزعة غير تشخيصية"
       },
       {
-       "en": "Steroids cause immediate leptomeningeal seeding",
-       "ar": "الستيرويدات تسبب بذراً أم عنكبياً فورياً"
-      },
-      {
        "en": "Steroids lower the CSF protein and confuse staging",
        "ar": "الستيرويدات تخفض بروتين السائل وتلبس التدريج"
       },
       {
        "en": "Steroids make the tumour resistant to methotrexate",
        "ar": "الستيرويدات تجعل الورم مقاوماً للميثوتريكسات"
+      },
+      {
+       "en": "Steroids cause immediate leptomeningeal seeding",
+       "ar": "الستيرويدات تسبب بذراً أم عنكبياً فورياً"
       }
      ],
      "answer": 0,
@@ -9341,23 +9341,23 @@
      },
      "options": [
       {
-       "en": "High-dose methotrexate-based combination (e.g. MATRix)",
-       "ar": "تركيبة قائمة على الميثوتريكسات عالي الجرعة (مثل MATRix)"
-      },
-      {
        "en": "CHOP alone",
        "ar": "CHOP وحده"
       },
       {
-       "en": "R-CHOP with intrathecal methotrexate",
-       "ar": "R-CHOP مع ميثوتريكسات داخل القراب"
-      },
-      {
        "en": "Temozolomide plus radiotherapy alone",
        "ar": "تيموزولاميد مع إشعاع وحده"
+      },
+      {
+       "en": "High-dose methotrexate-based combination (e.g. MATRix)",
+       "ar": "تركيبة قائمة على الميثوتريكسات عالي الجرعة (مثل MATRix)"
+      },
+      {
+       "en": "R-CHOP with intrathecal methotrexate",
+       "ar": "R-CHOP مع ميثوتريكسات داخل القراب"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "CHOP does not cross the blood–brain barrier adequately; high-dose methotrexate (≥3 g/m²) combined with cytarabine, thiotepa and rituximab (MATRix) achieves the best response and is the standard for fit patients.",
       "ar": "لا يعبر CHOP الحاجز الدموي الدماغي عبوراً كافياً؛ والميثوتريكسات عالي الجرعة (≥3 غ/م²) مع السيتارابين والثيوتيبا والريتوكسيماب (MATRix) يحقق أفضل استجابة وهو المعيار للمرضى اللائقين."
@@ -9370,23 +9370,23 @@
      },
      "options": [
       {
-       "en": "High-dose chemotherapy with autologous stem-cell transplantation",
-       "ar": "كيميائي عالي الجرعة مع زرع الخلايا الجذعية الذاتية"
+       "en": "Anti-epileptic prophylaxis lifelong",
+       "ar": "وقاية أبدية بمضادات الاختلاج"
       },
       {
        "en": "Whole-brain radiotherapy 45 Gy",
        "ar": "إشعاع كامل الدماغ 45 غراي"
       },
       {
-       "en": "Observation alone",
-       "ar": "المراقبة وحدها"
+       "en": "High-dose chemotherapy with autologous stem-cell transplantation",
+       "ar": "كيميائي عالي الجرعة مع زرع الخلايا الجذعية الذاتية"
       },
       {
-       "en": "Anti-epileptic prophylaxis lifelong",
-       "ar": "وقاية أبدية بمضادات الاختلاج"
+       "en": "Observation alone",
+       "ar": "المراقبة وحدها"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Consolidation with high-dose chemotherapy and autologous transplantation achieves durable disease control while sparing the neurocognitive decline associated with whole-brain radiotherapy, especially in patients under 65–70.",
       "ar": "التثبيت بكيميائي عالي الجرعة وزرع ذاتي يحقق ضبطاً دائماً للمرض مع تجنّب التراجع الإدراكي المرتبط بإشعاع الدماغ الكامل، خاصة تحت 65–70 سنة."
@@ -9399,23 +9399,23 @@
      },
      "options": [
       {
-       "en": "Empirical anti-toxoplasma therapy and reassess in 2 weeks",
-       "ar": "علاج تجريبي ضد المقوسات وإعادة التقييم بعد أسبوعين"
+       "en": "Whole-brain radiotherapy",
+       "ar": "إشعاع كامل الدماغ"
       },
       {
        "en": "Immediate craniotomy and resection",
        "ar": "حجّ قحف واستئصال فوري"
       },
       {
-       "en": "Whole-brain radiotherapy",
-       "ar": "إشعاع كامل الدماغ"
+       "en": "Empirical anti-toxoplasma therapy and reassess in 2 weeks",
+       "ar": "علاج تجريبي ضد المقوسات وإعادة التقييم بعد أسبوعين"
       },
       {
        "en": "Start dexamethasone and observe",
        "ar": "ابدأ ديكساميثازون وراقب"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "In HIV with positive toxoplasma serology, multiple ring-enhancing lesions and no herniation, empirical pyrimethamine–sulfadiazine is given for 10–14 days; biopsy is reserved for failure to respond, negative serology or single lesions.",
       "ar": "في HIV مع مصل مقوسات موجب وآفات حلقية متعددة بلا فتق، يُعطى تجريبيًا بيريميثامين-سلفاديازين لمدة 10–14 يوماً؛ وتُحفظ الخزعة لعدم الاستجابة أو سلبية المصل أو الآفة الواحدة."
@@ -9722,10 +9722,6 @@
      },
      "options": [
       {
-       "en": "MYCN amplification",
-       "ar": "تضخيم MYCN"
-      },
-      {
        "en": "Elevated urine VMA",
        "ar": "ارتفاع VMA البولي"
       },
@@ -9734,11 +9730,15 @@
        "ar": "العمر 3 سنوات"
       },
       {
+       "en": "MYCN amplification",
+       "ar": "تضخيم MYCN"
+      },
+      {
        "en": "Single adrenal location",
        "ar": "موقع كظري وحيد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "MYCN amplification together with age over 18 months and metastatic stage defines high-risk neuroblastoma; VMA is a diagnostic marker but not a risk stratifier.",
       "ar": "تضخيم MYCN مع العمر فوق 18 شهراً والمرحلة النقيلية يحدد الورم عالي الخطر؛ أما VMA فهو واسم تشخيصي لا مصنّف خطر."
@@ -9751,23 +9751,23 @@
      },
      "options": [
       {
-       "en": "INRG: metastatic disease in a child under 18 months limited to skin, liver and bone marrow (<10%)",
-       "ar": "INRG: مرض نقيلي في طفل تحت 18 شهراً محصور في الجلد والكبد والنقي (<10%)"
-      },
-      {
        "en": "INSS: metastatic disease in any infant",
        "ar": "INSS: مرض نقيلي في أي رضيع"
+      },
+      {
+       "en": "Murphy: stage IV with no bone marrow",
+       "ar": "مورفي: مرحلة IV بلا نقي"
       },
       {
        "en": "TNM: any M1 disease with a small primary",
        "ar": "TNM: أي مرض M1 بورم أولي صغير"
       },
       {
-       "en": "Murphy: stage IV with no bone marrow",
-       "ar": "مورفي: مرحلة IV بلا نقي"
+       "en": "INRG: metastatic disease in a child under 18 months limited to skin, liver and bone marrow (<10%)",
+       "ar": "INRG: مرض نقيلي في طفل تحت 18 شهراً محصور في الجلد والكبد والنقي (<10%)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "The International Neuroblastoma Risk Group system replaces the surgical INSS; stage MS defines infants under 18 months with metastases confined to skin, liver and/or limited bone marrow, which often regress.",
       "ar": "يستبدل نظام مجموعة المخاطر الدولية للورم الأرومي العصبي نظام INSS الجراحي؛ وتعرّف MS الرضع تحت 18 شهراً بنقائل محصورة في الجلد والكبد و/أو نقي محدود، وكثيراً ما تتراجع."
@@ -9780,8 +9780,8 @@
      },
      "options": [
       {
-       "en": "Supportive care with low-dose chemotherapy until regression",
-       "ar": "رعاية داعمة مع كيميائي منخفض الجرعة حتى التراجع"
+       "en": "Whole-abdomen radiotherapy",
+       "ar": "إشعاع كامل البطن"
       },
       {
        "en": "Immediate radical adrenalectomy and liver resection",
@@ -9792,11 +9792,11 @@
        "ar": "كيميائي عالي الجرعة مع إنقاذ الخلايا الجذعية"
       },
       {
-       "en": "Whole-abdomen radiotherapy",
-       "ar": "إشعاع كامل البطن"
+       "en": "Supportive care with low-dose chemotherapy until regression",
+       "ar": "رعاية داعمة مع كيميائي منخفض الجرعة حتى التراجع"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Stage MS tumours have favourable biology and often regress; when hepatomegaly threatens breathing, low-dose chemotherapy shrinks the liver while sparing the infant intensive toxicity.",
       "ar": "أورام المرحلة MS ذات أحياء مواتية وتتراجع غالباً؛ وعندما تهدد ضخامة الكبد التنفس، يقلّص الكيميائي منخفض الجرعة الكبد مع تجنّب سمّية مكثّفة للرضيع."
@@ -9813,12 +9813,12 @@
        "ar": "متلازمة الرأرأة–الرمع العضلي"
       },
       {
-       "en": "Lambert–Eaton myasthenic syndrome",
-       "ar": "متلازمة لامبير-إيتون الوهنية"
-      },
-      {
        "en": "SIADH",
        "ar": "SIADH"
+      },
+      {
+       "en": "Lambert–Eaton myasthenic syndrome",
+       "ar": "متلازمة لامبير-إيتون الوهنية"
       },
       {
        "en": "Hypertrophic osteoarthropathy",
@@ -10169,12 +10169,12 @@
        "ar": "تجنّب الجراحة كلياً"
       },
       {
-       "en": "To allow biopsy through the flank",
-       "ar": "السماح بالخزعة عبر الخاصرة"
-      },
-      {
        "en": "To treat lung metastases only",
        "ar": "معالجة نقائل الرئة فقط"
+      },
+      {
+       "en": "To allow biopsy through the flank",
+       "ar": "السماح بالخزعة عبر الخاصرة"
       }
      ],
      "answer": 0,
@@ -10190,23 +10190,23 @@
      },
      "options": [
       {
-       "en": "Cardiomyopathy, renal dysfunction and scoliosis",
-       "ar": "اعتلال عضلة القلب والخلل الكلوي والجنف"
-      },
-      {
-       "en": "Thyroid storm",
-       "ar": "عاصفة درقية"
-      },
-      {
        "en": "Pituitary apoplexy",
        "ar": "نزف النخامة"
       },
       {
        "en": "Pulmonary silicosis",
        "ar": "تليّف الرئة بالسيليكا"
+      },
+      {
+       "en": "Cardiomyopathy, renal dysfunction and scoliosis",
+       "ar": "اعتلال عضلة القلب والخلل الكلوي والجنف"
+      },
+      {
+       "en": "Thyroid storm",
+       "ar": "عاصفة درقية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Anthracyclines cause dose-dependent cardiomyopathy, radiotherapy adds renal and musculoskeletal (scoliosis) risk, and nephrectomy leaves a single kidney needing blood pressure and proteinuria monitoring.",
       "ar": "تسبب الأنثراسيكلينات اعتلال عضلة قلب جرعةً-معتمداً، والإشعاع يضيف خطراً كلوياً وهيكلياً عضلياً (الجنف)، واستئصال الكلية يترك كلية واحدة تحتاج مراقبة الضغط والبروتينية."
@@ -10219,23 +10219,23 @@
      },
      "options": [
       {
-       "en": "Children with Beckwith–Wiedemann, WAGR or nephrogenic rests",
-       "ar": "الأطفال ببيكويث-فيدمان أو WAGR أو البقايا الجناحية"
+       "en": "Children whose tumour was anaplastic",
+       "ar": "الأطفال ذوو الورم اللانمطي"
       },
       {
-       "en": "Any child over 5 years with unilateral disease and favourable histology",
-       "ar": "أي طفل فوق 5 سنوات بمرض أحادي الجانب ونسيج مواتٍ"
+       "en": "Children with Beckwith–Wiedemann, WAGR or nephrogenic rests",
+       "ar": "الأطفال ببيكويث-فيدمان أو WAGR أو البقايا الجناحية"
       },
       {
        "en": "Children with isolated lung metastasis at diagnosis",
        "ar": "الأطفال بنقيلة رئة معزولة عند التشخيص"
       },
       {
-       "en": "Children whose tumour was anaplastic",
-       "ar": "الأطفال ذوو الورم اللانمطي"
+       "en": "Any child over 5 years with unilateral disease and favourable histology",
+       "ar": "أي طفل فوق 5 سنوات بمرض أحادي الجانب ونسيج مواتٍ"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Underlying genetic predisposition and nephrogenic rests carry a significant risk of metachronous disease, so ultrasound every 3 months to age 7–8 is recommended; sporadic unilateral disease has a much lower risk.",
       "ar": "الاستعداد الجيني الأساسي والبقايا الجناحية تحمل خطراً معتبراً لمرض لاحق، لذا يُنصح بموجات كل 3 أشهر حتى عمر 7–8 سنوات؛ أما المرض العَرَضي الأحادي الجانب فخطره أقل كثيراً."
@@ -10542,6 +10542,10 @@
      },
      "options": [
       {
+       "en": "Order CT of the orbits immediately",
+       "ar": "طلب مقطعية للحجاج فوراً"
+      },
+      {
        "en": "Urgent referral to an ophthalmologist with examination under anaesthesia",
        "ar": "إحالة عاجلة لطبيب عيون مع فحص تحت التخدير"
       },
@@ -10552,13 +10556,9 @@
       {
        "en": "Start topical antibiotics",
        "ar": "بدء مضاد حيوي موضعي"
-      },
-      {
-       "en": "Order CT of the orbits immediately",
-       "ar": "طلب مقطعية للحجاج فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Leukocoria is a red flag for retinoblastoma; prompt examination under anaesthesia by an ophthalmologist is needed for diagnosis and staging, while CT is avoided because of radiation-related second tumours in RB1 carriers.",
       "ar": "البَيضَة علامة إنذار للورم الأرومي الشبكي؛ ويلزم فحص عاجل تحت التخدير من طبيب عيون للتشخيص والتدريج، مع تجنّب المقطعية لخطر الأورام الثانية الإشعاعية في حاملي RB1."
@@ -10571,23 +10571,23 @@
      },
      "options": [
       {
-       "en": "It markedly increases the risk of second non-ocular malignancies in germline RB1 carriers",
-       "ar": "يزيد بشدة خطر الأورام الثانية غير العينية في حاملي RB1 الجرثومية"
-      },
-      {
-       "en": "It causes immediate blindness in the treated eye",
-       "ar": "يسبب العمى الفوري في العين المعالجة"
+       "en": "It causes leukocoria recurrence",
+       "ar": "يسبب عودة البَيضَة"
       },
       {
        "en": "It cannot penetrate the eye",
        "ar": "لا يستطيع اختراق العين"
       },
       {
-       "en": "It causes leukocoria recurrence",
-       "ar": "يسبب عودة البَيضَة"
+       "en": "It markedly increases the risk of second non-ocular malignancies in germline RB1 carriers",
+       "ar": "يزيد بشدة خطر الأورام الثانية غير العينية في حاملي RB1 الجرثومية"
+      },
+      {
+       "en": "It causes immediate blindness in the treated eye",
+       "ar": "يسبب العمى الفوري في العين المعالجة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Children with germline RB1 mutations already carry a high lifetime risk of second tumours; radiotherapy amplifies this risk (osteosarcoma in the field), so systemic or intra-arterial chemotherapy with focal therapy is preferred.",
       "ar": "الأطفال بحاملي طافرة RB1 الجرثومية يحملون خطورة عالية مدى الحياة لأورام ثانية؛ والإشعاع يضاعف هذا الخطر (ساركوما عظمية في الحقل)، لذا يُفضّل الكيميائي الجهازي أو داخل الشريان مع العلاج البؤري."
@@ -10600,23 +10600,23 @@
      },
      "options": [
       {
-       "en": "Periodic brain MRI for pineoblastoma and lifelong surveillance for second malignancies",
-       "ar": "رنين دوري للدماغ لمراقبة أرومة الصنوبرية ومراقبة مدى الحياة للأورام الثانية"
+       "en": "Colonoscopy from age 10",
+       "ar": "تنظير قولون من عمر 10"
       },
       {
        "en": "Annual chest radiograph only",
        "ar": "أشعة صدر سنوية فقط"
       },
       {
-       "en": "Thyroid function tests every month",
-       "ar": "فحوص درقية شهرياً"
+       "en": "Periodic brain MRI for pineoblastoma and lifelong surveillance for second malignancies",
+       "ar": "رنين دوري للدماغ لمراقبة أرومة الصنوبرية ومراقبة مدى الحياة للأورام الثانية"
       },
       {
-       "en": "Colonoscopy from age 10",
-       "ar": "تنظير قولون من عمر 10"
+       "en": "Thyroid function tests every month",
+       "ar": "فحوص درقية شهرياً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Germline RB1 carriers have around 5% risk of trilateral retinoblastoma within 5 years and a 25–50% lifetime risk of second non-ocular tumours, so brain MRI (half-yearly to age 5) and lifelong surveillance are needed.",
       "ar": "حاملو RB1 الجرثومية لديهم نحو 5% خطر الورم الثلاثي خلال 5 سنوات وخطر 25–50% مدى الحياة لأورام ثانية غير عينية، لذا يلزم رنين دماغ (نصف سنوي حتى سن 5) ومراقبة مدى الحياة."
@@ -10629,6 +10629,10 @@
      },
      "options": [
       {
+       "en": "A single tumour near the equator without seeds",
+       "ar": "ورم وحيد قرب خط الاستواء بلا بذور"
+      },
+      {
        "en": "Diffuse tumour filling the eye with neovascular glaucoma and no visual potential",
        "ar": "ورم منتشر يملأ العين مع زرق توعّي وعائي ولا إمكان بصر"
       },
@@ -10639,13 +10643,9 @@
       {
        "en": "Two tumours measuring 2 mm each away from the macula",
        "ar": "ورمان بحجم 2 مم كل منهما بعيدان عن البقعة"
-      },
-      {
-       "en": "A single tumour near the equator without seeds",
-       "ar": "ورم وحيد قرب خط الاستواء بلا بذور"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Group E eyes with massive intraocular tumour, neovascular glaucoma and no visual potential, or tumour at the optic nerve head, are best managed by primary enucleation with a long optic nerve segment.",
       "ar": "عيون المجموعة E بورم داخل عيني ضخم وزرق توعّي وعائي بلا إمكان بصر، أو ورم عند رأس العصب البصري، تُدبّر أفضل بالاستئصال الأولي بعصب بصري طويل."
@@ -10938,23 +10938,23 @@
      },
      "options": [
       {
-       "en": "Malignant spindle cells producing osteoid",
-       "ar": "خلايا مغزلية خبيثة منتجة للأويد"
+       "en": "CD99 and NKX2.2 positivity",
+       "ar": "إيجابية CD99 وNKX2.2"
       },
       {
        "en": "Small round cells with EWSR1–FLI1 fusion",
        "ar": "خلايا صغيرة مستديرة بانتقال EWSR1–FLI1"
       },
       {
-       "en": "Cartilaginous matrix with rings-and-arcs calcification",
-       "ar": "مطرس غضروفي بتكلّس حلقات وأقواس"
+       "en": "Malignant spindle cells producing osteoid",
+       "ar": "خلايا مغزلية خبيثة منتجة للأويد"
       },
       {
-       "en": "CD99 and NKX2.2 positivity",
-       "ar": "إيجابية CD99 وNKX2.2"
+       "en": "Cartilaginous matrix with rings-and-arcs calcification",
+       "ar": "مطرس غضروفي بتكلّس حلقات وأقواس"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Osteosarcoma is defined by malignant mesenchymal cells depositing osteoid; small round cells with EWSR1–FLI1 indicate Ewing sarcoma and chondroid matrix indicates chondrosarcoma.",
       "ar": "تُعرَّف الساركوما العظمية بخلايا وسيطة خبيثة تودع الأويد؛ والخلايا الصغيرة المستديرة بانتقال EWSR1–FLI1 تدل على ساركوما يوينغ والمطرس الغضروفي على الساركوما الغضروفية."
@@ -10975,12 +10975,12 @@
        "ar": "حجم الورم بالرنين"
       },
       {
-       "en": "Serum alkaline phosphatase level at diagnosis",
-       "ar": "مستوى الفوسفاتاز القلوية عند التشخيص"
-      },
-      {
        "en": "Histological subtype (fibroblastic vs osteoblastic)",
        "ar": "النمط النسيجي (ليفي مقابل أرومي عظمي)"
+      },
+      {
+       "en": "Serum alkaline phosphatase level at diagnosis",
+       "ar": "مستوى الفوسفاتاز القلوية عند التشخيص"
       }
      ],
      "answer": 0,
@@ -10996,23 +10996,23 @@
      },
      "options": [
       {
-       "en": "High-dose methotrexate, doxorubicin and cisplatin (MAP)",
-       "ar": "ميثوتريكسات عالي الجرعة ودوكسوروبيسين وسيسبلاتين (MAP)"
+       "en": "Etoposide, ifosfamide and cisplatin (VIP) only",
+       "ar": "إيتوبوسيد وإيفوسفاميد وسيسبلاتين (VIP) وحده"
       },
       {
        "en": "Vincristine, doxorubicin and dexamethasone (VAD)",
        "ar": "فنكريستين ودوكسوروبيسين وديكساميثازون (VAD)"
       },
       {
-       "en": "Etoposide, ifosfamide and cisplatin (VIP) only",
-       "ar": "إيتوبوسيد وإيفوسفاميد وسيسبلاتين (VIP) وحده"
-      },
-      {
        "en": "Imatinib",
        "ar": "إيماتينيب"
+      },
+      {
+       "en": "High-dose methotrexate, doxorubicin and cisplatin (MAP)",
+       "ar": "ميثوتريكسات عالي الجرعة ودوكسوروبيسين وسيسبلاتين (MAP)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MAP given for about 10 weeks before and 19 weeks after surgery is the global standard; response is judged on the resected specimen, and dose intensity should not be reduced.",
       "ar": "MAP لمدة نحو 10 أسابيع قبل الجراحة و19 بعدها هو المعيار العالمي؛ وتُحكم الاستجابة على العينة المستأصلة ولا ينبغي خفض كثافة الجرعة."
@@ -11025,12 +11025,12 @@
      },
      "options": [
       {
-       "en": "Contrast CT of the chest",
-       "ar": "مقطعية الصدر بالصبغة"
-      },
-      {
        "en": "Bone marrow biopsy every 3 months",
        "ar": "خزعة نقي عظم كل 3 أشهر"
+      },
+      {
+       "en": "Contrast CT of the chest",
+       "ar": "مقطعية الصدر بالصبغة"
       },
       {
        "en": "Liver ultrasound",
@@ -11041,7 +11041,7 @@
        "ar": "CA-125 في الدم"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Lung metastases occur in 90% of metastatic cases and small nodules are missed on plain radiography; chest CT at diagnosis and every 2–3 months during follow-up is standard.",
       "ar": "تحدث نقائل الرئة في 90% من حالات الانتشار وتفوت العقيدات الصغيرة بالأشعة البسيطة؛ ومقطعية الصدر عند التشخيص وكل 2–3 أشهر أثناء المتابعة هي المعيار."
@@ -11338,23 +11338,23 @@
      },
      "options": [
       {
-       "en": "t(11;22)(q24;q12) EWSR1–FLI1",
-       "ar": "t(11;22)(q24;q12) EWSR1–FLI1"
-      },
-      {
        "en": "t(2;13) PAX3–FOXO1",
        "ar": "t(2;13) PAX3–FOXO1"
       },
       {
-       "en": "t(12;16) FUS–DDIT3",
-       "ar": "t(12;16) FUS–DDIT3"
-      },
-      {
        "en": "t(9;22) BCR–ABL",
        "ar": "t(9;22) BCR–ABL"
+      },
+      {
+       "en": "t(11;22)(q24;q12) EWSR1–FLI1",
+       "ar": "t(11;22)(q24;q12) EWSR1–FLI1"
+      },
+      {
+       "en": "t(12;16) FUS–DDIT3",
+       "ar": "t(12;16) FUS–DDIT3"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "t(11;22) with EWSR1–FLI1 is present in about 85% of Ewing sarcomas; PAX3–FOXO1 is alveolar rhabdomyosarcoma, FUS–DDIT3 myxoid liposarcoma and BCR–ABL chronic myeloid leukaemia.",
       "ar": "t(11;22) مع EWSR1–FLI1 موجود في نحو 85% من سواركوما يوينغ؛ وPAX3–FOXO1 في الساركوما العضلية المخططة الحويصلية وFUS–DDIT3 في الساركوما الشحمية المخاطية وBCR–ABL في الابيضاض النقوي المزمن."
@@ -11367,23 +11367,23 @@
      },
      "options": [
       {
-       "en": "Wide surgical resection; radiotherapy if margins are inadequate",
-       "ar": "استئصال جراحي واسع؛ وإشعاع إن كانت الهوامش غير كافية"
+       "en": "Amputation in all cases",
+       "ar": "بتر في كل الحالات"
       },
       {
-       "en": "Definitive radiotherapy alone in all cases",
-       "ar": "إشعاع نهائي وحده في كل الحالات"
+       "en": "Wide surgical resection; radiotherapy if margins are inadequate",
+       "ar": "استئصال جراحي واسع؛ وإشعاع إن كانت الهوامش غير كافية"
       },
       {
        "en": "Curettage and bone grafting",
        "ar": "كحت وترقيع عظمي"
       },
       {
-       "en": "Amputation in all cases",
-       "ar": "بتر في كل الحالات"
+       "en": "Definitive radiotherapy alone in all cases",
+       "ar": "إشعاع نهائي وحده في كل الحالات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Surgery with wide margins gives the best local control for extremity tumours; radiotherapy is reserved for unresectable axial or pelvic disease or positive margins.",
       "ar": "الجراحة بهوامش واسعة تعطي أفضل ضبط موضعي لأورام الأطراف؛ ويُحفظ الإشعاع للمرض المحوري أو الحوضي غير القابل للاستئصال أو الهوامش الموجبة."
@@ -11400,16 +11400,16 @@
        "ar": "استمرار تبادل VDC/IE إلى إجمالي 14 دورة"
       },
       {
-       "en": "Stop chemotherapy because necrosis is above 90%",
-       "ar": "إيقاف الكيميائي لأن النخر فوق 90%"
+       "en": "Add high-dose methotrexate",
+       "ar": "إضافة ميثوتريكسات عالي الجرعة"
       },
       {
        "en": "Switch to oral etoposide for 2 years",
        "ar": "التحويل إلى إيتوبوسيد فموي لمدة سنتين"
       },
       {
-       "en": "Add high-dose methotrexate",
-       "ar": "إضافة ميثوتريكسات عالي الجرعة"
+       "en": "Stop chemotherapy because necrosis is above 90%",
+       "ar": "إيقاف الكيميائي لأن النخر فوق 90%"
       }
      ],
      "answer": 0,
@@ -11425,23 +11425,23 @@
      },
      "options": [
       {
-       "en": "Lung metastases at presentation",
-       "ar": "نقائل رئوية عند التقديم"
-      },
-      {
-       "en": "Femoral diaphyseal primary",
-       "ar": "ورم أولي في قناة الفخذ"
+       "en": "Tumour volume 150 ml",
+       "ar": "حجم الورم 150 مل"
       },
       {
        "en": "Age 12 years",
        "ar": "العمر 12 سنة"
       },
       {
-       "en": "Tumour volume 150 ml",
-       "ar": "حجم الورم 150 مل"
+       "en": "Femoral diaphyseal primary",
+       "ar": "ورم أولي في قناة الفخذ"
+      },
+      {
+       "en": "Lung metastases at presentation",
+       "ar": "نقائل رئوية عند التقديم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Metastatic disease at diagnosis occurs in about 25% and drops survival to 20–30%; pelvic primaries and large tumours (>200 ml) also carry a worse prognosis.",
       "ar": "يحدث المرض النقيلي عند التشخيص في نحو 25% ويخفض البقيا إلى 20–30%؛ والأورام الحوضية والكبيرة (>200 مل) تحمل أيضاً مآلاً أسوأ."
@@ -11738,10 +11738,6 @@
      },
      "options": [
       {
-       "en": "Wide en bloc excision with perioperative radiotherapy",
-       "ar": "استئصال كتلوي واسع مع إشعاع حول الجراحة"
-      },
-      {
        "en": "Marginal excision and observation",
        "ar": "استئصال حدّي ومراقبة"
       },
@@ -11752,9 +11748,13 @@
       {
        "en": "Chemotherapy alone without surgery",
        "ar": "كيميائي وحده بلا جراحة"
+      },
+      {
+       "en": "Wide en bloc excision with perioperative radiotherapy",
+       "ar": "استئصال كتلوي واسع مع إشعاع حول الجراحة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Wide R0 excision is the mainstay; for a deep high-grade tumour over 5 cm, perioperative radiotherapy reduces local recurrence, and chemotherapy is considered for distant risk.",
       "ar": "الاستئصال الواسع R0 هو الأساس؛ ولورم عميق عالي الدرجة فوق 5 سم يقلّل الإشعاع حول الجراحة النكس الموضعي، ويُبحث الكيميائي لخطر النقائل."
@@ -11771,16 +11771,16 @@
        "ar": "t(X;18) SS18–SSX"
       },
       {
-       "en": "t(12;16) FUS–DDIT3",
-       "ar": "t(12;16) FUS–DDIT3"
-      },
-      {
        "en": "t(2;13) PAX3–FOXO1",
        "ar": "t(2;13) PAX3–FOXO1"
       },
       {
        "en": "t(11;22) EWSR1–FLI1",
        "ar": "t(11;22) EWSR1–FLI1"
+      },
+      {
+       "en": "t(12;16) FUS–DDIT3",
+       "ar": "t(12;16) FUS–DDIT3"
       }
      ],
      "answer": 0,
@@ -11796,10 +11796,6 @@
      },
      "options": [
       {
-       "en": "Imatinib; resistance via secondary KIT mutations, usually liver or peritoneal progression",
-       "ar": "إيماتينيب؛ والمقاومة عبر طفرات KIT ثانوية، وغالباً تقدّم كبدي أو صفاقي"
-      },
-      {
        "en": "Doxorubicin; resistance via MDM2 amplification",
        "ar": "دوكسوروبيسين؛ والمقاومة عبر تضخيم MDM2"
       },
@@ -11808,11 +11804,15 @@
        "ar": "ترابيكتدين؛ والمقاومة عبر FUS–DDIT3"
       },
       {
+       "en": "Imatinib; resistance via secondary KIT mutations, usually liver or peritoneal progression",
+       "ar": "إيماتينيب؛ والمقاومة عبر طفرات KIT ثانوية، وغالباً تقدّم كبدي أو صفاقي"
+      },
+      {
        "en": "Pazopanib; resistance via TP53",
        "ar": "بازوبانيب؛ والمقاومة عبر TP53"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "GIST is driven by KIT or PDGFRA mutations and responds to imatinib; progression arises from secondary KIT mutations, usually in the liver and peritoneum, where sunitinib and regorafenib are used next.",
       "ar": "يُدفع GIST بطفرات KIT أو PDGFRA ويستجيب للإيماتينيب؛ وينشأ التقدّم من طفرات KIT ثانوية، غالباً في الكبد والصفاق، حيث يُستخدم السونيتينيب والريغورافينيب لاحقاً."
@@ -11825,23 +11825,23 @@
      },
      "options": [
       {
-       "en": "Epithelioid sarcoma, clear cell sarcoma, synovial sarcoma",
-       "ar": "الساركوما الظهارية والصافية الخلايا والساركوما الزليلية"
-      },
-      {
        "en": "Well-differentiated liposarcoma",
        "ar": "الساركوما الشحمية جيدة التمايز"
       },
       {
-       "en": "Leiomyosarcoma",
-       "ar": "الساركوما الليفية العضلية"
+       "en": "Epithelioid sarcoma, clear cell sarcoma, synovial sarcoma",
+       "ar": "الساركوما الظهارية والصافية الخلايا والساركوما الزليلية"
       },
       {
        "en": "Undifferentiated pleomorphic sarcoma",
        "ar": "الساركوما الوئامية متعددة الأشكال"
+      },
+      {
+       "en": "Leiomyosarcoma",
+       "ar": "الساركوما الليفية العضلية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Lymphatic metastasis is rare in sarcomas except for epithelioid sarcoma, clear cell sarcoma, synovial sarcoma, rhabdomyosarcoma and angiosarcoma; these need nodal assessment.",
       "ar": "النقائل اللمفية نادرة في الساركوما إلا في الظهارية والصافية الخلايا والزليلية والعضلية المخططة وساركوما الأوعية؛ وهذه تحتاج تقييم العقد."
@@ -12138,23 +12138,23 @@
      },
      "options": [
       {
-       "en": "Contrast CT of the chest, abdomen and pelvis with CT volumetry for future liver remnant",
-       "ar": "مقطعية الصدر والبطن والحوض بالصبغة مع قياس حجم الكبد المتبقي"
+       "en": "Bone marrow biopsy",
+       "ar": "خزعة نقي العظم"
       },
       {
        "en": "Serum CEA only",
        "ar": "CEA في الدم فقط"
       },
       {
-       "en": "Laparoscopic cholecystectomy",
-       "ar": "استئصال المرارة بالمنظار"
+       "en": "Contrast CT of the chest, abdomen and pelvis with CT volumetry for future liver remnant",
+       "ar": "مقطعية الصدر والبطن والحوض بالصبغة مع قياس حجم الكبد المتبقي"
       },
       {
-       "en": "Bone marrow biopsy",
-       "ar": "خزعة نقي العظم"
+       "en": "Laparoscopic cholecystectomy",
+       "ar": "استئصال المرارة بالمنظار"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Resectability in perihilar cholangiocarcinoma depends on vascular encasement, extent of ductal involvement (Bismuth–Corlette type) and adequate future liver remnant volume; contrast CT with volumetry answers these questions.",
       "ar": "تعتمد قابلية الاستئصال في السرطان السرّجي على الاحتواء الوعائي ومدى إصابة القنوات (نمط بسمُت-كورليت) وكفاية حجم الكبد المتبقي؛ والمقطعية بالصبغة مع القياس تجيب عن ذلك."
@@ -12167,12 +12167,12 @@
      },
      "options": [
       {
-       "en": "FGFR2 fusion",
-       "ar": "اندماج FGFR2"
-      },
-      {
        "en": "KRAS G12C",
        "ar": "KRAS G12C"
+      },
+      {
+       "en": "FGFR2 fusion",
+       "ar": "اندماج FGFR2"
       },
       {
        "en": "BRAF V600E",
@@ -12183,7 +12183,7 @@
        "ar": "تضخيم HER2"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "FGFR2 fusions occur in 10–15% of intrahepatic cholangiocarcinomas and respond to pemigatinib or futibatinib; IDH1 mutations are the other enriched target.",
       "ar": "تحدث اندماجات FGFR2 في 10–15% من السرطانات الداخلية الكبدية وتستجيب للبيميغاتينيب أو الفوتيباتينيب؛ وطفرات IDH1 هي الهدف المخصّب الآخر."
@@ -12196,10 +12196,6 @@
      },
      "options": [
       {
-       "en": "Biliary drainage and antibiotics for cholangitis before chemotherapy",
-       "ar": "تصريف صفراوي ومضادات حيوية لالتهاب الأقنية قبل الكيميائي"
-      },
-      {
        "en": "Start gemcitabine–cisplatin immediately",
        "ar": "ابدأ جيمسيتابين-سيسبلاتين فوراً"
       },
@@ -12210,9 +12206,13 @@
       {
        "en": "Oral analgesia and outpatient review",
        "ar": "مسكّنات فموية ومراجعة عيادة"
+      },
+      {
+       "en": "Biliary drainage and antibiotics for cholangitis before chemotherapy",
+       "ar": "تصريف صفراوي ومضادات حيوية لالتهاب الأقنية قبل الكيميائي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Cholangitis is an emergency: biliary decompression with antibiotics must precede chemotherapy, and chemotherapy is held until bilirubin falls and sepsis resolves.",
       "ar": "التهاب الأقنية حالة إسعافية: يجب تخفيف الضغط الصفراوي مع المضادات الحيوية قبل الكيميائي، ويُؤجَّل الكيميائي حتى ينخفض البيليروبين وتزول الحرارة."
@@ -12229,16 +12229,16 @@
        "ar": "كابيسيتابين فموي لستة أشهر"
       },
       {
-       "en": "Adjuvant cisplatin–gemcitabine for 6 cycles",
-       "ar": "سيسبلاتين-جيمسيتابين مساعد لست دورات"
+       "en": "No adjuvant therapy recommended",
+       "ar": "لا علاج مساعد موصى به"
       },
       {
        "en": "Adjuvant radiotherapy alone",
        "ar": "إشعاع مساعد وحده"
       },
       {
-       "en": "No adjuvant therapy recommended",
-       "ar": "لا علاج مساعد موصى به"
+       "en": "Adjuvant cisplatin–gemcitabine for 6 cycles",
+       "ar": "سيسبلاتين-جيمسيتابين مساعد لست دورات"
       }
      ],
      "answer": 0,
@@ -12538,23 +12538,23 @@
      },
      "options": [
       {
-       "en": "Radical re-resection with liver wedge and portal lymphadenectomy",
-       "ar": "إعادة استئصال جذري مع وذرفة كبدية وتشريح عقد الباب"
+       "en": "Adjuvant radiotherapy to the gallbladder bed",
+       "ar": "إشعاع مساعد لسرير المرارة"
       },
       {
        "en": "No further surgery; observe only",
        "ar": "لا جراحة أخرى؛ المراقبة فقط"
       },
       {
-       "en": "Adjuvant radiotherapy to the gallbladder bed",
-       "ar": "إشعاع مساعد لسرير المرارة"
-      },
-      {
        "en": "Repeat laparoscopic cholecystectomy",
        "ar": "إعادة استئصال المرارة بالمنظار"
+      },
+      {
+       "en": "Radical re-resection with liver wedge and portal lymphadenectomy",
+       "ar": "إعادة استئصال جذري مع وذرفة كبدية وتشريح عقد الباب"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "T1b tumours (invading muscularis) carry a 10–15% nodal risk, so radical re-resection with wedge of liver segments IVb/V and portal lymphadenectomy is recommended; T1a alone needs no re-resection.",
       "ar": "أورام T1b (الغازية للعضلية) تحمل خطراً عقدياً 10–15%، لذا يُنصح بإعادة الاستئصال الجذري مع وذرفة من القطعتين IVb/V وتشريح عقد الباب؛ وT1a وحدها لا تحتاج إعادة استئصال."
@@ -12571,16 +12571,16 @@
        "ar": "المرارة الخزفية المتكلّسة"
       },
       {
-       "en": "Multiple small cholesterol polyps <5 mm",
-       "ar": "أورام كوليسترول صغيرة متعددة <5 مم"
+       "en": "Sludge without stones",
+       "ar": "رواسب صفراوية بلا حصيات"
       },
       {
        "en": "Diffuse adenomyomatosis without stones",
        "ar": "داء غدد عضلي منتشر بلا حصيات"
       },
       {
-       "en": "Sludge without stones",
-       "ar": "رواسب صفراوية بلا حصيات"
+       "en": "Multiple small cholesterol polyps <5 mm",
+       "ar": "أورام كوليسترول صغيرة متعددة <5 مم"
       }
      ],
      "answer": 0,
@@ -12596,23 +12596,23 @@
      },
      "options": [
       {
-       "en": "Absence of a submucosa and a gallbladder bed directly attached to the liver",
-       "ar": "غياب الغشاء تحت المخاطي واتصال سرير المرارة بالكبد مباشرة"
+       "en": "Drainage entirely into the portal vein",
+       "ar": "التصريف كله إلى الوريد البابي"
       },
       {
        "en": "Presence of a thick muscular layer",
        "ar": "وجود طبقة عضلية سميكة"
       },
       {
-       "en": "Drainage entirely into the portal vein",
-       "ar": "التصريف كله إلى الوريد البابي"
-      },
-      {
        "en": "Lack of a lymphatic network",
        "ar": "غياب شبكة لمفية"
+      },
+      {
+       "en": "Absence of a submucosa and a gallbladder bed directly attached to the liver",
+       "ar": "غياب الغشاء تحت المخاطي واتصال سرير المرارة بالكبد مباشرة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "The gallbladder wall lacks a submucosal layer and its hepatic surface has no serosa, so tumours rapidly invade the adjacent liver segments IVb and V.",
       "ar": "جدار المرارة بلا طبقة تحت مخاطية وسطحه الكبدي بلا مصلية، لذا تغزو الأورام سريعاً القطعتين المجاورتين IVb وV."
@@ -12625,23 +12625,23 @@
      },
      "options": [
       {
-       "en": "Trastuzumab plus pertuzumab",
-       "ar": "تراستوزوماب مع بيرتوزوماب"
-      },
-      {
-       "en": "Imatinib",
-       "ar": "إيماتينيب"
-      },
-      {
        "en": "Tamoxifen",
        "ar": "تاموكسيفين"
       },
       {
+       "en": "Trastuzumab plus pertuzumab",
+       "ar": "تراستوزوماب مع بيرتوزوماب"
+      },
+      {
        "en": "Erlotinib",
        "ar": "إيرلوتينيب"
+      },
+      {
+       "en": "Imatinib",
+       "ar": "إيماتينيب"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "HER2 amplification occurs in 10–15% of gallbladder cancers; trastuzumab-based combinations (with pertuzumab or zanidatamab) are used in this subset, and NGS testing should be done early.",
       "ar": "يحدث تضخيم HER2 في 10–15% من سرطانات المرارة؛ وتُستخدم تركيبات قائمة على التراستوزوماب (مع بيرتوزوماب أو زانيداتاماب) في هذه المجموعة، ويجب إجراء التسلسل الجيلي الجديد مبكراً."
@@ -12944,12 +12944,12 @@
      },
      "options": [
       {
-       "en": "68Ga-DOTATATE PET-CT with chromogranin A and 24-hour urinary 5-HIAA",
-       "ar": "PET-CT بـ68Ga-DOTATATE مع كروموغرانين A و5-HIAA البولي 24 ساعة"
-      },
-      {
        "en": "CA19-9 only",
        "ar": "CA19-9 فقط"
+      },
+      {
+       "en": "68Ga-DOTATATE PET-CT with chromogranin A and 24-hour urinary 5-HIAA",
+       "ar": "PET-CT بـ68Ga-DOTATATE مع كروموغرانين A و5-HIAA البولي 24 ساعة"
       },
       {
        "en": "Colonoscopy only",
@@ -12960,7 +12960,7 @@
        "ar": "AFP وصورة فوق صوتية للكبد"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Somatostatin-receptor PET (68Ga-DOTATATE) is the most sensitive staging tool for NETs, paired with biochemical markers chromogranin A and 5-HIAA.",
       "ar": "PET بمستقبلات السوماتوستاتين (68Ga-DOTATATE) أدقّ أداة تدريج للأورام العصبية الصمّية، ويُقرَن بكروموغرانين A و5-HIAA."
@@ -12973,23 +12973,23 @@
      },
      "options": [
       {
-       "en": "Duodenum, particularly the periampullary region",
-       "ar": "الاثني عشر، خاصة منطقة حول الحلمة"
-      },
-      {
-       "en": "Ileum",
-       "ar": "اللفائفي"
+       "en": "Appendix",
+       "ar": "الزائدة الدودية"
       },
       {
        "en": "Jejunum",
        "ar": "الصائم"
       },
       {
-       "en": "Appendix",
-       "ar": "الزائدة الدودية"
+       "en": "Ileum",
+       "ar": "اللفائفي"
+      },
+      {
+       "en": "Duodenum, particularly the periampullary region",
+       "ar": "الاثني عشر، خاصة منطقة حول الحلمة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Adenocarcinoma is commonest in the duodenum and periampullary area, followed by jejunum and ileum; the ileum is the preferred site for NETs and lymphoma.",
       "ar": "السرطان الغدي أشيع في الاثني عشر ومنطقة حول الحلمة ثم الصائم واللفائفي؛ واللفائفي هو الموضع المفضّل للأورام العصبية الصمّية واللمفوما."
@@ -13002,12 +13002,12 @@
      },
      "options": [
       {
-       "en": "Mucosal biopsy at ileocolonoscopy, with cross-sectional imaging and surgical consideration if adenocarcinoma is confirmed",
-       "ar": "خزعة مخاطية في تنظير اللفائفي والقولون مع تصوير مقطعي والنظر في الجراحة إن ثبت السرطان الغدي"
-      },
-      {
        "en": "Treat with antibiotics and repeat endoscopy in 1 year",
        "ar": "علاج بمضادات حيوية وإعادة التنظير بعد سنة"
+      },
+      {
+       "en": "Mucosal biopsy at ileocolonoscopy, with cross-sectional imaging and surgical consideration if adenocarcinoma is confirmed",
+       "ar": "خزعة مخاطية في تنظير اللفائفي والقولون مع تصوير مقطعي والنظر في الجراحة إن ثبت السرطان الغدي"
       },
       {
        "en": "Reassure because Crohn's strictures are benign",
@@ -13018,7 +13018,7 @@
        "ar": "استئصال قولون فوري بلا خزعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Long-standing Crohn's disease increases the risk of small bowel adenocarcinoma, and a new mass or worsening stricture warrants tissue diagnosis; management follows standard adenocarcinoma pathways.",
       "ar": "يزيد داء كرون المطوّل خطر السرطان الغدي في الأمعاء الدقيقة، والكتلة الجديدة أو التضيّق المتدهور يستلزم تشخيصاً نسيجياً؛ ويتبع التدبير مسارات السرطان الغدي المعيارية."
@@ -13035,16 +13035,16 @@
        "ar": "الورم الصمّي المتعدد النوع 1 (الورم الغاستريني)"
       },
       {
+       "en": "Turcot syndrome",
+       "ar": "متلازمة توركوت"
+      },
+      {
        "en": "Li–Fraumeni syndrome",
        "ar": "متلازمة لي-فراوميني"
       },
       {
        "en": "Von Hippel–Lindau disease",
        "ar": "داء فون هيبل-لينداو"
-      },
-      {
-       "en": "Turcot syndrome",
-       "ar": "متلازمة توركوت"
       }
      ],
      "answer": 0,
@@ -13348,12 +13348,12 @@
        "ar": "استئصال المستقيم والمستقيم الشرجي كخط أول"
       },
       {
-       "en": "Local excision with clear margins",
-       "ar": "استئصال موضعي بهوامش واضحة"
-      },
-      {
        "en": "Radiotherapy alone",
        "ar": "إشعاع وحده"
+      },
+      {
+       "en": "Local excision with clear margins",
+       "ar": "استئصال موضعي بهوامش واضحة"
       }
      ],
      "answer": 0,
@@ -13369,23 +13369,23 @@
      },
      "options": [
       {
-       "en": "HPV-16; p16 immunohistochemistry",
-       "ar": "HPV-16؛ الكيمياء النسيجية لـp16"
-      },
-      {
-       "en": "EBV; EBER in situ hybridization",
-       "ar": "EBV؛ التهجين الموضعي EBER"
+       "en": "HSV-2; viral culture",
+       "ar": "HSV-2؛ الزرع الفيروسي"
       },
       {
        "en": "HBV; HBsAg",
        "ar": "HBV؛ HBsAg"
       },
       {
-       "en": "HSV-2; viral culture",
-       "ar": "HSV-2؛ الزرع الفيروسي"
+       "en": "EBV; EBER in situ hybridization",
+       "ar": "EBV؛ التهجين الموضعي EBER"
+      },
+      {
+       "en": "HPV-16; p16 immunohistochemistry",
+       "ar": "HPV-16؛ الكيمياء النسيجية لـp16"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "High-risk HPV, especially type 16, drives about 90% of anal squamous cancers; p16 overexpression reflects HPV E7-mediated Rb inactivation and is the practical tissue marker.",
       "ar": "فيروس الورم الحليمي عالي الخطورة، خاصة النوع 16، يقود نحو 90% من سرطانات الشرج الحرشفية؛ وفرط تعبير p16 يعكس تعطيل Rb بواسطة E7 وهو الواسم النسيجي العملي."
@@ -13427,23 +13427,23 @@
      },
      "options": [
       {
-       "en": "T3–T4 tumours and N-positive disease",
-       "ar": "أورام T3–T4 والمرض N الموجب"
-      },
-      {
-       "en": "All T1 tumours of the anal margin",
-       "ar": "كل أورام T1 لحافة الشرج"
-      },
-      {
        "en": "Patients with HIV",
        "ar": "مرضى HIV"
       },
       {
+       "en": "T3–T4 tumours and N-positive disease",
+       "ar": "أورام T3–T4 والمرض N الموجب"
+      },
+      {
        "en": "Patients with prior cholecystectomy",
        "ar": "مرضى استئصال المرارة السابق"
+      },
+      {
+       "en": "All T1 tumours of the anal margin",
+       "ar": "كل أورام T1 لحافة الشرج"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Larger tumours and those with positive nodes carry high risk of occult inguinal metastasis, so the groin is included electively; T1 lesions limited to the margin may be treated with local excision or smaller fields.",
       "ar": "الأورام الأكبر والموجبة العقد تحمل خطراً عالياً لنقيلة إربية خفية لذا تُشمل الإربية اختيارياً؛ وآفات T1 المحدودة بالحافة قد تُعالج باستئصال موضعي أو حقول أصغر."
@@ -13740,23 +13740,23 @@
      },
      "options": [
       {
-       "en": "Sentinel node biopsy with lymphoscintigraphy and blue dye, then observation if negative",
-       "ar": "خزعة العقدة الحارسة بالوميض اللمفي والصبغة الزرقاء ثم المراقبة إذا كانت سالبة"
-      },
-      {
        "en": "Immediate bilateral inguinofemoral lymphadenectomy",
        "ar": "تشريح العقد الإربية الفخذية الثنائي فوراً"
       },
       {
-       "en": "No groin assessment needed",
-       "ar": "لا حاجة لتقييم الإربية"
-      },
-      {
        "en": "Inguinal radiotherapy alone",
        "ar": "إشعاع إربي وحده"
+      },
+      {
+       "en": "Sentinel node biopsy with lymphoscintigraphy and blue dye, then observation if negative",
+       "ar": "خزعة العقدة الحارسة بالوميض اللمفي والصبغة الزرقاء ثم المراقبة إذا كانت سالبة"
+      },
+      {
+       "en": "No groin assessment needed",
+       "ar": "لا حاجة لتقييم الإربية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "For unifocal tumours under 4 cm with clinically negative groins, sentinel node biopsy has high accuracy and, when negative, observation gives inguinal recurrence under 6% (GROINSS-V), avoiding lymphoedema.",
       "ar": "للأورام وحيدة البؤرة تحت 4 سم بإربية سالبة سريرياً، خزعة العقدة الحارسة عالية الدقة وعند سلبيتها تكون المراقبة مع نكس إربي أقل من 6% (GROINSS-V) مع تجنّب الوذمة اللمفية."
@@ -13769,23 +13769,23 @@
      },
      "options": [
       {
-       "en": "Inguinal node metastasis with extracapsular spread",
-       "ar": "نقيلة عقدية إربية بانتشار خارج المحفظة"
-      },
-      {
        "en": "Tumour >2 cm with 4 mm invasion, no nodes",
        "ar": "ورم >2 سم بغزو 4 مم بلا عقد"
+      },
+      {
+       "en": "Involvement of the lower urethra",
+       "ar": "إصابة الإحليل السفلي"
       },
       {
        "en": "Two nodes with 3 mm deposits each",
        "ar": "عقدتان بترسّبات 3 مم لكل منهما"
       },
       {
-       "en": "Involvement of the lower urethra",
-       "ar": "إصابة الإحليل السفلي"
+       "en": "Inguinal node metastasis with extracapsular spread",
+       "ar": "نقيلة عقدية إربية بانتشار خارج المحفظة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "FIGO 2021 stage IIIC is defined by inguinal node metastasis with extracapsular spread; stage IIIA is 1–2 nodes with deposits ≤5 mm and stage IIIB 1–2 nodes with deposits >5 mm or three or more nodes.",
       "ar": "تُعرَّف مرحلة FIGO 2021 IIIC بنقيلة عقدية إربية بانتشار خارج المحفظة؛ والمرحلة IIIA عقدة أو عقدتان بترسّبات ≤5 مم والمرحلة IIIB عقدتان بترسّبات >5 مم أو ثلاث عقد أو أكثر."
@@ -13798,23 +13798,23 @@
      },
      "options": [
       {
-       "en": "Definitive local control with minimal radiation morbidity to vulvar and femoral tissues",
-       "ar": "ضبط موضعي نهائي مع أقل سمّية إشعاعية لأنسجة الفرج والفخذ"
-      },
-      {
-       "en": "Preservation of fertility",
-       "ar": "الحفاظ على الخصوبة"
+       "en": "Complete avoidance of lymphoedema",
+       "ar": "تجنّب الوذمة اللمفية تماماً"
       },
       {
        "en": "Avoidance of anaesthesia",
        "ar": "تجنّب التخدير"
       },
       {
-       "en": "Complete avoidance of lymphoedema",
-       "ar": "تجنّب الوذمة اللمفية تماماً"
+       "en": "Preservation of fertility",
+       "ar": "الحفاظ على الخصوبة"
+      },
+      {
+       "en": "Definitive local control with minimal radiation morbidity to vulvar and femoral tissues",
+       "ar": "ضبط موضعي نهائي مع أقل سمّية إشعاعية لأنسجة الفرج والفخذ"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Radical local excision gives excellent local control for early disease; radiotherapy is reserved for positive or close margins, node positivity or inoperable disease, because vulvar and femoral radiation causes moist desquamation, fibrosis and long-term toxicity.",
       "ar": "الاستئصال الموضعي الجذري يعطي ضبطاً موضعياً ممتازاً للمرض المبكر؛ ويُحفظ الإشعاع للهوامش الموجبة أو القريبة أو العقد الموجبة أو المرض غير القابل للجراحة لأن إشعاع الفرج والفخذ يسبب تسلّخاً رطباً وتليّفاً وسمّية طويلة."
@@ -13831,16 +13831,16 @@
        "ar": "ميلانوما الفرج"
       },
       {
+       "en": "Extramammary Paget disease",
+       "ar": "داء باجيت خارج الثدي"
+      },
+      {
        "en": "Bartholin gland adenocarcinoma",
        "ar": "سرطان غدة بارثولين الغدي"
       },
       {
        "en": "Verrucous squamous carcinoma",
        "ar": "السرطان الحرشفي الثؤلولي"
-      },
-      {
-       "en": "Extramammary Paget disease",
-       "ar": "داء باجيت خارج الثدي"
       }
      ],
      "answer": 0,
@@ -14140,23 +14140,23 @@
      },
      "options": [
       {
-       "en": "Glansectomy with reconstruction and negative margins",
-       "ar": "استئصال الحشفة مع ترميم وهوامش سالبة"
-      },
-      {
-       "en": "Total penectomy",
-       "ar": "البتر الكلي"
-      },
-      {
        "en": "Radical radiotherapy to the whole penis",
        "ar": "إشعاع جذري للقضيب كله"
       },
       {
        "en": "Local circumcision alone",
        "ar": "الختان وحده"
+      },
+      {
+       "en": "Glansectomy with reconstruction and negative margins",
+       "ar": "استئصال الحشفة مع ترميم وهوامش سالبة"
+      },
+      {
+       "en": "Total penectomy",
+       "ar": "البتر الكلي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Organ-sparing surgery (glansectomy with reconstruction) gives local control comparable to partial amputation for T1–T2 glans tumours while preserving urinary and sexual function.",
       "ar": "الجراحة المحافظة على العضو (استئصال الحشفة مع الترميم) تعطي ضبطاً موضعياً مماثلاً للبتر الجزئي لأورام الحشفة T1–T2 مع حفظ وظيفتي التبوّل والجنس."
@@ -14169,23 +14169,23 @@
      },
      "options": [
       {
-       "en": "Inguinal lymph node status",
-       "ar": "حالة العقد الإربية اللمفية"
-      },
-      {
-       "en": "Tumour grade alone",
-       "ar": "درجة الورم وحدها"
-      },
-      {
        "en": "HPV status",
        "ar": "حالة HPV"
       },
       {
        "en": "Presence of phimosis",
        "ar": "وجود ضيق القلفة"
+      },
+      {
+       "en": "Tumour grade alone",
+       "ar": "درجة الورم وحدها"
+      },
+      {
+       "en": "Inguinal lymph node status",
+       "ar": "حالة العقد الإربية اللمفية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Nodal status (number, size, laterality and extracapsular spread of inguinal metastases) is the dominant prognostic factor; survival falls sharply once nodes are involved.",
       "ar": "حالة العقد (عدد النقائل الإربية وحجمها وجانبيتها والانتشار خارج المحفظة) هي العامل المنبئ المهيمن؛ وتنخفض البقيا بحدة عند إصابة العقد."
@@ -14198,10 +14198,6 @@
      },
      "options": [
       {
-       "en": "Dynamic sentinel node biopsy",
-       "ar": "خزعة العقدة الحارسة الديناميكية"
-      },
-      {
        "en": "Bilateral inguinofemoral lymphadenectomy for all",
        "ar": "تشريح العقد الإربية الفخذية الثنائي للجميع"
       },
@@ -14210,11 +14206,15 @@
        "ar": "لا تقييم ما لم تتضخم العقد"
       },
       {
+       "en": "Dynamic sentinel node biopsy",
+       "ar": "خزعة العقدة الحارسة الديناميكية"
+      },
+      {
        "en": "Inguinal radiotherapy empirically",
        "ar": "إشعاع إربي تجريبي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "In intermediate- and high-risk T1b–T3 tumours with clinically negative groins, dynamic sentinel node biopsy detects occult micrometastases with low false-negative rates and avoids the morbidity of lymphadenectomy.",
       "ar": "في الأورام T1b–T3 متوسطة وعالية الخطر بإربية سريرية سالبة، تكشف خزعة العقدة الحارسة الديناميكية النقائل الدقيقة الخفية بمعدل سلبي كاذب منخفض وتتفادى مراضة التشريح."
@@ -14227,10 +14227,6 @@
      },
      "options": [
       {
-       "en": "Neoadjuvant platinum-based chemotherapy (e.g. TIP), then reassess for surgery",
-       "ar": "كيميائي مساعد أولاً قائم على البلاتين (مثل TIP) ثم إعادة التقييم للجراحة"
-      },
-      {
        "en": "Immediate exenteration",
        "ar": "استئصال أحشاء فوري"
       },
@@ -14239,11 +14235,15 @@
        "ar": "إيميكيمود موضعي"
       },
       {
+       "en": "Neoadjuvant platinum-based chemotherapy (e.g. TIP), then reassess for surgery",
+       "ar": "كيميائي مساعد أولاً قائم على البلاتين (مثل TIP) ثم إعادة التقييم للجراحة"
+      },
+      {
        "en": "Observation only",
        "ar": "المراقبة فقط"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Bulky or fixed nodal disease is treated with neoadjuvant platinum-taxane chemotherapy (TIP) to downstage before salvage lymphadenectomy; unresectable disease receives palliative chemoradiotherapy.",
       "ar": "المرض العقدي الضخم أو الثابت يُعالج بكيميائي أولي قائم على البلاتين-التاكسان (TIP) لتصغيره قبل تشريح الإنقاذ؛ والمرض غير القابل للاستئصال يتلقى كيموإشعاعاً تلطيفياً."
@@ -14540,6 +14540,10 @@
      },
      "options": [
       {
+       "en": "Serum LDH and ferritin",
+       "ar": "LDH والفيريتين في الدم"
+      },
+      {
        "en": "Skin biopsy with HHV-8 LANA-1 immunohistochemistry",
        "ar": "خزعة جلدية مع كيمياء مناعية LANA-1 لـHHV-8"
       },
@@ -14550,13 +14554,9 @@
       {
        "en": "HIV viral load",
        "ar": "الحمل الفيروسي لـHIV"
-      },
-      {
-       "en": "Serum LDH and ferritin",
-       "ar": "LDH والفيريتين في الدم"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Tissue biopsy showing spindle cells with slit-like vascular spaces and positive HHV-8 LANA-1 is diagnostic; imaging and HIV markers support staging but do not confirm the diagnosis.",
       "ar": "الخزعة النسيجية التي تُظهر خلايا مغزلية بمسافات وعائية شقّية وLANA-1 موجب لـHHV-8 هي التشخيصية؛ والتصوير وواسمات HIV تدعم التدريج لكنها لا تؤكد التشخيص."
@@ -14569,12 +14569,12 @@
      },
      "options": [
       {
-       "en": "Combined antiretroviral therapy to restore immunity",
-       "ar": "مضادات الفيروسات المركبة لاستعادة المناعة"
-      },
-      {
        "en": "Radiation to all lesions",
        "ar": "إشعاع لكل الآفات"
+      },
+      {
+       "en": "Combined antiretroviral therapy to restore immunity",
+       "ar": "مضادات الفيروسات المركبة لاستعادة المناعة"
       },
       {
        "en": "Surgical excision of every lesion",
@@ -14585,7 +14585,7 @@
        "ar": "مضادات حيوية ضد البارتونيلا"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Immune reconstitution with antiretroviral therapy controls HHV-8-driven proliferation and can cause regression; chemotherapy is added for extensive, symptomatic or visceral disease.",
       "ar": "استعادة المناعة بمضادات الفيروسات تضبط تكاثر HHV-8 وقد تسبب التراجع؛ ويُضاف الكيميائي للمرض الواسع أو العرضي أو الحشوي."
@@ -14598,23 +14598,23 @@
      },
      "options": [
       {
-       "en": "Pegylated liposomal doxorubicin",
-       "ar": "دوكسوروبيسين الشحمي المربوط بالبولي إيثيلين غليكول"
+       "en": "Cyclophosphamide bolus",
+       "ar": "جرعة سيكلوفوسفاميد دفعية"
       },
       {
-       "en": "High-dose methotrexate",
-       "ar": "ميثوتريكسات عالي الجرعة"
+       "en": "Pegylated liposomal doxorubicin",
+       "ar": "دوكسوروبيسين الشحمي المربوط بالبولي إيثيلين غليكول"
       },
       {
        "en": "Interferon alfa alone",
        "ar": "إنترفيرون ألفا وحده"
       },
       {
-       "en": "Cyclophosphamide bolus",
-       "ar": "جرعة سيكلوفوسفاميد دفعية"
+       "en": "High-dose methotrexate",
+       "ar": "ميثوتريكسات عالي الجرعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Pegylated liposomal doxorubicin has the best response rate with cardiac and marrow toxicity lower than conventional anthracyclines; paclitaxel is an effective alternative.",
       "ar": "دوكسوروبيسين الشحمي المربوط بالبولي إيثيلين غليكول له أفضل نسبة استجابة بسمّية قلبية ونخاعية أقل من الأنثراسيكلينات التقليدية؛ والباكليتاكسيل بديل فعّال."
@@ -14631,16 +14631,16 @@
        "ar": "متلازمة الالتهاب من استعادة المناعة (IRIS)"
       },
       {
-       "en": "Bacterial cellulitis of all lesions",
-       "ar": "التهاب خلوي جرثومي لكل الآفات"
-      },
-      {
        "en": "Recurrence of bacillary angiomatosis",
        "ar": "عودة الورم الوعائي العصوي"
       },
       {
        "en": "Allergic drug eruption",
        "ar": "طفح دوائي تحسسي"
+      },
+      {
+       "en": "Bacterial cellulitis of all lesions",
+       "ar": "التهاب خلوي جرثومي لكل الآفات"
       }
      ],
      "answer": 0,
@@ -14940,23 +14940,23 @@
      },
      "options": [
       {
-       "en": "Complete surgical excision",
-       "ar": "الاستئصال الجراحي الكامل"
-      },
-      {
        "en": "Systemic chemotherapy",
        "ar": "الكيميائي الجهازي"
       },
       {
-       "en": "Siltuximab indefinitely",
-       "ar": "سيلتوكسيماب إلى ما لا نهاية"
-      },
-      {
        "en": "Radiotherapy to all nodal stations",
        "ar": "إشعاع لكل المحطات العقدية"
+      },
+      {
+       "en": "Complete surgical excision",
+       "ar": "الاستئصال الجراحي الكامل"
+      },
+      {
+       "en": "Siltuximab indefinitely",
+       "ar": "سيلتوكسيماب إلى ما لا نهاية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Unicentric Castleman disease is cured by complete excision in over 90%; multicentric disease, by contrast, needs systemic anti-IL-6 or anti-CD20 therapy.",
       "ar": "يُشفى داء كاسلمان وحيد المركز بالاستئصال الكامل في أكثر من 90%؛ أما متعدد المراكز فيحتاج علاجاً جهازياً مضاداً لـIL-6 أو CD20."
@@ -14969,23 +14969,23 @@
      },
      "options": [
       {
-       "en": "Regressed germinal centres with penetrating vessels and concentric mantle zones",
-       "ar": "مراكز جريبية متراجعة بأوعية نافذة وأغماد متحدة المركز"
-      },
-      {
-       "en": "Sheets of atypical plasmablasts positive for HHV-8",
-       "ar": "صفائح من الأرومات البلازمية اللانمطية الموجبة HHV-8"
+       "en": "Storiform fibrosis with IgG4 plasma cells",
+       "ar": "تليّف دوّاري مع بلازميات IgG4"
       },
       {
        "en": "Caseating granulomas with acid-fast bacilli",
        "ar": "أورام حبيبية جبنية بعصيات مقاومة للحمض"
       },
       {
-       "en": "Storiform fibrosis with IgG4 plasma cells",
-       "ar": "تليّف دوّاري مع بلازميات IgG4"
+       "en": "Regressed germinal centres with penetrating vessels and concentric mantle zones",
+       "ar": "مراكز جريبية متراجعة بأوعية نافذة وأغماد متحدة المركز"
+      },
+      {
+       "en": "Sheets of atypical plasmablasts positive for HHV-8",
+       "ar": "صفائح من الأرومات البلازمية اللانمطية الموجبة HHV-8"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Hyaline vascular Castleman disease shows regressed germinal centres with hyalinised penetrating vessels ('lollipop' lesions) and expanded concentric mantle zones ('onion skin'); HHV-8-positive plasmablastic sheets indicate HHV-8 MCD.",
       "ar": "يُظهر النمط الوعائي الزجاجي مراكز جريبية متراجعة بأوعية نافذة متزججة («آفات المصّاصة») ومناطق غمدية متحدة المركز متوسعة («قشر البصل»)؛ وصفائح الأرومات البلازمية الموجبة HHV-8 تدل على داء كاسلمان المرتبط بـHHV-8."
@@ -14998,23 +14998,23 @@
      },
      "options": [
       {
-       "en": "Interleukin-6; siltuximab",
-       "ar": "الإنترلوكين-6؛ سيلتوكسيماب"
-      },
-      {
-       "en": "TNF-alpha; infliximab",
-       "ar": "عامل النخر الورمي ألفا؛ إينفليكسيماب"
-      },
-      {
        "en": "Interferon-gamma; emapalumab",
        "ar": "الإنترفيرون غاما؛ إيمابالوماب"
       },
       {
        "en": "IL-1 beta; anakinra",
        "ar": "IL-1 بيتا؛ أناكينرا"
+      },
+      {
+       "en": "Interleukin-6; siltuximab",
+       "ar": "الإنترلوكين-6؛ سيلتوكسيماب"
+      },
+      {
+       "en": "TNF-alpha; infliximab",
+       "ar": "عامل النخر الورمي ألفا؛ إينفليكسيماب"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "IL-6 is the central driver of inflammation, anaemia and B-cell proliferation in multicentric Castleman disease; siltuximab is a monoclonal antibody against IL-6 and tocilizumab blocks its receptor.",
       "ar": "IL-6 هو المحرّك المركزي للالتهاب وفقر الدم وتكاثر الخلايا البائية في داء كاسلمان متعدد المراكز؛ والسيلتوكسيماب جسم مضاد وحيد النسيلة ضد IL-6 والتوسيليزوماب يحجب مستقبله."
@@ -15027,23 +15027,23 @@
      },
      "options": [
       {
-       "en": "Start antiretroviral therapy plus rituximab-based therapy",
-       "ar": "ابدأ مضادات الفيروسات مع علاج قائم على الريتوكسيماب"
-      },
-      {
-       "en": "Radiotherapy to the spleen",
-       "ar": "إشعاع للطحال"
-      },
-      {
        "en": "Observation only",
        "ar": "المراقبة فقط"
       },
       {
+       "en": "Start antiretroviral therapy plus rituximab-based therapy",
+       "ar": "ابدأ مضادات الفيروسات مع علاج قائم على الريتوكسيماب"
+      },
+      {
        "en": "Splenectomy",
        "ar": "استئصال الطحال"
+      },
+      {
+       "en": "Radiotherapy to the spleen",
+       "ar": "إشعاع للطحال"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "HHV-8-associated MCD in HIV requires immune restoration with antiretroviral therapy plus rituximab (often with liposomal doxorubicin if Kaposi sarcoma coexists); monitor for IRIS and HHV-8 flare.",
       "ar": "يستلزم داء كاسلمان المرتبط بـHHV-8 في HIV استعادة المناعة بمضادات الفيروسات مع الريتوكسيماب (غالباً مع دوكسوروبيسين شحمي إن وُجدت ساركوما كابوزي)؛ وراقب IRIS وتفاقم HHV-8."
@@ -15344,12 +15344,12 @@
        "ar": "MYD88 L265P"
       },
       {
-       "en": "BRAF V600E",
-       "ar": "BRAF V600E"
-      },
-      {
        "en": "JAK2 V617F",
        "ar": "JAK2 V617F"
+      },
+      {
+       "en": "BRAF V600E",
+       "ar": "BRAF V600E"
       },
       {
        "en": "BCR–ABL",
@@ -15373,16 +15373,16 @@
        "ar": "فصد بلازما علاجي عاجل ثم علاج جهازي"
       },
       {
-       "en": "Start ibrutinib and observe",
-       "ar": "ابدأ الإبروتينيب وراقب"
+       "en": "Steroids alone",
+       "ar": "ستيرويدات وحدها"
       },
       {
        "en": "Transfuse packed cells only",
        "ar": "نقل كريات مركزة فقط"
       },
       {
-       "en": "Steroids alone",
-       "ar": "ستيرويدات وحدها"
+       "en": "Start ibrutinib and observe",
+       "ar": "ابدأ الإبروتينيب وراقب"
       }
      ],
      "answer": 0,
@@ -15402,16 +15402,16 @@
        "ar": "ارتشاح نقي لمفاوي بلازمي ≥10%"
       },
       {
+       "en": "An elevated ESR",
+       "ar": "ارتفاع ESR"
+      },
+      {
        "en": "Presence of fatigue",
        "ar": "وجود الإرهاق"
       },
       {
        "en": "IgM of 0.5 g/dL",
        "ar": "IgM بمقدار 0.5 غ/دل"
-      },
-      {
-       "en": "An elevated ESR",
-       "ar": "ارتفاع ESR"
       }
      ],
      "answer": 0,
@@ -15431,16 +15431,16 @@
        "ar": "متلازمة بينغ-نيل"
       },
       {
+       "en": "Richter transformation",
+       "ar": "التحول الريشترى"
+      },
+      {
        "en": "POEMS syndrome",
        "ar": "متلازمة POEMS"
       },
       {
        "en": "Cold agglutinin disease",
        "ar": "داء الراصات الباردة"
-      },
-      {
-       "en": "Richter transformation",
-       "ar": "التحول الريشترى"
       }
      ],
      "answer": 0,
@@ -15744,16 +15744,16 @@
        "ar": "كسرطان ثدي خفي بعلاج جهازي خاص بالثدي وضبط موضعي"
       },
       {
-       "en": "As lung cancer with platinum–etoposide",
-       "ar": "كسرطان رئة ببلاتين-إيتوبوسيد"
-      },
-      {
        "en": "Observation only",
        "ar": "المراقبة فقط"
       },
       {
        "en": "As primary axillary lymphoma",
        "ar": "كلمفوما إبطية أولية"
+      },
+      {
+       "en": "As lung cancer with platinum–etoposide",
+       "ar": "كسرطان رئة ببلاتين-إيتوبوسيد"
       }
      ],
      "answer": 0,
@@ -15769,6 +15769,10 @@
      },
      "options": [
       {
+       "en": "Repeat chest radiograph",
+       "ar": "إعادة أشعة الصدر"
+      },
+      {
        "en": "FDG PET-CT",
        "ar": "FDG PET-CT"
       },
@@ -15777,15 +15781,11 @@
        "ar": "CEA في الدم وحده"
       },
       {
-       "en": "Repeat chest radiograph",
-       "ar": "إعادة أشعة الصدر"
-      },
-      {
        "en": "Bone marrow biopsy in all patients",
        "ar": "خزعة نقي عظم لجميع المرضى"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "PET-CT identifies a primary site in about 20–40% of patients after a negative conventional workup and can change management by directing biopsy or site-specific therapy.",
       "ar": "يكشف PET-CT موضع الأولي في نحو 20–40% بعد تقييم تقليدي سالب وقد يغيّر التدبير بتوجيه الخزعة أو العلاج الخاص بالموضع."
@@ -15798,23 +15798,23 @@
      },
      "options": [
       {
-       "en": "Midline nodal mass in a young man with raised AFP or beta-hCG",
-       "ar": "كتلة عقدية وسطية في شاب بارتفاع AFP أو بيتا-hCG"
+       "en": "Liver metastases in an older smoker",
+       "ar": "نقائل كبدية في مسنّ مدخن"
       },
       {
        "en": "Peritoneal carcinomatosis in an older woman",
        "ar": "سرطانة الصفاق في مسنّة"
       },
       {
-       "en": "Liver metastases in an older smoker",
-       "ar": "نقائل كبدية في مسنّ مدخن"
+       "en": "Midline nodal mass in a young man with raised AFP or beta-hCG",
+       "ar": "كتلة عقدية وسطية في شاب بارتفاع AFP أو بيتا-hCG"
       },
       {
        "en": "Multiple lytic bone lesions",
        "ar": "آفات عظمية انحلالية متعددة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Midline or retroperitoneal nodal masses in young men, especially with raised AFP or beta-hCG, are treated as germ-cell tumours with cisplatin-based regimens (BEP) and cure is possible.",
       "ar": "الكتل العقدية الوسطية أو خلف الصفاقية في الشباب، خاصة بارتفاع AFP أو بيتا-hCG، تُعالج كأورام الخلايا الجرثومية بأنظمة قائمة على السيسبلاتين (BEP) والشفاء ممكن."
@@ -15827,23 +15827,23 @@
      },
      "options": [
       {
-       "en": "Predicting the tissue of origin to guide site-specific therapy",
-       "ar": "التنبؤ بنسيج المنشأ لتوجيه علاج خاص بالموضع"
-      },
-      {
-       "en": "Measuring the tumour viral load",
-       "ar": "قياس الحمل الفيروسي الورمي"
-      },
-      {
        "en": "Determining the exact time of metastasis",
        "ar": "تحديد وقت الانتشار بدقة"
       },
       {
        "en": "Predicting survival without treatment",
        "ar": "التنبؤ بالبقيا بلا علاج"
+      },
+      {
+       "en": "Predicting the tissue of origin to guide site-specific therapy",
+       "ar": "التنبؤ بنسيج المنشأ لتوجيه علاج خاص بالموضع"
+      },
+      {
+       "en": "Measuring the tumour viral load",
+       "ar": "قياس الحمل الفيروسي الورمي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Methylation and RNA expression classifiers estimate the likely primary tissue and can support site-directed treatment decisions when immunohistochemistry is inconclusive.",
       "ar": "تقدّر مصنّفات المثيلة وتعبير RNA النسيج الأولي المحتمل ويمكنها دعم قرارات العلاج الموجه للموضع عند عدم حسم الكيمياء النسيجية."
@@ -16144,12 +16144,12 @@
        "ar": "إضافة إينفليكسيماب أو فيدوليزوماب ومتابعة تخفيض الستيرويدات"
       },
       {
-       "en": "Increase steroid dose indefinitely and observe",
-       "ar": "زيادة جرعة الستيرويد بلا نهاية والمراقبة"
-      },
-      {
        "en": "Restart nivolumab",
        "ar": "إعادة بدء النيفولوماب"
+      },
+      {
+       "en": "Increase steroid dose indefinitely and observe",
+       "ar": "زيادة جرعة الستيرويد بلا نهاية والمراقبة"
       },
       {
        "en": "Start antibiotics alone",
@@ -16169,23 +16169,23 @@
      },
      "options": [
       {
-       "en": "Hypophysitis with central hypothyroidism; starting levothyroxine first can precipitate adrenal crisis",
-       "ar": "التهاب النخامة بقصور درقي مركزي؛ وبدء الليفوثيروكسين أولاً قد يسبب أزمة كظرية"
-      },
-      {
-       "en": "Thyroid storm; needs propylthiouracil first",
-       "ar": "العاصفة الدرقية؛ تحتاج البروبيل ثيوراسيل أولاً"
+       "en": "Hypercalcaemia needs calcitonin",
+       "ar": "فرط كالسيوم يحتاج كالسيتونين"
       },
       {
        "en": "Type 1 diabetes needs steroids",
        "ar": "السكري النوع 1 يحتاج ستيرويدات"
       },
       {
-       "en": "Hypercalcaemia needs calcitonin",
-       "ar": "فرط كالسيوم يحتاج كالسيتونين"
+       "en": "Thyroid storm; needs propylthiouracil first",
+       "ar": "العاصفة الدرقية؛ تحتاج البروبيل ثيوراسيل أولاً"
+      },
+      {
+       "en": "Hypophysitis with central hypothyroidism; starting levothyroxine first can precipitate adrenal crisis",
+       "ar": "التهاب النخامة بقصور درقي مركزي؛ وبدء الليفوثيروكسين أولاً قد يسبب أزمة كظرية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "In hypophysitis with secondary adrenal insufficiency, thyroid hormone replacement before glucocorticoids increases metabolic demand and can precipitate an adrenal crisis; hydrocortisone comes first and hormone deficits are usually permanent.",
       "ar": "في التهاب النخامة بقصور كظري ثانوي، تعويض الدرقية قبل الغلوكوكورتيكوئيد يزيد الطلب الأيضي وقد يسبب أزمة كظرية؛ والهيدروكورتيزون أولاً ونقص الهرمونات دائم عادةً."
@@ -16198,23 +16198,23 @@
      },
      "options": [
       {
-       "en": "Immune-mediated myocarditis",
-       "ar": "التهاب العضلة القلبية المناعي"
-      },
-      {
        "en": "Vitiligo",
        "ar": "البهق"
       },
       {
-       "en": "Hypothyroidism",
-       "ar": "قصور الدرقية"
+       "en": "Immune-mediated myocarditis",
+       "ar": "التهاب العضلة القلبية المناعي"
       },
       {
        "en": "Maculopapular rash",
        "ar": "الطفح الحطاطي الحلمي"
+      },
+      {
+       "en": "Hypothyroidism",
+       "ar": "قصور الدرقية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Myocarditis is rare but has a mortality of up to 25–50%; patients may present with subtle fatigue, chest pain, arrhythmia or myasthenia-like features and need ECG, troponin, echocardiogram and cardiac MRI immediately.",
       "ar": "التهاب العضلة القلبية نادر لكن وفيّاته تصل 25–50%؛ وقد يظهر بإرهاق خفي وألم صدري واضطراب نظم أو سمات شبيهة بالوهن، ويحتاج تخطيط قلب وتروبونين وتخطيط صدى ورنين قلبي فوراً."
@@ -16227,23 +16227,23 @@
      },
      "options": [
       {
-       "en": "Grade 3–4",
-       "ar": "الدرجة 3–4"
-      },
-      {
        "en": "Grade 1",
        "ar": "الدرجة 1"
       },
       {
-       "en": "Any grade",
-       "ar": "أي درجة"
-      },
-      {
        "en": "Grade 2 only after 3 months",
        "ar": "الدرجة 2 فقط بعد 3 أشهر"
+      },
+      {
+       "en": "Grade 3–4",
+       "ar": "الدرجة 3–4"
+      },
+      {
+       "en": "Any grade",
+       "ar": "أي درجة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Grade 1 usually continues therapy; grade 2 holds the drug until resolution; grade 3–4 usually requires permanent discontinuation with the exceptions of hypothyroidism, adrenal insufficiency and diabetes controlled by replacement.",
       "ar": "الدرجة 1 تستمر عادةً بالعلاج؛ والدرجة 2 تعلّق الدواء حتى التراجع؛ والدرجة 3–4 تستلزم عادةً الإيقاف النهائي باستثناء قصور الدرقية وقصور الكظر والسكري المضبوطة بالتعويض."
@@ -16540,8 +16540,8 @@
      },
      "options": [
       {
-       "en": "Increase the sustained-release dose by 30–50% and continue breakthrough doses",
-       "ar": "زيادة جرعة بطيء التحرر 30–50% والاستمرار بجرعات الاختراق"
+       "en": "Stop morphine and start tramadol",
+       "ar": "إيقاف المورفين وبدء الترامادول"
       },
       {
        "en": "Double the sustained-release dose immediately",
@@ -16552,11 +16552,11 @@
        "ar": "إضافة باراسيتامول فقط"
       },
       {
-       "en": "Stop morphine and start tramadol",
-       "ar": "إيقاف المورفين وبدء الترامادول"
+       "en": "Increase the sustained-release dose by 30–50% and continue breakthrough doses",
+       "ar": "زيادة جرعة بطيء التحرر 30–50% والاستمرار بجرعات الاختراق"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Total daily breakthrough requirement (4 × 10 mg = 40 mg) is about 33% of the 120 mg baseline, so the sustained-release dose is increased by 30–50% and breakthrough analgesia continues.",
       "ar": "مجموع جرعات الاختراق اليومية (4 × 10 = 40 مغ) نحو 33% من الأساس 120 مغ، لذا تُزاد جرعة بطيء التحرر 30–50% ويستمر تسكين الاختراق."
@@ -16569,23 +16569,23 @@
      },
      "options": [
       {
-       "en": "Opioid plus gabapentinoid (or duloxetine) and corticosteroid",
-       "ar": "أفيوني مع جاباپنتينوئيد (أو دولوكستين) وستيرويد"
-      },
-      {
        "en": "Paracetamol and codeine only",
        "ar": "باراسيتامول وكودايين فقط"
       },
       {
-       "en": "NSAIDs alone",
-       "ar": "مضادات الالتهاب غير الستيرويدية وحدها"
-      },
-      {
        "en": "Regular intramuscular pethidine",
        "ar": "بثيدين عضلي منتظم"
+      },
+      {
+       "en": "Opioid plus gabapentinoid (or duloxetine) and corticosteroid",
+       "ar": "أفيوني مع جاباپنتينوئيد (أو دولوكستين) وستيرويد"
+      },
+      {
+       "en": "NSAIDs alone",
+       "ar": "مضادات الالتهاب غير الستيرويدية وحدها"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Neuropathic pain responds to opioids plus gabapentinoids or serotonin–noradrenaline reuptake inhibitors, and steroids reduce perineural oedema from tumour infiltration.",
       "ar": "يستجيب الألم العصبي للأفيونات مع الجاباپنتينوئيدات أو مثبطات إعادة امتصاص السيروتونين-النورأدرينالين، وتقلّل الستيرويدات وذمة حول الأعصاب من ارتشاح الورم."
@@ -16602,16 +16602,16 @@
        "ar": "وظيفة الكلى والكالسيوم وحالة التجفاف"
       },
       {
-       "en": "Serum amylase",
-       "ar": "أميليز المصل"
-      },
-      {
        "en": "Thyroid antibodies",
        "ar": "أجسام مضادة للدرقية"
       },
       {
        "en": "Vitamin B12 level only",
        "ar": "مستوى B12 وحده"
+      },
+      {
+       "en": "Serum amylase",
+       "ar": "أميليز المصل"
       }
      ],
      "answer": 0,
@@ -16627,23 +16627,23 @@
      },
      "options": [
       {
-       "en": "Low-dose opioids, treatment of reversible causes and non-pharmacological measures",
-       "ar": "أفيونات منخفضة الجرعة وعلاج الأسباب القابلة للعكس وتدابير غير دوائية"
-      },
-      {
-       "en": "High-flow oxygen for all patients",
-       "ar": "أكسجين عالي التدفق لكل المرضى"
+       "en": "Diuretics for all patients",
+       "ar": "مدرّات لكل المرضى"
       },
       {
        "en": "Sedation without assessment",
        "ar": "تهدئة بلا تقييم"
       },
       {
-       "en": "Diuretics for all patients",
-       "ar": "مدرّات لكل المرضى"
+       "en": "High-flow oxygen for all patients",
+       "ar": "أكسجين عالي التدفق لكل المرضى"
+      },
+      {
+       "en": "Low-dose opioids, treatment of reversible causes and non-pharmacological measures",
+       "ar": "أفيونات منخفضة الجرعة وعلاج الأسباب القابلة للعكس وتدابير غير دوائية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Low-dose morphine reduces the sensation of breathlessness, oxygen helps only hypoxic patients, and effusions or obstruction should be treated when the intervention will improve comfort; fans and positioning help.",
       "ar": "يقلّل المورفين منخفض الجرعة إحساس ضيق النفس، والأكسجين يفيد فقط ناقصي الأكسجة، ويجب علاج الانصباب أو الانسداد عندما يحسّن التدخل الراحة؛ والمراوح والوضعية تساعدان."

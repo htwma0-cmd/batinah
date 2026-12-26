@@ -322,23 +322,23 @@
      },
      "options": [
       {
-       "en": "Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 30, BP < 90/60, age ≥ 65",
-       "ar": "تشوّش، يوريا > 7 ممول/ل، تنفّس ≥ 30، ضغط < 90/60، عمر ≥ 65"
-      },
-      {
-       "en": "Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 24, BP < 100/70, age ≥ 60",
-       "ar": "تشوّش، يوريا > 7 ممول/ل، تنفّس ≥ 24، ضغط < 100/70، عمر ≥ 60"
+       "en": "Confusion, Urea > 5 mmol/L, Respiratory rate ≥ 20, BP < 100/60, age ≥ 65",
+       "ar": "تشوّش، يوريا > 5 ممول/ل، تنفّس ≥ 20، ضغط < 100/60، عمر ≥ 65"
       },
       {
        "en": "Cyanosis, Urea > 10 mmol/L, Respiratory rate ≥ 30, BP < 90/60, age ≥ 70",
        "ar": "زرقة، يوريا > 10 ممول/ل، تنفّس ≥ 30، ضغط < 90/60، عمر ≥ 70"
       },
       {
-       "en": "Confusion, Urea > 5 mmol/L, Respiratory rate ≥ 20, BP < 100/60, age ≥ 65",
-       "ar": "تشوّش، يوريا > 5 ممول/ل، تنفّس ≥ 20، ضغط < 100/60، عمر ≥ 65"
+       "en": "Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 24, BP < 100/70, age ≥ 60",
+       "ar": "تشوّش، يوريا > 7 ممول/ل، تنفّس ≥ 24، ضغط < 100/70، عمر ≥ 60"
+      },
+      {
+       "en": "Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 30, BP < 90/60, age ≥ 65",
+       "ar": "تشوّش، يوريا > 7 ممول/ل، تنفّس ≥ 30، ضغط < 90/60، عمر ≥ 65"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "CURB-65 is Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 30/min, Blood pressure < 90 systolic or ≤ 60 diastolic, and age ≥ 65; score 0–1 outpatient, 2 admission, ≥ 3 consider ICU.",
       "ar": "CURB-65 هي: التشوّش، يوريا > 7 ممول/ل، معدّل تنفّس ≥ 30/د، ضغط انقباضي < 90 أو انبساطي ≤ 60، وعمر ≥ 65؛ والدرجة 0–1 عيادي، و2 إدخال، و≥ 3 النظر في العناية."
@@ -380,23 +380,23 @@
      },
      "options": [
       {
-       "en": "Pleural fluid pH < 7.20",
-       "ar": "pH سائل الجنبة < 7.20"
+       "en": "Pleural fluid LDH 150 IU/L",
+       "ar": "LDH سائل الجنبة 150"
       },
       {
        "en": "Pleural fluid protein > 30 g/L",
        "ar": "بروتين سائل الجنبة > 30 غ/ل"
       },
       {
-       "en": "Pleural fluid glucose 4.5 mmol/L",
-       "ar": "غلوكوز سائل الجنبة 4.5 ممول/ل"
+       "en": "Pleural fluid pH < 7.20",
+       "ar": "pH سائل الجنبة < 7.20"
       },
       {
-       "en": "Pleural fluid LDH 150 IU/L",
-       "ar": "LDH سائل الجنبة 150"
+       "en": "Pleural fluid glucose 4.5 mmol/L",
+       "ar": "غلوكوز سائل الجنبة 4.5 ممول/ل"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A pH below 7.2 (with glucose < 3.4 mmol/L, LDH > 1000 IU/L or positive Gram stain) indicates a complicated parapneumonic effusion or empyema requiring tube thoracostomy drainage; simple exudative effusions with pH > 7.2 may be treated with antibiotics alone.",
       "ar": "pH أقل من 7.2 (مع غلوكوز < 3.4 أو LDH > 1000 أو صبغة غرام موجبة) يدل على انصباب معقّد أو قيحي يحتاج أنبوباً صدرياً؛ والانصباب النضحي البسيط مع pH > 7.2 يُعالج بالمضادات الحيوية وحدها."
@@ -409,6 +409,10 @@
      },
      "options": [
       {
+       "en": "Legionella pneumophila",
+       "ar": "الفيلقية المكورة"
+      },
+      {
        "en": "Streptococcus pneumoniae",
        "ar": "المكوّرة الرئوية"
       },
@@ -417,15 +421,11 @@
        "ar": "المفطورة الرئوية"
       },
       {
-       "en": "Legionella pneumophila",
-       "ar": "الفيلقية المكورة"
-      },
-      {
        "en": "Candida albicans",
        "ar": "المبيّضة البيضاء"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Streptococcus pneumoniae remains the leading cause of CAP worldwide (roughly 30–50% of microbiologically diagnosed cases), classically producing lobar consolidation with high fever, rigors and rust-coloured sputum.",
       "ar": "المكوّرة الرئوية تبقى السبب الأول للالتهاب الرئوي من المجتمع عالمياً (نحو 30–50% من الحالات المشخّصة ميكروبيولوجياً)، وتسبّب تقليدياً ارتشاحاً فصّياً مع حمّى عالية ورعشة وبلغم صدئ."
@@ -756,16 +756,16 @@
        "ar": "ارتفاع حادّ في درجة SOFA بمقدار نقطتين أو أكثر"
       },
       {
-       "en": "Temperature above 38 °C and a positive blood culture",
-       "ar": "حرارة فوق 38 °م وزراعة دم موجبة"
-      },
-      {
        "en": "qSOFA score of 1 or more",
        "ar": "درجة qSOFA نقطة أو أكثر"
       },
       {
        "en": "Lactate above 1 mmol/L",
        "ar": "لاكتات فوق 1 ممول/ل"
+      },
+      {
+       "en": "Temperature above 38 °C and a positive blood culture",
+       "ar": "حرارة فوق 38 °م وزراعة دم موجبة"
       }
      ],
      "answer": 0,
@@ -781,6 +781,10 @@
      },
      "options": [
       {
+       "en": "Epinephrine, target MAP ≥ 65 mmHg",
+       "ar": "أدرينالين، والهدف MAP ≥ 65"
+      },
+      {
        "en": "Norepinephrine, target MAP ≥ 65 mmHg",
        "ar": "نورإبينفرين، والهدف MAP ≥ 65 مم زئبق"
       },
@@ -791,13 +795,9 @@
       {
        "en": "Dobutamine, target systolic BP ≥ 90 mmHg",
        "ar": "دوبوتامين، والهدف ضغط انقباضي ≥ 90"
-      },
-      {
-       "en": "Epinephrine, target MAP ≥ 65 mmHg",
-       "ar": "أدرينالين، والهدف MAP ≥ 65"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Norepinephrine is first-line because it raises vascular tone with less tachycardia and arrhythmia than dopamine; the initial MAP target is 65 mmHg, higher only in selected patients (chronic hypertension, post-cardiac surgery). Vasopressin or epinephrine are add-ons for refractory shock.",
       "ar": "النورإبينفرين خط أول لأنه يرفع المقاومة الوعائية بتسرّع وإحصار أقل من الدوبامين؛ والهدف الأولي MAP 65، ولا يرفع إلا في مختارين (فرط ضغط مزمن، بعد جراحة القلب). والفازوبريسين أو الأدرينالين إضافات للصدمة المستعصية."
@@ -810,23 +810,23 @@
      },
      "options": [
       {
-       "en": "30 mL/kg of balanced crystalloid over the first 3 hours",
-       "ar": "30 مل/كغ كريستالويد متوازن خلال أول 3 ساعات"
-      },
-      {
-       "en": "5% dextrose 1 L rapidly",
-       "ar": "دكستروز 5% لتر سريعاً"
+       "en": "Whole blood 2 units",
+       "ar": "دم كامل وحدتان"
       },
       {
        "en": "Hydroxyethyl starch 20 mL/kg",
        "ar": "هيدروكسي إيثيل النشا 20 مل/كغ"
       },
       {
-       "en": "Whole blood 2 units",
-       "ar": "دم كامل وحدتان"
+       "en": "5% dextrose 1 L rapidly",
+       "ar": "دكستروز 5% لتر سريعاً"
+      },
+      {
+       "en": "30 mL/kg of balanced crystalloid over the first 3 hours",
+       "ar": "30 مل/كغ كريستالويد متوازن خلال أول 3 ساعات"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "The 2021 guideline recommends at least 30 mL/kg of IV crystalloid within the first 3 hours for sepsis-induced hypoperfusion, preferably balanced crystalloids; starches increase renal injury and mortality, and dextrose is not a volume expander.",
       "ar": "توصي إرشادات 2021 بما لا يقل عن 30 مل/كغ كريستالويد وريدي خلال أول 3 ساعات في نقص التروية الإنتاني، ويفضّل المتوازن؛ والنشا يزيد إصابة الكلى والوفيات، والدكستروز ليس موسّعاً للحجم."
@@ -843,16 +843,16 @@
        "ar": "خلال ساعة من التعرّف، بعد زراعات الدم إن لم يؤخّر ذلك العلاج"
       },
       {
+       "en": "Only once cultures return positive",
+       "ar": "فقط بعد إيجابية الزراعات"
+      },
+      {
        "en": "After CT imaging confirms the source",
        "ar": "بعد أن يؤكّد التصوير المقطعي المصدر"
       },
       {
        "en": "After 6 hours of fluids",
        "ar": "بعد 6 ساعات من السوائل"
-      },
-      {
-       "en": "Only once cultures return positive",
-       "ar": "فقط بعد إيجابية الزراعات"
       }
      ],
      "answer": 0,
@@ -1215,16 +1215,16 @@
        "ar": "3 مجموعات من مواضع وخز منفصلة قبل بدء المضادات"
       },
       {
+       "en": "2 sets from the same venepuncture",
+       "ar": "مجموعتان من نفس الوخز"
+      },
+      {
        "en": "1 set from a central line",
        "ar": "مجموعة واحدة من خط مركزي"
       },
       {
        "en": "1 set from each arm after starting antibiotics",
        "ar": "مجموعة من كل ذراع بعد بدء المضادات"
-      },
-      {
-       "en": "2 sets from the same venepuncture",
-       "ar": "مجموعتان من نفس الوخز"
       }
      ],
      "answer": 0,
@@ -1240,23 +1240,23 @@
      },
      "options": [
       {
-       "en": "Heart failure from acute severe aortic regurgitation with a perivalvular abscess",
-       "ar": "فشل قلب من قلس أبهري حادّ شديد مع خراج حول الصمام"
-      },
-      {
        "en": "Isolated fever of 39 °C on day 2 of antibiotics",
        "ar": "حمّى معزولة 39 °م في اليوم الثاني من المضادات"
       },
       {
-       "en": "A 4 mm mitral vegetation without regurgitation",
-       "ar": "نابتة تاجية 4 مم بلا قلس"
-      },
-      {
        "en": "Positive blood cultures on day 1 of therapy",
        "ar": "زراعات دم موجبة في اليوم الأول من العلاج"
+      },
+      {
+       "en": "Heart failure from acute severe aortic regurgitation with a perivalvular abscess",
+       "ar": "فشل قلب من قلس أبهري حادّ شديد مع خراج حول الصمام"
+      },
+      {
+       "en": "A 4 mm mitral vegetation without regurgitation",
+       "ar": "نابتة تاجية 4 مم بلا قلس"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "ESC 2023 indications for urgent surgery are heart failure from valve dysfunction, uncontrolled infection (abscess, fistula, pseudoaneurysm, persistent bacteraemia, fungal infection, dehiscence) and prevention of embolism (large vegetation > 10 mm with embolic event). Fever or positive cultures early in therapy are not indications.",
       "ar": "استطبابات الجراحة العاجلة وفق ESC 2023 هي فشل القلب من خلل الصمام، والعدوى غير المضبوطة (خراج، ناسور، أمّ دموية كاذبة، تجرثم مستمر، عدوى فطرية، انفكاك)، ومنع الانصمام (نابتة كبيرة > 10 مم مع صمّة)؛ والحمّى أو الزراعة الموجبة مبكراً ليست استطباباً."
@@ -1269,23 +1269,23 @@
      },
      "options": [
       {
-       "en": "Vancomycin plus gentamicin plus rifampicin",
-       "ar": "فانكومايسين مع جنتاميسين وريفامبيسين"
-      },
-      {
-       "en": "Amoxicillin alone",
-       "ar": "أموكسيسيلين وحده"
-      },
-      {
        "en": "Azithromycin alone",
        "ar": "أزيثرومايسين وحده"
       },
       {
+       "en": "Vancomycin plus gentamicin plus rifampicin",
+       "ar": "فانكومايسين مع جنتاميسين وريفامبيسين"
+      },
+      {
        "en": "Metronidazole alone",
        "ar": "ميترونيدازول وحده"
+      },
+      {
+       "en": "Amoxicillin alone",
+       "ar": "أموكسيسيلين وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Prosthetic-valve endocarditis is often caused by staphylococci (including MRSA and coagulase-negative staphylococci) and enterococci; ESC 2023 recommends vancomycin + gentamicin + rifampicin (rifampicin added after 3–5 days) until cultures guide targeted therapy.",
       "ar": "التهاب الشغاف على الصمام الاصطناعي غالباً بالمكوّرات العنقودية (بما فيها MRSA سالبة التخثّر) والمكوّرات المعوية؛ وتوصي ESC 2023 بفانكومايسين + جنتاميسين + ريفامبيسين (ويضاف الريفامبيسين بعد 3–5 أيام) حتى توجّه الزراعة العلاج."
@@ -1612,6 +1612,10 @@
      },
      "options": [
       {
+       "en": "Amoxicillin alone",
+       "ar": "أموكسيسيلين وحده"
+      },
+      {
        "en": "Ceftriaxone plus vancomycin plus ampicillin",
        "ar": "سيفترياكسون مع فانكومايسين وأمبيسيلين"
       },
@@ -1620,15 +1624,11 @@
        "ar": "سيفترياكسون وحده"
       },
       {
-       "en": "Amoxicillin alone",
-       "ar": "أموكسيسيلين وحده"
-      },
-      {
        "en": "Metronidazole plus gentamicin",
        "ar": "ميترونيدازول مع جنتاميسين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Adults over 50 or immunosuppressed need Listeria cover, so add ampicillin to ceftriaxone; vancomycin covers penicillin-resistant pneumococci; add dexamethasone with the first dose if pneumococcal disease is likely.",
       "ar": "من هم فوق 50 أو بنقص مناعة يحتاجون تغطية الليستيرية، لذا يُضاف الأمبيسيلين إلى السيفترياكسون؛ والفانكومايسين يغطّي المكوّرات الرئوية المقاومة للبنسلين؛ ويُضاف الديكساميثازون مع أول جرعة إن كان المرض الرئوي محتملاً."
@@ -1645,16 +1645,16 @@
        "ar": "مع أول جرعة مضاد حيوي أو قبلها 15–20 دقيقة، عند البالغين حين يكون الالتهاب الرئوي محتملاً"
       },
       {
-       "en": "Only if the patient has seizures",
-       "ar": "فقط إذا كان عند المريض نوبات"
+       "en": "Only in neonates",
+       "ar": "فقط عند حديثي الولادة"
       },
       {
        "en": "After 48 hours of antibiotics",
        "ar": "بعد 48 ساعة من المضادات"
       },
       {
-       "en": "Only in neonates",
-       "ar": "فقط عند حديثي الولادة"
+       "en": "Only if the patient has seizures",
+       "ar": "فقط إذا كان عند المريض نوبات"
       }
      ],
      "answer": 0,
@@ -1670,23 +1670,23 @@
      },
      "options": [
       {
-       "en": "Focal neurological deficit with papilloedema and GCS 11",
-       "ar": "عجز عصبي بؤري مع وذمة حليمة العصب البصري وغلاسكو 11"
-      },
-      {
-       "en": "Neck stiffness and fever",
-       "ar": "تصلّب رقبة وحمّى"
-      },
-      {
        "en": "Photophobia and vomiting",
        "ar": "رهاب ضوء وقيء"
       },
       {
        "en": "Petechial rash",
        "ar": "طفح نُقَطي"
+      },
+      {
+       "en": "Neck stiffness and fever",
+       "ar": "تصلّب رقبة وحمّى"
+      },
+      {
+       "en": "Focal neurological deficit with papilloedema and GCS 11",
+       "ar": "عجز عصبي بؤري مع وذمة حليمة العصب البصري وغلاسكو 11"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Focal signs, papilloedema, reduced consciousness (GCS ≤ 9), new seizures, coagulopathy or immunosuppression call for CT before LP to avoid herniation; antibiotics must be started first and never delayed for imaging.",
       "ar": "العلامات البؤرية ووذمة الحليمة ونقص الوعي (غلاسكو ≤ 9) والنوبات الجديدة واعتلال التخثّر ونقص المناعة تستدعي المقطعية قبل البزل لتفادي الانفتاق؛ وتبدأ المضادات أولاً ولا تُؤخّر للتصوير."
@@ -1699,23 +1699,23 @@
      },
      "options": [
       {
-       "en": "Ciprofloxacin 500 mg single dose (or rifampicin 600 mg twice daily for 2 days)",
-       "ar": "سيبروفلوكساسين 500 مغ جرعة واحدة (أو ريفامبيسين 600 مغ مرتين يومياً لمدة يومين)"
-      },
-      {
-       "en": "Amoxicillin 500 mg three times daily for 5 days",
-       "ar": "أموكسيسيلين 500 مغ ثلاث مرات يومياً لمدة 5 أيام"
+       "en": "Vancomycin IV for 3 days",
+       "ar": "فانكومايسين وريدياً لمدة 3 أيام"
       },
       {
        "en": "No prophylaxis is recommended for contacts",
        "ar": "لا وقاية موصى بها للمخالطين"
       },
       {
-       "en": "Vancomycin IV for 3 days",
-       "ar": "فانكومايسين وريدياً لمدة 3 أيام"
+       "en": "Ciprofloxacin 500 mg single dose (or rifampicin 600 mg twice daily for 2 days)",
+       "ar": "سيبروفلوكساسين 500 مغ جرعة واحدة (أو ريفامبيسين 600 مغ مرتين يومياً لمدة يومين)"
+      },
+      {
+       "en": "Amoxicillin 500 mg three times daily for 5 days",
+       "ar": "أموكسيسيلين 500 مغ ثلاث مرات يومياً لمدة 5 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Close contacts (household, kissing, mouth-to-mouth, unprotected airway care) need prophylaxis within 24 h: rifampicin 600 mg BD for 2 days, ciprofloxacin 500 mg single dose, or ceftriaxone 250 mg IM single dose; amoxicillin does not eradicate carriage reliably.",
       "ar": "المخالطون القريبون (المنزل، التقبيل، فم لفم، العناية التنفسية بلا حماية) يحتاجون وقاية خلال 24 ساعة: ريفامبيسين 600 مغ مرتين يومياً ليومين، أو سيبروفلوكساسين 500 مغ جرعة واحدة، أو سيفترياكسون 250 مغ عضلياً؛ والأموكسيسيلين لا يزيل الحَمل بموثوقية."
@@ -2042,10 +2042,6 @@
      },
      "options": [
       {
-       "en": "Acyclovir IV 10 mg/kg every 8 hours for 14–21 days, started immediately",
-       "ar": "أسيكلوفير وريدي 10 مغ/كغ كل 8 ساعات لمدة 14–21 يوماً، يُبدأ فوراً"
-      },
-      {
        "en": "Oral acyclovir 400 mg three times daily for 7 days",
        "ar": "أسيكلوفير فموي 400 مغ ثلاث مرات يومياً لمدة 7 أيام"
       },
@@ -2056,9 +2052,13 @@
       {
        "en": "Wait for the CSF PCR result before starting any antiviral",
        "ar": "انتظر نتيجة PCR السائل قبل بدء أي مضاد"
+      },
+      {
+       "en": "Acyclovir IV 10 mg/kg every 8 hours for 14–21 days, started immediately",
+       "ar": "أسيكلوفير وريدي 10 مغ/كغ كل 8 ساعات لمدة 14–21 يوماً، يُبدأ فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Empirical IV acyclovir 10 mg/kg q8h must start immediately on suspicion, before PCR returns; untreated HSV encephalitis has high mortality and morbidity. Oral acyclovir has poor bioavailability and is not adequate for encephalitis.",
       "ar": "يجب بدء الأسيكلوفير الوريدي 10 مغ/كغ كل 8 س فور الاشتباه وقبل عودة PCR؛ فالتهاب الدماغ الهربسي غير المعالج عالي الوفيات والعقابيل. والأسيكلوفير الفموي توافره الحيوي ضعيف ولا يكفي لالتهاب الدماغ."
@@ -2071,23 +2071,23 @@
      },
      "options": [
       {
-       "en": "Bilateral temporal and inferior frontal T2/FLAIR hyperintensity with restricted diffusion",
-       "ar": "فرط إشارة T2/FLAIR ثنائي في الصدغين والجبهي السفلي مع نفوذ منتشر"
+       "en": "Ring-enhancing lesion in the parietal lobe",
+       "ar": "آفة متحلّقة التعزيز في الفصّ الجداري"
       },
       {
        "en": "Periventricular white matter demyelination",
        "ar": "إزالة ميالين حول البطينات في المادة البيضاء"
       },
       {
-       "en": "Ring-enhancing lesion in the parietal lobe",
-       "ar": "آفة متحلّقة التعزيز في الفصّ الجداري"
-      },
-      {
        "en": "Normal MRI in all cases",
        "ar": "رنين طبيعي في كل الحالات"
+      },
+      {
+       "en": "Bilateral temporal and inferior frontal T2/FLAIR hyperintensity with restricted diffusion",
+       "ar": "فرط إشارة T2/FLAIR ثنائي في الصدغين والجبهي السفلي مع نفوذ منتشر"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "HSV-1 selectively destroys the limbic system, giving bilateral (often asymmetric) temporal and inferior frontal T2/FLAIR hyperintensity with diffusion restriction and petechial haemorrhage; periventricular demyelination suggests ADEM.",
       "ar": "يُدمّر الهربس 1 الجهاز الحوفي انتقائياً، فيُعطي فرط إشارة T2/FLAIR ثنائياً (غالباً غير متماثل) في الصدغ والجبهي السفلي مع نفوذ ونزف نُقَطي؛ وإزالة الميالين حول البطينات ترجّح ADEM."
@@ -2100,23 +2100,23 @@
      },
      "options": [
       {
-       "en": "Anti-NMDAR receptor antibodies in CSF (and serum)",
-       "ar": "أجسام مضادة لمستقبل NMDA في السائل النخاعي (والدم)"
-      },
-      {
-       "en": "HSV-1 PCR in CSF",
-       "ar": "PCR الهربس 1 في السائل النخاعي"
+       "en": "Serum ceruloplasmin",
+       "ar": "سيرولوبلازمين الدم"
       },
       {
        "en": "Blood cultures",
        "ar": "زراعات الدم"
       },
       {
-       "en": "Serum ceruloplasmin",
-       "ar": "سيرولوبلازمين الدم"
+       "en": "HSV-1 PCR in CSF",
+       "ar": "PCR الهربس 1 في السائل النخاعي"
+      },
+      {
+       "en": "Anti-NMDAR receptor antibodies in CSF (and serum)",
+       "ar": "أجسام مضادة لمستقبل NMDA في السائل النخاعي (والدم)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Detection of IgG antibodies to the NMDA receptor in CSF is the diagnostic test (CSF testing is more specific than serum); imaging should look for an ovarian teratoma, which is often the trigger and needs removal.",
       "ar": "الكشف عن الغلوبيولين IgG ضد مستقبل NMDA في السائل النخاعي هو الفحص التشخيصي (وسائل أكثر نوعية من الدم)؛ ويجب البحث بالتصوير عن ورم غدّي مبيضي وهو المحرّض الشائع ويحتاج استئصالاً."
@@ -2133,16 +2133,16 @@
        "ar": "تكاثر لمفاويات، وبروتين مرتفع قليلاً، وغلوكوز طبيعي"
       },
       {
-       "en": "Neutrophilic pleocytosis, very high protein, low glucose",
-       "ar": "تكاثر عدلات، وبروتين مرتفع جداً، وغلوكوز منخفض"
-      },
-      {
        "en": "Normal cells with extremely high protein",
        "ar": "خلايا طبيعية مع بروتين مرتفع جداً"
       },
       {
        "en": "Eosinophilic pleocytosis with low glucose",
        "ar": "تكاثر يوزينيات مع غلوكوز منخفض"
+      },
+      {
+       "en": "Neutrophilic pleocytosis, very high protein, low glucose",
+       "ar": "تكاثر عدلات، وبروتين مرتفع جداً، وغلوكوز منخفض"
       }
      ],
      "answer": 0,
@@ -2480,12 +2480,12 @@
        "ar": "زيدوفودين وحده"
       },
       {
-       "en": "Efavirenz + atazanavir/ritonavir",
-       "ar": "إيفافيرينز + أتازانافير/ريتونافير"
-      },
-      {
        "en": "Cotrimoxazole alone",
        "ar": "كوتريموكسازول وحده"
+      },
+      {
+       "en": "Efavirenz + atazanavir/ritonavir",
+       "ar": "إيفافيرينز + أتازانافير/ريتونافير"
       }
      ],
      "answer": 0,
@@ -2501,23 +2501,23 @@
      },
      "options": [
       {
-       "en": "Oral prednisolone",
-       "ar": "بريدنيزولون فموي"
-      },
-      {
        "en": "IVIG",
        "ar": "غلوبيولين وريدي"
+      },
+      {
+       "en": "Amphotericin B",
+       "ar": "أمفوتيريسين B"
       },
       {
        "en": "Rifampicin",
        "ar": "ريفامبيسين"
       },
       {
-       "en": "Amphotericin B",
-       "ar": "أمفوتيريسين B"
+       "en": "Oral prednisolone",
+       "ar": "بريدنيزولون فموي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Adjuvant corticosteroids are indicated for PCP when PaO2 < 70 mmHg on air or the alveolar-arterial gradient ≥ 35 mmHg; prednisolone 40 mg twice daily with taper reduces respiratory failure and mortality. Rifampicin is for TB, not PCP.",
       "ar": "تُستطب الستيرويدات المساعدة في المتكيّسات الرئوية عندما PaO2 < 70 على الهواء أو فرق الأسناخ-الشريان ≥ 35؛ وبريدنيزولون 40 مغ مرتين يومياً مع تناقص يقلّل الفشل التنفسي والوفيات. والريفامبيسين للسل لا للمتكيّسات."
@@ -2530,23 +2530,23 @@
      },
      "options": [
       {
-       "en": "Start TDF + 3TC + dolutegravir within 72 hours and continue 28 days",
-       "ar": "ابدأ TDF + 3TC + دولوتيغرافير خلال 72 ساعة لمدة 28 يوماً"
-      },
-      {
-       "en": "Start a two-drug regimen for 7 days after seroconversion",
-       "ar": "بدء نظام دوائين لمدة 7 أيام بعد تحوّل المصل"
-      },
-      {
        "en": "No prophylaxis is needed if the source viral load is detectable",
        "ar": "لا وقاية مطلوبة إذا كان الحَمل الفيروسي للمصدر قابلاً للكشف"
       },
       {
+       "en": "Start TDF + 3TC + dolutegravir within 72 hours and continue 28 days",
+       "ar": "ابدأ TDF + 3TC + دولوتيغرافير خلال 72 ساعة لمدة 28 يوماً"
+      },
+      {
        "en": "Give cotrimoxazole for 3 days",
        "ar": "أعطِ كوتريموكسازول 3 أيام"
+      },
+      {
+       "en": "Start a two-drug regimen for 7 days after seroconversion",
+       "ar": "بدء نظام دوائين لمدة 7 أيام بعد تحوّل المصل"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "PEP should begin as soon as possible, ideally within 2 hours and no later than 72 hours, using three drugs (TDF + 3TC + dolutegravir or boosted protease inhibitor) for 28 days, with baseline and follow-up HIV testing; the source's viral load does not remove the indication.",
       "ar": "تبدأ الوقاية بأسرع ما يمكن ويفضّل خلال ساعتين ولا تتجاوز 72 ساعة، بثلاثة أدوية (TDF + 3TC + دولوتيغرافير أو مثبّط بروتييز معزّز) لـ28 يوماً، مع فحص HIV أساسياً ومتابعة؛ والحَمل الفيروسي للمصدر لا يُسقط الاستطباب."
@@ -2559,23 +2559,23 @@
      },
      "options": [
       {
-       "en": "Undetectable viral load on ART means no sexual transmission of HIV",
-       "ar": "الحَمل الفيروسي غير القابل للكشف على ART يعني عدم انتقال HIV جنسياً"
-      },
-      {
-       "en": "Untested partners do not need testing",
-       "ar": "الشركاء غير المفحوصين لا يحتاجون فحصاً"
-      },
-      {
        "en": "Undetectable antibodies mean cured infection",
        "ar": "غياب الأجسام المضادة يعني الشفاء"
       },
       {
        "en": "Universal testing is unnecessary",
        "ar": "الفحص الشامل غير ضروري"
+      },
+      {
+       "en": "Untested partners do not need testing",
+       "ar": "الشركاء غير المفحوصين لا يحتاجون فحصاً"
+      },
+      {
+       "en": "Undetectable viral load on ART means no sexual transmission of HIV",
+       "ar": "الحَمل الفيروسي غير القابل للكشف على ART يعني عدم انتقال HIV جنسياً"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Undetectable = Untransmittable: people on ART with a sustained viral load below 200 copies/mL do not transmit HIV sexually; this underpins test-and-treat, partner disclosure support and reducing stigma.",
       "ar": "غير قابل للكشف = غير قابل للانتقال: من يتلقّون ART بحَمل فيروسي مستدام تحت 200 نسخة/مل لا ينقلون HIV جنسياً؛ وهذا أساس اختبر وعالج، ودعم الإفصاح للشريك، وتقليل الوصم."
@@ -2902,23 +2902,23 @@
      },
      "options": [
       {
-       "en": "2 months HRZE followed by 4 months HR (total 6 months)",
-       "ar": "شهران HRZE ثم 4 أشهر HR (المجموع 6 أشهر)"
-      },
-      {
        "en": "2 months HR followed by 4 months ZE",
        "ar": "شهران HR ثم 4 أشهر ZE"
+      },
+      {
+       "en": "3 months of rifampicin and ethambutol",
+       "ar": "3 أشهر ريفامبيسين وإيثامبوتول"
       },
       {
        "en": "12 months of isoniazid alone",
        "ar": "12 شهراً إيزونيازيد وحده"
       },
       {
-       "en": "3 months of rifampicin and ethambutol",
-       "ar": "3 أشهر ريفامبيسين وإيثامبوتول"
+       "en": "2 months HRZE followed by 4 months HR (total 6 months)",
+       "ar": "شهران HRZE ثم 4 أشهر HR (المجموع 6 أشهر)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "The 6-month regimen is 2HRZE/4HR: isoniazid, rifampicin, pyrazinamide and ethambutol daily for 2 months then isoniazid and rifampicin for 4 months. Shorter or single-drug regimens breed resistance; in cavitary disease with positive smear at 2 months the continuation phase is extended.",
       "ar": "نظام 6 الأشهر هو 2HRZE/4HR: إيزونيازيد وريفامبيسين وبيرازيناميد وإيثامبوتول يومياً شهرين ثم إيزونيازيد وريفامبيسين 4 أشهر. الأنظمة الأقصر أو أحادية الدواء تولّد مقاومة؛ وفي المرض المتجوّف مع لطاخة موجبة بعد شهرين يُمدّد طور الاستمرار."
@@ -2931,12 +2931,12 @@
      },
      "options": [
       {
-       "en": "Xpert MTB/RIF Ultra on sputum",
-       "ar": "Xpert MTB/RIF Ultra على البلغم"
-      },
-      {
        "en": "Tuberculin skin test",
        "ar": "اختبار التوبيركولين الجلدي"
+      },
+      {
+       "en": "Xpert MTB/RIF Ultra on sputum",
+       "ar": "Xpert MTB/RIF Ultra على البلغم"
       },
       {
        "en": "Chest radiograph alone",
@@ -2947,7 +2947,7 @@
        "ar": "معدّل ترسّب الكريات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "WHO recommends Xpert MTB/RIF or Ultra as the initial diagnostic test for all people with signs of TB; it detects M. tuberculosis and rifampicin resistance within 2 hours. Skin tests and IGRA indicate infection, not active disease, and the ESR is non-specific.",
       "ar": "توصي WHO بـXpert MTB/RIF أو Ultra كفحص أولي لكل من لديه علامات سل؛ يكشف العصية ومقاومة الريفامبيسين خلال ساعتين. اختبارات الجلد وIGRA تدل على العدوى لا المرض النشط، وESR غير نوعي."
@@ -2960,23 +2960,23 @@
      },
      "options": [
       {
-       "en": "Dexamethasone is added, TB treatment lasts 12 months, and ART is deferred 4–8 weeks while dolutegravir is doubled with rifampicin",
-       "ar": "يُضاف ديكساميثازون، ويستمر علاج السل 12 شهراً، ويُؤجَّل ART 4–8 أسابيع مع مضاعفة الدولوتيغرافير مع الريفامبيسين"
-      },
-      {
        "en": "No corticosteroids and ART starts on day 1 with standard dolutegravir dose",
        "ar": "لا ستيرويدات ويبدأ ART في اليوم الأول بجرعة دولوتيغرافير القياسية"
       },
       {
-       "en": "TB treatment is only 2 months and steroids are contraindicated in HIV",
-       "ar": "علاج السل شهران فقط والستيرويدات ممنوعة في HIV"
+       "en": "Dexamethasone is added, TB treatment lasts 12 months, and ART is deferred 4–8 weeks while dolutegravir is doubled with rifampicin",
+       "ar": "يُضاف ديكساميثازون، ويستمر علاج السل 12 شهراً، ويُؤجَّل ART 4–8 أسابيع مع مضاعفة الدولوتيغرافير مع الريفامبيسين"
       },
       {
        "en": "Rifampicin is stopped to allow ART",
        "ar": "يُوقف الريفامبيسين للسماح بـART"
+      },
+      {
+       "en": "TB treatment is only 2 months and steroids are contraindicated in HIV",
+       "ar": "علاج السل شهران فقط والستيرويدات ممنوعة في HIV"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "TB meningitis needs 12 months of therapy plus dexamethasone; ART is deferred 4–8 weeks to reduce IRIS risk in TB meningitis, and rifampicin induces dolutegravir metabolism so dolutegravir is given 50 mg twice daily.",
       "ar": "التهاب السحايا السلي يحتاج 12 شهراً من العلاج مع ديكساميثازون؛ ويُؤجَّل ART 4–8 أسابيع لتقليل خطر IRIS، والريفامبيسين يحفّز استقلاب الدولوتيغرافير فيُعطى 50 مغ مرتين يومياً."
@@ -2989,10 +2989,6 @@
      },
      "options": [
       {
-       "en": "Red-green colour vision loss and reduced visual acuity",
-       "ar": "فقد رؤية الألوان الأحمر-الأخضر ونقص حدة الإبصار"
-      },
-      {
        "en": "Orange discolouration of urine",
        "ar": "تلون البول بالبرتقالي"
       },
@@ -3001,11 +2997,15 @@
        "ar": "فرط يوريك الدم"
       },
       {
+       "en": "Red-green colour vision loss and reduced visual acuity",
+       "ar": "فقد رؤية الألوان الأحمر-الأخضر ونقص حدة الإبصار"
+      },
+      {
        "en": "Peripheral neuropathy",
        "ar": "الاعتلال العصبي المحيطي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Ethambutol causes dose-related optic neuritis with loss of visual acuity and red-green colour discrimination, so baseline and review vision is needed; orange urine is rifampicin, hyperuricaemia is pyrazinamide, and neuropathy is isoniazid.",
       "ar": "يسبّب الإيثامبوتول التهاب عصب بصري جرعياً مع نقص حدة الإبصار وتمييز الأحمر-الأخضر، لذا تُفحص الرؤية أساسياً وفي المتابعة؛ والبول البرتقالي من الريفامبيسين، وفرط اليوريك من البيرازيناميد، والاعتلال العصبي من الإيزونيازيد."
@@ -3332,23 +3332,23 @@
      },
      "options": [
       {
-       "en": "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours then daily",
-       "ar": "أرتيسونات وريدي 2.4 مغ/كغ في 0 و12 و24 ساعة ثم يومياً"
+       "en": "Primaquine alone for 14 days",
+       "ar": "بريماكين وحده 14 يوماً"
       },
       {
-       "en": "Oral chloroquine for 3 days",
-       "ar": "كلوروكين فموي 3 أيام"
+       "en": "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours then daily",
+       "ar": "أرتيسونات وريدي 2.4 مغ/كغ في 0 و12 و24 ساعة ثم يومياً"
       },
       {
        "en": "Oral artemether-lumefantrine only",
        "ar": "أرتيميثر-لوميفانترين فموي فقط"
       },
       {
-       "en": "Primaquine alone for 14 days",
-       "ar": "بريماكين وحده 14 يوماً"
+       "en": "Oral chloroquine for 3 days",
+       "ar": "كلوروكين فموي 3 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "WHO recommends IV artesunate as the treatment of choice for severe malaria in children and adults; oral drugs cannot be relied on in coma and vomiting. After 24 hours of parenteral therapy and clinical improvement, complete a full 3-day ACT course.",
       "ar": "توصي WHO بالأرتيسونات الوريدي علاجاً مختاراً للملاريا الشديدة عند الأطفال والبالغين؛ ولا يُعتمد على الفموي في الغيبوبة والقيء. وبعد 24 ساعة من العلاج الحقني وتحسّن الحالة يُكمل ACT كامل 3 أيام."
@@ -3365,12 +3365,12 @@
        "ar": "بريماكين 0.25–0.5 مغ/كغ/يوم لمدة 14 يوماً (علاج جذري للبوغيات الكامنة)"
       },
       {
-       "en": "Chloroquine for 6 weeks",
-       "ar": "كلوروكين 6 أسابيع"
-      },
-      {
        "en": "Artesunate for 7 days",
        "ar": "أرتيسونات 7 أيام"
+      },
+      {
+       "en": "Chloroquine for 6 weeks",
+       "ar": "كلوروكين 6 أسابيع"
       },
       {
        "en": "No further treatment is needed",
@@ -3390,6 +3390,10 @@
      },
      "options": [
       {
+       "en": "Splenomegaly alone",
+       "ar": "ضخامة الطحال وحدها"
+      },
+      {
        "en": "Impaired consciousness (GCS < 11) or parasitaemia > 10%",
        "ar": "اختلال الوعي (غلاسكو < 11) أو طفيلية > 10%"
       },
@@ -3400,13 +3404,9 @@
       {
        "en": "Temperature of 38 °C",
        "ar": "حرارة 38 °م"
-      },
-      {
-       "en": "Splenomegaly alone",
-       "ar": "ضخامة الطحال وحدها"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Severe malaria is defined by one or more of: impaired consciousness, prostration, multiple convulsions, acidosis, hypoglycaemia, severe anaemia, renal impairment, jaundice, pulmonary oedema, shock, bleeding or hyperparasitaemia > 10%; simple fever or splenomegaly are not criteria.",
       "ar": "تُعرّف الملاريا الشديدة بواحد أو أكثر من: اختلال الوعي، الانطواء، نوبات متعدّدة، الحماض، نقص السكر، فقر الدم الشديد، القصور الكلوي، اليرقان، وذمة الرئة، الصدمة، النزف أو فرط الطفيلية > 10%؛ والحمّى البسيطة أو ضخامة الطحال ليست معايير."
@@ -3419,23 +3419,23 @@
      },
      "options": [
       {
-       "en": "Artemether-lumefantrine",
-       "ar": "أرتيميثر-لوميفانترين"
-      },
-      {
-       "en": "Primaquine",
-       "ar": "بريماكين"
+       "en": "Doxycycline",
+       "ar": "دوكسيسيكلين"
       },
       {
        "en": "Tafenoquine",
        "ar": "تافينوكين"
       },
       {
-       "en": "Doxycycline",
-       "ar": "دوكسيسيكلين"
+       "en": "Primaquine",
+       "ar": "بريماكين"
+      },
+      {
+       "en": "Artemether-lumefantrine",
+       "ar": "أرتيميثر-لوميفانترين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "WHO now recommends artemether-lumefantrine in all trimesters of pregnancy, including the first; primaquine, tafenoquine and doxycycline are contraindicated in pregnancy.",
       "ar": "توصي WHO الآن بأرتيميثر-لوميفانترين في كل أثلاث الحمل بما فيها الأول؛ والبريماكين والتافينوكين والدوكسيسيكلين ممنوعة في الحمل."
@@ -3762,12 +3762,12 @@
      },
      "options": [
       {
-       "en": "Blood culture",
-       "ar": "زراعة الدم"
-      },
-      {
        "en": "Widal test",
        "ar": "اختبار ويدال"
+      },
+      {
+       "en": "Blood culture",
+       "ar": "زراعة الدم"
       },
       {
        "en": "Stool culture",
@@ -3778,7 +3778,7 @@
        "ar": "خزعة البقعة الوردية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Blood culture is positive in 60–80% in the first week and is the diagnostic test of choice; stool culture becomes positive later (weeks 2–4), and the Widal test is unreliable and not recommended.",
       "ar": "زراعة الدم موجبة في 60–80% في الأسبوع الأول وهي الفحص المفضّل؛ وزراعة البراز تصبح موجبة متأخّرة (الأسبوعان 2–4)، واختبار ويدال غير موثوق ولا يُنصح به."
@@ -3791,23 +3791,23 @@
      },
      "options": [
       {
-       "en": "Azithromycin or a carbapenem (e.g., meropenem), guided by susceptibility",
-       "ar": "أزيثرومايسين أو كاربابينيم (مثل ميروبينيم) بحسب الحساسية"
+       "en": "Ceftriaxone 10 days",
+       "ar": "سيفترياكسون 10 أيام"
       },
       {
        "en": "Ciprofloxacin 7 days",
        "ar": "سيبروفلوكساسين 7 أيام"
       },
       {
-       "en": "Ceftriaxone 10 days",
-       "ar": "سيفترياكسون 10 أيام"
-      },
-      {
        "en": "Ampicillin 10 days",
        "ar": "أمبيسيلين 10 أيام"
+      },
+      {
+       "en": "Azithromycin or a carbapenem (e.g., meropenem), guided by susceptibility",
+       "ar": "أزيثرومايسين أو كاربابينيم (مثل ميروبينيم) بحسب الحساسية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "XDR typhoid is resistant to ceftriaxone, fluoroquinolones, ampicillin, chloramphenicol and co-trimoxazole; azithromycin, carbapenems or aztreonam are the remaining options, chosen on susceptibility testing.",
       "ar": "تيفود XDR مقاوم للسيفترياكسون والفلوروكينولونات والأمبيسيلين والكلورامفينيكول والكوتريموكسازول؛ وتبقى الأزيثرومايسين والكاربابينيمات أو الأزتريونام، وتُختار حسب فحص الحساسية."
@@ -3820,8 +3820,8 @@
      },
      "options": [
       {
-       "en": "Ileal perforation",
-       "ar": "انثقاب الدقاق"
+       "en": "Myocarditis",
+       "ar": "التهاب عضلة القلب"
       },
       {
        "en": "Acute pancreatitis",
@@ -3832,11 +3832,11 @@
        "ar": "تمزّق الطحال"
       },
       {
-       "en": "Myocarditis",
-       "ar": "التهاب عضلة القلب"
+       "en": "Ileal perforation",
+       "ar": "انثقاب الدقاق"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Peyer's patch ulceration over the terminal ileum can perforate in the third week, causing sudden pain, guarding, rebound and free air; this is a surgical emergency. Splenic rupture is a rare complication.",
       "ar": "تقرّح لطخات باير في الدقاق النهائي قد ينثقب في الأسبوع الثالث فيسبّب ألماً مفاجئاً وحماية وارتداداً وغازاً حرّاً؛ وهو طارئ جراحي. وتمزّق الطحال مضاعفة نادرة."
@@ -3849,23 +3849,23 @@
      },
      "options": [
       {
-       "en": "Typhoid conjugate vaccine (TCV)",
-       "ar": "لقاح التيفود المقترن (TCV)"
+       "en": "Oral live Ty21a vaccine",
+       "ar": "لقاح Ty21a الفموي الحيّ"
       },
       {
        "en": "Vi polysaccharide vaccine",
        "ar": "لقاح Vi متعدّد السكريد"
       },
       {
-       "en": "Oral live Ty21a vaccine",
-       "ar": "لقاح Ty21a الفموي الحيّ"
+       "en": "Typhoid conjugate vaccine (TCV)",
+       "ar": "لقاح التيفود المقترن (TCV)"
       },
       {
        "en": "BCG vaccine",
        "ar": "لقاح BCG"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "WHO recommends typhoid conjugate vaccine (TCV) for children from 6 months in endemic settings because it is immunogenic in infants and gives longer protection; Vi polysaccharide is licensed from 2 years and Ty21a from 6 years.",
       "ar": "توصي WHO بلقاح التيفود المقترن (TCV) للأطفال من 6 أشهر في المناطق المستوطنة لأنه مناعيّ في الرضّع ويعطي حماية أطول؛ وVi متعدّد السكريد مرخّص من سنتين وTy21a من 6 سنوات."
@@ -4192,23 +4192,23 @@
      },
      "options": [
       {
-       "en": "Doxycycline 100 mg twice daily plus rifampicin 600–900 mg daily for 6 weeks",
-       "ar": "دوكسيسيكلين 100 مغ مرتين يومياً مع ريفامبيسين 600–900 مغ يومياً لمدة 6 أسابيع"
-      },
-      {
        "en": "Amoxicillin for 7 days",
        "ar": "أموكسيسيلين 7 أيام"
       },
       {
-       "en": "Ciprofloxacin alone for 10 days",
-       "ar": "سيبروفلوكساسين وحده 10 أيام"
+       "en": "Doxycycline 100 mg twice daily plus rifampicin 600–900 mg daily for 6 weeks",
+       "ar": "دوكسيسيكلين 100 مغ مرتين يومياً مع ريفامبيسين 600–900 مغ يومياً لمدة 6 أسابيع"
       },
       {
        "en": "Single-dose ceftriaxone",
        "ar": "سيفترياكسون جرعة واحدة"
+      },
+      {
+       "en": "Ciprofloxacin alone for 10 days",
+       "ar": "سيبروفلوكساسين وحده 10 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "The WHO/Ioannina recommendation is doxycycline plus rifampicin for 6 weeks (or doxycycline plus streptomycin for 2–3 weeks); shorter or single-drug courses have high relapse rates because Brucella survives intracellularly.",
       "ar": "توصية WHO/Ioannina هي دوكسيسيكلين مع ريفامبيسين 6 أسابيع (أو دوكسيسيكلين مع ستربتوميسين 2–3 أسابيع)؛ والدورات الأقصر أو الأحادية عالية الانتكاس لأن البروسيلا تعيش داخل الخلايا."
@@ -4221,23 +4221,23 @@
      },
      "options": [
       {
-       "en": "Standard tube agglutination test (SAT) with a titre ≥ 1:160",
-       "ar": "اختبار التلازن الأنبوبي القياسي (SAT) بعيار ≥ 1:160"
+       "en": "Mantoux test",
+       "ar": "اختبار مانتو"
       },
       {
-       "en": "Widal test",
-       "ar": "اختبار ويدال"
+       "en": "Standard tube agglutination test (SAT) with a titre ≥ 1:160",
+       "ar": "اختبار التلازن الأنبوبي القياسي (SAT) بعيار ≥ 1:160"
       },
       {
        "en": "ASO titre",
        "ar": "عيار ASO"
       },
       {
-       "en": "Mantoux test",
-       "ar": "اختبار مانتو"
+       "en": "Widal test",
+       "ar": "اختبار ويدال"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "SAT is the reference serological test; a titre of 1:160 or more (or a fourfold rise) supports the diagnosis, and Rose Bengal is used for screening; Widal is for typhoid (and unreliable), ASO for streptococcal infection, Mantoux for TB.",
       "ar": "SAT هو الاختبار المصلي المرجعي؛ وعيار 1:160 أو أكثر (أو ارتفاع رباعي) يدعم التشخيص، وروز بنغال للفرز؛ وويدال للتيفود (وغير موثوق)، وASO للعدوى العقدية، ومانتو للسل."
@@ -4250,23 +4250,23 @@
      },
      "options": [
       {
-       "en": "Sacroiliitis and spondylitis",
-       "ar": "التهاب المفصل العجزي-الحرقفي والفقار"
+       "en": "Pulmonary cavitation",
+       "ar": "تجويف رئوي"
       },
       {
        "en": "Brain abscess",
        "ar": "خراج الدماغ"
       },
       {
-       "en": "Pulmonary cavitation",
-       "ar": "تجويف رئوي"
+       "en": "Sacroiliitis and spondylitis",
+       "ar": "التهاب المفصل العجزي-الحرقفي والفقار"
       },
       {
        "en": "Glomerulonephritis",
        "ar": "التهاب كبيبات الكلى"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Brucella has a strong affinity for the axial skeleton: unilateral sacroiliitis is the commonest focal form, followed by lumbar spondylitis; orchitis, endocarditis and neurobrucellosis are less common but serious.",
       "ar": "للبروسيلا ميل قوي للهيكل المحوري: التهاب المفصل العجزي-الحرقفي الأحادي أشيع شكل بؤري، يليه الفقار القطني؛ والتهاب الخصية والشغاف والبروسيلات العصبي أقل شيوعاً لكنها خطرة."
@@ -4279,23 +4279,23 @@
      },
      "options": [
       {
-       "en": "Rifampicin plus co-trimoxazole for 6 weeks",
-       "ar": "ريفامبيسين مع كوتريموكسازول لمدة 6 أسابيع"
+       "en": "Ceftriaxone single dose",
+       "ar": "سيفترياكسون جرعة واحدة"
       },
       {
        "en": "Doxycycline alone for 6 weeks",
        "ar": "دوكسيسيكلين وحده 6 أسابيع"
       },
       {
-       "en": "Ceftriaxone single dose",
-       "ar": "سيفترياكسون جرعة واحدة"
+       "en": "Rifampicin plus co-trimoxazole for 6 weeks",
+       "ar": "ريفامبيسين مع كوتريموكسازول لمدة 6 أسابيع"
       },
       {
        "en": "Streptomycin alone for 2 weeks",
        "ar": "ستربتوميسين وحده أسبوعين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Doxycycline is avoided under 8 years because it stains teeth and affects bone; children receive rifampicin plus co-trimoxazole for 6 weeks (or gentamicin plus co-trimoxazole) for the same duration.",
       "ar": "يُتجنّب الدوكسيسيكلين تحت 8 سنوات لأنه يلطّخ الأسنان ويؤثّر على العظم؛ ويتلقّى الأطفال ريفامبيسين مع كوتريموكسازول 6 أسابيع (أو جنتاميسين مع كوتريموكسازول) للفترة نفسها."
@@ -4626,12 +4626,12 @@
        "ar": "مستضد NS1 أو RT-PCR للضنك"
       },
       {
-       "en": "Dengue IgM ELISA",
-       "ar": "مقايسة Dengue IgM ELISA"
-      },
-      {
        "en": "IgG serology alone",
        "ar": "مصل IgG وحده"
+      },
+      {
+       "en": "Dengue IgM ELISA",
+       "ar": "مقايسة Dengue IgM ELISA"
       },
       {
        "en": "Blood culture",
@@ -4659,12 +4659,12 @@
        "ar": "صداع خفيف"
       },
       {
-       "en": "A single episode of loose stool",
-       "ar": "نوبة إسهال واحدة"
-      },
-      {
        "en": "Temperature of 38 °C on day 1",
        "ar": "حرارة 38 °م في اليوم الأول"
+      },
+      {
+       "en": "A single episode of loose stool",
+       "ar": "نوبة إسهال واحدة"
       }
      ],
      "answer": 0,
@@ -4680,23 +4680,23 @@
      },
      "options": [
       {
-       "en": "IV crystalloid (0.9% saline or Ringer's lactate) 10–20 mL/kg over 1 hour",
-       "ar": "كريستالويد وريدي (ملح 0.9% أو رينغر لاكتات) 10–20 مل/كغ خلال ساعة"
-      },
-      {
        "en": "5% dextrose 100 mL/kg",
        "ar": "دكستروز 5% 100 مل/كغ"
       },
       {
-       "en": "Whole blood transfusion immediately",
-       "ar": "نقل دم كامل فوراً"
-      },
-      {
        "en": "Oral fluids only",
        "ar": "سوائل فموية فقط"
+      },
+      {
+       "en": "IV crystalloid (0.9% saline or Ringer's lactate) 10–20 mL/kg over 1 hour",
+       "ar": "كريستالويد وريدي (ملح 0.9% أو رينغر لاكتات) 10–20 مل/كغ خلال ساعة"
+      },
+      {
+       "en": "Whole blood transfusion immediately",
+       "ar": "نقل دم كامل فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Compensated dengue shock is treated with isotonic crystalloid 10–20 mL/kg over 1 hour, reassessed, and repeated if needed; colloid is reserved for shock that persists or hypotensive shock, and blood transfusion for significant bleeding.",
       "ar": "تُعالج صدمة الضنك المعاوضة بكريستالويد متساوي التوتر 10–20 مل/كغ خلال ساعة، ويُعاد التقييم وتُكرّر عند الحاجة؛ ويُحفظ الكولويد للصدمة المستمرّة أو هبوط الضغط، ونقل الدم للنزف المهم."
@@ -4717,12 +4717,12 @@
        "ar": "الباراسيتامول"
       },
       {
-       "en": "Oral rehydration solution",
-       "ar": "محلول الإماهة الفموي"
-      },
-      {
        "en": "Ringer's lactate",
        "ar": "رينغر لاكتات"
+      },
+      {
+       "en": "Oral rehydration solution",
+       "ar": "محلول الإماهة الفموي"
       }
      ],
      "answer": 0,
@@ -5052,23 +5052,23 @@
      },
      "options": [
       {
-       "en": "Anti-HAV IgM",
-       "ar": "Anti-HAV IgM (أجسام مضادة مناعية)"
-      },
-      {
        "en": "Anti-HAV IgG",
        "ar": "Anti-HAV IgG (أجسام مضادة مناعية)"
       },
       {
-       "en": "HBsAg",
-       "ar": "HBsAg (مستضد سطحي لالتهاب الكبد B)"
-      },
-      {
        "en": "Anti-HCV",
        "ar": "Anti-HCV (أجسام مضادة لالتهاب الكبد C)"
+      },
+      {
+       "en": "Anti-HAV IgM",
+       "ar": "Anti-HAV IgM (أجسام مضادة مناعية)"
+      },
+      {
+       "en": "HBsAg",
+       "ar": "HBsAg (مستضد سطحي لالتهاب الكبد B)"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Anti-HAV IgM appears at symptom onset and marks acute infection; anti-HAV IgG indicates immunity from past infection or vaccination and does not distinguish acute disease; HBsAg and anti-HCV test hepatitis B and C.",
       "ar": "يظهر Anti-HAV IgM مع بدء الأعراض ويدل على العدوى الحادّة؛ وAnti-HAV IgG يدل على مناعة من عدوى سابقة أو لقاح ولا يميّز المرض الحادّ؛ وHBsAg وanti-HCV لالتهاب الكبد B وC."
@@ -5081,23 +5081,23 @@
      },
      "options": [
       {
-       "en": "HEV genotype 1 causes fulminant hepatitis with 20–25% mortality in the third trimester",
-       "ar": "نمط HEV 1 يسبّب التهاب كبد خاطفاً بوفيات 20–25% في الثلث الثالث"
-      },
-      {
        "en": "HEV is harmless in pregnancy",
        "ar": "HEV غير ضارّ في الحمل"
+      },
+      {
+       "en": "HEV is transmitted by blood-sucking insects only",
+       "ar": "HEV ينتقل بلدغات الحشرات الماصّة للدم فقط"
       },
       {
        "en": "HEV causes chronic infection in most pregnant women",
        "ar": "HEV يسبّب عدوى مزمنة عند معظم الحوامل"
       },
       {
-       "en": "HEV is transmitted by blood-sucking insects only",
-       "ar": "HEV ينتقل بلدغات الحشرات الماصّة للدم فقط"
+       "en": "HEV genotype 1 causes fulminant hepatitis with 20–25% mortality in the third trimester",
+       "ar": "نمط HEV 1 يسبّب التهاب كبد خاطفاً بوفيات 20–25% في الثلث الثالث"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "HEV genotype 1 (water-borne, epidemic) causes severe disease in pregnancy, progressing to fulminant hepatic failure with maternal mortality of 20–25% in the third trimester; this is a major reason for urgent recognition and referral.",
       "ar": "نمط E 1 (المائي الوبائي) يسبّب مرضاً شديداً في الحمل يتقدّم إلى فشل كبدي خاطف بوفيات أمومية 20–25% في الثلث الثالث؛ وهذا سبب رئيس للكشف والإحالة العاجلين."
@@ -5118,12 +5118,12 @@
        "ar": "يصبح مزمناً عند 50% من البالغين"
       },
       {
-       "en": "It is transmitted by blood transfusion",
-       "ar": "ينتقل بنقل الدم"
-      },
-      {
        "en": "It requires lifelong antiviral therapy",
        "ar": "يحتاج علاجاً مضاداً للفيروسات مدى الحياة"
+      },
+      {
+       "en": "It is transmitted by blood transfusion",
+       "ar": "ينتقل بنقل الدم"
       }
      ],
      "answer": 0,
@@ -5139,6 +5139,10 @@
      },
      "options": [
       {
+       "en": "Ribavirin for 12 weeks",
+       "ar": "ريبافيرين 12 أسبوعاً"
+      },
+      {
        "en": "Hepatitis A vaccine within 14 days of exposure (or immunoglobulin if aged < 1 year or immunocompromised)",
        "ar": "لقاح التهاب الكبد A خلال 14 يوماً من التعرّض (أو غلوبيولين إن كان < سنة أو ناقص المناعة)"
       },
@@ -5149,13 +5153,9 @@
       {
        "en": "Ten days of oral antibiotics",
        "ar": "عشرة أيام مضادات حيوية فموية"
-      },
-      {
-       "en": "Ribavirin for 12 weeks",
-       "ar": "ريبافيرين 12 أسبوعاً"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Post-exposure prophylaxis for HAV is vaccine within 14 days of exposure (effective in healthy contacts from 12 months of age) or immunoglobulin for infants under 12 months, immunocompromised people, chronic liver disease and vaccine contraindications.",
       "ar": "الوقاية بعد التعرّض لـHAV هي اللقاح خلال 14 يوماً من التعرّض (فعّال في المخالطين الأصحّاء من عمر 12 شهراً) أو الغلوبيولين للرضّع تحت 12 شهراً وناقصي المناعة ومرضى الكبد المزمن وموانع اللقاح."
@@ -5482,23 +5482,23 @@
      },
      "options": [
       {
-       "en": "Trismus (difficulty opening the mouth)",
-       "ar": "الضزز (صعوبة فتح الفم)"
+       "en": "Confusion",
+       "ar": "تشوّش"
       },
       {
        "en": "High fever",
        "ar": "حمّى عالية"
       },
       {
-       "en": "Confusion",
-       "ar": "تشوّش"
+       "en": "Trismus (difficulty opening the mouth)",
+       "ar": "الضزز (صعوبة فتح الفم)"
       },
       {
        "en": "Flaccid paralysis",
        "ar": "شلل رخو"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Trismus from masseter spasm is the earliest and commonest feature, followed by neck stiffness, dysphagia, risus sardonicus and generalised spasms; consciousness is preserved and fever is usually absent or low.",
       "ar": "الضزز من تشنّج المضغ هو أبكر وأشيع سمة، يليه تصلّب الرقبة وعسر البلع والابتسامة الساخرة والتشنّجات المعمّمة؛ والوعي سليم والحمّى غالباً غائبة أو خفيفة."
@@ -5511,23 +5511,23 @@
      },
      "options": [
       {
-       "en": "Tetanus immunoglobulin plus wound debridement plus spasm control with benzodiazepines and magnesium",
-       "ar": "غلوبيولين الكزاز مع تنضير الجرح وضبط التشنّجات بالبنزوديازيبينات والمغنيزيوم"
-      },
-      {
-       "en": "Oral amoxicillin alone",
-       "ar": "أموكسيسيلين فموي وحده"
+       "en": "Antiviral therapy",
+       "ar": "علاج مضاد للفيروسات"
       },
       {
        "en": "Immediate steroids",
        "ar": "ستيرويدات فورية"
       },
       {
-       "en": "Antiviral therapy",
-       "ar": "علاج مضاد للفيروسات"
+       "en": "Tetanus immunoglobulin plus wound debridement plus spasm control with benzodiazepines and magnesium",
+       "ar": "غلوبيولين الكزاز مع تنضير الجرح وضبط التشنّجات بالبنزوديازيبينات والمغنيزيوم"
+      },
+      {
+       "en": "Oral amoxicillin alone",
+       "ar": "أموكسيسيلين فموي وحده"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Tetanus treatment combines human tetanus immunoglobulin to neutralise circulating toxin, debridement and antibiotics (metronidazole or penicillin) for the wound, benzodiazepines plus magnesium for spasms, and ICU supportive care; steroids and antivirals have no role.",
       "ar": "يجمع علاج الكزاز غلوبيولين الكزاز البشري لمعادلة السمّ الدائر، وتنضير الجرح ومضادات حيوية (ميترونيدازول أو بنسلين)، وبنزوديازيبينات مع المغنيزيوم للتشنّجات، ورعاية العناية؛ والستيرويدات ومضادات الفيروسات بلا دور."
@@ -5544,16 +5544,16 @@
        "ar": "تنظيف الجرح مع معزّز توكسويد الكزاز وغلوبيولين الكزاز البشري"
       },
       {
-       "en": "No prophylaxis is needed because he had a booster before",
-       "ar": "لا وقاية مطلوبة لأنه تلقّى معزّزاً سابقاً"
-      },
-      {
        "en": "Antibiotics alone without vaccine or immunoglobulin",
        "ar": "مضادات حيوية وحدها بلا لقاح أو غلوبيولين"
       },
       {
        "en": "Tetanus immunoglobulin only, no toxoid",
        "ar": "غلوبيولين الكزاز فقط بلا توكسويد"
+      },
+      {
+       "en": "No prophylaxis is needed because he had a booster before",
+       "ar": "لا وقاية مطلوبة لأنه تلقّى معزّزاً سابقاً"
       }
      ],
      "answer": 0,
@@ -5569,23 +5569,23 @@
      },
      "options": [
       {
-       "en": "At least 2 doses of tetanus toxoid in pregnancy plus clean delivery and cord care",
-       "ar": "جرعتان على الأقل من توكسويد الكزاز في الحمل مع ولادة نظيفة وعناية بالسُّرّة"
-      },
-      {
-       "en": "BCG vaccine at birth",
-       "ar": "لقاح BCG عند الولادة"
-      },
-      {
        "en": "Hepatitis B vaccine at birth",
        "ar": "لقاح التهاب الكبد B عند الولادة"
       },
       {
        "en": "Routine antibiotics to every newborn",
        "ar": "مضادات حيوية روتينية لكل مولود"
+      },
+      {
+       "en": "At least 2 doses of tetanus toxoid in pregnancy plus clean delivery and cord care",
+       "ar": "جرعتان على الأقل من توكسويد الكزاز في الحمل مع ولادة نظيفة وعناية بالسُّرّة"
+      },
+      {
+       "en": "BCG vaccine at birth",
+       "ar": "لقاح BCG عند الولادة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Neonatal tetanus is prevented by maternal tetanus toxoid immunisation (2 doses at least 4 weeks apart during pregnancy), clean delivery, sterile cord cutting and dry clean cord care; BCG and hepatitis B vaccines do not prevent tetanus.",
       "ar": "يُوقى الكزاز الوليدي بتطعيم الأم بتوكسويد الكزاز (جرعتان بفاصل ≥ 4 أسابيع في الحمل)، وولادة نظيفة وقصّ سُرّة معقّم وعناية جافة نظيفة بالسُّرّة؛ ولقاحا BCG والتهاب الكبد B لا يمنعان الكزاز."
@@ -5912,10 +5912,6 @@
      },
      "options": [
       {
-       "en": "Immediate thorough washing of the wound with soap and running water for at least 15 minutes",
-       "ar": "غسل الجرح فوراً وجيداً بالصابون والماء الجاري 15 دقيقة على الأقل"
-      },
-      {
        "en": "Suturing the wound tightly",
        "ar": "خياطة الجرح بإحكام"
       },
@@ -5926,9 +5922,13 @@
       {
        "en": "Wait 24 hours to see the animal",
        "ar": "الانتظار 24 ساعة لمراقبة الحيوان"
+      },
+      {
+       "en": "Immediate thorough washing of the wound with soap and running water for at least 15 minutes",
+       "ar": "غسل الجرح فوراً وجيداً بالصابون والماء الجاري 15 دقيقة على الأقل"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Immediate washing with soap and water for at least 15 minutes removes saliva and virus and is the most effective single local measure, followed by a virucidal antiseptic, vaccine and (for category III) immunoglobulin; closure should be avoided or loose.",
       "ar": "الغسل الفوري بالصابون والماء 15 دقيقة على الأقل يزيل اللعاب والفيروس وهو أنجع إجراء موضعي، ويتبعه مطهّر قاتل للفيروس واللقاح و(للفئة III) الغلوبيولين؛ ويُتجنّب الإغلاق أو يكون رخواً."
@@ -5941,8 +5941,8 @@
      },
      "options": [
       {
-       "en": "Category III: transdermal bite or scratch, or lick on broken skin or mucosa",
-       "ar": "الفئة III: عضّة أو خدش نافذ، أو لحس جلد مقطوع أو مخاطية"
+       "en": "A scratch without bleeding",
+       "ar": "خدش بلا نزف"
       },
       {
        "en": "Touching or feeding a healthy dog with intact skin",
@@ -5953,11 +5953,11 @@
        "ar": "لحس جلد سليم"
       },
       {
-       "en": "A scratch without bleeding",
-       "ar": "خدش بلا نزف"
+       "en": "Category III: transdermal bite or scratch, or lick on broken skin or mucosa",
+       "ar": "الفئة III: عضّة أو خدش نافذ، أو لحس جلد مقطوع أو مخاطية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Category III exposures (any transdermal bite or scratch, mucosal contact or bat exposure) need vaccine plus rabies immunoglobulin; category II (minor scratches without bleeding) needs vaccine only; category I needs nothing.",
       "ar": "تعرّضات الفئة III (أي عضّة أو خدش نافذ، أو تلامس مخاطي، أو تعرّض للخفافيش) تحتاج اللقاح مع الغلوبيولين؛ والفئة II (خدوش بسيطة بلا نزف) اللقاح فقط؛ والفئة I لا شيء."
@@ -5970,23 +5970,23 @@
      },
      "options": [
       {
-       "en": "IM doses on days 0, 3, 7 and 14",
-       "ar": "جرعات عضلية في الأيام 0 و3 و7 و14"
+       "en": "Doses on days 0 and 90 only",
+       "ar": "جرعتان في اليومين 0 و90 فقط"
       },
       {
-       "en": "A single dose on day 0",
-       "ar": "جرعة واحدة في اليوم 0"
+       "en": "IM doses on days 0, 3, 7 and 14",
+       "ar": "جرعات عضلية في الأيام 0 و3 و7 و14"
       },
       {
        "en": "Oral vaccine for 3 days",
        "ar": "لقاح فموي 3 أيام"
       },
       {
-       "en": "Doses on days 0 and 90 only",
-       "ar": "جرعتان في اليومين 0 و90 فقط"
+       "en": "A single dose on day 0",
+       "ar": "جرعة واحدة في اليوم 0"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "WHO 2018 endorses the 4-dose Essen regimen (days 0, 3, 7, 14) or the 2-1-1 Zagreb regimen (days 0, 7, 21) for previously unvaccinated people; the 5th dose on day 28 is no longer recommended.",
       "ar": "تعتمد WHO 2018 نظام إيسن 4 جرعات (الأيام 0 و3 و7 و14) أو زاغرب 2-1-1 (الأيام 0 و7 و21) لغير المطمّعين؛ والجرعة الخامسة في اليوم 28 لم تعد موصى بها."
@@ -5999,23 +5999,23 @@
      },
      "options": [
       {
-       "en": "Almost uniformly fatal despite intensive care",
-       "ar": "قاتل شبه دائماً رغم الرعاية المركّزة"
-      },
-      {
-       "en": "Full recovery with antiviral therapy",
-       "ar": "شفاء تامّ بمضادات الفيروسات"
-      },
-      {
        "en": "Cured by rabies immunoglobulin",
        "ar": "يُشفى بغلوبيولين الكلب"
       },
       {
+       "en": "Almost uniformly fatal despite intensive care",
+       "ar": "قاتل شبه دائماً رغم الرعاية المركّزة"
+      },
+      {
        "en": "Self-limiting within one week",
        "ar": "محدود ذاتياً خلال أسبوع"
+      },
+      {
+       "en": "Full recovery with antiviral therapy",
+       "ar": "شفاء تامّ بمضادات الفيروسات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Once symptoms start rabies is almost 100% fatal; immunoglobulin and vaccine work only before the virus reaches the CNS, so prevention after exposure is everything and care of symptomatic disease is palliative.",
       "ar": "بعد بدء الأعراض يكون داء الكلب قاتلاً بنحو 100%؛ والغلوبيولين واللقاح يعملان فقط قبل وصول الفيروس للجهاز العصبي المركزي، لذا فالوقاية بعد التعرّض هي كل شيء ورعاية المرض العرضي تلطيفية."
@@ -6350,12 +6350,12 @@
        "ar": "دكستروز 5% 20 مل/كغ"
       },
       {
-       "en": "Oral rehydration solution only",
-       "ar": "محلول الإماهة الفموي فقط"
-      },
-      {
        "en": "Albumin 4% 10 mL/kg",
        "ar": "ألبومين 4% 10 مل/كغ"
+      },
+      {
+       "en": "Oral rehydration solution only",
+       "ar": "محلول الإماهة الفموي فقط"
       }
      ],
      "answer": 0,
@@ -6371,23 +6371,23 @@
      },
      "options": [
       {
-       "en": "Ciprofloxacin 500 mg twice daily for 3 days",
-       "ar": "سيبروفلوكساسين 500 مغ مرتين يومياً لمدة 3 أيام"
+       "en": "No antibiotics are ever indicated in Shigella",
+       "ar": "لا تُستطب المضادات أبداً في الشيغيلا"
       },
       {
-       "en": "Metronidazole 400 mg three times daily for 7 days",
-       "ar": "ميترونيدازول 400 مغ ثلاث مرات يومياً 7 أيام"
+       "en": "Ciprofloxacin 500 mg twice daily for 3 days",
+       "ar": "سيبروفلوكساسين 500 مغ مرتين يومياً لمدة 3 أيام"
       },
       {
        "en": "Amoxicillin for 7 days",
        "ar": "أموكسيسيلين 7 أيام"
       },
       {
-       "en": "No antibiotics are ever indicated in Shigella",
-       "ar": "لا تُستطب المضادات أبداً في الشيغيلا"
+       "en": "Metronidazole 400 mg three times daily for 7 days",
+       "ar": "ميترونيدازول 400 مغ ثلاث مرات يومياً 7 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Shigella dysentery should be treated with an effective antibiotic (ciprofloxacin 3 days, or ceftriaxone, or azithromycin) to shorten illness and reduce transmission; metronidazole is for amoebic dysentery, and AMR rates to ampicillin are high.",
       "ar": "يُعالج زحار الشيغيلا بمضاد فعّال (سيبروفلوكساسين 3 أيام أو سيفترياكسون أو أزيثرومايسين) لتقصير المرض وتقليل الانتقال؛ والميترونيدازول للزحار الأميبي، ومقاومة الأمبيسيلين عالية."
@@ -6400,23 +6400,23 @@
      },
      "options": [
       {
-       "en": "20 mg daily (10 mg under 6 months) for 10–14 days shortens the episode and reduces recurrence",
-       "ar": "20 مغ يومياً (10 مغ تحت 6 أشهر) لمدة 10–14 يوماً يقصّر النوبة ويقلّل النكس"
+       "en": "It is given only for bloody diarrhoea",
+       "ar": "يُعطى فقط في الإسهال الدموي"
       },
       {
        "en": "It replaces oral rehydration solution",
        "ar": "يحلّ محلّ محلول الإماهة الفموي"
       },
       {
-       "en": "It is given only for bloody diarrhoea",
-       "ar": "يُعطى فقط في الإسهال الدموي"
+       "en": "20 mg daily (10 mg under 6 months) for 10–14 days shortens the episode and reduces recurrence",
+       "ar": "20 مغ يومياً (10 مغ تحت 6 أشهر) لمدة 10–14 يوماً يقصّر النوبة ويقلّل النكس"
       },
       {
        "en": "It is contraindicated in all children",
        "ar": "ممنوع في كل الأطفال"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "WHO recommends zinc supplementation (20 mg/day, 10 mg/day under 6 months) for 10–14 days for every child with diarrhoea; it shortens duration, reduces stool volume and prevents recurrence, but never replaces ORS.",
       "ar": "توصي WHO بمكمّل الزنك (20 مغ/يوم، و10 مغ/يوم تحت 6 أشهر) لمدة 10–14 يوماً لكل طفل مصاب بإسهال؛ ويقصّر المدة ويقلّل حجم البراز ويمنع النكس، لكن لا يُغني عن ORS."
@@ -6429,6 +6429,10 @@
      },
      "options": [
       {
+       "en": "Zinc",
+       "ar": "الزنك"
+      },
+      {
        "en": "Loperamide (antimotility drug)",
        "ar": "لوبيراميد (مضاد حركة)"
       },
@@ -6437,15 +6441,11 @@
        "ar": "محلول الإماهة الفموي"
       },
       {
-       "en": "Zinc",
-       "ar": "الزنك"
-      },
-      {
        "en": "Ceftriaxone",
        "ar": "سيفترياكسون"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Antimotility drugs such as loperamide are contraindicated in invasive or bloody diarrhoea (and in children under 5) because they retain toxin and organisms and risk toxic megacolon; ORS, zinc and appropriate antibiotics are safe.",
       "ar": "مضادات الحركة مثل اللوبيراميد ممنوعة في الإسهال الغازي أو الدموي (وتحت 5 سنوات) لأنها تحبس السموم والجراثيم وتعرّض لقولون سامّ؛ وORS والزنك والمضادات المناسبة آمنة."
@@ -6772,6 +6772,10 @@
      },
      "options": [
       {
+       "en": "Topical steroid cream",
+       "ar": "كريم ستيرويد موضعي"
+      },
+      {
        "en": "Incision and drainage (with antibiotics only if cellulitis or systemic signs are present)",
        "ar": "الشرط والتصريف (مع مضادات فقط عند وجود التهاب نسيج خلوي أو علامات جهازية)"
       },
@@ -6780,15 +6784,11 @@
        "ar": "مضادات حيوية فموية وحدها"
       },
       {
-       "en": "Topical steroid cream",
-       "ar": "كريم ستيرويد موضعي"
-      },
-      {
        "en": "Compression bandage",
        "ar": "رباط ضاغط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Incision and drainage is the primary treatment of an abscess, because antibiotics penetrate poorly into pus; add antibiotics when there is surrounding cellulitis, systemic illness, immunocompromise, MRSA risk or a high-risk site (face, hand).",
       "ar": "الشرط والتصريف هو العلاج الأساسي للخراج لأن المضادات تخترق القيح ضعيفاً؛ وتُضاف عند وجود التهاب نسيج خلوي محيط أو مرض جهازي أو نقص مناعة أو خطر MRSA أو موضع عالي الخطر (وجه، يد)."
@@ -6834,16 +6834,16 @@
        "ar": "كليندامايسين 300–450 مغ أربع مرات يومياً (أو ماكروليد)"
       },
       {
+       "en": "Flucloxacillin 500 mg four times daily",
+       "ar": "فلوكلوكساسيلين 500 مغ أربع مرات يومياً"
+      },
+      {
        "en": "Amoxicillin 500 mg three times daily",
        "ar": "أموكسيسيلين 500 مغ ثلاث مرات يومياً"
       },
       {
        "en": "Cephalexin 500 mg four times daily",
        "ar": "سيفاليكسين 500 مغ أربع مرات يومياً"
-      },
-      {
-       "en": "Flucloxacillin 500 mg four times daily",
-       "ar": "فلوكلوكساسيلين 500 مغ أربع مرات يومياً"
       }
      ],
      "answer": 0,
@@ -6859,6 +6859,10 @@
      },
      "options": [
       {
+       "en": "Painless foot ulcer in a diabetic",
+       "ar": "قرحة قدم غير مؤلمة عند سكري"
+      },
+      {
        "en": "Recurrent purulent abscesses in a young person without healthcare exposure",
        "ar": "خراجات قيحية متكرّرة عند شاب بلا تعرّض صحي"
       },
@@ -6869,13 +6873,9 @@
       {
        "en": "Erysipelas with a sharply raised border",
        "ar": "حمرة بحدّ مرتفع حادّ"
-      },
-      {
-       "en": "Painless foot ulcer in a diabetic",
-       "ar": "قرحة قدم غير مؤلمة عند سكري"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Community-associated MRSA typically causes recurrent purulent skin abscesses in young, healthy people without hospital exposure; erysipelas and lymphangitis point to streptococci, and diabetic foot ulcers are usually polymicrobial.",
       "ar": "MRSA المجتمعي يسبّب عادة خراجات جلدية قيحية متكرّرة عند الشباب الأصحّاء بلا تعرّض مستشفوي؛ والحمرة والتهاب الأوعية اللمفية يشيران للعقديات، وقرحات القدم السكرية غالباً متعدّدة الميكروبات."
@@ -7210,12 +7210,12 @@
        "ar": "أموكسيسيلين فموي ومراجعة بعد أسبوع"
       },
       {
-       "en": "MRI in 3 days then decide",
-       "ar": "رنين بعد 3 أيام ثم القرار"
-      },
-      {
        "en": "Physiotherapy and analgesia",
        "ar": "علاج طبيعي ومسكّنات"
+      },
+      {
+       "en": "MRI in 3 days then decide",
+       "ar": "رنين بعد 3 أيام ثم القرار"
       }
      ],
      "answer": 0,
@@ -7235,16 +7235,16 @@
        "ar": "المكوّرات العنقودية الذهبية"
       },
       {
-       "en": "Neisseria gonorrhoeae",
-       "ar": "المكوّرة البنية"
+       "en": "Candida albicans",
+       "ar": "المبيّضة البيضاء"
       },
       {
        "en": "Salmonella species",
        "ar": "أنواع السالمونيلا"
       },
       {
-       "en": "Candida albicans",
-       "ar": "المبيّضة البيضاء"
+       "en": "Neisseria gonorrhoeae",
+       "ar": "المكوّرة البنية"
       }
      ],
      "answer": 0,
@@ -7260,23 +7260,23 @@
      },
      "options": [
       {
-       "en": "6 weeks of pathogen-directed therapy",
-       "ar": "6 أسابيع من العلاج الموجّه بالممرض"
-      },
-      {
        "en": "3 days",
        "ar": "3 أيام"
+      },
+      {
+       "en": "Lifelong antibiotics",
+       "ar": "مضادات مدى الحياة"
       },
       {
        "en": "10 days regardless of organism",
        "ar": "10 أيام بصرف النظر عن الممرض"
       },
       {
-       "en": "Lifelong antibiotics",
-       "ar": "مضادات مدى الحياة"
+       "en": "6 weeks of pathogen-directed therapy",
+       "ar": "6 أسابيع من العلاج الموجّه بالممرض"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "IDSA 2015 recommends 6 weeks of parenteral or highly bioavailable oral therapy for native vertebral osteomyelitis (12 weeks for extensive disease or undrained abscess), with surgery only for neurological deficit, instability or poor response.",
       "ar": "توصي IDSA 2015 بـ6 أسابيع من العلاج الوريدي أو الفموي عالي التوافر لالتهاب العظم الفقاري (12 أسبوعاً للمرض الواسع أو الخراج غير المصرّف)، والجراحة فقط للعجز العصبي أو عدم الثبات أو ضعف الاستجابة."
@@ -7289,23 +7289,23 @@
      },
      "options": [
       {
-       "en": "Salmonella species",
-       "ar": "أنواع السالمونيلا"
+       "en": "Clostridium tetani",
+       "ar": "المطثية الكزازية"
       },
       {
-       "en": "Pseudomonas aeruginosa",
-       "ar": "الزائفة الزنجارية"
+       "en": "Salmonella species",
+       "ar": "أنواع السالمونيلا"
       },
       {
        "en": "Neisseria meningitidis",
        "ar": "المكوّرة النيسرية"
       },
       {
-       "en": "Clostridium tetani",
-       "ar": "المطثية الكزازية"
+       "en": "Pseudomonas aeruginosa",
+       "ar": "الزائفة الزنجارية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Salmonella osteomyelitis is classically associated with sickle cell disease because of gut infarction, impaired reticuloendothelial clearance and bone marrow hyperplasia; S. aureus remains common too, so cover both.",
       "ar": "يرتبط التهاب العظم بالسالمونيلا تقليدياً بمرض الخلية المنجلية بسبب احتشاء الأمعاء وضعف إزالة الجهاز الشبكي البطاني وفرط تصنّع النقي؛ والمكوّرات العنقودية تبقى شائعة أيضاً فيُغطّى الاثنان."
@@ -7640,12 +7640,12 @@
        "ar": "بقع وردية على البطن وبطء قلب نسبي"
       },
       {
-       "en": "Painless rice-water diarrhoea",
-       "ar": "إسهال مائي بلا ألم يشبه ماء الأرز"
-      },
-      {
        "en": "Trismus and opisthotonus",
        "ar": "ضزز وتقوّس ظهري"
+      },
+      {
+       "en": "Painless rice-water diarrhoea",
+       "ar": "إسهال مائي بلا ألم يشبه ماء الأرز"
       }
      ],
      "answer": 0,
@@ -7661,23 +7661,23 @@
      },
      "options": [
       {
-       "en": "Ceftriaxone 2 g IV daily (or benzylpenicillin) for 7–10 days plus supportive care and dialysis if needed",
-       "ar": "سيفترياكسون 2 غ وريدياً يومياً (أو بنسلين G) لـ7–10 أيام مع الرعاية المساندة والتحال عند الحاجة"
-      },
-      {
-       "en": "Oral doxycycline alone",
-       "ar": "دوكسيسيكلين فموي وحده"
-      },
-      {
        "en": "Metronidazole for 5 days",
        "ar": "ميترونيدازول 5 أيام"
       },
       {
        "en": "No antibiotics, supportive care only",
        "ar": "لا مضادات، رعاية مساندة فقط"
+      },
+      {
+       "en": "Ceftriaxone 2 g IV daily (or benzylpenicillin) for 7–10 days plus supportive care and dialysis if needed",
+       "ar": "سيفترياكسون 2 غ وريدياً يومياً (أو بنسلين G) لـ7–10 أيام مع الرعاية المساندة والتحال عند الحاجة"
+      },
+      {
+       "en": "Oral doxycycline alone",
+       "ar": "دوكسيسيكلين فموي وحده"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Severe leptospirosis needs IV ceftriaxone or benzylpenicillin for 7–10 days plus organ support (fluids, dialysis, ventilation, transfusion); doxycycline is for mild disease.",
       "ar": "البريميات الشديدة تحتاج سيفترياكسون أو بنسلين G وريدياً 7–10 أيام مع دعم الأعضاء (سوائل، تحال، تهوية، نقل دم)؛ والدوكسيسيكلين للمرض الخفيف."
@@ -7690,10 +7690,6 @@
      },
      "options": [
       {
-       "en": "Microscopic agglutination test (MAT) with paired sera",
-       "ar": "اختبار التلازن المجهري (MAT) بأمصال مزدوجة"
-      },
-      {
        "en": "Widal test",
        "ar": "اختبار ويدال"
       },
@@ -7704,9 +7700,13 @@
       {
        "en": "Blood film for parasites",
        "ar": "لطاخة الدم للطفيليات"
+      },
+      {
+       "en": "Microscopic agglutination test (MAT) with paired sera",
+       "ar": "اختبار التلازن المجهري (MAT) بأمصال مزدوجة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MAT detects agglutinating antibodies against Leptospira serovars and is the reference standard (titre ≥ 1:400 or fourfold rise); IgM ELISA and PCR are used earlier; Widal is for typhoid and Rose Bengal for brucellosis.",
       "ar": "يكشف MAT الأجسام المضادة المُلزِمة لأنماط اللولبية وهو المعيار المرجعي (عيار ≥ 1:400 أو ارتفاع رباعي)؛ ويُستخدم IgM ELISA وPCR مبكراً؛ وويدال للتيفود وروز بنغال للبروسيلة."
@@ -7719,23 +7719,23 @@
      },
      "options": [
       {
-       "en": "Avoiding contact with flood water, wearing protective boots and gloves, and rodent control",
-       "ar": "تجنّب ملامسة ماء الفيضان وارتداء أحذية وقفازات واقية ومكافحة القوارض"
-      },
-      {
        "en": "BCG vaccination",
        "ar": "لقاح BCG"
+      },
+      {
+       "en": "Chloroquine prophylaxis",
+       "ar": "وقاية بالكلوروكين"
       },
       {
        "en": "Routine antibiotics to all residents",
        "ar": "مضادات حيوية روتينية لكل السكان"
       },
       {
-       "en": "Chloroquine prophylaxis",
-       "ar": "وقاية بالكلوروكين"
+       "en": "Avoiding contact with flood water, wearing protective boots and gloves, and rodent control",
+       "ar": "تجنّب ملامسة ماء الفيضان وارتداء أحذية وقفازات واقية ومكافحة القوارض"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Leptospirosis is prevented by avoiding contaminated water, protective clothing, rodent control and safe water; short-term doxycycline chemoprophylaxis is reserved for high-risk exposure; there is no widely used human vaccine.",
       "ar": "تُوقى البريميات بتجنّب الماء الملوّث والملابس الواقية ومكافحة القوارض والماء الآمن؛ والوقاية الكيميائية بالدوكسيسيكلين قصيرة الأمد للتعرّض عالي الخطر؛ ولا يوجد لقاح بشري واسع الاستخدام."
@@ -8062,23 +8062,23 @@
      },
      "options": [
       {
-       "en": "Those requiring oxygen or ventilatory support",
-       "ar": "من يحتاجون أكسجيناً أو دعماً تنفسياً"
-      },
-      {
-       "en": "All hospitalised patients regardless of oxygen need",
-       "ar": "كل المُدخلين بصرف النظر عن الحاجة للأكسجين"
-      },
-      {
        "en": "Only patients with fever",
        "ar": "فقط المرضى المصابون بحمّى"
       },
       {
+       "en": "Those requiring oxygen or ventilatory support",
+       "ar": "من يحتاجون أكسجيناً أو دعماً تنفسياً"
+      },
+      {
        "en": "Only outpatients with mild disease",
        "ar": "فقط العياديون بمرض خفيف"
+      },
+      {
+       "en": "All hospitalised patients regardless of oxygen need",
+       "ar": "كل المُدخلين بصرف النظر عن الحاجة للأكسجين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Dexamethasone reduces mortality in patients needing oxygen or ventilation, but is not recommended for those not requiring oxygen (it may be harmful); it is not used in mild outpatient disease.",
       "ar": "يقلّل الديكساميثازون الوفيات عند من يحتاج أكسجيناً أو تهوية، لكنه غير موصى به لمن لا يحتاج أكسجيناً (قد يضرّ)؛ ولا يُستخدم في المرض الخفيف العيادي."
@@ -8120,6 +8120,10 @@
      },
      "options": [
       {
+       "en": "Chest radiograph alone",
+       "ar": "أشعة الصدر وحدها"
+      },
+      {
        "en": "RT-PCR of a nasopharyngeal or oropharyngeal swab",
        "ar": "RT-PCR لمسحة البلعوم الأنفي أو الفموي"
       },
@@ -8128,15 +8132,11 @@
        "ar": "IgG في الدم"
       },
       {
-       "en": "Chest radiograph alone",
-       "ar": "أشعة الصدر وحدها"
-      },
-      {
        "en": "Complete blood count alone",
        "ar": "تعداد الدم وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "RT-PCR is the reference test for acute infection, while rapid antigen tests are highly specific and useful when positive but less sensitive; IgG indicates past infection or vaccination and has no role in acute diagnosis.",
       "ar": "RT-PCR هو الفحص المرجعي للعدوى الحادّة، واختبارات المستضد السريعة عالية النوعية ومفيدة عند الإيجابية لكنها أقل حساسية؛ وIgG يدل على عدوى سابقة أو تطعيم وليس له دور في التشخيص الحادّ."
@@ -8149,23 +8149,23 @@
      },
      "options": [
       {
-       "en": "Prophylactic-dose anticoagulation",
-       "ar": "مضاد تخثّر بجرعة وقائية"
+       "en": "Routine plasma exchange",
+       "ar": "تبادل بلازما روتيني"
       },
       {
-       "en": "Routine broad-spectrum antibiotics",
-       "ar": "مضادات حيوية واسعة روتينية"
+       "en": "Prophylactic-dose anticoagulation",
+       "ar": "مضاد تخثّر بجرعة وقائية"
       },
       {
        "en": "High-dose corticosteroids for all",
        "ar": "كورتيكوستيرويدات عالية الجرعة للجميع"
       },
       {
-       "en": "Routine plasma exchange",
-       "ar": "تبادل بلازما روتيني"
+       "en": "Routine broad-spectrum antibiotics",
+       "ar": "مضادات حيوية واسعة روتينية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "COVID-19 causes immunothrombosis, so prophylactic anticoagulation is standard for hospitalised patients; antibiotics are only for suspected bacterial co-infection and plasma exchange is not routine.",
       "ar": "يسبّب كوفيد-19 خُثاراً مناعياً لذا فمضاد التخثّر الوقائي معيار للمُدخلين؛ والمضادات الحيوية فقط عند اشتباه عدوى جرثومية وتبادل البلازما ليس روتينياً."
@@ -8492,23 +8492,23 @@
      },
      "options": [
       {
-       "en": "NAAT (PCR) for toxin genes or a two-step GDH antigen plus toxin immunoassay algorithm, on unformed stool only",
-       "ar": "NAAT (PCR) لجينات السموم أو خوارزمية خطوتين (مستضد GDH مع مقايسة السموم) على البراز غير المتشكّل فقط"
-      },
-      {
-       "en": "Stool culture on routine media",
-       "ar": "زراعة البراز على وسط روتيني"
-      },
-      {
        "en": "Testing formed stool in asymptomatic patients",
        "ar": "فحص البراز المتشكّل عند اللاعرضيين"
       },
       {
        "en": "Blood culture",
        "ar": "زراعة الدم"
+      },
+      {
+       "en": "NAAT (PCR) for toxin genes or a two-step GDH antigen plus toxin immunoassay algorithm, on unformed stool only",
+       "ar": "NAAT (PCR) لجينات السموم أو خوارزمية خطوتين (مستضد GDH مع مقايسة السموم) على البراز غير المتشكّل فقط"
+      },
+      {
+       "en": "Stool culture on routine media",
+       "ar": "زراعة البراز على وسط روتيني"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "CDI testing should be performed only on unformed stool and combines a sensitive test (NAAT or GDH) with a specific toxin test; culture is slow and not routine, and testing asymptomatic patients leads to unnecessary treatment.",
       "ar": "يُجرى فحص عدوى المطثية على البراز غير المتشكّل فقط ويجمع اختباراً عالي الحساسية (NAAT أو GDH) مع اختبار سموم نوعي؛ والزراعة بطيئة وغير روتينية، وفحص اللاعرضيين يؤدّي لعلاج غير ضروري."
@@ -8525,16 +8525,16 @@
        "ar": "فـيداكسوميسين 200 مغ مرتين يومياً 10 أيام (أو فانكومايسين 125 مغ أربع مرات يومياً 10 أيام)"
       },
       {
-       "en": "Metronidazole 500 mg three times daily for 10 days as first choice",
-       "ar": "ميترونيدازول 500 مغ ثلاث مرات يومياً 10 أيام كاختيار أول"
-      },
-      {
        "en": "IV vancomycin",
        "ar": "فانكومايسين وريدي"
       },
       {
        "en": "Loperamide",
        "ar": "لوبيراميد"
+      },
+      {
+       "en": "Metronidazole 500 mg three times daily for 10 days as first choice",
+       "ar": "ميترونيدازول 500 مغ ثلاث مرات يومياً 10 أيام كاختيار أول"
       }
      ],
      "answer": 0,
@@ -8550,23 +8550,23 @@
      },
      "options": [
       {
-       "en": "Vancomycin 500 mg orally/nasogastric (plus rectal) with IV metronidazole 500 mg every 8 hours",
-       "ar": "فانكومايسين 500 مغ فموياً/بأنبوب معدي (وشرجياً) مع ميترونيدازول وريدي 500 مغ كل 8 ساعات"
+       "en": "Stop all antibiotics and observe",
+       "ar": "إيقاف كل المضادات والمراقبة"
       },
       {
        "en": "Oral metronidazole alone",
        "ar": "ميترونيدازول فموي وحده"
       },
       {
-       "en": "IV vancomycin alone",
-       "ar": "فانكومايسين وريدي وحده"
+       "en": "Vancomycin 500 mg orally/nasogastric (plus rectal) with IV metronidazole 500 mg every 8 hours",
+       "ar": "فانكومايسين 500 مغ فموياً/بأنبوب معدي (وشرجياً) مع ميترونيدازول وريدي 500 مغ كل 8 ساعات"
       },
       {
-       "en": "Stop all antibiotics and observe",
-       "ar": "إيقاف كل المضادات والمراقبة"
+       "en": "IV vancomycin alone",
+       "ar": "فانكومايسين وريدي وحده"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Fulminant CDI needs high-dose oral vancomycin (often via nasogastric tube, plus rectal route if ileus) with IV metronidazole, ICU support and urgent surgical review; IV vancomycin alone is ineffective for colitis.",
       "ar": "العدوى الخاطفة تحتاج فانكومايسين فموي بجرعة عالية (غالباً بأنبوب معدي، وشرجياً عند الانسداد) مع ميترونيدازول وريدي ودعم العناية ومراجعة جراحية عاجلة؛ والفانكومايسين الوريدي وحده غير فعّال لالتهاب القولون."
@@ -8579,23 +8579,23 @@
      },
      "options": [
       {
-       "en": "Washing with soap and water (alcohol gel does not kill spores)",
-       "ar": "الغسل بالماء والصابون (الجل الكحولي لا يقتل الأبواغ)"
+       "en": "No hand hygiene needed with gloves",
+       "ar": "لا حاجة لنظافة اليدين مع القفازات"
       },
       {
        "en": "Alcohol gel only",
        "ar": "الجل الكحولي فقط"
       },
       {
-       "en": "No hand hygiene needed with gloves",
-       "ar": "لا حاجة لنظافة اليدين مع القفازات"
-      },
-      {
        "en": "Chlorhexidine scrub once daily",
        "ar": "غسل بالكلورهيكسيدين مرة يومياً"
+      },
+      {
+       "en": "Washing with soap and water (alcohol gel does not kill spores)",
+       "ar": "الغسل بالماء والصابون (الجل الكحولي لا يقتل الأبواغ)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "C. difficile spores are resistant to alcohol, so mechanical handwashing with soap and water, gloves and gowns and chlorine-based surface disinfection are required; alcohol gel alone does not prevent transmission.",
       "ar": "أبواغ المطثية تقاوم الكحول، لذا يلزم الغسل الميكانيكي بالماء والصابون والقفازات والأثواب وتطهير الأسطح بالكلور؛ والجل الكحولي وحده لا يمنع الانتقال."
@@ -8887,23 +8887,23 @@
      },
      "options": [
       {
-       "en": "Photophobia and headache",
-       "ar": "رهاب الضوء والصداع"
+       "en": "History of upper respiratory infection",
+       "ar": "تاريخ عدوى تنفسية علوية"
       },
       {
-       "en": "Confusion, behavioural change or seizures with temporal-lobe MRI changes",
-       "ar": "تخليط أو تغيّر سلوك أو اختلاجات مع تغيّرات الفص الصدغي في MRI"
+       "en": "Photophobia and headache",
+       "ar": "رهاب الضوء والصداع"
       },
       {
        "en": "Lymphocytic CSF pleocytosis",
        "ar": "كثرة لمفاوية في السائل"
       },
       {
-       "en": "History of upper respiratory infection",
-       "ar": "تاريخ عدوى تنفسية علوية"
+       "en": "Confusion, behavioural change or seizures with temporal-lobe MRI changes",
+       "ar": "تخليط أو تغيّر سلوك أو اختلاجات مع تغيّرات الفص الصدغي في MRI"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "HSV encephalitis affects the temporal and orbitofrontal lobes, causing altered consciousness, behavioural change, seizures and focal signs with temporal MRI signal change; acyclovir must start before PCR returns.",
       "ar": "يصيب التهاب الدماغ الهربسي الفصين الصدغيين والجبهيين الحجاجيين فيسبب تغيّر الوعي والسلوك والاختلاجات وعلامات بؤرية مع تغيّر إشارة الفص الصدغي في MRI؛ ويجب بدء الأسيكلوفير قبل نتيجة PCR."
@@ -8916,23 +8916,23 @@
      },
      "options": [
       {
-       "en": "Long-term IV antibiotics",
-       "ar": "مضادات حيوية وريدية طويلة الأمد"
-      },
-      {
-       "en": "Oral valaciclovir suppression for 6–12 months",
-       "ar": "فالاسيكلوفير فموي وقائي 6–12 شهراً"
+       "en": "Repeated lumbar punctures only",
+       "ar": "بزل قطني متكرر فقط"
       },
       {
        "en": "Intrathecal steroids",
        "ar": "ستيرويدات داخل القراب"
       },
       {
-       "en": "Repeated lumbar punctures only",
-       "ar": "بزل قطني متكرر فقط"
+       "en": "Oral valaciclovir suppression for 6–12 months",
+       "ar": "فالاسيكلوفير فموي وقائي 6–12 شهراً"
+      },
+      {
+       "en": "Long-term IV antibiotics",
+       "ar": "مضادات حيوية وريدية طويلة الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "HSV-2 Mollaret meningitis responds to aciclovir during attacks and suppressive oral valaciclovir reduces relapse frequency in patients with frequent episodes; prognosis is excellent.",
       "ar": "يستجيب التهاب سحايا Mollaret بـHSV-2 للأسيكلوفير في النوبات ويقلّل الفالاسيكلوفير الفموي الوقائي تكرار النكس في الحالات المتكررة؛ والمآل ممتاز."
@@ -8945,23 +8945,23 @@
      },
      "options": [
       {
-       "en": "Neutrophils 4000/µL, glucose 1.2 mmol/L, protein 3.5 g/L",
-       "ar": "عدلات 4000/مكل وغلوكوز 1.2 ملمول/ل وبروتين 3.5 غ/ل"
+       "en": "RBC 5000/µL with xanthochromia",
+       "ar": "كريات حمراء 5000/مكل مع صفار الخضاب"
       },
       {
-       "en": "Lymphocytes 120/µL, glucose 4.0 mmol/L, protein 0.6 g/L",
-       "ar": "لمفاويات 120/مكل وغلوكوز 4.0 ملمول/ل وبروتين 0.6 غ/ل"
+       "en": "Neutrophils 4000/µL, glucose 1.2 mmol/L, protein 3.5 g/L",
+       "ar": "عدلات 4000/مكل وغلوكوز 1.2 ملمول/ل وبروتين 3.5 غ/ل"
       },
       {
        "en": "Neutrophils 800/µL, glucose 0.8 mmol/L, protein 4.0 g/L",
        "ar": "عدلات 800/مكل وغلوكوز 0.8 ملمول/ل وبروتين 4.0 غ/ل"
       },
       {
-       "en": "RBC 5000/µL with xanthochromia",
-       "ar": "كريات حمراء 5000/مكل مع صفار الخضاب"
+       "en": "Lymphocytes 120/µL, glucose 4.0 mmol/L, protein 0.6 g/L",
+       "ar": "لمفاويات 120/مكل وغلوكوز 4.0 ملمول/ل وبروتين 0.6 غ/ل"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Viral meningitis gives lymphocytic pleocytosis (usually under 500/µL), normal glucose and normal or mildly raised protein; the other patterns suggest bacterial, tuberculous or haemorrhagic causes.",
       "ar": "التهاب السحايا الفيروسي يعطي كثرة لمفاوية (عادة أقل من 500/مكل) وغلوكوزاً طبيعياً وبروتيناً طبيعياً أو مرتفعاً قليلاً؛ والأنماط الأخرى توحي بسبب بكتيري أو سلي أو نزفي."
@@ -9253,12 +9253,12 @@
      },
      "options": [
       {
-       "en": "Anaerobes such as Fusobacterium and Prevotella with streptococci",
-       "ar": "لاهوائيات مثل الفيوزوباكتيريوم والبريفتيلا مع المكورات العقدية"
-      },
-      {
        "en": "Salmonella typhi",
        "ar": "السالمونيلا التيفية"
+      },
+      {
+       "en": "Anaerobes such as Fusobacterium and Prevotella with streptococci",
+       "ar": "لاهوائيات مثل الفيوزوباكتيريوم والبريفتيلا مع المكورات العقدية"
       },
       {
        "en": "Plasmodium falciparum",
@@ -9269,7 +9269,7 @@
        "ar": "المطثية العسيرة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Odontogenic and sinus source abscesses are usually polymicrobial with oral anaerobes and Streptococcus anginosus group; culture for anaerobes requires proper transport and prolonged incubation.",
       "ar": "خراجات منشأ الأسنان والجيوب متعددة الجراثيم عادةً بلاهوائيات الفم ومكورات anginosus؛ وزرع اللاهوائيات يحتاج نقلاً مناسباً وحضناً مطوّلاً."
@@ -9290,12 +9290,12 @@
        "ar": "يسبّب فرط سكر فقط"
       },
       {
-       "en": "It has no effect on oedema",
-       "ar": "لا تأثير له على الوذمة"
-      },
-      {
        "en": "It prevents seizures completely",
        "ar": "يمنع الاختلاجات تماماً"
+      },
+      {
+       "en": "It has no effect on oedema",
+       "ar": "لا تأثير له على الوذمة"
       }
      ],
      "answer": 0,
@@ -9311,23 +9311,23 @@
      },
      "options": [
       {
-       "en": "Lumbar puncture",
-       "ar": "البزل القطني"
-      },
-      {
-       "en": "Contrast-enhanced MRI",
-       "ar": "MRI بالصبغة"
+       "en": "CT of the sinuses",
+       "ar": "CT الجيوب"
       },
       {
        "en": "Blood cultures",
        "ar": "زرع الدم"
       },
       {
-       "en": "CT of the sinuses",
-       "ar": "CT الجيوب"
+       "en": "Lumbar puncture",
+       "ar": "البزل القطني"
+      },
+      {
+       "en": "Contrast-enhanced MRI",
+       "ar": "MRI بالصبغة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Lumbar puncture in the presence of a mass lesion and raised intracranial pressure can precipitate herniation and death; defer it until imaging excludes mass effect.",
       "ar": "البزل القطني مع آفة كتلية وارتفاع الضغط داخل القحف قد يسبّب انفتاقاً ووفاة؛ أجّله حتى يستبعد التصوير الكتلة."
@@ -9586,10 +9586,6 @@
      },
      "options": [
       {
-       "en": "Urgent surgical drainage with antibiotics",
-       "ar": "تصريف جراحي عاجل مع مضادات حيوية"
-      },
-      {
        "en": "Oral antibiotics alone",
        "ar": "مضادات حيوية فموية وحدها"
       },
@@ -9600,9 +9596,13 @@
       {
        "en": "Lumbar puncture and steroids",
        "ar": "بزل قطني وستيرويدات"
+      },
+      {
+       "en": "Urgent surgical drainage with antibiotics",
+       "ar": "تصريف جراحي عاجل مع مضادات حيوية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Subdural empyema requires urgent neurosurgical drainage plus source control and high-dose antibiotics; antibiotics alone fail because pus is loculated and poorly penetrated, and delay causes venous infarction and death.",
       "ar": "الدبيلة تحت الجافية تحتاج تصريفاً جراحياً عاجلاً مع ضبط المنشأ ومضادات بجرعات عالية؛ والمضادات وحدها تفشل لأن القيح متجمّع قليل النفاذ، والتأخير يسبّب احتشاء وريدياً ووفاة."
@@ -9615,23 +9615,23 @@
      },
      "options": [
       {
-       "en": "Restricted central diffusion with rim enhancement and systemic signs of infection",
-       "ar": "انتشار مركزي محدود مع تعزيز الحافة وعلامات عدوى جهازية"
+       "en": "Atrophy of the contralateral hemisphere",
+       "ar": "ضمور نصف الكرة المقابل"
       },
       {
-       "en": "Hyperdensity on non-contrast CT only",
-       "ar": "كثافة عالية في CT بدون صبغة فقط"
+       "en": "Restricted central diffusion with rim enhancement and systemic signs of infection",
+       "ar": "انتشار مركزي محدود مع تعزيز الحافة وعلامات عدوى جهازية"
       },
       {
        "en": "Presence of calcification",
        "ar": "وجود تكلّس"
       },
       {
-       "en": "Atrophy of the contralateral hemisphere",
-       "ar": "ضمور نصف الكرة المقابل"
+       "en": "Hyperdensity on non-contrast CT only",
+       "ar": "كثافة عالية في CT بدون صبغة فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Pus shows markedly restricted diffusion with peripheral enhancement and surrounding oedema, usually with fever and raised inflammatory markers; a haematoma shows blood signal without restricted diffusion or rim enhancement.",
       "ar": "القيح يُظهر انتشاراً محدوداً واضحاً مع تعزيز محيطي ووذمة حوله، مع حمّى وارتفاع واسمات الالتهاب عادةً؛ والورم الدموي يُظهر إشارة دم بلا انتشار محدود أو تعزيز حافة."
@@ -9644,10 +9644,6 @@
      },
      "options": [
       {
-       "en": "Oral anaerobes, Streptococcus anginosus group and Gram-negative bacilli",
-       "ar": "اللاهوائيات الفموية ومجموعة streptococcus anginosus والعصيات سالبة الغرام"
-      },
-      {
        "en": "Only Mycobacterium tuberculosis",
        "ar": "السل فقط"
       },
@@ -9658,9 +9654,13 @@
       {
        "en": "Only Plasmodium falciparum",
        "ar": "المتصوّرة المنجلية فقط"
+      },
+      {
+       "en": "Oral anaerobes, Streptococcus anginosus group and Gram-negative bacilli",
+       "ar": "اللاهوائيات الفموية ومجموعة streptococcus anginosus والعصيات سالبة الغرام"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Sinogenic and otogenic empyema is usually polymicrobial with anaerobes, microaerophilic streptococci and Gram-negative bacilli, so ceftriaxone plus metronidazole with vancomycin cover is standard until cultures return.",
       "ar": "الدبيلة من الجيوب والأذن متعددة الجراثيم عادةً باللاهوائيات والمكورات العقدية الدقيقة والعصيات سالبة الغرام، لذا فسيفترياكسون وميترونيدازول مع فانكومايسين هو المعيار حتى نتيجة الزرع."
@@ -9918,23 +9918,23 @@
      },
      "options": [
       {
-       "en": "Phase II Coxiella burnetii IgM/IgG serology or blood PCR",
-       "ar": "مصل IgM/IgG للطور II للكوكسيلة أو PCR الدم"
-      },
-      {
-       "en": "Routine blood culture",
-       "ar": "زرع الدم الروتيني"
-      },
-      {
        "en": "Sputum Gram stain",
        "ar": "صبغة غرام للبلغم"
       },
       {
        "en": "Mantoux tuberculin test",
        "ar": "اختبار مانتو للسل"
+      },
+      {
+       "en": "Phase II Coxiella burnetii IgM/IgG serology or blood PCR",
+       "ar": "مصل IgM/IgG للطور II للكوكسيلة أو PCR الدم"
+      },
+      {
+       "en": "Routine blood culture",
+       "ar": "زرع الدم الروتيني"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Coxiella does not grow on routine blood culture media; acute infection is diagnosed by phase II antibodies or PCR, while phase I antibodies indicate chronic infection.",
       "ar": "الكوكسيلة لا تنمو في أوساط زرع الدم الروتينية؛ تُشخّص الحادة بأضداد الطور II أو PCR، بينما أضداد الطور I تدل على المزمن."
@@ -9947,10 +9947,6 @@
      },
      "options": [
       {
-       "en": "Phase I IgG of 1:800 or higher",
-       "ar": "IgG للطور I بعيار 1:800 أو أعلى"
-      },
-      {
        "en": "Phase II IgM only",
        "ar": "IgM للطور II فقط"
       },
@@ -9961,9 +9957,13 @@
       {
        "en": "Positive rheumatoid factor",
        "ar": "عامل الروماتويد موجب"
+      },
+      {
+       "en": "Phase I IgG of 1:800 or higher",
+       "ar": "IgG للطور I بعيار 1:800 أو أعلى"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Chronic Q fever is defined by a high phase I IgG titre (at least 1:800) with compatible clinical or imaging findings; the phase II response predominates in acute disease.",
       "ar": "تُعرّف حمّى كيو المزمنة بعيار IgG مرتفع للطور I (1:800 على الأقل) مع نتائج سريرية أو تصويرية موافقة؛ واستجابة الطور II تسود في الحادة."
@@ -9976,12 +9976,12 @@
      },
      "options": [
       {
-       "en": "Doxycycline plus hydroxychloroquine for at least 18 months",
-       "ar": "دوكسيسيكلين مع هيدروكسي كلوروكين 18 شهراً على الأقل"
-      },
-      {
        "en": "Ceftriaxone for 2 weeks",
        "ar": "سيفترياكسون أسبوعين"
+      },
+      {
+       "en": "Doxycycline plus hydroxychloroquine for at least 18 months",
+       "ar": "دوكسيسيكلين مع هيدروكسي كلوروكين 18 شهراً على الأقل"
       },
       {
        "en": "Amoxicillin for 7 days",
@@ -9992,7 +9992,7 @@
        "ar": "بلا علاج، مراقبة فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Doxycycline with hydroxychloroquine alkalinises the phagolysosome and is the standard regimen for at least 18 months, guided by phase I IgG titres; valve surgery may be needed for severe disease.",
       "ar": "الدوكسيسيكلين مع هيدروكسي كلوروكين يقلّبان الجسيم البلعمي وهو النظام المعياري 18 شهراً على الأقل موجّهاً بعيار IgG للطور I؛ وقد تلزم جراحة الصمام في المرض الشديد."
@@ -10251,23 +10251,23 @@
      },
      "options": [
       {
-       "en": "Doxycycline 100 mg twice daily for 7 days",
-       "ar": "دوكسيسيكلين 100 ملغ مرتين يومياً 7 أيام"
-      },
-      {
        "en": "Amoxicillin-clavulanate for 10 days",
        "ar": "أموكسيسيلين-كلافولانيك 10 أيام"
       },
       {
-       "en": "Sulfadiazine for 2 weeks",
-       "ar": "سلفاديازين أسبوعين"
+       "en": "Doxycycline 100 mg twice daily for 7 days",
+       "ar": "دوكسيسيكلين 100 ملغ مرتين يومياً 7 أيام"
       },
       {
        "en": "Ceftriaxone single dose",
        "ar": "سيفترياكسون جرعة واحدة"
+      },
+      {
+       "en": "Sulfadiazine for 2 weeks",
+       "ar": "سلفاديازين أسبوعين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Doxycycline is the treatment of choice for all rickettsial infections and scrub typhus; beta-lactams are ineffective and sulfonamides can worsen spotted fever.",
       "ar": "الدوكسيسيكلين هو العلاج المفضّل لكل العدوى الريكتسية وتيفوس الأدغال؛ والبيتالاكتامات غير فعّالة والسلفوناميدات قد تزيد الحمّى المبقّعة سوءاً."
@@ -10309,10 +10309,6 @@
      },
      "options": [
       {
-       "en": "Thrombocytopenia with raised transaminases and hyponatraemia",
-       "ar": "نقص صفيحات مع ارتفاع ناقلات الأمين ونقص صوديوم"
-      },
-      {
        "en": "Marked neutrophilic leucocytosis with normal platelets",
        "ar": "زيادة عدلات واضحة مع صفيحات طبيعية"
       },
@@ -10323,9 +10319,13 @@
       {
        "en": "Hypercalcaemia and polycythaemia",
        "ar": "فرط كالسيوم وكثرة حمر"
+      },
+      {
+       "en": "Thrombocytopenia with raised transaminases and hyponatraemia",
+       "ar": "نقص صفيحات مع ارتفاع ناقلات الأمين ونقص صوديوم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Endothelial injury and consumption cause thrombocytopenia, hepatic involvement raises transaminases and SIADH-like hyponatraemia is common; blood cultures remain negative because rickettsiae do not grow on standard media.",
       "ar": "إصابة البطانة والاستهلاك يسبّبان نقص الصفيحات، وإصابة الكبد ترفع ناقلات الأمين، ونقص الصوديوم شائع؛ وزرع الدم يبقى سلبياً لأن الريكتسيات لا تنمو على الأوساط القياسية."
@@ -10617,6 +10617,10 @@
      },
      "options": [
       {
+       "en": "Purpuric rash with splenomegaly only",
+       "ar": "طفح فرفري مع ضخامة طحال فقط"
+      },
+      {
        "en": "Maculopapular rash involving palms and soles with condylomata lata",
        "ar": "طفح حطاطي يشمل الراحتين والأخمصين مع لطخات ثؤلولية"
       },
@@ -10627,13 +10631,9 @@
       {
        "en": "Painless indurated ulcer only",
        "ar": "قرحة متصلّبة غير مؤلمة فقط"
-      },
-      {
-       "en": "Purpuric rash with splenomegaly only",
-       "ar": "طفح فرفري مع ضخامة طحال فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Secondary syphilis rash is generalised, often coppery and involves palms and soles; condylomata lata and mucous patches are highly infectious lesions.",
       "ar": "طفح الزهري الثانوي معمّم ونحاسي غالباً ويصيب الراحتين والأخمصين؛ واللطخات الثؤلولية والمخاطية آفات شديدة العدوى."
@@ -10646,23 +10646,23 @@
      },
      "options": [
       {
-       "en": "Penicillin desensitisation then benzathine penicillin",
-       "ar": "إزالة التحسّس للبنسلين ثم بنسلين البنزاثين"
-      },
-      {
-       "en": "Doxycycline for 14 days",
-       "ar": "دوكسيسيكلين 14 يوماً"
-      },
-      {
        "en": "Azithromycin single dose",
        "ar": "أزيثرومايسين جرعة واحدة"
       },
       {
        "en": "No treatment until after delivery",
        "ar": "بلا علاج حتى بعد الولادة"
+      },
+      {
+       "en": "Doxycycline for 14 days",
+       "ar": "دوكسيسيكلين 14 يوماً"
+      },
+      {
+       "en": "Penicillin desensitisation then benzathine penicillin",
+       "ar": "إزالة التحسّس للبنسلين ثم بنسلين البنزاثين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Penicillin is the only regimen proven to prevent congenital syphilis, so pregnant patients with allergy should be desensitised and treated with penicillin; doxycycline is contraindicated and azithromycin is unreliable.",
       "ar": "البنسلين هو النظام الوحيد المثبت لمنع الزهري الخلقي، لذا تُزال الحساسية للحوامل ويُعالجن بالبنسلين؛ والدوكسيسيكلين ممنوع والأزيثرومايسين غير موثوق."
@@ -10921,23 +10921,23 @@
      },
      "options": [
       {
-       "en": "Ceftriaxone 1 g IM once plus doxycycline 100 mg twice daily for 7 days",
-       "ar": "سيفترياكسون 1 غ عضلياً مرة مع دوكسيسيكلين 100 ملغ مرتين يومياً 7 أيام"
-      },
-      {
-       "en": "Azithromycin 1 g single dose alone",
-       "ar": "أزيثرومايسين 1 غ جرعة واحدة وحده"
-      },
-      {
        "en": "Ciprofloxacin 500 mg twice daily for 3 days",
        "ar": "سيبروفلوكساسين 500 ملغ مرتين يومياً 3 أيام"
       },
       {
        "en": "Benzathine penicillin 2.4 million units IM once",
        "ar": "بنسلين البنزاثين 2.4 مليون وحدة عضلياً مرة"
+      },
+      {
+       "en": "Azithromycin 1 g single dose alone",
+       "ar": "أزيثرومايسين 1 غ جرعة واحدة وحده"
+      },
+      {
+       "en": "Ceftriaxone 1 g IM once plus doxycycline 100 mg twice daily for 7 days",
+       "ar": "سيفترياكسون 1 غ عضلياً مرة مع دوكسيسيكلين 100 ملغ مرتين يومياً 7 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Ceftriaxone 1 g IM is the first-line treatment for gonorrhoea, and doxycycline for 7 days treats chlamydia; azithromycin monotherapy is avoided because of resistance and lower efficacy.",
       "ar": "سيفترياكسون 1 غ عضلياً هو الخط الأول للسيلان والدوكسيسيكلين 7 أيام يعالج المتدثرة؛ ويُتجنّب أزيثرومايسين وحده بسبب المقاومة وفعالية أقل."
@@ -10954,16 +10954,16 @@
        "ar": "اختبار تضخيم الحمض النووي على مسحة مهبلية أو من عنق الرحم"
       },
       {
-       "en": "Culture on blood agar",
-       "ar": "الزرع على أغار الدم"
-      },
-      {
        "en": "Gram stain of vaginal discharge",
        "ar": "صبغة غرام للإفراز المهبلي"
       },
       {
        "en": "Rapid plasma reagin",
        "ar": "اختبار RPR"
+      },
+      {
+       "en": "Culture on blood agar",
+       "ar": "الزرع على أغار الدم"
       }
      ],
      "answer": 0,
@@ -10983,16 +10983,16 @@
        "ar": "في العدوى البلعومية أو عند عدم استخدام سيفترياكسون بعد 14 يوماً من العلاج"
       },
       {
-       "en": "Routine test of cure is required for all cases at 48 hours",
-       "ar": "فحص شفاء روتيني لكل الحالات بعد 48 ساعة"
+       "en": "Never under any circumstance",
+       "ar": "أبداً في أي حالة"
       },
       {
        "en": "Only if symptoms persist for 6 months",
        "ar": "فقط إذا استمرت الأعراض 6 أشهر"
       },
       {
-       "en": "Never under any circumstance",
-       "ar": "أبداً في أي حالة"
+       "en": "Routine test of cure is required for all cases at 48 hours",
+       "ar": "فحص شفاء روتيني لكل الحالات بعد 48 ساعة"
       }
      ],
      "answer": 0,
@@ -11254,23 +11254,23 @@
      },
      "options": [
       {
-       "en": "Ceftriaxone 1 g IM once plus doxycycline and metronidazole for 14 days",
-       "ar": "سيفترياكسون 1 غ عضلياً مرة مع دوكسيسيكلين وميترونيدازول 14 يوماً"
-      },
-      {
-       "en": "Oral amoxicillin for 5 days",
-       "ar": "أموكسيسيلين فموي 5 أيام"
-      },
-      {
        "en": "Single-dose azithromycin only",
        "ar": "أزيثرومايسين جرعة واحدة فقط"
       },
       {
        "en": "No antibiotics, await ultrasound",
        "ar": "بلا مضادات، انتظر الإيكو"
+      },
+      {
+       "en": "Ceftriaxone 1 g IM once plus doxycycline and metronidazole for 14 days",
+       "ar": "سيفترياكسون 1 غ عضلياً مرة مع دوكسيسيكلين وميترونيدازول 14 يوماً"
+      },
+      {
+       "en": "Oral amoxicillin for 5 days",
+       "ar": "أموكسيسيلين فموي 5 أيام"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Empiric therapy must cover gonorrhoea, chlamydia and anaerobes: ceftriaxone plus doxycycline plus metronidazole for 14 days. Treatment starts on clinical suspicion without waiting for imaging or NAAT.",
       "ar": "العلاج التجريبي يجب أن يغطي السيلان والمتدثرة واللاهوائيات: سيفترياكسون مع دوكسيسيكلين وميترونيدازول 14 يوماً. ويبدأ على الشك السريري دون انتظار التصوير أو NAAT."
@@ -11283,23 +11283,23 @@
      },
      "options": [
       {
-       "en": "Right upper quadrant pleuritic pain with pelvic inflammatory symptoms",
-       "ar": "ألم جنبي في أعلى البطن الأيمن مع أعراض التهاب الحوض"
-      },
-      {
-       "en": "Painless jaundice with dark urine",
-       "ar": "يرقان غير مؤلم مع بول داكن"
+       "en": "Chronic diarrhoea with weight loss",
+       "ar": "إسهال مزمن مع نقص وزن"
       },
       {
        "en": "Isolated dysuria without discharge",
        "ar": "عسر بول معزول بلا إفراز"
       },
       {
-       "en": "Chronic diarrhoea with weight loss",
-       "ar": "إسهال مزمن مع نقص وزن"
+       "en": "Right upper quadrant pleuritic pain with pelvic inflammatory symptoms",
+       "ar": "ألم جنبي في أعلى البطن الأيمن مع أعراض التهاب الحوض"
+      },
+      {
+       "en": "Painless jaundice with dark urine",
+       "ar": "يرقان غير مؤلم مع بول داكن"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Fitz-Hugh-Curtis is perihepatitis from ascending chlamydial or gonococcal infection, causing right upper quadrant pleuritic pain with pelvic signs; it can mimic cholecystitis or pneumonia.",
       "ar": "Fitz-Hugh-Curtis هو التهاب حول الكبد من عدوى صاعدة متدثرية أو بنية يسبّب ألماً جنبياً في أعلى البطن الأيمن مع علامات حوضية؛ وقد يحاكي التهاب المرارة أو الرئة."
@@ -11312,8 +11312,8 @@
      },
      "options": [
       {
-       "en": "A sensitive pregnancy test to exclude ectopic pregnancy",
-       "ar": "فحص حمل حسّاس لاستبعاد الحمل خارج الرحم"
+       "en": "Laparoscopy in every patient",
+       "ar": "التنظير في كل مريضة"
       },
       {
        "en": "Routine serum amylase",
@@ -11324,11 +11324,11 @@
        "ar": "زرع الدم في كل الحالات"
       },
       {
-       "en": "Laparoscopy in every patient",
-       "ar": "التنظير في كل مريضة"
+       "en": "A sensitive pregnancy test to exclude ectopic pregnancy",
+       "ar": "فحص حمل حسّاس لاستبعاد الحمل خارج الرحم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Ectopic pregnancy presents similarly and is life-threatening; a negative pregnancy test is required before attributing pelvic pain to PID, and ultrasound helps when the test is positive or the diagnosis is unclear.",
       "ar": "الحمل خارج الرحم يشبهها في العرض ويهدد الحياة؛ يلزم فحص حمل سلبي قبل عزو الألم الحوضي إلى PID ويساعد الإيكو عند إيجابية الفحص أو غموض التشخيص."
@@ -11587,23 +11587,23 @@
      },
      "options": [
       {
-       "en": "An echinocandin such as micafungin or caspofungin plus catheter removal",
-       "ar": "إكينوكاندين مثل ميكافنجين أو كاسبوفنجين مع إزالة القسطرة"
+       "en": "Amoxicillin-clavulanate",
+       "ar": "أموكسيسيلين-كلافولانيك"
       },
       {
        "en": "Oral fluconazole alone and keep the line",
        "ar": "فلوكونازول فموي وحده مع إبقاء الخط"
       },
       {
-       "en": "Amoxicillin-clavulanate",
-       "ar": "أموكسيسيلين-كلافولانيك"
-      },
-      {
        "en": "No antifungal needed if cultures are single-positive",
        "ar": "لا حاجة لمضاد فطري إذا كان الزرع إيجابياً مرة"
+      },
+      {
+       "en": "An echinocandin such as micafungin or caspofungin plus catheter removal",
+       "ar": "إكينوكاندين مثل ميكافنجين أو كاسبوفنجين مع إزالة القسطرة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Echinocandins are first-line for candidaemia and central lines must be removed because biofilm prevents cure; fluconazole alone is inadequate in unstable patients.",
       "ar": "الإكينوكاندينات هي الخط الأول لتجرثم الدم بالمبيضات ويجب إزالة الخطوط المركزية لأن الغشاء الحيوي يمنع الشفاء؛ والفلوكونازول وحده غير كافٍ في غير المستقرين."
@@ -11616,23 +11616,23 @@
      },
      "options": [
       {
-       "en": "Fundoscopy and echocardiography",
-       "ar": "قياس قاع العين وإيكو القلب"
+       "en": "Skin prick allergy testing",
+       "ar": "اختبار الحساسية الجلدي"
       },
       {
        "en": "Colonoscopy",
        "ar": "تنظير القولون"
       },
       {
-       "en": "Bone marrow biopsy",
-       "ar": "خزعة نخاع العظم"
+       "en": "Fundoscopy and echocardiography",
+       "ar": "قياس قاع العين وإيكو القلب"
       },
       {
-       "en": "Skin prick allergy testing",
-       "ar": "اختبار الحساسية الجلدي"
+       "en": "Bone marrow biopsy",
+       "ar": "خزعة نخاع العظم"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Candidaemia can seed the eye and heart valves; fundoscopy detects endophthalmitis and echocardiography detects endocarditis, which change treatment duration and require surgery in some cases.",
       "ar": "تجرثم الدم قد يبذر العين وصمامات القلب؛ قياس قاع العين يكشف التهاب داخل العين والإيكو يكشف الشغاف وكلاهما يغيّر مدة العلاج وقد يستدعي جراحة."
@@ -11649,16 +11649,16 @@
        "ar": "Candida krusei"
       },
       {
-       "en": "Candida albicans",
-       "ar": "Candida albicans"
+       "en": "Candida tropicalis",
+       "ar": "Candida tropicalis"
       },
       {
        "en": "Candida parapsilosis",
        "ar": "Candida parapsilosis"
       },
       {
-       "en": "Candida tropicalis",
-       "ar": "Candida tropicalis"
+       "en": "Candida albicans",
+       "ar": "Candida albicans"
       }
      ],
      "answer": 0,
@@ -11924,16 +11924,16 @@
        "ar": "فوريكونازول"
       },
       {
-       "en": "Fluconazole",
-       "ar": "فلوكونازول"
-      },
-      {
        "en": "Caspofungin alone",
        "ar": "كاسبوفنجين وحده"
       },
       {
        "en": "Amoxicillin-clavulanate",
        "ar": "أموكسيسيلين-كلافولانيك"
+      },
+      {
+       "en": "Fluconazole",
+       "ar": "فلوكونازول"
       }
      ],
      "answer": 0,
@@ -11949,23 +11949,23 @@
      },
      "options": [
       {
-       "en": "Nodule surrounded by a ground-glass halo",
-       "ar": "عقيدة محاطة بهالة زجاجية أرضية"
-      },
-      {
-       "en": "Bilateral hilar lymphadenopathy with calcification",
-       "ar": "ضخامة عقد نقيرية ثنائية مع تكلّس"
-      },
-      {
        "en": "Basal honeycombing",
        "ar": "تليّف عسلي قاعدي"
       },
       {
+       "en": "Nodule surrounded by a ground-glass halo",
+       "ar": "عقيدة محاطة بهالة زجاجية أرضية"
+      },
+      {
        "en": "Pleural plaques",
        "ar": "لويحات جنبية"
+      },
+      {
+       "en": "Bilateral hilar lymphadenopathy with calcification",
+       "ar": "ضخامة عقد نقيرية ثنائية مع تكلّس"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "The halo sign reflects haemorrhage around an infarcted nodule from angioinvasion; later an air-crescent sign appears as the necrotic centre retracts, though neither sign is specific.",
       "ar": "علامة الهالة تعكس نزفاً حول عقيدة محتشية من غزو الأوعية؛ وتظهر لاحقاً علامة الهلال الهوائي عند تقلّص المركز المتنخّر، مع أن أياً منهما غير نوعي."
@@ -11978,23 +11978,23 @@
      },
      "options": [
       {
-       "en": "High-risk prolonged neutropenic patients with haematological malignancy or GVHD",
-       "ar": "ناقصو العدلات المطوّل عاليو الخطورة بخباثة دموية أو مرض الطعم مقابل المضيف"
-      },
-      {
-       "en": "All patients with community-acquired pneumonia",
-       "ar": "كل مرضى الالتهاب الرئوي المكتسب من المجتمع"
-      },
-      {
        "en": "Patients with hypertension",
        "ar": "مرضى ارتفاع الضغط"
       },
       {
        "en": "All patients with type 2 diabetes",
        "ar": "كل مرضى السكري النوع الثاني"
+      },
+      {
+       "en": "All patients with community-acquired pneumonia",
+       "ar": "كل مرضى الالتهاب الرئوي المكتسب من المجتمع"
+      },
+      {
+       "en": "High-risk prolonged neutropenic patients with haematological malignancy or GVHD",
+       "ar": "ناقصو العدلات المطوّل عاليو الخطورة بخباثة دموية أو مرض الطعم مقابل المضيف"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Antifungal prophylaxis is targeted to high-risk haematology and transplant patients with prolonged neutropenia or GVHD; routine prophylaxis in other groups is not recommended.",
       "ar": "الوقاية المضادة للفطريات موجّهة لمرضى الدم والزرع عاليي الخطورة بنقص عدلات مطوّل أو مرض الطعم؛ والوقاية الروتينية لغيرهم غير موصى بها."
@@ -12282,23 +12282,23 @@
      },
      "options": [
       {
-       "en": "Broad ribbon-like non-septate hyphae branching at right angles",
-       "ar": "خفايا عريضة شريطية غير مقسّمة تتفرّع بزوايا قائمة"
-      },
-      {
-       "en": "Narrow septate hyphae branching at acute angles",
-       "ar": "خفايا رفيعة مقسّمة تتفرّع بزوايا حادة"
-      },
-      {
        "en": "Encapsulated budding yeasts",
        "ar": "خمائر محفّظة متبرعمة"
       },
       {
        "en": "Acid-fast bacilli on Ziehl-Neelsen stain",
        "ar": "عصيات مقاومة للحامض في صبغة Ziehl-Neelsen"
+      },
+      {
+       "en": "Narrow septate hyphae branching at acute angles",
+       "ar": "خفايا رفيعة مقسّمة تتفرّع بزوايا حادة"
+      },
+      {
+       "en": "Broad ribbon-like non-septate hyphae branching at right angles",
+       "ar": "خفايا عريضة شريطية غير مقسّمة تتفرّع بزوايا قائمة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Mucorales have broad, non-septate or pauciseptate ribbon-like hyphae with right-angle branching, while Aspergillus is narrow and septate with acute-angle branching; both are angioinvasive.",
       "ar": "خفايا المكنور عريضة غير مقسّمة أو قليلة التقسيم شريطية بتفرّع قائم، والرشاشية رفيعة مقسّمة بتفرّع حاد؛ وكلاهما غازٍ للأوعية."
@@ -12311,23 +12311,23 @@
      },
      "options": [
       {
-       "en": "Deferoxamine",
-       "ar": "الديفيروكسامين"
+       "en": "Fluid resuscitation",
+       "ar": "الإنعاش بالسوائل"
       },
       {
        "en": "Insulin",
        "ar": "الأنسولين"
       },
       {
-       "en": "Fluid resuscitation",
-       "ar": "الإنعاش بالسوائل"
-      },
-      {
        "en": "Potassium replacement",
        "ar": "تعويض البوتاسيوم"
+      },
+      {
+       "en": "Deferoxamine",
+       "ar": "الديفيروكسامين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Deferoxamine acts as a siderophore for Rhizopus and increases fungal growth; it should be stopped and iron overload managed otherwise.",
       "ar": "الديفيروكسامين يعمل حاملاً للحديد لصالح الريزوبس ويزيد نمو الفطر؛ يجب إيقافه وتدبير فرط الحديد بطريقة أخرى."
@@ -12586,23 +12586,23 @@
      },
      "options": [
       {
-       "en": "Positive cryptococcal antigen with high opening pressure",
-       "ar": "مستضد المستخفيات موجب مع ضغط فتح مرتفع"
-      },
-      {
        "en": "Neutrophils 5000/µL with glucose 0.5 mmol/L",
        "ar": "عدلات 5000/مكل وغلوكوز 0.5 ملمول/ل"
       },
       {
-       "en": "Xanthochromia with red cells",
-       "ar": "صفار الخضاب مع كريات حمراء"
-      },
-      {
        "en": "Normal opening pressure and no cells",
        "ar": "ضغط فتح طبيعي وبلا خلايا"
+      },
+      {
+       "en": "Positive cryptococcal antigen with high opening pressure",
+       "ar": "مستضد المستخفيات موجب مع ضغط فتح مرتفع"
+      },
+      {
+       "en": "Xanthochromia with red cells",
+       "ar": "صفار الخضاب مع كريات حمراء"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Cryptococcal meningitis typically has high opening pressure, lymphocytic pleocytosis, raised protein, low glucose and a positive cryptococcal antigen; opening pressure above 25 cmH2O requires therapeutic lumbar puncture.",
       "ar": "التهاب السحايا بالمستخفيات عادةً ضغط فتح مرتفع وكثرة لمفاوية وبروتين مرتفع وغلوكوز منخفض ومستضد موجب؛ والضغط فوق 25 سم ماء يستدعي بزلاً قطنياً علاجياً."
@@ -12615,23 +12615,23 @@
      },
      "options": [
       {
-       "en": "Liposomal amphotericin B plus flucytosine for 2 weeks",
-       "ar": "أمفوتيريسين B الشحمي مع فلوستوزين أسبوعين"
-      },
-      {
        "en": "Fluconazole alone for 2 weeks",
        "ar": "فلوكونازول وحده أسبوعين"
       },
       {
-       "en": "Caspofungin monotherapy",
-       "ar": "كاسبوفنجين وحده"
+       "en": "Liposomal amphotericin B plus flucytosine for 2 weeks",
+       "ar": "أمفوتيريسين B الشحمي مع فلوستوزين أسبوعين"
       },
       {
        "en": "Oral itraconazole",
        "ar": "إيتراكونازول فموي"
+      },
+      {
+       "en": "Caspofungin monotherapy",
+       "ar": "كاسبوفنجين وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Induction with amphotericin B plus flucytosine for 2 weeks clears yeast faster and reduces mortality compared with fluconazole alone; consolidation follows with fluconazole.",
       "ar": "التحريض بأمفوتيريسين B مع فلوستوزين أسبوعين يصفّي الخمائر أسرع ويقلّل الوفيات مقارنةً بالفلوكونازول وحده؛ ويتبعه التثبيت بالفلوكونازول."
@@ -12644,23 +12644,23 @@
      },
      "options": [
       {
-       "en": "4–6 weeks after starting antifungal therapy",
-       "ar": "بعد 4–6 أسابيع من بدء مضادات الفطريات"
+       "en": "Never",
+       "ar": "أبداً"
       },
       {
-       "en": "Same day as the diagnosis",
-       "ar": "في نفس يوم التشخيص"
+       "en": "4–6 weeks after starting antifungal therapy",
+       "ar": "بعد 4–6 أسابيع من بدء مضادات الفطريات"
       },
       {
        "en": "After 6 months of maintenance",
        "ar": "بعد 6 أشهر من الصيانة"
       },
       {
-       "en": "Never",
-       "ar": "أبداً"
+       "en": "Same day as the diagnosis",
+       "ar": "في نفس يوم التشخيص"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Early ART increases the risk of severe IRIS and mortality; guidelines recommend starting ART 4–6 weeks after diagnosis in patients without severe IRIS, with careful monitoring.",
       "ar": "البدء المبكر يزيد خطر IRIS الشديد والوفيات؛ توصي الإرشادات بالبدء بعد 4–6 أسابيع من التشخيص عند من لا يعانون IRIS شديداً مع مراقبة دقيقة."
@@ -12919,8 +12919,8 @@
      },
      "options": [
       {
-       "en": "Empiric pyrimethamine plus sulfadiazine plus folinic acid and repeat imaging in 2 weeks",
-       "ar": "بيريميثامين وسلفاديازين وحمض الفولينيك تجريبياً مع إعادة التصوير بعد أسبوعين"
+       "en": "No treatment, observe only",
+       "ar": "بلا علاج، مراقبة فقط"
       },
       {
        "en": "Immediate brain biopsy in all patients",
@@ -12931,11 +12931,11 @@
        "ar": "سيفترياكسون أسبوعين"
       },
       {
-       "en": "No treatment, observe only",
-       "ar": "بلا علاج، مراقبة فقط"
+       "en": "Empiric pyrimethamine plus sulfadiazine plus folinic acid and repeat imaging in 2 weeks",
+       "ar": "بيريميثامين وسلفاديازين وحمض الفولينيك تجريبياً مع إعادة التصوير بعد أسبوعين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Multiple ring-enhancing lesions with positive IgG in advanced HIV are treated empirically for toxoplasmosis; clinical and radiological response within 2 weeks confirms it, and biopsy is reserved for atypical or non-responding cases.",
       "ar": "الآفات المتعددة بحلقة مع IgG موجب في HIV المتقدّم تعالج تجريبياً للمقوسة؛ والاستجابة السريرية والشعاعية خلال أسبوعين تؤكّدها والخزعة محفوظة للحالات غير النمطية أو غير المستجيبة."
@@ -12948,10 +12948,6 @@
      },
      "options": [
       {
-       "en": "Pyrimethamine plus sulfadiazine plus folinic acid",
-       "ar": "بيريميثامين مع سلفاديازين وحمض الفولينيك"
-      },
-      {
        "en": "Metronidazole alone",
        "ar": "ميترونيدازول وحده"
       },
@@ -12960,11 +12956,15 @@
        "ar": "دوكسيسيكلين 7 أيام"
       },
       {
+       "en": "Pyrimethamine plus sulfadiazine plus folinic acid",
+       "ar": "بيريميثامين مع سلفاديازين وحمض الفولينيك"
+      },
+      {
        "en": "Albendazole single dose",
        "ar": "ألبيندازول جرعة واحدة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "After the first trimester, pyrimethamine plus sulfadiazine with folinic acid is used to treat maternal and fetal infection; spiramycin is preferred before 18 weeks because pyrimethamine is teratogenic in early pregnancy.",
       "ar": "بعد الثلث الأول يُستخدم البيريميثامين مع السلفاديازين وحمض الفولينيك لعلاج عدوى الأم والجنين؛ والسبيرامايسين مفضّل قبل 18 أسبوعاً لأن البيريميثامين ماسخ في بداية الحمل."
@@ -12977,23 +12977,23 @@
      },
      "options": [
       {
-       "en": "Solitary large periventricular lesion with restricted diffusion and high FDG uptake",
-       "ar": "آفة كبيرة وحيدة حول البطين مع انتشار محدود وامتصاص FDG عالٍ"
+       "en": "Diffuse intracranial calcifications",
+       "ar": "تكلّسات قحفية منتشرة"
       },
       {
        "en": "Multiple small basal ganglia ring-enhancing lesions",
        "ar": "آفات متعددة صغيرة بحلقة في النوى القاعدية"
       },
       {
-       "en": "Diffuse intracranial calcifications",
-       "ar": "تكلّسات قحفية منتشرة"
+       "en": "Solitary large periventricular lesion with restricted diffusion and high FDG uptake",
+       "ar": "آفة كبيرة وحيدة حول البطين مع انتشار محدود وامتصاص FDG عالٍ"
       },
       {
        "en": "Normal MRI with positive toxoplasma IgG",
        "ar": "MRI طبيعي مع IgG موجب للمقوسة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Lymphoma is usually a solitary or few large periventricular or corpus callosum lesions with restricted diffusion, high FDG uptake and EBV positivity in CSF, and it does not respond to anti-toxoplasma therapy.",
       "ar": "اللمفوما عادةً آفة وحيدة أو قليلة كبيرة حول البطينات أو في الجسم الثفني بانتشار محدود وامتصاص FDG عالٍ وإيجابية EBV في السائل ولا تستجيب لعلاج المقوسة."
@@ -13252,10 +13252,6 @@
      },
      "options": [
       {
-       "en": "Metronidazole followed by a luminal amoebicide",
-       "ar": "ميترونيدازول يتبعه مبيد أميبي لمعي"
-      },
-      {
        "en": "Oral vancomycin",
        "ar": "فانكومايسين فموي"
       },
@@ -13264,11 +13260,15 @@
        "ar": "ألبيندازول وحده"
       },
       {
+       "en": "Metronidazole followed by a luminal amoebicide",
+       "ar": "ميترونيدازول يتبعه مبيد أميبي لمعي"
+      },
+      {
        "en": "Surgical resection in all cases",
        "ar": "استئصال جراحي في كل الحالات"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Metronidazole clears the liver trophozoites, and a luminal agent (paromomycin or diloxanide) eradicates cysts to prevent relapse; drainage is added for large or complicated abscesses.",
       "ar": "يصفّي الميترونيدازول متحرّكات الكبد ويقضي المبيد اللمعي (الباروموميسين أو الديلوكسانيد) على الأكياس لمنع النكس؛ ويضاف التصريف للخراجات الكبيرة أو المعقّدة."
@@ -13281,12 +13281,12 @@
      },
      "options": [
       {
-       "en": "Sterile thick reddish-brown fluid with trophozoites at the wall",
-       "ar": "سائل ثخين بني محمر معقّم مع متحركات على الحائط"
-      },
-      {
        "en": "Foul-smelling yellow pus with Gram-negative rods",
        "ar": "قيح أصفر كريه الرائحة بعصيات سالبة الغرام"
+      },
+      {
+       "en": "Sterile thick reddish-brown fluid with trophozoites at the wall",
+       "ar": "سائل ثخين بني محمر معقّم مع متحركات على الحائط"
       },
       {
        "en": "Clear straw-coloured fluid with hydatid sand",
@@ -13297,7 +13297,7 @@
        "ar": "دم طازج بخلايا خبيثة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Amoebic abscess fluid is described as anchovy paste — sterile, thick and reddish-brown — because trophozoites are at the wall rather than free in the centre; bacterial culture is usually negative.",
       "ar": "سائل الخراج الأميبي يُوصف بمعجون الأنشوجة — معقّم وثخين وبني محمر — لأن المتحرّكات على الحائط لا حرة في المركز؛ والزرع البكتيري عادةً سلبي."
@@ -13310,6 +13310,10 @@
      },
      "options": [
       {
+       "en": "Right anterior lobe",
+       "ar": "الفص الأمامي الأيمن"
+      },
+      {
        "en": "Left lobe near the diaphragm",
        "ar": "الفص الأيسر قرب الحجاب"
       },
@@ -13320,13 +13324,9 @@
       {
        "en": "Caudate lobe",
        "ar": "الفص المذنّب"
-      },
-      {
-       "en": "Right anterior lobe",
-       "ar": "الفص الأمامي الأيمن"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Left-lobe abscesses lie adjacent to the diaphragm and pericardium and carry a risk of pericardial rupture and tamponade, so they need early drainage.",
       "ar": "خراجات الفص الأيسر مجاورة للحجاب والتامور وتحمل خطر الانفتاح والتامور المضغوط لذا تحتاج تصريفاً مبكراً."
@@ -13585,10 +13585,6 @@
      },
      "options": [
       {
-       "en": "Stool antigen immunoassay or PCR",
-       "ar": "مقايسة مستضد البراز أو PCR"
-      },
-      {
        "en": "Stool culture on blood agar",
        "ar": "زرع البراز على أغار الدم"
       },
@@ -13597,11 +13593,15 @@
        "ar": "أميلاز المصل"
       },
       {
+       "en": "Stool antigen immunoassay or PCR",
+       "ar": "مقايسة مستضد البراز أو PCR"
+      },
+      {
        "en": "Abdominal radiograph",
        "ar": "صورة بسيطة للبطن"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Giardia is not cultured routinely; stool antigen and PCR are more sensitive than microscopy because cyst excretion is intermittent, and duodenal aspirate or biopsy is reserved for persistent negative tests with high suspicion.",
       "ar": "الجيارديا لا تُزرع روتينياً؛ ومستضد البراز وPCR أكثر حساسية من المجهر لأن طرح الأكياس متقطع، والشفط أو الخزعة الاثناعشرية محفوظان لسلبية الفحوص المستمرة مع شك عالٍ."
@@ -13614,23 +13614,23 @@
      },
      "options": [
       {
-       "en": "Brush-border injury and malabsorption without mucosal invasion",
-       "ar": "إصابة الحافة الفرشاتية وسوء الامتصاص بلا غزو للمخاطية"
-      },
-      {
        "en": "Invasion of the colonic mucosa with bloody dysentery",
        "ar": "غزو مخاطية القولون مع زحار دموي"
       },
       {
-       "en": "Exotoxin-mediated secretory diarrhoea",
-       "ar": "إسهال إفرازي بذيفان"
+       "en": "Brush-border injury and malabsorption without mucosal invasion",
+       "ar": "إصابة الحافة الفرشاتية وسوء الامتصاص بلا غزو للمخاطية"
       },
       {
        "en": "Bile duct obstruction",
        "ar": "انسداد القناة الصفراوية"
+      },
+      {
+       "en": "Exotoxin-mediated secretory diarrhoea",
+       "ar": "إسهال إفرازي بذيفان"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Trophozoites adhere to enterocytes without invading, causing villous blunting, disaccharidase deficiency and malabsorption; dysentery points to amoebiasis or invasive bacteria.",
       "ar": "تلتصق المتحرّكات بالخلايا المعوية دون غزو فتحدث تسطّح الزغابات ونقص إنزيمات السكريات وسوء الامتصاص؛ والزحار يوجّه إلى الأميبا أو البكتيريا الغازية."
@@ -13643,23 +13643,23 @@
      },
      "options": [
       {
-       "en": "Paromomycin",
-       "ar": "باروموميسين"
-      },
-      {
-       "en": "Tinidazole single dose",
-       "ar": "تينيدازول جرعة واحدة"
+       "en": "Nitazoxanide high dose",
+       "ar": "نيتازوكسانيد عالي الجرعة"
       },
       {
        "en": "Metronidazole high dose in the first trimester",
        "ar": "ميترونيدازول عالي الجرعة في الثلث الأول"
       },
       {
-       "en": "Nitazoxanide high dose",
-       "ar": "نيتازوكسانيد عالي الجرعة"
+       "en": "Paromomycin",
+       "ar": "باروموميسين"
+      },
+      {
+       "en": "Tinidazole single dose",
+       "ar": "تينيدازول جرعة واحدة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Paromomycin is poorly absorbed and preferred in pregnancy when treatment is necessary; metronidazole is avoided in the first trimester and other agents have limited safety data.",
       "ar": "الباروموميسين قليل الامتصاص ويفضّل في الحمل عند ضرورة العلاج؛ ويُتجنّب الميترونيدازول في الثلث الأول وبقية الأدوية بيانات سلامتها محدودة."
@@ -13918,23 +13918,23 @@
      },
      "options": [
       {
-       "en": "Schistosoma haematobium",
-       "ar": "Schistosoma haematobium"
+       "en": "Giardia duodenalis",
+       "ar": "Giardia duodenalis"
       },
       {
        "en": "Schistosoma mansoni",
        "ar": "Schistosoma mansoni"
       },
       {
-       "en": "Ascaris lumbricoides",
-       "ar": "Ascaris lumbricoides"
+       "en": "Schistosoma haematobium",
+       "ar": "Schistosoma haematobium"
       },
       {
-       "en": "Giardia duodenalis",
-       "ar": "Giardia duodenalis"
+       "en": "Ascaris lumbricoides",
+       "ar": "Ascaris lumbricoides"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "S. haematobium adults live in the vesical plexus and eggs in the bladder wall cause haematuria, calcification and squamous cell carcinoma; S. mansoni causes intestinal and hepatic disease.",
       "ar": "ديدان S. haematobium البالغة تعيش في الضفيرة المثانية وبيضها في جدار المثانة يسبّب بيلة دموية وتكلّساً وسرطان خلايا حرشفية؛ والمنسونية تسبّب المرض المعوي والكبدي."
@@ -13947,8 +13947,8 @@
      },
      "options": [
       {
-       "en": "Praziquantel 40 mg/kg single dose",
-       "ar": "برازيكوانتيل 40 ملغ/كغ جرعة واحدة"
+       "en": "Ivermectin single dose",
+       "ar": "إيفرمكتين جرعة واحدة"
       },
       {
        "en": "Metronidazole for 10 days",
@@ -13959,11 +13959,11 @@
        "ar": "ألبيندازول جرعة واحدة"
       },
       {
-       "en": "Ivermectin single dose",
-       "ar": "إيفرمكتين جرعة واحدة"
+       "en": "Praziquantel 40 mg/kg single dose",
+       "ar": "برازيكوانتيل 40 ملغ/كغ جرعة واحدة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Praziquantel 40 mg/kg single dose is effective for S. mansoni and S. haematobium, while S. japonicum needs 60 mg/kg divided over one day.",
       "ar": "برازيكوانتيل 40 ملغ/كغ جرعة واحدة فعّال للمنسونية والدموية بينما اليابانية تحتاج 60 ملغ/كغ مقسّمة على يوم واحد."
@@ -13980,12 +13980,12 @@
        "ar": "تليّف حول بابي من الأورام الحبيبية للبيض (تليّف Symmers)"
       },
       {
-       "en": "Hepatocellular carcinoma",
-       "ar": "سرطان الخلايا الكبدية"
-      },
-      {
        "en": "Biliary obstruction by adult worms",
        "ar": "انسداد صفراوي بالديدان البالغة"
+      },
+      {
+       "en": "Hepatocellular carcinoma",
+       "ar": "سرطان الخلايا الكبدية"
       },
       {
        "en": "Hepatic vein thrombosis",
@@ -14251,23 +14251,23 @@
      },
      "options": [
       {
-       "en": "Liver",
-       "ar": "الكبد"
-      },
-      {
-       "en": "Brain",
-       "ar": "الدماغ"
-      },
-      {
        "en": "Spleen",
        "ar": "الطحال"
       },
       {
        "en": "Bone",
        "ar": "العظم"
+      },
+      {
+       "en": "Liver",
+       "ar": "الكبد"
+      },
+      {
+       "en": "Brain",
+       "ar": "الدماغ"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Oncospheres are carried by portal blood and trapped first in the liver (about 70%), then lungs (about 20%); brain, bone and spleen are rare sites.",
       "ar": "تُحمل الأجنة بالدم البابي وتحتجز أولاً في الكبد (نحو 70%) ثم الرئتين (نحو 20%)؛ والدماغ والعظم والطحال مواقع نادرة."
@@ -14280,12 +14280,12 @@
      },
      "options": [
       {
-       "en": "PAIR with albendazole cover",
-       "ar": "PAIR مع تغطية ألبيندازول"
-      },
-      {
        "en": "Blind needle aspiration in clinic",
        "ar": "شفط أعمى بالإبرة في العيادة"
+      },
+      {
+       "en": "PAIR with albendazole cover",
+       "ar": "PAIR مع تغطية ألبيندازول"
       },
       {
        "en": "Observation without treatment",
@@ -14296,7 +14296,7 @@
        "ar": "برازيكوانتيل فموي وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "PAIR under ultrasound guidance with albendazole cover is first-line for CE1/CE2 cysts over 5 cm without biliary communication; blind aspiration risks anaphylaxis and seeding, and praziquantel is not the treatment.",
       "ar": "PAIR بتوجيه الإيكو مع تغطية ألبيندازول خط أول لأكياس CE1/CE2 فوق 5 سم بلا اتصال صفراوي؛ والشفط الأعمى يعرّض للحساسية المفرطة والبذر والبرازيكوانتيل ليس العلاج."
@@ -14309,23 +14309,23 @@
      },
      "options": [
       {
-       "en": "Jaundice, biliary colic and cholangitis",
-       "ar": "يرقان ومغص صفراوي والتهاب قنوات"
+       "en": "Isolated peripheral eosinophilia",
+       "ar": "حمضات طرفية معزولة"
       },
       {
        "en": "Painless haematuria",
        "ar": "بيلة دموية غير مؤلمة"
       },
       {
-       "en": "Purulent sputum with acid-fast bacilli",
-       "ar": "بلغم قيحي بعصيات مقاومة للحامض"
+       "en": "Jaundice, biliary colic and cholangitis",
+       "ar": "يرقان ومغص صفراوي والتهاب قنوات"
       },
       {
-       "en": "Isolated peripheral eosinophilia",
-       "ar": "حمضات طرفية معزولة"
+       "en": "Purulent sputum with acid-fast bacilli",
+       "ar": "بلغم قيحي بعصيات مقاومة للحامض"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Biliary rupture causes jaundice, colic and cholangitis from membranes and daughter cysts obstructing the ducts; it needs ERCP or surgical management and careful scolicidal use.",
       "ar": "الانفتاح الصفراوي يسبّب يرقاناً ومغصاً والتهاب قنوات من انسداد القنوات بالأغشية والأكياس البنات؛ ويحتاج ERCP أو جراحة واستخداماً حذراً للمبيدات الرؤوسية."
@@ -14592,12 +14592,12 @@
        "ar": "بزل قطني فوري"
       },
       {
-       "en": "Send blood to the routine laboratory without notification",
-       "ar": "إرسال الدم للمختبر الروتيني بلا إبلاغ"
-      },
-      {
        "en": "Discharge with oral antibiotics",
        "ar": "تخريج بمضادات حيوية فموية"
+      },
+      {
+       "en": "Send blood to the routine laboratory without notification",
+       "ar": "إرسال الدم للمختبر الروتيني بلا إبلاغ"
       }
      ],
      "answer": 0,
@@ -14613,6 +14613,10 @@
      },
      "options": [
       {
+       "en": "Ebola virus",
+       "ar": "فيروس إيبولا"
+      },
+      {
        "en": "Crimean-Congo haemorrhagic fever virus",
        "ar": "فيروس حمّى القرم-الكونغو النزفية"
       },
@@ -14621,15 +14625,11 @@
        "ar": "فيروس لاسا"
       },
       {
-       "en": "Ebola virus",
-       "ar": "فيروس إيبولا"
-      },
-      {
        "en": "Dengue virus",
        "ar": "فيروس الضنك"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "CCHF is transmitted by Hyalomma tick bites and contact with blood or tissues of viraemic livestock; Ebola and Lassa spread mainly by body fluids and rodent excreta respectively.",
       "ar": "تنتقل حمّى القرم بلدغ قراد Hyalomma وملامسة دم أو أنسجة المواشي الفيروسية؛ وإيبولا ولاسا تنتشران أساساً بسوائل الجسم وفضلات القوارض على التوالي."
@@ -14646,16 +14646,16 @@
        "ar": "نقص كريات بيض ونقص صفيحات وارتفاع ناقلات الأمين مع اعتلال تخثّر"
       },
       {
-       "en": "Marked neutrophilia with normal platelets",
-       "ar": "زيادة عدلات واضحة مع صفيحات طبيعية"
+       "en": "Polycythaemia with low LDH",
+       "ar": "كثرة حمر مع LDH منخفض"
       },
       {
        "en": "Isolated hypercalcaemia",
        "ar": "فرط كالسيوم معزول"
       },
       {
-       "en": "Polycythaemia with low LDH",
-       "ar": "كثرة حمر مع LDH منخفض"
+       "en": "Marked neutrophilia with normal platelets",
+       "ar": "زيادة عدلات واضحة مع صفيحات طبيعية"
       }
      ],
      "answer": 0,
@@ -14917,10 +14917,6 @@
      },
      "options": [
       {
-       "en": "Within 24 hours of rash onset in adults and high-risk groups",
-       "ar": "خلال 24 ساعة من بدء الطفح عند البالغين والفئات عالية الخطورة"
-      },
-      {
        "en": "Only after 1 week of rash",
        "ar": "فقط بعد أسبوع من الطفح"
       },
@@ -14929,11 +14925,15 @@
        "ar": "فقط إذا تجاوزت الحمّى 40°م"
       },
       {
+       "en": "Within 24 hours of rash onset in adults and high-risk groups",
+       "ar": "خلال 24 ساعة من بدء الطفح عند البالغين والفئات عالية الخطورة"
+      },
+      {
        "en": "Never in adults",
        "ar": "أبداً عند البالغين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Adults, adolescents over 12, pregnant women and those with chronic disease or immunosuppression benefit from oral aciclovir if started within 24 hours of rash; later use is reserved for complications.",
       "ar": "يستفيد البالغون والمراهقون فوق 12 والحوامل وذوو الأمراض المزمنة أو نقص المناعة من الأسيكلوفير الفموي إن بدأ خلال 24 ساعة من الطفح؛ ويُحفظ الاستخدام المتأخر للمضاعفات."
@@ -14946,23 +14946,23 @@
      },
      "options": [
       {
-       "en": "Corneal ulceration and visual loss",
-       "ar": "تقرّح القرنية وفقد الرؤية"
+       "en": "Orchitis",
+       "ar": "التهاب الخصية"
       },
       {
        "en": "Sensorineural hearing loss",
        "ar": "فقد سمع حس عصبي"
       },
       {
-       "en": "Facial nerve palsy",
-       "ar": "شلل العصب الوجهي"
+       "en": "Corneal ulceration and visual loss",
+       "ar": "تقرّح القرنية وفقد الرؤية"
       },
       {
-       "en": "Orchitis",
-       "ar": "التهاب الخصية"
+       "en": "Facial nerve palsy",
+       "ar": "شلل العصب الوجهي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Ophthalmic zoster involves the ophthalmic division of the trigeminal nerve and can cause keratitis, corneal ulceration, uveitis and permanent visual loss; Ramsay Hunt causes facial palsy and hearing loss.",
       "ar": "الهربس العيني يصيب الفرع العيني من العصب الثلاثي التوائم وقد يسبّب التهاب قرنية وتقرّحاً والتهاب عنبية وفقد رؤية دائم؛ ومتلازمة Ramsay Hunt تسبّب شلل وجهي وفقد سمع."
@@ -14975,23 +14975,23 @@
      },
      "options": [
       {
-       "en": "Recombinant adjuvanted zoster vaccine",
-       "ar": "لقاح النطاقي المؤتلف المساعد"
-      },
-      {
        "en": "Oral aciclovir prophylaxis",
        "ar": "أسيكلوفير فموي وقائياً"
       },
       {
-       "en": "Long-term antibiotics",
-       "ar": "مضادات حيوية طويلة الأمد"
-      },
-      {
        "en": "Varicella immune globulin",
        "ar": "غلوبولين المناعة للحماق"
+      },
+      {
+       "en": "Recombinant adjuvanted zoster vaccine",
+       "ar": "لقاح النطاقي المؤتلف المساعد"
+      },
+      {
+       "en": "Long-term antibiotics",
+       "ar": "مضادات حيوية طويلة الأمد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "The recombinant adjuvanted zoster vaccine prevents shingles and postherpetic neuralgia in adults over 50 and immunocompromised adults; antiviral prophylaxis is not practical, and VZIG is for post-exposure prophylaxis in high-risk contacts.",
       "ar": "لقاح النطاقي المؤتلف المساعد يمنع النطاقي وألم الأعصاب بعد الهربس عند البالغين فوق 50 وناقصي المناعة؛ والوقاية الفموية بالمضادات الفيروسية غير عملية وVZIG للحالات المخالطة عالية الخطورة."
@@ -15250,23 +15250,23 @@
      },
      "options": [
       {
-       "en": "Koplik spots on the buccal mucosa",
-       "ar": "نقاط Koplik على المخاطية الشدقية"
+       "en": "Geographic tongue",
+       "ar": "لسان جغرافي"
       },
       {
        "en": "Strawberry tongue",
        "ar": "لسان الفراولة"
       },
       {
-       "en": "Palatal petechiae only",
-       "ar": "حبرات حنكية فقط"
+       "en": "Koplik spots on the buccal mucosa",
+       "ar": "نقاط Koplik على المخاطية الشدقية"
       },
       {
-       "en": "Geographic tongue",
-       "ar": "لسان جغرافي"
+       "en": "Palatal petechiae only",
+       "ar": "حبرات حنكية فقط"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Koplik spots are small white-gray specks on an erythematous buccal mucosa that appear 1–2 days before the rash and are pathognomonic; strawberry tongue suggests scarlet fever or Kawasaki disease.",
       "ar": "نقاط Koplik بقع بيضاء رمادية صغيرة على مخاطية شدقية حمامية تظهر 1–2 يوم قبل الطفح وهي مميزة للمرض؛ ولسان الفراولة يوحي بالحمّى القرمزية أو داء كاواساكي."
@@ -15279,23 +15279,23 @@
      },
      "options": [
       {
-       "en": "Two doses 24 hours apart according to age",
-       "ar": "جرعتان بفارق 24 ساعة حسب العمر"
-      },
-      {
-       "en": "A single dose only if the child is blind",
-       "ar": "جرعة واحدة فقط إذا كان الطفل أعمى"
-      },
-      {
        "en": "No vitamin A is needed",
        "ar": "لا حاجة لفيتامين A"
       },
       {
        "en": "Daily high dose for 6 months",
        "ar": "جرعة عالية يومياً 6 أشهر"
+      },
+      {
+       "en": "A single dose only if the child is blind",
+       "ar": "جرعة واحدة فقط إذا كان الطفل أعمى"
+      },
+      {
+       "en": "Two doses 24 hours apart according to age",
+       "ar": "جرعتان بفارق 24 ساعة حسب العمر"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "WHO recommends two age-appropriate doses of vitamin A 24 hours apart in measles to reduce mortality and prevent blindness; it is safe and effective in children.",
       "ar": "توصي WHO بجرعتين من فيتامين A مناسبتين للعمر بفارق 24 ساعة في الحصبة لتقليل الوفيات ومنع العمى؛ وهو آمن وفعّال عند الأطفال."
@@ -15308,23 +15308,23 @@
      },
      "options": [
       {
-       "en": "Give rubella vaccine immediately",
-       "ar": "أعطِ لقاح الحصبة الألمانية فوراً"
-      },
-      {
        "en": "Check IgM/IgG and arrange counseling and fetal monitoring; vaccine is contraindicated in pregnancy",
        "ar": "افحص IgM/IgG ورتّب المشورة ومتابعة الجنين؛ اللقاح ممنوع في الحمل"
+      },
+      {
+       "en": "No action is needed",
+       "ar": "لا حاجة لأي إجراء"
       },
       {
        "en": "Give aspirin and observe",
        "ar": "أعطِ أسبرين وراقب"
       },
       {
-       "en": "No action is needed",
-       "ar": "لا حاجة لأي إجراء"
+       "en": "Give rubella vaccine immediately",
+       "ar": "أعطِ لقاح الحصبة الألمانية فوراً"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Rubella vaccine is live and contraindicated in pregnancy; management is serological assessment, counseling about congenital rubella syndrome risk, fetal monitoring and postnatal vaccination of susceptible women.",
       "ar": "لقاح الحصبة الألمانية حيّ وممنوع في الحمل؛ التدبير تقييم مصلي ومشورة حول خطر المتلازمة الخلقية ومتابعة الجنين وتلقيح النساء المعرّضات بعد الولادة."

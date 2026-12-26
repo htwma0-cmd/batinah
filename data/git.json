@@ -326,16 +326,16 @@
      },
      "options": [
       {
-       "en": "Heartburn after fatty meals",
-       "ar": "حرقة بعد الوجبات الدسمة"
+       "en": "Sour regurgitation when lying down",
+       "ar": "قلس حمضي عند الاستلقاء"
       },
       {
        "en": "Progressive dysphagia with weight loss",
        "ar": "عسر بلع متزايد مع نقص الوزن"
       },
       {
-       "en": "Sour regurgitation when lying down",
-       "ar": "قلس حمضي عند الاستلقاء"
+       "en": "Heartburn after fatty meals",
+       "ar": "حرقة بعد الوجبات الدسمة"
       },
       {
        "en": "Relief with antacids",
@@ -355,10 +355,6 @@
      },
      "options": [
       {
-       "en": "Definitely physiological",
-       "ar": "طبيعي يقيناً"
-      },
-      {
        "en": "Inconclusive, repeat the study",
        "ar": "غير حاسم، أعِد الفحص"
       },
@@ -367,11 +363,15 @@
        "ar": "ارتجاع حمضي مرضي يقيناً"
       },
       {
+       "en": "Definitely physiological",
+       "ar": "طبيعي يقيناً"
+      },
+      {
        "en": "Diagnostic of achalasia",
        "ar": "تشخيص لا-ارتخائية"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "By Lyon Consensus 2.0 an acid exposure time above 6% is definitely pathological; below 4% is normal and 4–6% is inconclusive.",
       "ar": "بحسب إجماع ليون 2.0، زمن التعرّض للحمض فوق 6% مرضي يقيناً، وتحت 4% طبيعي، و4–6% غير حاسم."
@@ -384,8 +384,8 @@
      },
      "options": [
       {
-       "en": "At bedtime",
-       "ar": "عند النوم"
+       "en": "Only when symptoms occur",
+       "ar": "فقط عند حدوث الأعراض"
       },
       {
        "en": "With the evening meal",
@@ -396,8 +396,8 @@
        "ar": "30–60 دقيقة قبل الفطور"
       },
       {
-       "en": "Only when symptoms occur",
-       "ar": "فقط عند حدوث الأعراض"
+       "en": "At bedtime",
+       "ar": "عند النوم"
       }
      ],
      "answer": 2,
@@ -413,12 +413,12 @@
      },
      "options": [
       {
-       "en": "Erosion covered with exudate",
-       "ar": "تآكل مغطى بالإفراز"
-      },
-      {
        "en": "Columnar-lined segment above the gastro-oesophageal junction with intestinal metaplasia on biopsy",
        "ar": "قطعة مبطّنة بخلايا عمودية فوق الوصل المعدي المريئي مع حؤول معوي في الخزعة"
+      },
+      {
+       "en": "Erosion covered with exudate",
+       "ar": "تآكل مغطى بالإفراز"
       },
       {
        "en": "Dilated rings in the mid-oesophagus",
@@ -429,7 +429,7 @@
        "ar": "تضيّق في أسفل المريء"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Barrett's requires endoscopic columnar lining (recorded as Prague C and M) confirmed histologically by intestinal metaplasia with goblet cells.",
       "ar": "باريت يتطلّب بطانة عمودية بالتنظير (تُسجّل بتصنيف براغ C وM) مع تأكيد نسيجي بحؤول معوي بخلايا كأسية."
@@ -749,20 +749,20 @@
      },
      "options": [
       {
-       "en": "They never need biopsy if H. pylori is positive",
-       "ar": "لا تحتاج خزعة إن كانت الملوية موجبة"
+       "en": "They are more common than duodenal ulcers",
+       "ar": "أشيع من قرحة الاثنا عشر"
       },
       {
        "en": "Every gastric ulcer should be biopsied and healing confirmed by repeat endoscopy",
        "ar": "كل قرحة معدة تُخزع ويُؤكّد شفاؤها بتنظير متابعة"
       },
       {
-       "en": "They are more common than duodenal ulcers",
-       "ar": "أشيع من قرحة الاثنا عشر"
-      },
-      {
        "en": "They are always caused by NSAIDs",
        "ar": "سببها دائماً مضادات الالتهاب"
+      },
+      {
+       "en": "They never need biopsy if H. pylori is positive",
+       "ar": "لا تحتاج خزعة إن كانت الملوية موجبة"
       }
      ],
      "answer": 1,
@@ -786,15 +786,15 @@
        "ar": "بعد أسبوع من المضاد الحيوي مع استمرار مثبط البروتون"
       },
       {
-       "en": "At least 4 weeks after antibiotics and 2 weeks after stopping PPI",
-       "ar": "بعد 4 أسابيع على الأقل من المضاد الحيوي وأسبوعين من إيقاف مثبط البروتون"
-      },
-      {
        "en": "No confirmation is needed",
        "ar": "لا حاجة لتأكيد"
+      },
+      {
+       "en": "At least 4 weeks after antibiotics and 2 weeks after stopping PPI",
+       "ar": "بعد 4 أسابيع على الأقل من المضاد الحيوي وأسبوعين من إيقاف مثبط البروتون"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Premature testing gives false negatives: antibiotics suppress the organism for up to 4 weeks and PPIs for 2 weeks, so wait before the urea breath test or stool antigen.",
       "ar": "الفحص المبكر يعطي نتائج سلبية كاذبة: المضادات الحيوية تكبح الجرثومة حتى 4 أسابيع ومثبطات البروتون أسبوعين، فانتظر قبل اختبار النفس أو مستضد البراز."
@@ -807,23 +807,23 @@
      },
      "options": [
       {
-       "en": "Conservative management with PPI only",
-       "ar": "علاج تحفظي بمثبط البروتون فقط"
+       "en": "Endoscopic clipping",
+       "ar": "دبابيس بالتنظير"
       },
       {
-       "en": "Resuscitation, antibiotics and surgical omental patch repair",
-       "ar": "إنعاش ومضادات حيوية ورقعة جراحية بالخزام"
+       "en": "Conservative management with PPI only",
+       "ar": "علاج تحفظي بمثبط البروتون فقط"
       },
       {
        "en": "Immediate total gastrectomy",
        "ar": "استئصال معدة كامل فوري"
       },
       {
-       "en": "Endoscopic clipping",
-       "ar": "دبابيس بالتنظير"
+       "en": "Resuscitation, antibiotics and surgical omental patch repair",
+       "ar": "إنعاش ومضادات حيوية ورقعة جراحية بالخزام"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Perforation is a surgical emergency: resuscitate, give broad-spectrum antibiotics and cover the defect with an omental (Graham) patch, with H. pylori eradication afterwards.",
       "ar": "الانثقاب طارئ جراحي: إنعاش ومضادات حيوية واسعة الطيف ورقعة بالخزام (غراف) مع إبادة الملوية لاحقاً."
@@ -1153,23 +1153,23 @@
      },
      "options": [
       {
-       "en": "No significant bleeding occurred",
-       "ar": "لم يحدث نزيف مهم"
-      },
-      {
        "en": "Haemodilution has not yet occurred and haemoglobin falls over hours",
        "ar": "التمييع لم يحدث بعد والهيموغلوبين يهبط خلال ساعات"
+      },
+      {
+       "en": "Iron deficiency is masking the loss",
+       "ar": "عوز الحديد يخفي الفقد"
       },
       {
        "en": "Haematemesis is always from swallowed blood",
        "ar": "القيء الدموي دائماً من دم مبلوع"
       },
       {
-       "en": "Iron deficiency is masking the loss",
-       "ar": "عوز الحديد يخفي الفقد"
+       "en": "No significant bleeding occurred",
+       "ar": "لم يحدث نزيف مهم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Plasma volume is restored by transcapillary refill over hours, so early haemoglobin underestimates acute loss; rely on pulse, orthostatic change and clinical signs.",
       "ar": "يُستعاد حجم البلازما بالامتلاء عبر الشعيرات خلال ساعات، لذا يقلّل الهيموغلوبين المبكر من تقدير الفقد الحاد؛ اعتمد على النبض والهبوط الانتصابي والعلامات السريرية."
@@ -1182,6 +1182,10 @@
      },
      "options": [
       {
+       "en": "Vitamin K only",
+       "ar": "فيتامين ك فقط"
+      },
+      {
        "en": "Oral propranolol",
        "ar": "بروبرانولول فموي"
       },
@@ -1192,13 +1196,9 @@
       {
        "en": "IV tranexamic acid",
        "ar": "حمض الترانيكساميك وريدي"
-      },
-      {
-       "en": "Vitamin K only",
-       "ar": "فيتامين ك فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Vasoactive therapy (terlipressin/octreotide) plus prophylactic antibiotics improve control of variceal bleeding and survival and should start before endoscopy; beta-blockers are for secondary prophylaxis.",
       "ar": "العلاج المقبّض للأوعية (تيرليبريسين/أوكتريوتيد) مع المضاد الحيوي الوقائي يحسّن السيطرة على النزيف والبقاء ويبدأ قبل التنظير؛ وحاصرات بيتا للوقاية الثانوية."
@@ -1211,16 +1211,16 @@
      },
      "options": [
       {
-       "en": "Haemoglobin 10–11 g/dL",
-       "ar": "هيموغلوبين 10–11"
+       "en": "Haemoglobin 12 g/dL",
+       "ar": "هيموغلوبين 12"
       },
       {
        "en": "Haemoglobin 7–8 g/dL",
        "ar": "هيموغلوبين 7–8"
       },
       {
-       "en": "Haemoglobin 12 g/dL",
-       "ar": "هيموغلوبين 12"
+       "en": "Haemoglobin 10–11 g/dL",
+       "ar": "هيموغلوبين 10–11"
       },
       {
        "en": "Transfuse only if shock persists",
@@ -1248,12 +1248,12 @@
        "ar": "الربط بالحلقات"
       },
       {
-       "en": "Thermal coagulation",
-       "ar": "الكيّ الحراري"
-      },
-      {
        "en": "Haemostatic powder only",
        "ar": "مسحوق مرقئ فقط"
+      },
+      {
+       "en": "Thermal coagulation",
+       "ar": "الكيّ الحراري"
       }
      ],
      "answer": 1,
@@ -1586,23 +1586,23 @@
      },
      "options": [
       {
-       "en": "≥ 5 mmHg",
-       "ar": "≥ 5 ملم زئبق"
-      },
-      {
        "en": "≥ 10 mmHg",
        "ar": "≥ 10 ملم زئبق"
       },
       {
-       "en": "≥ 20 mmHg",
-       "ar": "≥ 20 ملم زئبق"
-      },
-      {
        "en": "≥ 25 mmHg",
        "ar": "≥ 25 ملم زئبق"
+      },
+      {
+       "en": "≥ 5 mmHg",
+       "ar": "≥ 5 ملم زئبق"
+      },
+      {
+       "en": "≥ 20 mmHg",
+       "ar": "≥ 20 ملم زئبق"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Normal HVPG is 1–5 mmHg; ≥ 10 mmHg defines clinically significant portal hypertension (varices, ascites, decompensation), and ≥ 12 mmHg is the threshold for variceal rupture.",
       "ar": "HVPG الطبيعي 1–5؛ و≥ 10 يعرّف فرط الضغط البابي ذا الأهمية السريرية (دوالي، حبن، تدهور)، و≥ 12 عتبة تمزّق الدوالي."
@@ -1615,12 +1615,12 @@
      },
      "options": [
       {
-       "en": "Terlipressin plus ceftriaxone started before endoscopy",
-       "ar": "تيرليبريسين مع سيفترياكسون قبل التنظير"
-      },
-      {
        "en": "High-dose PPI infusion alone",
        "ar": "تسريب مثبط بروتون بجرعة عالية وحده"
+      },
+      {
+       "en": "Terlipressin plus ceftriaxone started before endoscopy",
+       "ar": "تيرليبريسين مع سيفترياكسون قبل التنظير"
       },
       {
        "en": "Oral propranolol started immediately",
@@ -1631,7 +1631,7 @@
        "ar": "بلازما طازجة لتطبيع INR"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Vasoactive drugs plus prophylactic antibiotics (ceftriaxone) reduce bleeding, rebleeding, SBP and mortality and are started immediately; PPIs do not treat varices and beta-blockers are not acute therapy.",
       "ar": "مقبّضات الأوعية مع المضاد الحيوي الوقائي (سيفترياكسون) تقلّل النزيف وإعادته والالتهاب البريتوني والوفيات وتبدأ فوراً؛ ومثبط البروتون لا يعالج الدوالي وحاصرات بيتا ليست علاجاً حاداً."
@@ -1644,23 +1644,23 @@
      },
      "options": [
       {
-       "en": "Increase beta-blocker dose",
-       "ar": "زيادة جرعة حاصر بيتا"
-      },
-      {
-       "en": "Covered TIPS within 72 hours",
-       "ar": "TIPS مغطّى خلال 72 ساعة"
+       "en": "Vitamin K injection",
+       "ar": "حقن فيتامين ك"
       },
       {
        "en": "Proton pump inhibitor twice daily",
        "ar": "مثبط بروتون مرتين يومياً"
       },
       {
-       "en": "Vitamin K injection",
-       "ar": "حقن فيتامين ك"
+       "en": "Increase beta-blocker dose",
+       "ar": "زيادة جرعة حاصر بيتا"
+      },
+      {
+       "en": "Covered TIPS within 72 hours",
+       "ar": "TIPS مغطّى خلال 72 ساعة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Rescue TIPS is the definitive treatment for refractory variceal bleeding; balloon tamponade or a self-expanding stent bridge the patient until TIPS.",
       "ar": "TIPS الإنقاذي هو العلاج الحاسم لنزيف الدوالي المقاوم؛ والكبس بالبالون أو الدعامة الذاتية التوسّع جسر حتى TIPS."
@@ -1673,20 +1673,20 @@
      },
      "options": [
       {
-       "en": "To treat H. pylori",
-       "ar": "لمعالجة الملوية البوابية"
+       "en": "To prevent hepatic encephalopathy directly",
+       "ar": "لمنع الاعتلال الدماغي الكبدي مباشرة"
       },
       {
        "en": "Because bacterial infection precipitates rebleeding and death in cirrhosis",
        "ar": "لأن العدوى البكتيرية تحرّض إعادة النزيف والوفاة في التشمع"
       },
       {
-       "en": "To prevent hepatic encephalopathy directly",
-       "ar": "لمنع الاعتلال الدماغي الكبدي مباشرة"
-      },
-      {
        "en": "To reduce portal pressure",
        "ar": "لتقليل الضغط البابي"
+      },
+      {
+       "en": "To treat H. pylori",
+       "ar": "لمعالجة الملوية البوابية"
       }
      ],
      "answer": 1,
@@ -2019,23 +2019,23 @@
      },
      "options": [
       {
-       "en": "Serum amylase",
-       "ar": "أميليز المصل"
-      },
-      {
-       "en": "Serum lipase more than 3 times upper limit",
-       "ar": "ليباز المصل أكثر من 3 أضعاف الحد الأعلى"
-      },
-      {
        "en": "Abdominal X-ray",
        "ar": "صورة بطن بسيطة"
       },
       {
        "en": "CRP",
        "ar": "CRP"
+      },
+      {
+       "en": "Serum amylase",
+       "ar": "أميليز المصل"
+      },
+      {
+       "en": "Serum lipase more than 3 times upper limit",
+       "ar": "ليباز المصل أكثر من 3 أضعاف الحد الأعلى"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Lipase is more specific than amylase, remains elevated longer and is the test of choice; diagnosis needs two of three criteria (pain, enzymes, imaging).",
       "ar": "الليباز أكثر نوعية من الأميليز ويبقى مرتفعاً أطول وهو الفحص المفضّل؛ والتشخيص يحتاج اثنين من ثلاثة (ألم، إنزيمات، تصوير)."
@@ -2048,10 +2048,6 @@
      },
      "options": [
       {
-       "en": "Urgent ERCP for suspected cholangitis",
-       "ar": "ERCP عاجل لاشتباه التهاب القنوات الصفراوية"
-      },
-      {
        "en": "Immediate elective cholecystectomy",
        "ar": "استئصال مرارة انتقائي فوري"
       },
@@ -2060,11 +2056,15 @@
        "ar": "بدء تغذية فموية والخروج"
       },
       {
+       "en": "Urgent ERCP for suspected cholangitis",
+       "ar": "ERCP عاجل لاشتباه التهاب القنوات الصفراوية"
+      },
+      {
        "en": "CT at 6 weeks",
        "ar": "تصوير مقطعي بعد 6 أسابيع"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Fever with jaundice and sepsis after gallstone pancreatitis suggests acute cholangitis with duct obstruction, needing urgent ERCP and biliary drainage; cholangitis is the indication regardless of time.",
       "ar": "الحمّى مع اليرقان والإنتان بعد التهاب البنكرياس الصفراوي ترجّح التهاب قنوات حاداً مع انسداد، ويحتاج ERCP وتصريفاً عاجلاً؛ والتهاب القنوات هو المؤشّر بغضّ النظر عن الوقت."
@@ -2077,23 +2077,23 @@
      },
      "options": [
       {
-       "en": "Routinely to all patients with severe pancreatitis",
-       "ar": "روتينياً لكل المرضى الشديد"
-      },
-      {
        "en": "Only for proven or strongly suspected infected necrosis",
        "ar": "فقط للتنخّر المُصاب المؤكّد أو شديد الاشتباه"
       },
       {
-       "en": "For the first 7 days in every patient",
-       "ar": "لأول 7 أيام في كل مريض"
-      },
-      {
        "en": "Never",
        "ar": "أبداً"
+      },
+      {
+       "en": "Routinely to all patients with severe pancreatitis",
+       "ar": "روتينياً لكل المرضى الشديد"
+      },
+      {
+       "en": "For the first 7 days in every patient",
+       "ar": "لأول 7 أيام في كل مريض"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Prophylactic antibiotics do not improve outcome and promote resistance and fungal infection; they are reserved for documented or strongly suspected infected necrosis or cholangitis.",
       "ar": "المضادات الحيوية الوقائية لا تحسّن المآل بل تزيد المقاومة والعدوى الفطرية؛ وتُحفظ للتنخّر المُصاب المؤكّد أو شديد الاشتباه أو التهاب القنوات."
@@ -2106,6 +2106,10 @@
      },
      "options": [
       {
+       "en": "Acute necrotic collection",
+       "ar": "تجمّع متنخّر حاد"
+      },
+      {
        "en": "Acute peripancreatic fluid collection",
        "ar": "تجمّع سائل حول البنكرياس حاد"
       },
@@ -2116,13 +2120,9 @@
       {
        "en": "Walled-off necrosis",
        "ar": "تنخّر مسوّر"
-      },
-      {
-       "en": "Acute necrotic collection",
-       "ar": "تجمّع متنخّر حاد"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "By the Revised Atlanta classification: pseudocyst is encapsulated homogeneous fluid > 4 weeks without necrosis; walled-off necrosis is encapsulated > 4 weeks with necrosis; both acute collections occur < 4 weeks.",
       "ar": "بحسب أتلانتا المعدّلة: الكيسة الكاذبة سائل متجانس محاط بجدار > 4 أسابيع بلا تنخّر؛ والتنخّر المسوّر > 4 أسابيع مع تنخّر؛ والتجمّعان الحادّان < 4 أسابيع."
@@ -2452,23 +2452,23 @@
      },
      "options": [
       {
-       "en": "Serum amylase",
-       "ar": "أميليز المصل"
-      },
-      {
-       "en": "Faecal elastase-1 below 200 µg/g",
-       "ar": "إيلاستاز البراز-1 أقل من 200 ميكروغرام/غ"
-      },
-      {
        "en": "Serum lipase",
        "ar": "ليباز المصل"
       },
       {
        "en": "Abdominal X-ray",
        "ar": "صورة بطن"
+      },
+      {
+       "en": "Serum amylase",
+       "ar": "أميليز المصل"
+      },
+      {
+       "en": "Faecal elastase-1 below 200 µg/g",
+       "ar": "إيلاستاز البراز-1 أقل من 200 ميكروغرام/غ"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Faecal elastase-1 is the practical screening test for exocrine insufficiency (values < 200 indicate insufficiency, < 100 severe); it is low only when > 90% of function is lost.",
       "ar": "إيلاستاز البراز-1 هو فحص المسح العملي للعجز الخارجي (< 200 يعني عجزاً، و< 100 شديد)، ولا ينخفض إلا بعد فقد > 90% من الوظيفة."
@@ -2481,23 +2481,23 @@
      },
      "options": [
       {
-       "en": "Stop smoking and alcohol completely",
-       "ar": "الإقلاع التام عن التدخين والكحول"
-      },
-      {
-       "en": "Take daily aspirin",
-       "ar": "أسبرين يومي"
+       "en": "Low-sodium diet",
+       "ar": "حمية قليلة الصوديوم"
       },
       {
        "en": "Avoid all fat in the diet",
        "ar": "منع كل الدهون"
       },
       {
-       "en": "Low-sodium diet",
-       "ar": "حمية قليلة الصوديوم"
+       "en": "Stop smoking and alcohol completely",
+       "ar": "الإقلاع التام عن التدخين والكحول"
+      },
+      {
+       "en": "Take daily aspirin",
+       "ar": "أسبرين يومي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Smoking and alcohol are the main modifiable drivers of fibrosis progression and cancer risk; complete abstinence slows disease and improves pain.",
       "ar": "التدخين والكحول هما المحرّكان الرئيسان القابلان للتعديل لتقدّم التليّف وخطر السرطان؛ والامتناع التام يبطئ المرض ويحسّن الألم."
@@ -2510,23 +2510,23 @@
      },
      "options": [
       {
-       "en": "Type 1 autoimmune diabetes",
-       "ar": "سكري نوع 1 مناعي"
-      },
-      {
        "en": "Type 3c (pancreatogenic) with loss of insulin and glucagon",
        "ar": "نوع 3c بنكرياسي بفقد الإنسولين والغلوكاغون"
+      },
+      {
+       "en": "Type 2 always",
+       "ar": "نوع 2 دائماً"
       },
       {
        "en": "Gestational diabetes",
        "ar": "سكري حملي"
       },
       {
-       "en": "Type 2 always",
-       "ar": "نوع 2 دائماً"
+       "en": "Type 1 autoimmune diabetes",
+       "ar": "سكري نوع 1 مناعي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Type 3c diabetes results from islet destruction with loss of both insulin and glucagon, so it is brittle with hypoglycaemia risk and needs insulin with modest targets.",
       "ar": "سكري نوع 3c ينتج من تدمير الجزر وفقد الإنسولين والغلوكاغون معاً، لذا فهو هشّ مع خطر الهبوط ويحتاج إنسوليناً بأهداف معتدلة."
@@ -2856,20 +2856,20 @@
      },
      "options": [
       {
-       "en": "Child-Pugh only",
-       "ar": "تشايلد-بوغ فقط"
+       "en": "Glasgow-Blatchford",
+       "ar": "غلاسكو-بلاتشفورد"
       },
       {
        "en": "MELD-Na",
        "ar": "ميلد-صوديوم"
       },
       {
-       "en": "APACHE II",
-       "ar": "أباتشي II"
+       "en": "Child-Pugh only",
+       "ar": "تشايلد-بوغ فقط"
       },
       {
-       "en": "Glasgow-Blatchford",
-       "ar": "غلاسكو-بلاتشفورد"
+       "en": "APACHE II",
+       "ar": "أباتشي II"
       }
      ],
      "answer": 1,
@@ -2885,6 +2885,10 @@
      },
      "options": [
       {
+       "en": "Secondary peritonitis",
+       "ar": "التهاب بريتوني ثانوي"
+      },
+      {
        "en": "Normal ascitic fluid",
        "ar": "سائل حبن طبيعي"
       },
@@ -2893,15 +2897,11 @@
        "ar": "التهاب بريتوني بكتيري عفوي"
       },
       {
-       "en": "Secondary peritonitis",
-       "ar": "التهاب بريتوني ثانوي"
-      },
-      {
        "en": "Chylous ascites",
        "ar": "حبن كيلوسي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "An ascitic neutrophil count ≥ 250 cells/mm³ is diagnostic of SBP; values 180 with symptoms warrant treatment while awaiting culture, especially with fever or pain.",
       "ar": "عدلات الحبن ≥ 250 تشخّص الالتهاب البريتوني العفوي؛ وقيمة 180 مع أعراض تستوجب العلاج بانتظار الزرع، خاصة مع حمّى أو ألم."
@@ -2914,6 +2914,10 @@
      },
      "options": [
       {
+       "en": "Furosemide plus lactulose",
+       "ar": "فوروسيميد مع لاكتولوز"
+      },
+      {
        "en": "Ceftriaxone alone",
        "ar": "سيفترياكسون وحده"
       },
@@ -2922,15 +2926,11 @@
        "ar": "سيفترياكسون مع ألبومين وريدي"
       },
       {
-       "en": "Furosemide plus lactulose",
-       "ar": "فوروسيميد مع لاكتولوز"
-      },
-      {
        "en": "Propranolol plus spironolactone",
        "ar": "بروبرانولول مع سبيرونولاكتون"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Adding IV albumin (1.5 g/kg on day 1 and 1 g/kg on day 3) to the third-generation cephalosporin reduces hepatorenal syndrome and mortality.",
       "ar": "إضافة ألبومين وريدي (1.5 غ/كغ يوم 1 و1 غ/كغ يوم 3) إلى السيفالوسبورين يقلّل المتلازمة الكبدية الكلوية والوفيات."
@@ -3242,23 +3242,23 @@
      },
      "options": [
       {
-       "en": "Peritoneal carcinomatosis",
-       "ar": "سرطان البريتون المنتشر"
-      },
-      {
        "en": "Portal hypertension-related ascites",
        "ar": "حبن بسبب فرط الضغط البابي"
       },
       {
-       "en": "Tuberculous peritonitis",
-       "ar": "السل البريتوني"
+       "en": "Peritoneal carcinomatosis",
+       "ar": "سرطان البريتون المنتشر"
       },
       {
        "en": "Pancreatic ascites",
        "ar": "الحبن البنكرياسي"
+      },
+      {
+       "en": "Tuberculous peritonitis",
+       "ar": "السل البريتوني"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "A SAAG ≥ 1.1 g/dL indicates portal hypertension (cirrhosis, heart failure, Budd-Chiari); values below 1.1 point to peritoneal or nephrotic causes.",
       "ar": "الفارق ≥ 1.1 غ/دل يدلّ على فرط الضغط البابي (تشمع، قصور قلب، باد-كياري)؛ وتحت 1.1 يشير إلى أسباب بريتونية أو كلوية."
@@ -3275,16 +3275,16 @@
        "ar": "≥ 50 خلية/ملم³"
       },
       {
-       "en": "≥ 100 cells/mm³",
-       "ar": "≥ 100 خلية/ملم³"
+       "en": "≥ 1000 cells/mm³",
+       "ar": "≥ 1000 خلية/ملم³"
       },
       {
        "en": "≥ 250 cells/mm³",
        "ar": "≥ 250 خلية/ملم³"
       },
       {
-       "en": "≥ 1000 cells/mm³",
-       "ar": "≥ 1000 خلية/ملم³"
+       "en": "≥ 100 cells/mm³",
+       "ar": "≥ 100 خلية/ملم³"
       }
      ],
      "answer": 2,
@@ -3300,23 +3300,23 @@
      },
      "options": [
       {
-       "en": "Furosemide 40 mg alone",
-       "ar": "فوروسيميد 40 مغ وحده"
+       "en": "Mannitol infusion",
+       "ar": "تسريب مانيتول"
       },
       {
-       "en": "Spironolactone 100 mg with furosemide 40 mg",
-       "ar": "سبيرونولاكتون 100 مغ مع فوروسيميد 40 مغ"
+       "en": "Furosemide 40 mg alone",
+       "ar": "فوروسيميد 40 مغ وحده"
       },
       {
        "en": "Hydrochlorothiazide 25 mg",
        "ar": "هيدروكلوروثيازيد 25 مغ"
       },
       {
-       "en": "Mannitol infusion",
-       "ar": "تسريب مانيتول"
+       "en": "Spironolactone 100 mg with furosemide 40 mg",
+       "ar": "سبيرونولاكتون 100 مغ مع فوروسيميد 40 مغ"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Cirrhotic ascites is sodium-avid with secondary hyperaldosteronism, so spironolactone is the backbone; combining it with furosemide (100:40 ratio) maintains normokalaemia and increases diuresis.",
       "ar": "حبن التشمع محبّ للصوديوم مع فرط ألدوستيرون ثانوي، فسبيرونولاكتون هو الأساس؛ والجمع مع فوروسيميد (نسبة 100:40) يحفظ البوتاسيوم ويزيد الإدرار."
@@ -3628,23 +3628,23 @@
      },
      "options": [
       {
-       "en": "Ascitic protein 32 g/L",
-       "ar": "بروتين الحبن 32 غ/ل"
-      },
-      {
-       "en": "Ascitic neutrophil count 420 cells/mm³",
-       "ar": "عدلات الحبن 420 خلية/ملم³"
-      },
-      {
        "en": "Ascitic lymphocytes 100 cells/mm³",
        "ar": "لمفاويات الحبن 100 خلية/ملم³"
       },
       {
+       "en": "Ascitic protein 32 g/L",
+       "ar": "بروتين الحبن 32 غ/ل"
+      },
+      {
        "en": "Ascitic glucose 22 mg/dL",
        "ar": "غلوكوز الحبن 22 مغ/دل"
+      },
+      {
+       "en": "Ascitic neutrophil count 420 cells/mm³",
+       "ar": "عدلات الحبن 420 خلية/ملم³"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "An absolute ascitic neutrophil count ≥ 250/mm³ is diagnostic regardless of culture result (culture-negative neutrocytic ascites is treated as SBP); lymphocytes and low glucose point elsewhere.",
       "ar": "عدّ العدلات المطلق ≥ 250/ملم³ تشخيصي بغضّ النظر عن الزرع (الحبن العدلي سالب الزرع يُعالج كالالتهاب العفوي)؛ واللمفاويات وانخفاض الغلوكوز يشيران إلى أسباب أخرى."
@@ -3661,16 +3661,16 @@
        "ar": "سيفترياكسون مع ألبومين"
       },
       {
-       "en": "Ciprofloxacin plus furosemide",
-       "ar": "سيبروفلوكساسين مع فوروسيميد"
+       "en": "Metronidazole alone",
+       "ar": "ميترونيدازول وحده"
       },
       {
        "en": "Gentamicin plus lactulose",
        "ar": "جنتاميسين مع لاكتولوز"
       },
       {
-       "en": "Metronidazole alone",
-       "ar": "ميترونيدازول وحده"
+       "en": "Ciprofloxacin plus furosemide",
+       "ar": "سيبروفلوكساسين مع فوروسيميد"
       }
      ],
      "answer": 0,
@@ -3694,12 +3694,12 @@
        "ar": "بروتين حبن < 15 غ/ل مع خلل كلوي أو نقص صوديوم"
       },
       {
-       "en": "Only after transplant",
-       "ar": "فقط بعد الزراعة"
-      },
-      {
        "en": "Patients with varices only",
        "ar": "مرضى الدوالي فقط"
+      },
+      {
+       "en": "Only after transplant",
+       "ar": "فقط بعد الزراعة"
       }
      ],
      "answer": 1,
@@ -4018,23 +4018,23 @@
      },
      "options": [
       {
-       "en": "Protein restriction to 20 g/day",
-       "ar": "تقييد البروتين إلى 20 غ/يوم"
-      },
-      {
-       "en": "Lactulose titrated to 2–3 soft stools daily",
-       "ar": "اللاكتولوز بجرعة تجعل البراز ليناً 2–3 مرات يومياً"
+       "en": "High-dose furosemide",
+       "ar": "فوروسيميد بجرعة عالية"
       },
       {
        "en": "Intravenous diazepam",
        "ar": "ديازيبام وريدي"
       },
       {
-       "en": "High-dose furosemide",
-       "ar": "فوروسيميد بجرعة عالية"
+       "en": "Protein restriction to 20 g/day",
+       "ar": "تقييد البروتين إلى 20 غ/يوم"
+      },
+      {
+       "en": "Lactulose titrated to 2–3 soft stools daily",
+       "ar": "اللاكتولوز بجرعة تجعل البراز ليناً 2–3 مرات يومياً"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Lactulose acidifies the colon, traps ammonia as ammonium and acts as osmotic laxative; protein restriction is harmful (worsens sarcopenia); sedatives precipitate HE.",
       "ar": "اللاكتولوز يحمّض القولون ويحبس الأمونيا كأمونيوم ويعمل مليناً تناضحياً؛ وتقييد البروتين ضارّ (يزيد الهزال العضلي)؛ والمهدّئات تحرّض الاعتلال."
@@ -4047,10 +4047,6 @@
      },
      "options": [
       {
-       "en": "Start lactulose and observe",
-       "ar": "ابدأ لاكتولوز وراقب"
-      },
-      {
        "en": "Diagnostic paracentesis to look for SBP",
        "ar": "بزل تشخيصي للبحث عن التهاب بريتوني عفوي"
       },
@@ -4061,9 +4057,13 @@
       {
        "en": "Increase diuretics",
        "ar": "زد المدرات"
+      },
+      {
+       "en": "Start lactulose and observe",
+       "ar": "ابدأ لاكتولوز وراقب"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Infection, especially SBP, is the commonest precipitant of HE; a diagnostic tap with neutrophil count guides treatment and improves outcome, while lactulose alone would miss the cause.",
       "ar": "العدوى وخاصة الالتهاب البريتوني العفوي أشيع محرّض للاعتلال الدماغي؛ والبزل التشخيصي مع عدّ العدلات يوجّه العلاج ويحسّن المآل، بينما اللاكتولوز وحده يفوّت السبب."
@@ -4076,23 +4076,23 @@
      },
      "options": [
       {
-       "en": "Metronidazole",
-       "ar": "ميترونيدازول"
-      },
-      {
        "en": "Rifaximin",
        "ar": "ريفاكسيمين"
       },
       {
-       "en": "Neomycin long term",
-       "ar": "نيومايسين طويل الأمد"
-      },
-      {
        "en": "Omeprazole",
        "ar": "أوميبرازول"
+      },
+      {
+       "en": "Metronidazole",
+       "ar": "ميترونيدازول"
+      },
+      {
+       "en": "Neomycin long term",
+       "ar": "نيومايسين طويل الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Rifaximin, a poorly absorbed antibiotic, reduces ammonia-producing gut flora; added to lactulose it decreases recurrence, admissions and mortality compared with lactulose alone.",
       "ar": "الريفاكسيمين مضاد حيوي ضعيف الامتصاص يقلّل جراثيم الأمعاء المنتجة للأمونيا؛ وإضافته إلى اللاكتولوز تقلّل العودة والدخول والوفيات مقارنة باللاكتولوز وحده."
@@ -4404,23 +4404,23 @@
      },
      "options": [
       {
-       "en": "Muddy brown granular casts with urine Na 60 mmol/L",
-       "ar": "أسطوانات حبيبية بنية عكرة وصوديوم بول 60"
-      },
-      {
-       "en": "Bland sediment with urine Na 10 mmol/L and no proteinuria",
-       "ar": "رواسب بسيطة وصوديوم بول 10 بلا بيلة بروتينية"
-      },
-      {
        "en": "Red cell casts",
        "ar": "أسطوانات كرية حمراء"
       },
       {
        "en": "Heavy proteinuria 4 g/day",
        "ar": "بيلة بروتينية غزيرة 4 غ/يوم"
+      },
+      {
+       "en": "Bland sediment with urine Na 10 mmol/L and no proteinuria",
+       "ar": "رواسب بسيطة وصوديوم بول 10 بلا بيلة بروتينية"
+      },
+      {
+       "en": "Muddy brown granular casts with urine Na 60 mmol/L",
+       "ar": "أسطوانات حبيبية بنية عكرة وصوديوم بول 60"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "HRS is functional: bland urine, very low sodium excretion and minimal protein; granular casts and high sodium point to ATN, red cell casts to glomerulonephritis and heavy proteinuria to nephrotic disease.",
       "ar": "المتلازمة وظيفية: بول بسيط وإطراح صوديوم منخفض جداً وبروتين ضئيل؛ والأسطوانات الحبيبية وارتفاع الصوديوم يشيران للتنخّر، والأسطوانات الكرية لالتهاب الكبيبات، والبروتين الغزير للمتلازمة النفرونية."
@@ -4433,16 +4433,16 @@
      },
      "options": [
       {
-       "en": "High-dose furosemide",
-       "ar": "فوروسيميد بجرعة عالية"
+       "en": "Dopamine infusion",
+       "ar": "تسريب دوبامين"
       },
       {
        "en": "Terlipressin plus albumin",
        "ar": "تيرليبريسين مع ألبومين"
       },
       {
-       "en": "Dopamine infusion",
-       "ar": "تسريب دوبامين"
+       "en": "High-dose furosemide",
+       "ar": "فوروسيميد بجرعة عالية"
       },
       {
        "en": "Fresh frozen plasma",
@@ -4462,20 +4462,20 @@
      },
      "options": [
       {
-       "en": "Presence of ascites",
-       "ar": "وجود الحبن"
+       "en": "Serum sodium 135 mmol/L",
+       "ar": "صوديوم مصل 135"
       },
       {
        "en": "Failure to improve creatinine after albumin 1 g/kg/day for 2 days",
        "ar": "عدم تحسّن الكرياتينين بعد ألبومين 1 غ/كغ/يوم ليومين"
       },
       {
-       "en": "Serum sodium 135 mmol/L",
-       "ar": "صوديوم مصل 135"
-      },
-      {
        "en": "Normal liver enzymes",
        "ar": "إنزيمات كبد طبيعية"
+      },
+      {
+       "en": "Presence of ascites",
+       "ar": "وجود الحبن"
       }
      ],
      "answer": 1,
@@ -4808,23 +4808,23 @@
      },
      "options": [
       {
-       "en": "Anti-HBs alone",
-       "ar": "ضد HBs وحده"
-      },
-      {
-       "en": "Anti-HBc IgM positive with HBsAg positive",
-       "ar": "ضد HBc IgM موجب مع HBsAg موجب"
-      },
-      {
        "en": "Anti-HBc IgG alone",
        "ar": "ضد HBc IgG وحده"
       },
       {
        "en": "HBeAg alone",
        "ar": "HBeAg وحده"
+      },
+      {
+       "en": "Anti-HBs alone",
+       "ar": "ضد HBs وحده"
+      },
+      {
+       "en": "Anti-HBc IgM positive with HBsAg positive",
+       "ar": "ضد HBc IgM موجب مع HBsAg موجب"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Anti-HBc IgM is the marker of recent infection or flare; anti-HBs alone indicates immunity from vaccination, and total anti-HBc (IgG) past or chronic infection.",
       "ar": "ضد HBc IgM واسم العدوى الحديثة أو الاشتعال؛ وضد HBs وحده يدلّ على مناعة من اللقاح، وضد HBc الكلي على عدوى سابقة أو مزمنة."
@@ -4837,20 +4837,20 @@
      },
      "options": [
       {
-       "en": "Lamivudine",
-       "ar": "لاميفودين"
+       "en": "Adefovir",
+       "ar": "أديفوفير"
       },
       {
        "en": "Entecavir or tenofovir",
        "ar": "إنتيكافير أو تينوفوفير"
       },
       {
-       "en": "Adefovir",
-       "ar": "أديفوفير"
-      },
-      {
        "en": "Acyclovir",
        "ar": "أسيكلوفير"
+      },
+      {
+       "en": "Lamivudine",
+       "ar": "لاميفودين"
       }
      ],
      "answer": 1,
@@ -4866,20 +4866,20 @@
      },
      "options": [
       {
-       "en": "No action if ALT is normal",
-       "ar": "لا شيء إن كان ALT طبيعياً"
+       "en": "Give hepatitis B vaccine only",
+       "ar": "إعطاء لقاح التهاب الكبد B فقط"
       },
       {
        "en": "Start antiviral prophylaxis (entecavir/tenofovir) before therapy and continue 6–12 months after",
        "ar": "بدء وقاية مضادة للفيروس قبل العلاج والاستمرار 6–12 شهراً بعده"
       },
       {
-       "en": "Give hepatitis B vaccine only",
-       "ar": "إعطاء لقاح التهاب الكبد B فقط"
-      },
-      {
        "en": "Check HBsAg again at the end",
        "ar": "إعادة فحص HBsAg في النهاية"
+      },
+      {
+       "en": "No action if ALT is normal",
+       "ar": "لا شيء إن كان ALT طبيعياً"
       }
      ],
      "answer": 1,
@@ -4895,23 +4895,23 @@
      },
      "options": [
       {
-       "en": "It cures the mother",
-       "ar": "يشفي الأم"
-      },
-      {
-       "en": "It prevents vertical transmission (90–95% protection with vaccine plus immunoglobulin)",
-       "ar": "يمنع الانتقال الرأسي (حماية 90–95% مع اللقاح والغلوبولين المناعي)"
-      },
-      {
        "en": "It prevents HBeAg replication",
        "ar": "يمنع تضاعف HBeAg"
       },
       {
        "en": "It replaces antiviral therapy in pregnancy",
        "ar": "يغني عن العلاج المضاد للفيروس في الحمل"
+      },
+      {
+       "en": "It cures the mother",
+       "ar": "يشفي الأم"
+      },
+      {
+       "en": "It prevents vertical transmission (90–95% protection with vaccine plus immunoglobulin)",
+       "ar": "يمنع الانتقال الرأسي (حماية 90–95% مع اللقاح والغلوبولين المناعي)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Birth-dose vaccine plus hepatitis B immunoglobulin prevents vertical transmission in about 90–95%; high viral load mothers also receive tenofovir in the third trimester.",
       "ar": "لقاح جرعة الولادة مع الغلوبولين المناعي يمنع الانتقال الرأسي بنسبة 90–95%؛ والأمهات ذوات الحمل الفيروسي المرتفع يتلقّين تينوفوفير في الثلث الثالث."
@@ -5233,23 +5233,23 @@
      },
      "options": [
       {
-       "en": "Normal ALT at end of treatment",
-       "ar": "ALT طبيعي عند نهاية العلاج"
-      },
-      {
-       "en": "Undetectable HCV RNA 12 weeks after completing therapy (SVR12)",
-       "ar": "سلبية HCV RNA بعد 12 أسبوعاً من إتمام العلاج (SVR12)"
-      },
-      {
        "en": "Negative anti-HCV antibody",
        "ar": "سلبية الأجسام المضادة لـHCV"
       },
       {
        "en": "Normal liver elastography",
        "ar": "مرونة كبد طبيعية"
+      },
+      {
+       "en": "Undetectable HCV RNA 12 weeks after completing therapy (SVR12)",
+       "ar": "سلبية HCV RNA بعد 12 أسبوعاً من إتمام العلاج (SVR12)"
+      },
+      {
+       "en": "Normal ALT at end of treatment",
+       "ar": "ALT طبيعي عند نهاية العلاج"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "SVR12 (undetectable HCV RNA 12 weeks after treatment) is the definition of cure; antibodies persist for life after infection and do not indicate cure.",
       "ar": "SVR12 (سلبية HCV RNA بعد 12 أسبوعاً) هو تعريف الشفاء؛ والأجسام المضادة تبقى مدى الحياة بعد العدوى ولا تدلّ على الشفاء."
@@ -5291,10 +5291,6 @@
      },
      "options": [
       {
-       "en": "None, he is cured of liver disease",
-       "ar": "لا شيء، شُفي من مرض الكبد"
-      },
-      {
        "en": "Hepatocellular carcinoma surveillance with ultrasound every 6 months",
        "ar": "متابعة سرطان الكبد بالسونار كل 6 أشهر"
       },
@@ -5305,9 +5301,13 @@
       {
        "en": "Liver transplant assessment for all",
        "ar": "تقييم زراعة كبد للجميع"
+      },
+      {
+       "en": "None, he is cured of liver disease",
+       "ar": "لا شيء، شُفي من مرض الكبد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Cure reduces but does not abolish HCC risk in established cirrhosis; 6-monthly ultrasound surveillance continues indefinitely.",
       "ar": "الشفاء يقلّل خطر سرطان الكبد في التشمع لكنه لا يزيله؛ ويستمر السونار كل 6 أشهر بلا حدّ."
@@ -5629,16 +5629,16 @@
      },
      "options": [
       {
-       "en": "Cirrhosis on biopsy",
-       "ar": "تشمع في الخزعة"
+       "en": "Raised ALT",
+       "ar": "ارتفاع ALT"
       },
       {
        "en": "Hepatic steatosis with at least one cardiometabolic risk factor and no other cause",
        "ar": "تنكّس شحمي كبدي مع عامل خطر قلبي ميتابوليكي واحد على الأقل وبلا سبب آخر"
       },
       {
-       "en": "Raised ALT",
-       "ar": "ارتفاع ALT"
+       "en": "Cirrhosis on biopsy",
+       "ar": "تشمع في الخزعة"
       },
       {
        "en": "Positive autoantibodies",
@@ -5658,6 +5658,10 @@
      },
      "options": [
       {
+       "en": "Complete bed rest",
+       "ar": "راحة تامة بالسرير"
+      },
+      {
        "en": "Weight loss of 7–10% through diet and exercise",
        "ar": "إنقاص الوزن 7–10% بالحمية والرياضة"
       },
@@ -5668,13 +5672,9 @@
       {
        "en": "High-dose vitamin E for all",
        "ar": "فيتامين E بجرعة عالية للجميع"
-      },
-      {
-       "en": "Complete bed rest",
-       "ar": "راحة تامة بالسرير"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "7–10% weight loss reverses steatohepatitis and can regress fibrosis; no drug approaches this effect, and lifestyle change is the foundation of all therapy.",
       "ar": "إنقاص 7–10% من الوزن يعكس التهاب الكبد الدهني ويمكن أن يتراجع التليّف؛ ولا يقاربه أي دواء، وتغيير نمط الحياة أساس كل علاج."
@@ -5687,23 +5687,23 @@
      },
      "options": [
       {
-       "en": "Reassure and repeat in 5 years",
-       "ar": "طمأنة وإعادة بعد 5 سنوات"
-      },
-      {
        "en": "Refer to hepatology for elastography or further fibrosis assessment",
        "ar": "إحالة لكبد لقياس المرونة أو تقييم التليّف"
       },
       {
-       "en": "Start interferon",
-       "ar": "بدء إنترفيرون"
-      },
-      {
        "en": "Liver transplant listing",
        "ar": "إدراج زراعة كبد"
+      },
+      {
+       "en": "Reassure and repeat in 5 years",
+       "ar": "طمأنة وإعادة بعد 5 سنوات"
+      },
+      {
+       "en": "Start interferon",
+       "ar": "بدء إنترفيرون"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "FIB-4 > 1.3 is an indeterminate/high-risk category requiring elastography or ELF test; > 2.67 indicates advanced fibrosis and prompts hepatology referral.",
       "ar": "FIB-4 > 1.3 فئة غير حاسمة أو عالية الخطر تستوجب المرونة أو اختبار ELF؛ و> 2.67 يدلّ على تليّف متقدّم ويستوجب إحالة للكبد."
@@ -6005,23 +6005,23 @@
      },
      "options": [
       {
-       "en": "N-acetylcysteine",
-       "ar": "N-أسيتيل سيستئين"
+       "en": "Flumazenil",
+       "ar": "فلومازينيل"
       },
       {
        "en": "Naloxone",
        "ar": "نالوكسون"
       },
       {
-       "en": "Flumazenil",
-       "ar": "فلومازينيل"
+       "en": "N-acetylcysteine",
+       "ar": "N-أسيتيل سيستئين"
       },
       {
        "en": "Corticosteroids",
        "ar": "الستيرويدات"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "N-acetylcysteine replenishes glutathione and improves survival even in late presentation; it is also used in non-paracetamol ALF, especially with early encephalopathy.",
       "ar": "N-أسيتيل سيستئين يعوّض الغلوتاثيون ويحسّن البقاء حتى في الحضور المتأخر؛ ويُستخدم أيضاً في الفشل الحاد لغير الباراسيتامول خاصة مع الاعتلال المبكر."
@@ -6034,10 +6034,6 @@
      },
      "options": [
       {
-       "en": "INR > 6.5",
-       "ar": "INR > 6.5"
-      },
-      {
        "en": "Ammonia > 50 µmol/L",
        "ar": "أمونيا > 50"
       },
@@ -6046,11 +6042,15 @@
        "ar": "ALT > 1000"
       },
       {
+       "en": "INR > 6.5",
+       "ar": "INR > 6.5"
+      },
+      {
        "en": "Bilirubin > 300 µmol/L",
        "ar": "بيليروبين > 300"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "For non-paracetamol causes, INR > 6.5 alone, or three of five poor factors (age < 10 or > 40, jaundice > 7 days before encephalopathy, INR > 3.5, bilirubin > 300 µmol/L, unfavourable aetiology) indicate transplantation.",
       "ar": "للأسباب غير الباراسيتامول، INR > 6.5 وحده أو ثلاثة من خمسة عوامل سيئة (العمر < 10 أو > 40، يرقان > 7 أيام قبل الاعتلال، INR > 3.5، بيليروبين > 300، سبب غير مواتٍ) يشير للزراعة."
@@ -6063,23 +6063,23 @@
      },
      "options": [
       {
-       "en": "Gastrointestinal bleeding",
-       "ar": "نزيف هضمي"
-      },
-      {
-       "en": "Cerebral oedema and intracranial hypertension",
-       "ar": "الوذمة الدماغية وارتفاع الضغط القحفي"
-      },
-      {
        "en": "Hypoglycaemia",
        "ar": "نقص سكر الدم"
       },
       {
        "en": "Hepatocellular carcinoma",
        "ar": "سرطان الكبد"
+      },
+      {
+       "en": "Cerebral oedema and intracranial hypertension",
+       "ar": "الوذمة الدماغية وارتفاع الضغط القحفي"
+      },
+      {
+       "en": "Gastrointestinal bleeding",
+       "ar": "نزيف هضمي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Cerebral oedema from ammonia-driven astrocyte swelling and loss of autoregulation leads to brainstem herniation; most ALF deaths relate to it or to sepsis and multiorgan failure.",
       "ar": "الوذمة الدماغية من تورّم الخلايا النجمية بالأمونيا وفقد التنظيم الذاتي تؤدي إلى فتق جذع الدماغ؛ ومعظم وفيات الفشل الحاد ترتبط بها أو بالإنتان والفشل متعدد الأعضاء."
@@ -6401,16 +6401,16 @@
      },
      "options": [
       {
-       "en": "Plain abdominal X-ray",
-       "ar": "صورة بطن بسيطة"
+       "en": "CT abdomen with contrast",
+       "ar": "تصوير مقطعي بصبغة"
       },
       {
        "en": "Right upper quadrant ultrasound",
        "ar": "سونار الربع العلوي الأيمن"
       },
       {
-       "en": "CT abdomen with contrast",
-       "ar": "تصوير مقطعي بصبغة"
+       "en": "Plain abdominal X-ray",
+       "ar": "صورة بطن بسيطة"
       },
       {
        "en": "ERCP",
@@ -6430,12 +6430,12 @@
      },
      "options": [
       {
-       "en": "After 6 weeks of antibiotics",
-       "ar": "بعد 6 أسابيع من المضادات الحيوية"
-      },
-      {
        "en": "Within 72 hours of admission (early surgery)",
        "ar": "خلال 72 ساعة من الدخول (الجراحة المبكرة)"
+      },
+      {
+       "en": "After 6 weeks of antibiotics",
+       "ar": "بعد 6 أسابيع من المضادات الحيوية"
       },
       {
        "en": "Only if symptoms recur",
@@ -6446,7 +6446,7 @@
        "ar": "أبداً في المرحلة الحادة"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Early laparoscopic cholecystectomy (ideally within 72 hours and up to 1 week) is superior to delayed surgery with fewer complications, shorter stay and lower cost.",
       "ar": "الاستئصال المبكر بالمنظار (وأفضله خلال 72 ساعة وحتى أسبوع) أفضل من التأجيل بأقلّ مضاعفات وأقصر إقامة وأقلّ تكلفة."
@@ -6463,19 +6463,19 @@
        "ar": "كلينداميسين وحده"
       },
       {
-       "en": "Piperacillin-tazobactam (or ceftriaxone plus metronidazole)",
-       "ar": "بيبراسيلين-تازوباكتام (أو سيفترياكسون مع ميترونيدازول)"
-      },
-      {
        "en": "Vancomycin alone",
        "ar": "فانكومايسين وحده"
+      },
+      {
+       "en": "Piperacillin-tazobactam (or ceftriaxone plus metronidazole)",
+       "ar": "بيبراسيلين-تازوباكتام (أو سيفترياكسون مع ميترونيدازول)"
       },
       {
        "en": "Amoxicillin alone",
        "ar": "أموكسيسيلين وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Biliary infection is usually E. coli, Klebsiella and anaerobes; a beta-lactam/beta-lactamase inhibitor or third-generation cephalosporin plus metronidazole gives adequate cover.",
       "ar": "عدوى القنوات غالباً بالإشريكية والكليبسيلا واللاهوائيات؛ ومثبطات بيتا-لاكتام/بيتا-لاكتاماز أو سيفالوسبورين الجيل الثالث مع ميترونيدازول تعطي تغطية كافية."
@@ -6797,23 +6797,23 @@
      },
      "options": [
       {
-       "en": "Broad antibiotics alone",
-       "ar": "مضادات حيوية واسعة وحدها"
+       "en": "High-dose steroids",
+       "ar": "ستيرويدات بجرعة عالية"
       },
       {
-       "en": "Urgent biliary drainage by ERCP (or percutaneous route)",
-       "ar": "تصريف صفراوي عاجل بـERCP (أو عبر الجلد)"
+       "en": "Broad antibiotics alone",
+       "ar": "مضادات حيوية واسعة وحدها"
       },
       {
        "en": "Immediate cholecystectomy",
        "ar": "استئصال مرارة فوري"
       },
       {
-       "en": "High-dose steroids",
-       "ar": "ستيرويدات بجرعة عالية"
+       "en": "Urgent biliary drainage by ERCP (or percutaneous route)",
+       "ar": "تصريف صفراوي عاجل بـERCP (أو عبر الجلد)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Source control by biliary drainage is essential; antibiotics alone fail when the duct is obstructed, and drainage within hours reduces mortality in severe cholangitis.",
       "ar": "السَّيطرة على المصدر بالتصريف الصفراوي ضرورية؛ فالمضادات وحدها تفشل مع الانسداد، والتصريف خلال ساعات يقلّل الوفيات في الشديد."
@@ -6826,23 +6826,23 @@
      },
      "options": [
       {
-       "en": "Fever, jaundice, right upper quadrant pain",
-       "ar": "حمّى، يرقان، ألم الربع العلوي الأيمن"
-      },
-      {
        "en": "Fever, haematuria, flank pain",
        "ar": "حمّى، بيلة دموية، ألم خاصرة"
       },
       {
-       "en": "Weight loss, jaundice, palpable gallbladder",
-       "ar": "نقص وزن، يرقان، مرارة محسوسة"
-      },
-      {
        "en": "Epigastric pain radiating to back, vomiting, high lipase",
        "ar": "ألم شرسوفي يشعّ للظهر، قيء، ليباز مرتفع"
+      },
+      {
+       "en": "Fever, jaundice, right upper quadrant pain",
+       "ar": "حمّى، يرقان، ألم الربع العلوي الأيمن"
+      },
+      {
+       "en": "Weight loss, jaundice, palpable gallbladder",
+       "ar": "نقص وزن، يرقان، مرارة محسوسة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Charcot triad (fever, jaundice, right upper quadrant pain) is present in about half; adding hypotension and confusion gives Reynolds pentad of severe disease.",
       "ar": "ثلاثية شاركو (حمّى، يرقان، ألم الربع العلوي الأيمن) موجودة في نحو النصف؛ وإضافة هبوط الضغط والتشوّش تعطي خماسية رينولدز للمرض الشديد."
@@ -6855,23 +6855,23 @@
      },
      "options": [
       {
-       "en": "Grade I (mild)",
-       "ar": "درجة I (خفيف)"
+       "en": "Grade III (severe)",
+       "ar": "درجة III (شديد)"
       },
       {
        "en": "Grade II (moderate)",
        "ar": "درجة II (متوسط)"
       },
       {
-       "en": "Grade III (severe)",
-       "ar": "درجة III (شديد)"
-      },
-      {
        "en": "Unclassified",
        "ar": "غير مصنّف"
+      },
+      {
+       "en": "Grade I (mild)",
+       "ar": "درجة I (خفيف)"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Organ dysfunction (cardiovascular hypotension, neurological confusion) defines grade III severe cholangitis requiring organ support and emergency drainage.",
       "ar": "خلل الأعضاء (هبوط ضغط قلبي وعائي وتشوّش عصبي) يعرّف الدرجة III الشديدة التي تحتاج دعم أعضاء وتصريفاً طارئاً."
@@ -7201,19 +7201,19 @@
        "ar": "التهاب مخاطي مستمر من المستقيم"
       },
       {
+       "en": "Pseudopolyps only",
+       "ar": "سلائل كاذبة فقط"
+      },
+      {
        "en": "Skip lesions with transmural inflammation and granulomas",
        "ar": "آفات قافزة مع التهاب عابر للجدار وحبيبات"
       },
       {
        "en": "Bloody diarrhoea with crypt abscesses",
        "ar": "إسهال دموي مع خراريج خبوء"
-      },
-      {
-       "en": "Pseudopolyps only",
-       "ar": "سلائل كاذبة فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Crohn's is patchy, transmural, with skip lesions, fissures, fistulae and non-caseating granulomas; UC is continuous from the rectum, mucosal and has crypt abscesses.",
       "ar": "كرون متقطّع وعابر للجدار بآفات قافزة وشقوق ونواسير وحبيبات لاجبنية؛ والتقرّحي مستمر من المستقيم ومخاطي وبه خراريج خبوء."
@@ -7226,23 +7226,23 @@
      },
      "options": [
       {
-       "en": "They induce remission but should not be used for maintenance",
-       "ar": "تُحدث الشفاء ولا تُستخدم للصيانة"
-      },
-      {
-       "en": "They are the main maintenance therapy for both types",
-       "ar": "هي العلاج الصيانة الأساسي للنوعين"
+       "en": "They are used only in children",
+       "ar": "تُستخدم في الأطفال فقط"
       },
       {
        "en": "They prevent cancer",
        "ar": "تمنع السرطان"
       },
       {
-       "en": "They are used only in children",
-       "ar": "تُستخدم في الأطفال فقط"
+       "en": "They are the main maintenance therapy for both types",
+       "ar": "هي العلاج الصيانة الأساسي للنوعين"
+      },
+      {
+       "en": "They induce remission but should not be used for maintenance",
+       "ar": "تُحدث الشفاء ولا تُستخدم للصيانة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Steroids are effective for induction but have no maintenance benefit and cause significant toxicity, so maintenance uses 5-ASA, immunomodulators or biologics.",
       "ar": "الستيرويدات فعّالة للإحداث ولا فائدة لها في الصيانة وتسبب سمّية كبيرة، لذا تُستخدم للصيانة 5-ASA أو معدّلات المناعة أو البيولوجيات."
@@ -7259,19 +7259,19 @@
        "ar": "متابعة الستيرويدات أسبوعاً آخر"
       },
       {
-       "en": "Rescue therapy with infliximab or cyclosporine, or surgery if refractory",
-       "ar": "علاج إنقاذ بالإنفليكسيماب أو السيكلوسبورين أو الجراحة إن كان مقاومًا"
-      },
-      {
        "en": "Start loperamide",
        "ar": "بدء لوبيراميد"
+      },
+      {
+       "en": "Rescue therapy with infliximab or cyclosporine, or surgery if refractory",
+       "ar": "علاج إنقاذ بالإنفليكسيماب أو السيكلوسبورين أو الجراحة إن كان مقاومًا"
       },
       {
        "en": "Oral mesalazine alone",
        "ar": "ميزالازين فموي وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Day-3 assessment after IV steroids determines outcome: response continues steroids, no response needs rescue with infliximab or cyclosporine (after excluding C. difficile and CMV); failure at 7 days means colectomy.",
       "ar": "تقييم اليوم الثالث بعد الستيرويدات الوريدية يحدّد المسار: المستجيب يستمر، وغير المستجيب يحتاج إنقاذاً بالإنفليكسيماب أو السيكلوسبورين (بعد نفي المطثية والفيروس المضخّم للخلايا)؛ والفشل في اليوم السابع يعني استئصال القولون."
@@ -7593,10 +7593,6 @@
      },
      "options": [
       {
-       "en": "Anti-tTG IgA with total IgA, then duodenal biopsy",
-       "ar": "ضد tTG من نوع IgA مع IgA الكلي ثم خزعة الاثنا عشر"
-      },
-      {
        "en": "Faecal calprotectin only",
        "ar": "الكالبروتكتين البرازي فقط"
       },
@@ -7605,11 +7601,15 @@
        "ar": "تنظير القولون"
       },
       {
+       "en": "Anti-tTG IgA with total IgA, then duodenal biopsy",
+       "ar": "ضد tTG من نوع IgA مع IgA الكلي ثم خزعة الاثنا عشر"
+      },
+      {
        "en": "Abdominal CT",
        "ar": "تصوير مقطعي للبطن"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Anti-tTG IgA is the best screening serology (with total IgA to detect IgA deficiency); diagnosis is confirmed by duodenal biopsy showing villous atrophy while the patient is still on gluten.",
       "ar": "ضد tTG من نوع IgA أفضل فحص مسح (مع IgA الكلي لكشف عوزه)؛ ويُؤكّد التشخيص بخزعة الاثنا عشر التي تُظهر ضمر الزغابات مع استمرار تناول الغلوتين."
@@ -7622,23 +7622,23 @@
      },
      "options": [
       {
-       "en": "Lifelong strict gluten-free diet",
-       "ar": "حمية صارمة خالية من الغلوتين مدى الحياة"
+       "en": "Antibiotics for 2 weeks",
+       "ar": "مضادات حيوية لأسبوعين"
       },
       {
        "en": "A 6-month gluten-free diet",
        "ar": "حمية 6 أشهر فقط"
       },
       {
-       "en": "Long-term corticosteroids",
-       "ar": "ستيرويدات طويلة الأمد"
+       "en": "Lifelong strict gluten-free diet",
+       "ar": "حمية صارمة خالية من الغلوتين مدى الحياة"
       },
       {
-       "en": "Antibiotics for 2 weeks",
-       "ar": "مضادات حيوية لأسبوعين"
+       "en": "Long-term corticosteroids",
+       "ar": "ستيرويدات طويلة الأمد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Gluten exclusion reverses villous atrophy, normalises serology over months and reduces the risk of lymphoma; it must be lifelong because reintroduction causes relapse.",
       "ar": "استبعاد الغلوتين يعكس ضمر الزغابات ويطبّع الأمصال خلال أشهر ويقلّل خطر اللمفوما؛ ويجب أن يكون مدى الحياة لأن إعادة إدخاله تسبب الانتكاس."
@@ -7655,19 +7655,19 @@
        "ar": "إضافة ستيرويدات"
       },
       {
-       "en": "Recheck dietary adherence and hidden gluten contamination, and repeat biopsy",
-       "ar": "إعادة التحقق من الالتزام ووجود غلوتين خفي وإعادة الخزعة"
-      },
-      {
        "en": "Start anti-TNF",
        "ar": "بدء مضاد TNF"
       },
       {
        "en": "Ignore and review in a year",
        "ar": "التجاهل والمراجعة بعد سنة"
+      },
+      {
+       "en": "Recheck dietary adherence and hidden gluten contamination, and repeat biopsy",
+       "ar": "إعادة التحقق من الالتزام ووجود غلوتين خفي وإعادة الخزعة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Persistent symptoms or positive serology on diet are usually from inadvertent gluten exposure; once adherence is confirmed, repeat biopsy excludes refractory coeliac disease and other diagnoses.",
       "ar": "استمرار الأعراض أو إيجابية الأمصال مع الحمية يكون غالباً من تعرّض غير مقصود للغلوتين؛ وبعد تأكيد الالتزام تُعيد الخزعة لنفي الداء المقاوم وتشخيصات أخرى."
@@ -7989,10 +7989,6 @@
      },
      "options": [
       {
-       "en": "40 years",
-       "ar": "40 سنة"
-      },
-      {
        "en": "45 years",
        "ar": "45 سنة"
       },
@@ -8001,11 +7997,15 @@
        "ar": "50 سنة"
       },
       {
+       "en": "40 years",
+       "ar": "40 سنة"
+      },
+      {
        "en": "55 years",
        "ar": "55 سنة"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "The USPSTF (2021) and ACG recommend starting at age 45 because of rising incidence in younger adults; screening continues to 75 and is individualised to 85.",
       "ar": "توصي USPSTF (2021) وACG بالبدء في عمر 45 لارتفاع الحدوث في الأعمار الأصغر؛ ويستمر إلى 75 ويُخصّص حتى 85."
@@ -8026,12 +8026,12 @@
        "ar": "تنظير القولون خلال 3 أشهر"
       },
       {
-       "en": "Abdominal ultrasound",
-       "ar": "سونار البطن"
-      },
-      {
        "en": "Start iron and review in 6 months",
        "ar": "بدء الحديد والمراجعة بعد 6 أشهر"
+      },
+      {
+       "en": "Abdominal ultrasound",
+       "ar": "سونار البطن"
       }
      ],
      "answer": 1,
@@ -8047,23 +8047,23 @@
      },
      "options": [
       {
-       "en": "10 years",
-       "ar": "10 سنوات"
+       "en": "3 years",
+       "ar": "3 سنوات"
       },
       {
        "en": "5 years",
        "ar": "5 سنوات"
       },
       {
-       "en": "3 years",
-       "ar": "3 سنوات"
-      },
-      {
        "en": "1 month",
        "ar": "شهر واحد"
+      },
+      {
+       "en": "10 years",
+       "ar": "10 سنوات"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Advanced adenomas (size ≥ 10 mm, villous histology or high-grade dysplasia) carry higher risk and require surveillance colonoscopy at 3 years.",
       "ar": "السلائل المتقدمة (≥ 10 مم أو زغبية أو خلل تنسّج عالٍ) أعلى خطر وتحتاج تنظير متابعة بعد 3 سنوات."
@@ -8076,20 +8076,20 @@
      },
      "options": [
       {
-       "en": "At age 45, like average risk",
-       "ar": "في 45 كمتوسط الخطر"
+       "en": "Only if symptoms appear",
+       "ar": "فقط عند ظهور أعراض"
       },
       {
        "en": "Now (10 years before the relative's diagnosis or at 40, whichever is earlier)",
        "ar": "الآن (قبل تشخيص القريب بعشر سنوات أو في عمر 40، أيهما أبكر)"
       },
       {
-       "en": "Only if symptoms appear",
-       "ar": "فقط عند ظهور أعراض"
-      },
-      {
        "en": "At age 55",
        "ar": "في عمر 55"
+      },
+      {
+       "en": "At age 45, like average risk",
+       "ar": "في 45 كمتوسط الخطر"
       }
      ],
      "answer": 1,
@@ -8398,23 +8398,23 @@
      },
      "options": [
       {
-       "en": "Diagnose IBS and start symptom-directed treatment",
-       "ar": "شخّص القولون العصبي وابدأ علاجاً موجّهاً للأعراض"
-      },
-      {
        "en": "Arrange colonoscopy with biopsies in every case",
        "ar": "رتّب تنظير قولون بخزعات في كل الحالات"
       },
       {
-       "en": "Start empirical prednisolone for possible Crohn's disease",
-       "ar": "ابدأ بريدنيزولون تجريبياً لاحتمال كرون"
-      },
-      {
        "en": "Repeat calprotectin every week until it rises",
        "ar": "أعد الكالبروتكتين أسبوعياً حتى يرتفع"
+      },
+      {
+       "en": "Diagnose IBS and start symptom-directed treatment",
+       "ar": "شخّص القولون العصبي وابدأ علاجاً موجّهاً للأعراض"
+      },
+      {
+       "en": "Start empirical prednisolone for possible Crohn's disease",
+       "ar": "ابدأ بريدنيزولون تجريبياً لاحتمال كرون"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "With Rome IV symptoms, no alarm features and normal targeted tests, IBS is a positive diagnosis; colonoscopy is reserved for alarm features, age over 50, family history or inflammatory markers.",
       "ar": "مع أعراض روم الرابع وغياب العلامات المنبّهة وطبيعية الفحوص المستهدفة يكون القولون العصبي تشخيصاً إيجابياً؛ ويُحفظ تنظير القولون للعلامات المنبّهة أو تجاوز الخمسين أو التاريخ العائلي أو واسمات الالتهاب."
@@ -8427,6 +8427,10 @@
      },
      "options": [
       {
+       "en": "Long-term metronidazole",
+       "ar": "ميترونيدازول طويل الأمد"
+      },
+      {
        "en": "Long-term codeine",
        "ar": "الكودايين طويل الأمد"
       },
@@ -8435,15 +8439,11 @@
        "ar": "زيت النعناع ومضادات التشنج"
       },
       {
-       "en": "Long-term metronidazole",
-       "ar": "ميترونيدازول طويل الأمد"
-      },
-      {
        "en": "Routine colonoscopy every year",
        "ar": "تنظير قولون سنوي روتيني"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Peppermint oil and antispasmodics give short-term global improvement with few adverse effects; opioids worsen constipation and should be avoided, and antibiotics are not used long term.",
       "ar": "زيت النعناع ومضادات التشنج تحسّن الأعراض الشامل قصير الأمد بأعراض جانبية قليلة؛ والأفيونيات تزيد الإمساك وتُتجنّب، والمضادات الحيوية لا تُستخدم طويلاً."
@@ -8456,23 +8456,23 @@
      },
      "options": [
       {
-       "en": "Cholestyramine",
-       "ar": "كوليستيرامين"
-      },
-      {
-       "en": "Lactulose",
-       "ar": "لاكتولوز"
+       "en": "Metoclopramide",
+       "ar": "ميتوكلوبراميد"
       },
       {
        "en": "Omeprazole",
        "ar": "أوميبرازول"
       },
       {
-       "en": "Metoclopramide",
-       "ar": "ميتوكلوبراميد"
+       "en": "Cholestyramine",
+       "ar": "كوليستيرامين"
+      },
+      {
+       "en": "Lactulose",
+       "ar": "لاكتولوز"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Bile acid sequestrants bind excess colonic bile acids and reduce secretory diarrhoea; they are an option in IBS-D, especially after cholecystectomy or with suspected bile acid malabsorption.",
       "ar": "روابط أملاح الصفراء تربط الزائد منها في القولون وتقلّل الإسهال الإفرازي؛ وهي خيار في الإسهالي خاصة بعد استئصال المرارة أو مع اشتباه سوء الامتصاص."
@@ -8489,19 +8489,19 @@
        "ar": "ألم يخفّ بالتغوّط"
       },
       {
+       "en": "Bloating in the evening",
+       "ar": "انتفاخ في المساء"
+      },
+      {
        "en": "Mucus in stool",
        "ar": "مخاط في البراز"
       },
       {
        "en": "Iron-deficiency anaemia and nocturnal diarrhoea",
        "ar": "فقر دم بعوز الحديد وإسهال ليلي"
-      },
-      {
-       "en": "Bloating in the evening",
-       "ar": "انتفاخ في المساء"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Anaemia and nocturnal diarrhoea are alarm features suggesting organic disease such as IBD, colorectal cancer or malabsorption; mucus and meal-related bloating are compatible with IBS.",
       "ar": "فقر الدم والإسهال الليلي علامتان منبّهتان توحيان بمرض عضوي كالمرض الالتهابي أو سرطان القولون أو سوء الامتصاص؛ أما المخاط والانتفاخ بعد الطعام فيتوافقان مع القولون العصبي."
@@ -8804,23 +8804,23 @@
      },
      "options": [
       {
-       "en": "Empirical PPI and review in 8 weeks",
-       "ar": "مثبط بروتون تجريبي ومراجعة بعد 8 أسابيع"
-      },
-      {
        "en": "Upper endoscopy with biopsies",
        "ar": "تنظير هضمي علوي مع خزعات"
+      },
+      {
+       "en": "Abdominal CT with contrast",
+       "ar": "تصوير مقطعي للبطن بصبغة"
       },
       {
        "en": "H. pylori serology only",
        "ar": "مصل الملوية فقط"
       },
       {
-       "en": "Abdominal CT with contrast",
-       "ar": "تصوير مقطعي للبطن بصبغة"
+       "en": "Empirical PPI and review in 8 weeks",
+       "ar": "مثبط بروتون تجريبي ومراجعة بعد 8 أسابيع"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "New dyspepsia at 55 or older, or with weight loss or other alarm features, requires prompt endoscopy with biopsies to exclude gastric and oesophageal malignancy, not an empirical PPI trial.",
       "ar": "عسر الهضم الجديد في سن 55 أو أكثر أو مع فقدان الوزن أو علامات منبّهة يستوجب تنظيراً عاجلاً بخزعات لاستبعاد خبث المعدة والمريء، لا تجربة مثبط البروتون."
@@ -8833,23 +8833,23 @@
      },
      "options": [
       {
-       "en": "Clarithromycin triple therapy for 7 days",
-       "ar": "ثلاثي الكلاريثروميسين 7 أيام"
-      },
-      {
-       "en": "Bismuth quadruple therapy for 14 days",
-       "ar": "رباعي البزموت 14 يوماً"
-      },
-      {
        "en": "Amoxicillin alone for 7 days",
        "ar": "أموكسيسيلين وحده 7 أيام"
       },
       {
+       "en": "Clarithromycin triple therapy for 7 days",
+       "ar": "ثلاثي الكلاريثروميسين 7 أيام"
+      },
+      {
        "en": "Metronidazole plus PPI for 5 days",
        "ar": "ميترونيدازول مع مثبط بروتون 5 أيام"
+      },
+      {
+       "en": "Bismuth quadruple therapy for 14 days",
+       "ar": "رباعي البزموت 14 يوماً"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "With clarithromycin resistance above 15%, 14-day bismuth quadruple (or concomitant) therapy is first line; 7-day clarithromycin triple therapy yields unacceptable failure rates.",
       "ar": "عند مقاومة الكلاريثروميسين فوق 15% يكون رباعي البزموت (أو المرافق) 14 يوماً خط أول؛ وثلاثي الكلاريثروميسين 7 أيام يعطي نسب فشل غير مقبولة."
@@ -8862,8 +8862,8 @@
      },
      "options": [
       {
-       "en": "Epigastric burning relieved by antacids",
-       "ar": "حرقة فوق المعدة تخفّ بمضادات الحموضة"
+       "en": "Nocturnal diarrhoea with blood",
+       "ar": "إسهال ليلي مع دم"
       },
       {
        "en": "Early satiation and postprandial fullness",
@@ -8874,8 +8874,8 @@
        "ar": "عسر بلع للصلب والسائل"
       },
       {
-       "en": "Nocturnal diarrhoea with blood",
-       "ar": "إسهال ليلي مع دم"
+       "en": "Epigastric burning relieved by antacids",
+       "ar": "حرقة فوق المعدة تخفّ بمضادات الحموضة"
       }
      ],
      "answer": 1,
@@ -9210,6 +9210,10 @@
      },
      "options": [
       {
+       "en": "Start nifedipine and review in 6 months",
+       "ar": "ابدأ نيفيديبين وراجع بعد 6 أشهر"
+      },
+      {
        "en": "Immediate pneumatic dilation",
        "ar": "تمديد هوائي فوري"
       },
@@ -9218,15 +9222,11 @@
        "ar": "تنظير بخزعة وتصوير مقطعي لاستبعاد الخبث"
       },
       {
-       "en": "Start nifedipine and review in 6 months",
-       "ar": "ابدأ نيفيديبين وراجع بعد 6 أشهر"
-      },
-      {
        "en": "Reassure as benign achalasia",
        "ar": "طمئن كأكالازيا حميدة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Rapid onset, older age and marked weight loss raise suspicion of pseudoachalasia from malignancy; endoscopy with biopsy and CT/EUS must come before any dilation.",
       "ar": "البداية السريعة وكبر السن وفقدان الوزن الشديد يرفعون الشك بالأكالازيا الكاذبة الخبيثة؛ التنظير بالخزعة والتصوير المقطعي/السونار الداخلي قبل أي تمديد."
@@ -9239,23 +9239,23 @@
      },
      "options": [
       {
-       "en": "Type I",
-       "ar": "النمط الأول"
-      },
-      {
-       "en": "Type II",
-       "ar": "النمط الثاني"
+       "en": "All respond equally",
+       "ar": "تستجيب كلها بالتساوي"
       },
       {
        "en": "Type III",
        "ar": "النمط الثالث"
       },
       {
-       "en": "All respond equally",
-       "ar": "تستجيب كلها بالتساوي"
+       "en": "Type II",
+       "ar": "النمط الثاني"
+      },
+      {
+       "en": "Type I",
+       "ar": "النمط الأول"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Type II (pan-oesophageal pressurisation) has the best prognosis after myotomy or POEM; type III needs a longer myotomy and responds less well.",
       "ar": "النمط الثاني (الكتم الكامل) أفضل إنذاراً بعد قطع العضلة أو POEM؛ والنمط الثالث يحتاج قطعاً أطول ويستجيب أقل."
@@ -9616,23 +9616,23 @@
      },
      "options": [
       {
-       "en": "Tumour length of 6 cm",
-       "ar": "طول الورم 6 سم"
-      },
-      {
        "en": "Supraclavicular lymph node metastasis",
        "ar": "نقيلة في عقدة فوق الترقوة"
+      },
+      {
+       "en": "Weight loss of 5 kg",
+       "ar": "فقدان وزن 5 كغ"
       },
       {
        "en": "Moderate anaemia",
        "ar": "فقر دم متوسط"
       },
       {
-       "en": "Weight loss of 5 kg",
-       "ar": "فقدان وزن 5 كغ"
+       "en": "Tumour length of 6 cm",
+       "ar": "طول الورم 6 سم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Supraclavicular (Virchow) node involvement is distant metastasis (M1), which precludes curative surgery or chemoradiotherapy and directs palliative treatment.",
       "ar": "إصابة العقدة فوق الترقوة (فيرشو) نقيلة نائية (M1) تمنع الجراحة أو الكيماوي الإشعاعي الشافي وتوجّه العلاج التسكيني."
@@ -9678,16 +9678,16 @@
        "ar": "FLOT (5-FU وليوكوفورين وأوكساليبلاتين ودوسيتاكسيل)"
       },
       {
-       "en": "Single-agent doxorubicin",
-       "ar": "دوكسوروبيسين وحده"
+       "en": "Interferon alone",
+       "ar": "إنترفيرون وحده"
       },
       {
        "en": "Long-term metformin",
        "ar": "ميتفورمين طويل الأمد"
       },
       {
-       "en": "Interferon alone",
-       "ar": "إنترفيرون وحده"
+       "en": "Single-agent doxorubicin",
+       "ar": "دوكسوروبيسين وحده"
       }
      ],
      "answer": 0,
@@ -9707,12 +9707,12 @@
        "ar": "دعامة مريئية مغطاة ذاتية التوسّع"
       },
       {
-       "en": "Radical oesophagectomy",
-       "ar": "استئصال المريء الجذري"
-      },
-      {
        "en": "Oral bisphosphonate",
        "ar": "بيسفوسفونات فموي"
+      },
+      {
+       "en": "Radical oesophagectomy",
+       "ar": "استئصال المريء الجذري"
       },
       {
        "en": "Increase oral intake and observe",
@@ -10010,12 +10010,12 @@
        "ar": "مثبط بروتون تجريبي 8 أسابيع"
       },
       {
-       "en": "H. pylori serology",
-       "ar": "مصل الملوية"
-      },
-      {
        "en": "Abdominal ultrasonography",
        "ar": "سونار البطن"
+      },
+      {
+       "en": "H. pylori serology",
+       "ar": "مصل الملوية"
       }
      ],
      "answer": 0,
@@ -10031,10 +10031,6 @@
      },
      "options": [
       {
-       "en": "Signet-ring cells on deep biopsy",
-       "ar": "خلايا حلقية الإشارة في خزعة عميقة"
-      },
-      {
        "en": "Diffuse lymphoid infiltrate with lymphoepithelial lesions and positive H. pylori",
        "ar": "ارتشاح لمفاوي منتشر مع آفات لمفاوية ظهارية وملوية موجبة"
       },
@@ -10043,11 +10039,15 @@
        "ar": "ارتفاع CA 19-9"
       },
       {
+       "en": "Signet-ring cells on deep biopsy",
+       "ar": "خلايا حلقية الإشارة في خزعة عميقة"
+      },
+      {
        "en": "A smooth submucosal mass with intact mucosa",
        "ar": "كتلة تحت مخاطية ملساء بمخاط سليم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Gastric MALT lymphoma shows a dense lymphoid infiltrate with lymphoepithelial lesions and is strongly associated with H. pylori; early stages can regress with eradication alone, so testing and treating H. pylori is essential.",
       "ar": "لمفوما MALT تُظهر ارتشاحاً لمفاوياً كثيفاً بآفات لمفاوية ظهارية وترتبط بقوة بالملوية؛ والمراحل المبكرة قد تتراجع بالاستئصال وحده، ففحص الملوية وعلاجها ضروريان."
@@ -10060,23 +10060,23 @@
      },
      "options": [
       {
-       "en": "Trastuzumab",
-       "ar": "تراستوزوماب"
+       "en": "Imatinib",
+       "ar": "إيماتينيب"
       },
       {
        "en": "Cetuximab",
        "ar": "سيتوكسيماب"
       },
       {
-       "en": "Bevacizumab",
-       "ar": "بيفاسيزوماب"
+       "en": "Trastuzumab",
+       "ar": "تراستوزوماب"
       },
       {
-       "en": "Imatinib",
-       "ar": "إيماتينيب"
+       "en": "Bevacizumab",
+       "ar": "بيفاسيزوماب"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Trastuzumab added to fluoropyrimidine and oxaliplatin chemotherapy improves survival in HER2-positive metastatic gastric and junctional adenocarcinoma (ToGA trial); cetuximab and bevacizumab failed in gastric cancer.",
       "ar": "تراستوزوماب المضاف لكيمياوي الفلوروبيريميدين والأوكساليبلاتين يحسّن البقيا في سرطان المعدة والموصل النقيلي إيجابي HER2 (تجربة ToGA)؛ أما سيتوكسيماب وبيفاسيزوماب فقد فشلا في سرطان المعدة."
@@ -10359,6 +10359,10 @@
      },
      "options": [
       {
+       "en": "S100",
+       "ar": "S100"
+      },
+      {
        "en": "CD117 (KIT) and DOG1",
        "ar": "CD117 (KIT) وDOG1"
       },
@@ -10367,15 +10371,11 @@
        "ar": "الديزمين"
       },
       {
-       "en": "S100",
-       "ar": "S100"
-      },
-      {
        "en": "Cytokeratin 7",
        "ar": "سيتوكيراتين 7"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "GISTs express KIT (CD117) and DOG1; desmin marks leiomyoma, S100 schwannoma, and cytokeratin marks carcinoma.",
       "ar": "الأورام الحاشية تعبّر عن KIT (CD117) وDOG1؛ والديزمين للورم العضلي الأملس، وS100 للورم الشواني، والسيتوكيراتين للسرطان."
@@ -10392,16 +10392,16 @@
        "ar": "المراقبة بتصوير متابعة"
       },
       {
-       "en": "Adjuvant imatinib for 3 years",
-       "ar": "إيماتينيب مساعد 3 سنوات"
-      },
-      {
        "en": "Adjuvant chemotherapy with FLOT",
        "ar": "كيمياوي مساعد FLOT"
       },
       {
        "en": "Radiotherapy to the gastric bed",
        "ar": "إشعاع لفراش المعدة"
+      },
+      {
+       "en": "Adjuvant imatinib for 3 years",
+       "ar": "إيماتينيب مساعد 3 سنوات"
       }
      ],
      "answer": 0,
@@ -10417,10 +10417,6 @@
      },
      "options": [
       {
-       "en": "KIT exon 11 deletion",
-       "ar": "حذف إكسون 11 من KIT"
-      },
-      {
        "en": "PDGFRA D842V",
        "ar": "PDGFRA D842V"
       },
@@ -10429,11 +10425,15 @@
        "ar": "إدخال إكسون 9 من KIT"
       },
       {
+       "en": "KIT exon 11 deletion",
+       "ar": "حذف إكسون 11 من KIT"
+      },
+      {
        "en": "SDHA mutation",
        "ar": "طفرة SDHA"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "PDGFRA D842V has an imatinib-resistant kinase conformation and is treated with avapritinib; KIT exon 11 responds well to imatinib, and KIT exon 9 may respond to a higher imatinib dose.",
       "ar": "PDGFRA D842V له تشكيل كينازي مقاوم للإيماتينيب ويُعالَج بالأفابريتينيب؛ وإكسون 11 من KIT يستجيب جيداً للإيماتينيب، وإكسون 9 قد يستجيب لجرعة أعلى."
@@ -10446,6 +10446,10 @@
      },
      "options": [
       {
+       "en": "Radiotherapy alone",
+       "ar": "إشعاع وحده"
+      },
+      {
        "en": "Percutaneous core biopsy then chemotherapy",
        "ar": "خزعة إبرية جلدية ثم كيمياوي"
       },
@@ -10456,13 +10460,9 @@
       {
        "en": "Total gastrectomy with D2 node dissection",
        "ar": "استئصال المعدة الكلي مع عقد D2"
-      },
-      {
-       "en": "Radiotherapy alone",
-       "ar": "إشعاع وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Localised GIST is treated by complete surgical resection with an intact capsule; nodal spread is rare so lymphadenectomy is unnecessary, and percutaneous biopsy risks rupture and seeding.",
       "ar": "الورم الحاشي الموضعي يُعالَج بالاستئصال الكامل بكبسولة سليمة؛ وانتشار العقد نادر فلا يلزم استئصالها، والخزعة الجلدية تخاطر بالتمزّق والزرع."
@@ -10755,23 +10755,23 @@
      },
      "options": [
       {
-       "en": "Contrast CT of the abdomen",
-       "ar": "تصوير مقطعي للبطن بصبغة"
-      },
-      {
-       "en": "MRI of the abdomen without contrast",
-       "ar": "رنين مغناطيسي للبطن بلا صبغة"
+       "en": "Repeat ultrasound monthly",
+       "ar": "إعادة السونار شهرياً"
       },
       {
        "en": "Barium enema",
        "ar": "حقنة باريوم"
       },
       {
-       "en": "Repeat ultrasound monthly",
-       "ar": "إعادة السونار شهرياً"
+       "en": "MRI of the abdomen without contrast",
+       "ar": "رنين مغناطيسي للبطن بلا صبغة"
+      },
+      {
+       "en": "Contrast CT of the abdomen",
+       "ar": "تصوير مقطعي للبطن بصبغة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "MRI avoids ionising radiation and is the preferred second-line test in pregnancy when ultrasound is inconclusive; CT is reserved when MRI is unavailable and the diagnosis is critical.",
       "ar": "الرنين يتجنّب الإشعاع المؤيّن وهو الفحص الثاني المفضّل في الحمل عند التباس السونار؛ ويُحفظ التصوير المقطعي لعدم توفر الرنين أو خطورة التشخيص."
@@ -10784,8 +10784,8 @@
      },
      "options": [
       {
-       "en": "Pain on passive extension of the right hip (psoas sign)",
-       "ar": "ألم بمدّ الورك الأيمن سلبياً (علامة القطنية)"
+       "en": "Diarrhoea and tenesmus",
+       "ar": "إسهال وتبرّز إلحاحي"
       },
       {
        "en": "Pain on internal rotation of the flexed right hip (obturator sign)",
@@ -10796,11 +10796,11 @@
        "ar": "عسر تبول وألم فوق العانة"
       },
       {
-       "en": "Diarrhoea and tenesmus",
-       "ar": "إسهال وتبرّز إلحاحي"
+       "en": "Pain on passive extension of the right hip (psoas sign)",
+       "ar": "ألم بمدّ الورك الأيمن سلبياً (علامة القطنية)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "A retrocaecal appendix irritates the psoas muscle, giving flank or back pain and a positive psoas sign; pelvic appendicitis gives dysuria, diarrhoea and an obturator sign.",
       "ar": "الزائدة خلف الأعور تهيّج العضلة القطنية فتعطي ألماً في الخاصرة أو الظهر وعلامة قطنية موجبة؛ والحوضية تعطي عسر تبول وإسهالاً وعلامة مسدّة."
@@ -10813,8 +10813,8 @@
      },
      "options": [
       {
-       "en": "No follow-up is needed after the course",
-       "ar": "لا حاجة لمتابعة بعد الدورة"
+       "en": "Appendectomy is contraindicated afterwards",
+       "ar": "الاستئصال ممنوع بعدها"
       },
       {
        "en": "About 30% recur within a year and salvage appendectomy may be needed",
@@ -10825,8 +10825,8 @@
        "ar": "المضادات تشفي الحصاة البرازية نهائياً"
       },
       {
-       "en": "Appendectomy is contraindicated afterwards",
-       "ar": "الاستئصال ممنوع بعدها"
+       "en": "No follow-up is needed after the course",
+       "ar": "لا حاجة لمتابعة بعد الدورة"
       }
      ],
      "answer": 1,
@@ -11112,23 +11112,23 @@
      },
      "options": [
       {
-       "en": "Outpatient fluids, analgesia and observation without routine antibiotics",
-       "ar": "سوائل ومسكنات ومراقبة في العيادة بلا مضادات روتينية"
-      },
-      {
-       "en": "Immediate sigmoid colectomy",
-       "ar": "استئصال السيني فوراً"
-      },
-      {
        "en": "Intravenous antibiotics for 14 days in hospital",
        "ar": "مضادات وريدية 14 يوماً في المستشفى"
       },
       {
        "en": "Long-term steroids",
        "ar": "ستيرويدات طويلة الأمد"
+      },
+      {
+       "en": "Immediate sigmoid colectomy",
+       "ar": "استئصال السيني فوراً"
+      },
+      {
+       "en": "Outpatient fluids, analgesia and observation without routine antibiotics",
+       "ar": "سوائل ومسكنات ومراقبة في العيادة بلا مضادات روتينية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Mild uncomplicated diverticulitis can be managed without antibiotics (AVOD and other trials show non-inferiority); surgery and prolonged antibiotics are reserved for complicated, septic or immunosuppressed patients.",
       "ar": "التهاب الرتوج الخفيف غير المعقّد يُدار بلا مضادات (تجربة AVOD وغيرها أظهرت عدم الدونية)؛ والجراحة والمضادات المطوّلة تُحفظ للمعقّد أو الإنتاني أو منقوص المناعة."
@@ -11145,19 +11145,19 @@
        "ar": "نزف شرجي غير مؤلم"
       },
       {
-       "en": "Pneumaturia and faecaluria",
-       "ar": "بيلة هوائية وغائطية"
-      },
-      {
        "en": "Melaena",
        "ar": "تغوّط أسود"
       },
       {
        "en": "Dysphagia",
        "ar": "عسر بلع"
+      },
+      {
+       "en": "Pneumaturia and faecaluria",
+       "ar": "بيلة هوائية وغائطية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Pneumaturia and faecaluria with recurrent urinary infection suggest a colovesical fistula; CT cystography or cystoscopy confirms it, and malignancy must be excluded.",
       "ar": "البيلة الهوائية والغائطية مع التهاب بولي ناكس توحي بناسور قولوني-مثاني؛ تصوير المثانة المقطعي أو تنظيرها يؤكد، ويجب استبعاد الخبث."
@@ -11170,10 +11170,6 @@
      },
      "options": [
       {
-       "en": "Acute diverticulitis",
-       "ar": "التهاب الرتوج الحاد"
-      },
-      {
        "en": "Diverticular bleeding",
        "ar": "النزف الرتوجي"
       },
@@ -11184,9 +11180,13 @@
       {
        "en": "Achalasia",
        "ar": "تعذّر استرخاء المريء"
+      },
+      {
+       "en": "Acute diverticulitis",
+       "ar": "التهاب الرتوج الحاد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Diverticular bleeding is arterial from vasa recta and presents as painless brisk haematochezia without fever or peritoneal signs; most stop spontaneously and are managed by resuscitation and endoscopic or angiographic therapy.",
       "ar": "النزف الرتوجي شرياني من الأوعية المستقيمة ويتظاهر بنزف شرجي غزير غير مؤلم بلا حرارة أو علامات بريتونية؛ وأغلبه يتوقف تلقائياً ويُدار بالإنعاش والعلاج بالتنظير أو القسطرة."
@@ -11489,6 +11489,10 @@
      },
      "options": [
       {
+       "en": "Repeat CT at 24 hours",
+       "ar": "إعادة التصوير المقطعي بعد 24 ساعة"
+      },
+      {
        "en": "Water-soluble contrast reaching the colon on radiograph",
        "ar": "وصول الصبغة الذوّابة إلى القولون في الصورة الشعاعية"
       },
@@ -11499,13 +11503,9 @@
       {
        "en": "White cell count elevation",
        "ar": "ارتفاع تعداد الكريات البيض"
-      },
-      {
-       "en": "Repeat CT at 24 hours",
-       "ar": "إعادة التصوير المقطعي بعد 24 ساعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "In adhesive SBO, Gastrografin reaching the colon within 4 to 24 hours predicts successful non-operative resolution and shortens hospital stay (Bologna guidelines).",
       "ar": "في الانسداد الالتصاقي، وصول الغاستروغرافين إلى القولون خلال 4 إلى 24 ساعة يتنبأ بنجاح العلاج غير الجراحي ويقصّر الإقامة (إرشادات بولونيا)."
@@ -11518,16 +11518,16 @@
      },
      "options": [
       {
-       "en": "History of previous laparotomy",
-       "ar": "تاريخ فتح بطن سابق"
+       "en": "Vomiting for 12 hours",
+       "ar": "قيء لمدة 12 ساعة"
       },
       {
        "en": "Fever with guarding and rising lactate",
        "ar": "حرارة مع دفاع وارتفاع اللاكتات"
       },
       {
-       "en": "Vomiting for 12 hours",
-       "ar": "قيء لمدة 12 ساعة"
+       "en": "History of previous laparotomy",
+       "ar": "تاريخ فتح بطن سابق"
       },
       {
        "en": "Dilated loops on radiograph",
@@ -11547,8 +11547,8 @@
      },
      "options": [
       {
-       "en": "Femoral hernia",
-       "ar": "الفتق الفخذي"
+       "en": "Hiatus hernia",
+       "ar": "فتق الحجاب الحاجز"
       },
       {
        "en": "Umbilical hernia",
@@ -11559,11 +11559,11 @@
        "ar": "الفتق الجرحي"
       },
       {
-       "en": "Hiatus hernia",
-       "ar": "فتق الحجاب الحاجز"
+       "en": "Femoral hernia",
+       "ar": "الفتق الفخذي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Femoral hernias pass below the inguinal ligament through the femoral canal, are commoner in women, and carry a high risk of strangulation because of the narrow neck.",
       "ar": "الفتوق الفخذية تمرّ تحت الرباط الإربي عبر القناة الفخذية وأشيع في النساء وتخاطر بالاختناق كثيراً لضيق عنقها."
@@ -11856,23 +11856,23 @@
      },
      "options": [
       {
-       "en": "CT angiography of the abdomen",
-       "ar": "تصوير الأوعية بالتصوير المقطعي للبطن"
-      },
-      {
-       "en": "Abdominal ultrasound",
-       "ar": "سونار البطن"
+       "en": "Barium follow-through",
+       "ar": "بلع باريوم"
       },
       {
        "en": "Upper endoscopy",
        "ar": "تنظير علوي"
       },
       {
-       "en": "Barium follow-through",
-       "ar": "بلع باريوم"
+       "en": "Abdominal ultrasound",
+       "ar": "سونار البطن"
+      },
+      {
+       "en": "CT angiography of the abdomen",
+       "ar": "تصوير الأوعية بالتصوير المقطعي للبطن"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Pain out of proportion to examination in a patient with atrial fibrillation is the classic presentation of SMA embolism; CT angiography is the gold standard and should not be delayed.",
       "ar": "الألم الذي يفوق الفحص في مريض برجفان أذيني هو التظاهر الكلاسيكي لانصمام الشريان المساريقي؛ وتصوير الأوعية المقطعي هو المعيار الذهبي ولا يجوز تأخيره."
@@ -11885,23 +11885,23 @@
      },
      "options": [
       {
-       "en": "At the ostium from the aorta",
-       "ar": "عند الفوهة من الأبهر"
-      },
-      {
        "en": "3 to 10 cm distal to the origin, beyond the first jejunal branches",
        "ar": "3 إلى 10 سم بعيداً عن المنشأ بعد الأفرع الصائمية الأولى"
+      },
+      {
+       "en": "In the inferior mesenteric artery",
+       "ar": "في الشريان المساريقي السفلي"
       },
       {
        "en": "In the splenic artery",
        "ar": "في الشريان الطحالي"
       },
       {
-       "en": "In the inferior mesenteric artery",
-       "ar": "في الشريان المساريقي السفلي"
+       "en": "At the ostium from the aorta",
+       "ar": "عند الفوهة من الأبهر"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Emboli lodge where the vessel narrows, typically 3 to 10 cm beyond the SMA origin past the first jejunal branches, which preserves the proximal jejunum; thrombosis occurs at the ostium.",
       "ar": "تنحشر الصمّة حيث يضيق الوعاء عادة 3 إلى 10 سم بعد منشأ المساريقي العلوي بعد الأفرع الصائمية الأولى فينجو الصائم القريب؛ أما التخثّر فيحدث عند الفوهة."
@@ -11918,19 +11918,19 @@
        "ar": "استئصال الأمعاء الفوري"
       },
       {
-       "en": "Anticoagulation with heparin",
-       "ar": "مضاد التخثّر بالهيبارين"
+       "en": "High-dose vasopressors",
+       "ar": "مقبضات أوعية بجرعة عالية"
       },
       {
        "en": "Thrombolysis into the portal vein",
        "ar": "حالّ الخثرة في الوريد البابي"
       },
       {
-       "en": "High-dose vasopressors",
-       "ar": "مقبضات أوعية بجرعة عالية"
+       "en": "Anticoagulation with heparin",
+       "ar": "مضاد التخثّر بالهيبارين"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Anticoagulation (therapeutic heparin then oral anticoagulation) is the mainstay of mesenteric venous thrombosis and reduces extension and mortality; surgery is reserved for infarction or peritonitis.",
       "ar": "مضاد التخثّر (هيبارين علاجي ثم فموي) أساس تخثّر الوريد المساريقي ويقلّل الامتداد والوفيات؛ والجراحة تُحفظ للاحتشاء أو التهاب البريتون."
@@ -12223,23 +12223,23 @@
      },
      "options": [
       {
-       "en": "Interface hepatitis with plasma cells",
-       "ar": "التهاب واجهة بخلايا بلازمية"
-      },
-      {
-       "en": "Macrovesicular steatosis",
-       "ar": "تنكّس دهني كبير الحويصلات"
+       "en": "Periductal onion-skin fibrosis",
+       "ar": "تليّف قشري بصل حول القنوات"
       },
       {
        "en": "Granulomas in bile ducts",
        "ar": "ورم حبيبي في القنوات الصفراوية"
       },
       {
-       "en": "Periductal onion-skin fibrosis",
-       "ar": "تليّف قشري بصل حول القنوات"
+       "en": "Interface hepatitis with plasma cells",
+       "ar": "التهاب واجهة بخلايا بلازمية"
+      },
+      {
+       "en": "Macrovesicular steatosis",
+       "ar": "تنكّس دهني كبير الحويصلات"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Interface hepatitis (piecemeal necrosis) with a plasma-cell-rich infiltrate, rosettes and emperipolesis is typical; onion-skin fibrosis suggests PSC and granulomatous duct destruction suggests PBC.",
       "ar": "التهاب الواجهة (التنخّر المتقطّع) بارتشاح غني بالخلايا البلازمية والأكياس والمهاجرة الخلوية نمطي؛ والتليّف القشري البصلي يوحي بـPSC والتخريب الحبيبي للقنوات يوحي بـPBC."
@@ -12252,23 +12252,23 @@
      },
      "options": [
       {
-       "en": "Prednisolone plus azathioprine",
-       "ar": "بريدنيزولون مع أزاثيوبرين"
-      },
-      {
-       "en": "Ursodeoxycholic acid alone",
-       "ar": "حمض أورسوديوكسيكوليك وحده"
-      },
-      {
        "en": "Entecavir",
        "ar": "إنتيكافير"
       },
       {
+       "en": "Prednisolone plus azathioprine",
+       "ar": "بريدنيزولون مع أزاثيوبرين"
+      },
+      {
        "en": "Pentoxifylline",
        "ar": "بنتوكسيفيلين"
+      },
+      {
+       "en": "Ursodeoxycholic acid alone",
+       "ar": "حمض أورسوديوكسيكوليك وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Corticosteroids induce remission and azathioprine maintains it while allowing steroid tapering; ursodeoxycholic acid is for PBC, and antivirals only for hepatitis B.",
       "ar": "الستيرويدات تحقق الهجوع والأزاثيوبرين يحفظه ويسمح بتقليل الستيرويد؛ وحمض أورسوديوكسيكوليك لـPBC والمضادات الفيروسية لالتهاب الكبد B فقط."
@@ -12285,19 +12285,19 @@
        "ar": "الجسم المضاد للعضلات الملساء"
       },
       {
-       "en": "Anti-soluble liver antigen/liver-pancreas (anti-SLA/LP)",
-       "ar": "الجسم المضاد لمستضد الكبد الذوّاب/البنكرياس-كبد (anti-SLA/LP)"
+       "en": "Anti-tissue transglutaminase",
+       "ar": "الجسم المضاد للترانسغلوتاميناز"
       },
       {
        "en": "Anti-mitochondrial antibody",
        "ar": "الجسم المضاد للمتقدرات"
       },
       {
-       "en": "Anti-tissue transglutaminase",
-       "ar": "الجسم المضاد للترانسغلوتاميناز"
+       "en": "Anti-soluble liver antigen/liver-pancreas (anti-SLA/LP)",
+       "ar": "الجسم المضاد لمستضد الكبد الذوّاب/البنكرياس-كبد (anti-SLA/LP)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Anti-SLA/LP is highly specific for AIH and associated with more severe disease and relapse; AMA indicates PBC and anti-tTG coeliac disease.",
       "ar": "anti-SLA/LP نوعي جداً لالتهاب الكبد المناعي الذاتي ويرتبط بمرض أشدّ ونكس؛ وAMA يدل على PBC وanti-tTG على السيلياك."
@@ -12594,16 +12594,16 @@
        "ar": "حمض أورسوديوكسيكوليك 13 إلى 15 ملغ/كغ/يوم"
       },
       {
-       "en": "Prednisolone 40 mg daily",
-       "ar": "بريدنيزولون 40 ملغ يومياً"
-      },
-      {
        "en": "Methotrexate weekly",
        "ar": "ميثوتريكسات أسبوعياً"
       },
       {
        "en": "Cholestyramine alone",
        "ar": "كوليستيرامين وحده"
+      },
+      {
+       "en": "Prednisolone 40 mg daily",
+       "ar": "بريدنيزولون 40 ملغ يومياً"
       }
      ],
      "answer": 0,
@@ -12619,8 +12619,8 @@
      },
      "options": [
       {
-       "en": "Anti-mitochondrial antibody (M2)",
-       "ar": "الجسم المضاد للمتقدرات (M2)"
+       "en": "Anti-tissue transglutaminase",
+       "ar": "الجسم المضاد للترانسغلوتاميناز"
       },
       {
        "en": "Anti-smooth muscle antibody",
@@ -12631,11 +12631,11 @@
        "ar": "anti-LKM1"
       },
       {
-       "en": "Anti-tissue transglutaminase",
-       "ar": "الجسم المضاد للترانسغلوتاميناز"
+       "en": "Anti-mitochondrial antibody (M2)",
+       "ar": "الجسم المضاد للمتقدرات (M2)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "AMA directed against PDC-E2 (M2) is positive in 90 to 95% of PBC and is highly specific; the other antibodies belong to AIH or coeliac disease.",
       "ar": "AMA ضد PDC-E2 (M2) موجب في 90 إلى 95% من PBC ونوعي جداً؛ وما عداها يعود لالتهاب الكبد المناعي الذاتي أو السيلياك."
@@ -12648,23 +12648,23 @@
      },
      "options": [
       {
-       "en": "Cholestyramine",
-       "ar": "كوليستيرامين"
+       "en": "Metronidazole",
+       "ar": "ميترونيدازول"
       },
       {
-       "en": "Prednisolone",
-       "ar": "بريدنيزولون"
+       "en": "Cholestyramine",
+       "ar": "كوليستيرامين"
       },
       {
        "en": "Azathioprine",
        "ar": "أزاثيوبرين"
       },
       {
-       "en": "Metronidazole",
-       "ar": "ميترونيدازول"
+       "en": "Prednisolone",
+       "ar": "بريدنيزولون"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Bile acid sequestrants such as cholestyramine are first line for cholestatic pruritus; rifampicin, naltrexone and sertraline are second-line options.",
       "ar": "روابط أملاح الصفراء كالكوليستيرامين خط أول للحكّة الركودية؛ والريفامبيسين والنالتريكسون والسيرترالين خيارات ثانية."
@@ -12967,23 +12967,23 @@
      },
      "options": [
       {
-       "en": "MRCP",
-       "ar": "تصوير القنوات بالرنين المغناطيسي"
-      },
-      {
        "en": "Anti-mitochondrial antibody",
        "ar": "الأجسام المضادة للمتقدرات"
+      },
+      {
+       "en": "Alpha-fetoprotein",
+       "ar": "ألفا فيتوبروتين"
       },
       {
        "en": "Serum ceruloplasmin",
        "ar": "سيرولوبلازمين المصل"
       },
       {
-       "en": "Alpha-fetoprotein",
-       "ar": "ألفا فيتوبروتين"
+       "en": "MRCP",
+       "ar": "تصوير القنوات بالرنين المغناطيسي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MRCP demonstrating multifocal strictures with segmental dilatation is the diagnostic cornerstone; AMA is negative in PSC and ceruloplasmin tests Wilson disease.",
       "ar": "تصوير القنوات بالرنين الذي يُظهر تضيّقات متعددة البؤر مع توسّع قطاعي هو حجر الأساس التشخيصي؛ وAMA سالب في PSC والسيرولوبلازمين لفحص داء ويلسون."
@@ -12996,23 +12996,23 @@
      },
      "options": [
       {
-       "en": "Inflammatory bowel disease",
-       "ar": "مرض الأمعاء الالتهابي"
+       "en": "Type 1 diabetes",
+       "ar": "السكري النمط الأول"
       },
       {
-       "en": "Coeliac disease",
-       "ar": "الداء البطني"
+       "en": "Inflammatory bowel disease",
+       "ar": "مرض الأمعاء الالتهابي"
       },
       {
        "en": "Autoimmune thyroiditis",
        "ar": "التهاب الدرق المناعي الذاتي"
       },
       {
-       "en": "Type 1 diabetes",
-       "ar": "السكري النمط الأول"
+       "en": "Coeliac disease",
+       "ar": "الداء البطني"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "About 80% of PSC patients have IBD, mostly ulcerative colitis; therefore colonoscopy with biopsy is recommended at diagnosis and annually for dysplasia surveillance.",
       "ar": "نحو 80% من مرضى PSC لديهم مرض معوي التهابي أغلبه التهاب القولون التقرّحي؛ لذلك يُنصح بتنظير القولون بالخزعة عند التشخيص وسنوياً لمراقبة خلل التنسّج."
@@ -13025,23 +13025,23 @@
      },
      "options": [
       {
-       "en": "Cholangiocarcinoma",
-       "ar": "سرطان القنوات الصفراوية"
+       "en": "Gilbert syndrome",
+       "ar": "متلازمة جيلبرت"
       },
       {
-       "en": "Autoimmune hepatitis",
-       "ar": "التهاب الكبد المناعي الذاتي"
+       "en": "Cholangiocarcinoma",
+       "ar": "سرطان القنوات الصفراوية"
       },
       {
        "en": "Wilson disease",
        "ar": "داء ويلسون"
       },
       {
-       "en": "Gilbert syndrome",
-       "ar": "متلازمة جيلبرت"
+       "en": "Autoimmune hepatitis",
+       "ar": "التهاب الكبد المناعي الذاتي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Cholangiocarcinoma develops in 10 to 15% of PSC patients and presents with worsening jaundice, weight loss and a dominant stricture; brush cytology, FISH and cross-sectional imaging are needed.",
       "ar": "سرطان القنوات يتطوّر في 10 إلى 15% من مرضى PSC ويتظاهر بتفاقم اليرقان وفقدان الوزن وتضيّق سائد؛ ويلزم الكشط الخلوي وFISH والتصوير المقطعي."
@@ -13324,23 +13324,23 @@
      },
      "options": [
       {
-       "en": "Low ceruloplasmin, high 24-hour urinary copper and Kayser-Fleischer rings",
-       "ar": "سيرولوبلازمين منخفض ونحاس بولي 24 ساعة مرتفع وحلقات كايزر-فليشر"
-      },
-      {
        "en": "High ferritin, high transferrin saturation and arthritis",
        "ar": "فيريتين عالٍ وإشباع ترانسفيرين عالٍ والتهاب مفاصل"
+      },
+      {
+       "en": "Low alpha-1 antitrypsin and basal emphysema",
+       "ar": "ألفا-1 أنتيتريبسين منخفض وانتفاخ قاعدي"
       },
       {
        "en": "Positive anti-mitochondrial antibody",
        "ar": "جسم مضاد للمتقدرات موجب"
       },
       {
-       "en": "Low alpha-1 antitrypsin and basal emphysema",
-       "ar": "ألفا-1 أنتيتريبسين منخفض وانتفاخ قاعدي"
+       "en": "Low ceruloplasmin, high 24-hour urinary copper and Kayser-Fleischer rings",
+       "ar": "سيرولوبلازمين منخفض ونحاس بولي 24 ساعة مرتفع وحلقات كايزر-فليشر"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Low ceruloplasmin, increased urinary copper and Kayser-Fleischer rings are the classic triad; hepatic copper over 250 mcg/g or ATP7B mutation confirms it. High ferritin points to haemochromatosis, AMA to PBC and low AAT to alpha-1 antitrypsin deficiency.",
       "ar": "سيرولوبلازمين منخفض ونحاس بولي مرتفع وحلقات كايزر-فليشر هي الثلاثية الكلاسيكية؛ والنحاس الكبدي فوق 250 مكغ/غ أو طفرة ATP7B تؤكد. الفيريتين العالي لداء الصباغ وAMA لـPBC وألفا-1 الأنتيتريبسين المنخفض لعوزه."
@@ -13353,23 +13353,23 @@
      },
      "options": [
       {
-       "en": "High alkaline phosphatase and low bilirubin",
-       "ar": "فوسفاتاز قلوية عالية وبيليروبين منخفض"
-      },
-      {
-       "en": "Low alkaline phosphatase and AST:ALT ratio over 2.2",
-       "ar": "فوسفاتاز قلوية منخفضة ونسبة AST:ALT فوق 2.2"
-      },
-      {
        "en": "Normal ceruloplasmin",
        "ar": "سيرولوبلازمين طبيعي"
       },
       {
        "en": "Hypercalcaemia",
        "ar": "فرط كالسيوم الدم"
+      },
+      {
+       "en": "Low alkaline phosphatase and AST:ALT ratio over 2.2",
+       "ar": "فوسفاتاز قلوية منخفضة ونسبة AST:ALT فوق 2.2"
+      },
+      {
+       "en": "High alkaline phosphatase and low bilirubin",
+       "ar": "فوسفاتاز قلوية عالية وبيليروبين منخفض"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Wilsonian acute liver failure shows a low alkaline phosphatase with high bilirubin and an AST:ALT ratio above 2.2, often with Coombs-negative haemolysis; it requires urgent transplant assessment.",
       "ar": "الفشل الكبدي الحاد الويلسوني يُظهر فوسفاتاز قلوية منخفضة مع بيليروبين عالٍ ونسبة AST:ALT فوق 2.2 وغالباً انحلالاً سلبياً للكومبس؛ ويحتاج تقييم زرع عاجل."
@@ -13382,6 +13382,10 @@
      },
      "options": [
       {
+       "en": "Ursodeoxycholic acid",
+       "ar": "حمض أورسوديوكسيكوليك"
+      },
+      {
        "en": "Zinc acetate",
        "ar": "أسيتات الزنك"
       },
@@ -13390,15 +13394,11 @@
        "ar": "بريدنيزولون"
       },
       {
-       "en": "Ursodeoxycholic acid",
-       "ar": "حمض أورسوديوكسيكوليك"
-      },
-      {
        "en": "Deferoxamine",
        "ar": "ديفيروكسامين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Zinc induces metallothionein in enterocytes, blocking copper absorption; it is used for maintenance or pre-symptomatic disease. Deferoxamine chelates iron, not copper.",
       "ar": "الزنك يحفّز الميتالوثيونين في خلايا الأمعاء فيحجب امتصاص النحاس؛ ويُستخدم للصيانة أو المرض قبل الأعراض. والديفيروكسامين يخلب الحديد لا النحاس."
@@ -13685,16 +13685,16 @@
        "ar": "إشباع الترانسفيرين صائماً والفيريتين"
       },
       {
-       "en": "Serum ceruloplasmin",
-       "ar": "سيرولوبلازمين المصل"
-      },
-      {
        "en": "Alpha-fetoprotein",
        "ar": "ألفا فيتوبروتين"
       },
       {
        "en": "Antimitochondrial antibody",
        "ar": "الجسم المضاد للمتقدرات"
+      },
+      {
+       "en": "Serum ceruloplasmin",
+       "ar": "سيرولوبلازمين المصل"
       }
      ],
      "answer": 0,
@@ -13710,6 +13710,10 @@
      },
      "options": [
       {
+       "en": "Wild type",
+       "ar": "النمط البري"
+      },
+      {
        "en": "C282Y homozygote",
        "ar": "متماثل اللواقح C282Y"
       },
@@ -13720,13 +13724,9 @@
       {
        "en": "C282Y/H63D compound heterozygote",
        "ar": "متغاير مركّب C282Y/H63D"
-      },
-      {
-       "en": "Wild type",
-       "ar": "النمط البري"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "C282Y homozygosity is the genotype most strongly associated with iron overload; H63D homozygotes and compound heterozygotes have much lower penetrance.",
       "ar": "تماثل C282Y هو الطراز الأشد ارتباطاً بفرط حمل الحديد؛ ومتماثلو H63D والمتغايران المركّبان نفاذيتهم أقل بكثير."
@@ -13739,23 +13739,23 @@
      },
      "options": [
       {
-       "en": "Weekly therapeutic venesection until ferritin 50 to 100 mcg/L",
-       "ar": "فصد علاجي أسبوعي حتى فيريتين 50 إلى 100 مكغ/ل"
-      },
-      {
-       "en": "Oral deferoxamine",
-       "ar": "ديفيروكسامين فموي"
-      },
-      {
        "en": "Low-iron diet alone",
        "ar": "غذاء قليل الحديد وحده"
       },
       {
+       "en": "Weekly therapeutic venesection until ferritin 50 to 100 mcg/L",
+       "ar": "فصد علاجي أسبوعي حتى فيريتين 50 إلى 100 مكغ/ل"
+      },
+      {
        "en": "Repeated plasma exchange",
        "ar": "تبادل بلازما متكرر"
+      },
+      {
+       "en": "Oral deferoxamine",
+       "ar": "ديفيروكسامين فموي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Venesection is the treatment of choice and improves fibrosis and survival; chelation is reserved for those who cannot be venesected, such as anaemic or transfusion-dependent patients.",
       "ar": "الفصد علاج الاختيار ويحسّن التليّف والبقيا؛ والخلب يُحفظ لمن لا يتحمّل الفصد كمرضى فقر الدم أو المعتمدين على النقل."
@@ -14046,12 +14046,12 @@
        "ar": "PiMM"
       },
       {
-       "en": "PiMS",
-       "ar": "PiMS"
-      },
-      {
        "en": "Wild type",
        "ar": "النمط البري"
+      },
+      {
+       "en": "PiMS",
+       "ar": "PiMS"
       }
      ],
      "answer": 0,
@@ -14067,23 +14067,23 @@
      },
      "options": [
       {
-       "en": "Smoking cessation",
-       "ar": "الإقلاع عن التدخين"
-      },
-      {
-       "en": "Oral prednisolone",
-       "ar": "بريدنيزولون فموي"
-      },
-      {
        "en": "Long-term antibiotics",
        "ar": "مضادات حيوية طويلة الأمد"
       },
       {
        "en": "Regular chest physiotherapy alone",
        "ar": "علاج فيزيائي صدري وحده"
+      },
+      {
+       "en": "Oral prednisolone",
+       "ar": "بريدنيزولون فموي"
+      },
+      {
+       "en": "Smoking cessation",
+       "ar": "الإقلاع عن التدخين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Smoking markedly accelerates emphysema in AAT deficiency; cessation is the most effective intervention, with augmentation therapy considered in selected patients.",
       "ar": "التدخين يسرّع الانتفاخ كثيراً في عوز AAT؛ والإقلاع أنجع تدبير، مع النظر في العلاج التعويضي في منتقين."
@@ -14096,10 +14096,6 @@
      },
      "options": [
       {
-       "en": "PAS-positive, diastase-resistant globules in periportal hepatocytes",
-       "ar": "حبيبات PAS موجبة مقاومة للديستاز في الخلايا حول الباب"
-      },
-      {
        "en": "Interface hepatitis with plasma cells",
        "ar": "التهاب واجهة بخلايا بلازمية"
       },
@@ -14110,9 +14106,13 @@
       {
        "en": "Haemosiderin on Perls stain",
        "ar": "هيموسيدرين بصبغة بيرلز"
+      },
+      {
+       "en": "PAS-positive, diastase-resistant globules in periportal hepatocytes",
+       "ar": "حبيبات PAS موجبة مقاومة للديستاز في الخلايا حول الباب"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Retained polymerised AAT forms PAS-positive diastase-resistant globules in periportal hepatocytes; interface hepatitis suggests AIH, onion-skin fibrosis PSC, and haemosiderin iron overload.",
       "ar": "AAT المبلمر المحتجز يشكّل حبيبات PAS موجبة مقاومة للديستاز في الخلايا حول الباب؛ والتهاب الواجهة يوحي بـAIH والتليّف البصلي بـPSC والهيموسيدرين بفرط حمل الحديد."
@@ -14405,23 +14405,23 @@
      },
      "options": [
       {
-       "en": "Lymphocytic exudate with raised adenosine deaminase",
-       "ar": "نضح لمفاوي مع ارتفاع أدينوزين دي أميناز"
+       "en": "Chylous fluid with triglycerides",
+       "ar": "سائل كيلوسي مع شحوم ثلاثية"
       },
       {
        "en": "Transudate with SAAG over 11 g/L",
        "ar": "رشح مع فارق ألبومين فوق 11 غ/ل"
       },
       {
-       "en": "Neutrophilic exudate with low glucose",
-       "ar": "نضح عدلي مع غلوكوز منخفض"
+       "en": "Lymphocytic exudate with raised adenosine deaminase",
+       "ar": "نضح لمفاوي مع ارتفاع أدينوزين دي أميناز"
       },
       {
-       "en": "Chylous fluid with triglycerides",
-       "ar": "سائل كيلوسي مع شحوم ثلاثية"
+       "en": "Neutrophilic exudate with low glucose",
+       "ar": "نضح عدلي مع غلوكوز منخفض"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Tuberculous ascites is a lymphocyte-rich exudate with high protein, low SAAG and raised ADA (over 30 to 40 U/L); SAAG over 11 g/L suggests portal hypertension and chylous fluid suggests lymphatic obstruction or malignancy.",
       "ar": "حبن السل نضح غني باللمفاويات ببروتين عالٍ وفارق ألبومين منخفض وADA مرتفع (فوق 30 إلى 40 وحدة/ل)؛ وفارق فوق 11 غ/ل يوحي بارتفاع ضغط الباب والسائل الكيلوسي يوحي بانسداد لمفي أو خبث."
@@ -14434,12 +14434,12 @@
      },
      "options": [
       {
-       "en": "2 months HRZE then 4 months HR",
-       "ar": "شهران HRZE ثم 4 أشهر HR"
-      },
-      {
        "en": "12 months of isoniazid alone",
        "ar": "12 شهراً إيزونيازيد وحده"
+      },
+      {
+       "en": "2 months HRZE then 4 months HR",
+       "ar": "شهران HRZE ثم 4 أشهر HR"
       },
       {
        "en": "3 months of rifampicin and azithromycin",
@@ -14450,7 +14450,7 @@
        "ar": "لا حاجة لعلاج بعد الخزعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Drug-susceptible gastrointestinal tuberculosis is treated with 6 months of standard therapy (2HRZE/4HR) plus pyridoxine; monotherapy is never used because of resistance.",
       "ar": "السل الهضمي الحسّاس للأدوية يُعالَج 6 أشهر بالمعياري (2HRZE/4HR) مع بيريدوكسين؛ ولا يُستخدم دواء واحد أبداً للمقاومة."
@@ -14463,23 +14463,23 @@
      },
      "options": [
       {
-       "en": "Crohn's disease",
-       "ar": "داء كرون"
-      },
-      {
-       "en": "Irritable bowel syndrome",
-       "ar": "متلازمة القولون العصبي"
-      },
-      {
        "en": "Coeliac disease",
        "ar": "الداء البطني"
       },
       {
        "en": "Diverticular disease",
        "ar": "مرض الرتوج"
+      },
+      {
+       "en": "Irritable bowel syndrome",
+       "ar": "متلازمة القولون العصبي"
+      },
+      {
+       "en": "Crohn's disease",
+       "ar": "داء كرون"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Crohn's disease shares ileocaecal involvement, strictures and granulomas (non-caseating) and is treated with steroids or biologics, which can worsen tuberculosis; biopsy, Xpert and culture distinguish them.",
       "ar": "كرون يشترك في إصابة اللفائفي والأعور والتضيّقات والأورام الحبيبية (غير المتجبّنة) ويُعالَج بالستيرويدات أو البيولوجيات التي قد تسيء السل؛ الخزعة وXpert والزرع تفصل بينهما."
@@ -14772,23 +14772,23 @@
      },
      "options": [
       {
-       "en": "High-fibre diet, stool softeners and topical diltiazem",
-       "ar": "غذاء عالي الألياف وملينات البراز وديلتيازيم موضعي"
-      },
-      {
-       "en": "Immediate lateral internal sphincterotomy",
-       "ar": "قطع العضلة الداخلية الجانبي فوراً"
-      },
-      {
        "en": "Oral antibiotics",
        "ar": "مضادات حيوية فموية"
       },
       {
        "en": "Rubber band ligation",
        "ar": "ربط بالمطاط"
+      },
+      {
+       "en": "High-fibre diet, stool softeners and topical diltiazem",
+       "ar": "غذاء عالي الألياف وملينات البراز وديلتيازيم موضعي"
+      },
+      {
+       "en": "Immediate lateral internal sphincterotomy",
+       "ar": "قطع العضلة الداخلية الجانبي فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Acute and chronic fissures start with conservative measures plus a topical sphincter relaxant (nitrate or calcium-channel blocker); surgery is reserved for failure after 6 to 8 weeks.",
       "ar": "تبدأ الشقوق الحادة والمزمنة بالتدابير المحافظة مع مرخٍ موضعي للعضلة (نترات أو حاصر كالسيوم)؛ والجراحة تُحفظ للفشل بعد 6 إلى 8 أسابيع."
@@ -14805,19 +14805,19 @@
        "ar": "شرخ واحد في الخط المتوسط الخلفي"
       },
       {
-       "en": "Multiple or lateral fissures",
-       "ar": "شقوق متعددة أو جانبية"
-      },
-      {
        "en": "Pain with defecation",
        "ar": "ألم مع التغوّط"
       },
       {
        "en": "Bright red bleeding on the paper",
        "ar": "دم أحمر فاتح على الورق"
+      },
+      {
+       "en": "Multiple or lateral fissures",
+       "ar": "شقوق متعددة أو جانبية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Multiple, lateral or painless fissures raise suspicion of Crohn's disease, tuberculosis, syphilis, HIV or malignancy and require biopsy.",
       "ar": "الشقوق المتعددة أو الجانبية أو غير المؤلمة ترفع الشك بكرون أو السل أو الزهري أو HIV أو الخبث وتستوجب خزعة."
@@ -14830,8 +14830,8 @@
      },
      "options": [
       {
-       "en": "Rubber band ligation",
-       "ar": "ربط بالمطاط"
+       "en": "Sitz baths alone",
+       "ar": "حمّامات مقعدية وحدها"
       },
       {
        "en": "Topical steroid ointment",
@@ -14842,11 +14842,11 @@
        "ar": "مسكنات فموية طويلة الأمد"
       },
       {
-       "en": "Sitz baths alone",
-       "ar": "حمّامات مقعدية وحدها"
+       "en": "Rubber band ligation",
+       "ar": "ربط بالمطاط"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Rubber band ligation is the most effective office treatment for bleeding or prolapsing internal haemorrhoids (grades I to III) and may be repeated; topical agents only relieve symptoms.",
       "ar": "ربط المطاط أنجع علاج مكتبي للبواسير الداخلية النازفة أو المتدلّية (الدرجات I إلى III) ويمكن تكراره؛ والموضعيات تخفّف الأعراض فقط."
@@ -15139,10 +15139,6 @@
      },
      "options": [
       {
-       "en": "A sensation of blockage needing manual assistance",
-       "ar": "إحساس بالانسداد يحتاج مساعدة يدوية"
-      },
-      {
        "en": "Hard pellets once weekly",
        "ar": "كرات صلبة مرة أسبوعياً"
       },
@@ -15151,11 +15147,15 @@
        "ar": "انتفاخ خلال اليوم"
       },
       {
+       "en": "A sensation of blockage needing manual assistance",
+       "ar": "إحساس بالانسداد يحتاج مساعدة يدوية"
+      },
+      {
        "en": "Straining every time",
        "ar": "الدفع في كل مرة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A sense of anorectal blockage with the need for manual manoeuvres indicates pelvic floor dyssynergia; transit study, manometry and balloon expulsion confirm and biofeedback is the treatment.",
       "ar": "الإحساس بانسداد مع الحاجة لمناورات يدوية يدل على تعذّر تناسق أرضية الحوض؛ وتؤكده دراسة العبور والتخطيط وتفريغ البالون والعلاج بالتغذية الراجعة."
@@ -15168,23 +15168,23 @@
      },
      "options": [
       {
-       "en": "Polyethylene glycol",
-       "ar": "بولي إيثيلين غليكول"
-      },
-      {
-       "en": "Long-term codeine",
-       "ar": "كودايين طويل الأمد"
-      },
-      {
        "en": "Oral vancomycin",
        "ar": "فانكومايسين فموي"
       },
       {
        "en": "High-dose bisacodyl daily for years",
        "ar": "بيساكوديل عالٍ يومياً لسنوات"
+      },
+      {
+       "en": "Long-term codeine",
+       "ar": "كودايين طويل الأمد"
+      },
+      {
+       "en": "Polyethylene glycol",
+       "ar": "بولي إيثيلين غليكول"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "PEG is an effective, safe first-line osmotic laxative supported by guidelines; opioids worsen constipation and stimulant monotherapy is reserved for short or intermittent use.",
       "ar": "بولي إيثيلين غليكول مسهّل تناضحي فعّال وآمن خط أول بحسب الإرشادات؛ والأفيونيات تزيد الإمساك والمنبّهات وحدها للاستخدام القصير أو المتقطع."
@@ -15201,16 +15201,16 @@
        "ar": "نزف مستقيمي وفقر دم بعوز الحديد"
       },
       {
+       "en": "Hard stool Bristol type 1",
+       "ar": "براز صلب بريستول 1"
+      },
+      {
        "en": "Bloating after meals",
        "ar": "انتفاخ بعد الطعام"
       },
       {
        "en": "Straining at defecation",
        "ar": "الدفع عند التغوّط"
-      },
-      {
-       "en": "Hard stool Bristol type 1",
-       "ar": "براز صلب بريستول 1"
       }
      ],
      "answer": 0,
@@ -15496,10 +15496,6 @@
      },
      "options": [
       {
-       "en": "Prolonged tetracycline plus folic acid and vitamin B12",
-       "ar": "تيتراسيكلين مطوّل مع حمض الفوليك وفيتامين B12"
-      },
-      {
        "en": "Metronidazole for 5 days alone",
        "ar": "ميترونيدازول 5 أيام وحده"
       },
@@ -15510,9 +15506,13 @@
       {
        "en": "Prednisolone for 6 weeks",
        "ar": "بريدنيزولون 6 أسابيع"
+      },
+      {
+       "en": "Prolonged tetracycline plus folic acid and vitamin B12",
+       "ar": "تيتراسيكلين مطوّل مع حمض الفوليك وفيتامين B12"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Tropical sprue is treated with prolonged tetracycline (3 to 6 months) plus folate and B12 replacement, which heals the mucosa and prevents relapse; a gluten-free diet is for coeliac disease.",
       "ar": "يُعالَج السبرو الاستوائي بتيتراسيكلين مطوّل (3 إلى 6 أشهر) مع تعويض الفولات وB12 فيشفى المخاط ويُمنع النكس؛ والنظام الخالي من الغلوتين للسيلياك."
@@ -15525,23 +15525,23 @@
      },
      "options": [
       {
-       "en": "PAS-negative lamina propria with no Tropheryma PCR",
-       "ar": "صفيحة مخصوصة سلبية PAS وبلا PCR للتريفيريما"
-      },
-      {
-       "en": "Migratory arthralgia and lymphadenopathy",
-       "ar": "ألم مفصلي مهاجر وتضخّم عقد"
+       "en": "Cardiac valve disease",
+       "ar": "مرض صمام قلبي"
       },
       {
        "en": "Positive PAS-positive macrophages on biopsy",
        "ar": "بلعميات PAS موجبة في الخزعة"
       },
       {
-       "en": "Cardiac valve disease",
-       "ar": "مرض صمام قلبي"
+       "en": "PAS-negative lamina propria with no Tropheryma PCR",
+       "ar": "صفيحة مخصوصة سلبية PAS وبلا PCR للتريفيريما"
+      },
+      {
+       "en": "Migratory arthralgia and lymphadenopathy",
+       "ar": "ألم مفصلي مهاجر وتضخّم عقد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Tropical sprue shows villous atrophy without PAS-positive macrophages or T. whipplei; Whipple disease features PAS-positive macrophages and often arthralgia, lymphadenopathy and cardiac involvement.",
       "ar": "السبرو يُظهر ضمور زغابات بلا بلعميات PAS موجبة أو التريفيريما؛ وويبل ببلعميات PAS موجبة وغالباً ألم مفاصل وتضخّم عقد وإصابة قلبية."
@@ -15558,16 +15558,16 @@
        "ar": "فيتامين B12"
       },
       {
-       "en": "Vitamin C",
-       "ar": "فيتامين C"
-      },
-      {
        "en": "Sodium",
        "ar": "الصوديوم"
       },
       {
        "en": "Vitamin K",
        "ar": "فيتامين K"
+      },
+      {
+       "en": "Vitamin C",
+       "ar": "فيتامين C"
       }
      ],
      "answer": 0,

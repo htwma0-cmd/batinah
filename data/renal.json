@@ -350,23 +350,23 @@
      },
      "options": [
       {
-       "en": "Serum creatinine 3.0 mg/dL",
-       "ar": "كرياتينين 3.0"
-      },
-      {
        "en": "Small echogenic kidneys with anaemia and hyperphosphataemia",
        "ar": "كلى صغيرة عالية الصدى مع فقر دم وفرط فوسفات"
+      },
+      {
+       "en": "Hypertension",
+       "ar": "ارتفاع ضغط الدم"
       },
       {
        "en": "Haematuria on dipstick",
        "ar": "دم في البول بالشريط"
       },
       {
-       "en": "Hypertension",
-       "ar": "ارتفاع ضغط الدم"
+       "en": "Serum creatinine 3.0 mg/dL",
+       "ar": "كرياتينين 3.0"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Chronicity shows as small scarred kidneys, normocytic anaemia and hyperphosphataemia with a previously stable creatinine; AKI has normal-sized kidneys and no chronic anaemia.",
       "ar": "المزمنة تظهر ككلى صغيرة متليّفة وفقر دم سوي الكريات وفرط فوسفات مع كرياتينين ثابت سابقاً؛ أما AKI فكلى طبيعية الحجم بلا فقر دم مزمن."
@@ -383,16 +383,16 @@
        "ar": "داباغليفلوزين"
       },
       {
+       "en": "High-dose furosemide",
+       "ar": "فوروسيميد بجرعة عالية"
+      },
+      {
        "en": "NSAIDs for comfort",
        "ar": "مضادات الالتهاب للراحة"
       },
       {
        "en": "Increase protein intake to 2 g/kg",
        "ar": "رفع البروتين إلى 2 غ/كغ"
-      },
-      {
-       "en": "High-dose furosemide",
-       "ar": "فوروسيميد بجرعة عالية"
       }
      ],
      "answer": 0,
@@ -412,19 +412,19 @@
        "ar": "رابطة بوتاسيوم فموية وإعادة الفحص بعد أسبوع"
       },
       {
-       "en": "IV calcium gluconate for myocardial stabilisation",
-       "ar": "غلوكونات كالسيوم وريدياً لتثبيت القلب"
-      },
-      {
        "en": "Urgent haemodialysis",
        "ar": "غسيل دموي عاجل"
+      },
+      {
+       "en": "IV calcium gluconate for myocardial stabilisation",
+       "ar": "غلوكونات كالسيوم وريدياً لتثبيت القلب"
       },
       {
        "en": "Stop all antihypertensives permanently",
        "ar": "إيقاف كل خافضات الضغط نهائياً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "With K > 6.0 mmol/L, give IV calcium first to stabilise the myocardium, then shift potassium (insulin–dextrose, salbutamol) and remove it (binder, diuretic, dialysis if refractory).",
       "ar": "مع بوتاسيوم > 6.0 يُعطى الكالسيوم وريدياً أولاً لتثبيت عضلة القلب ثم يُنقل البوتاسيوم (إنسولين-دكستروز، سالبوتامول) ويُزال (رابطة، مدر، غسيل إن كان عاتياً)."
@@ -441,19 +441,19 @@
        "ar": "eGFR 25"
       },
       {
+       "en": "Proteinuria 1 g/day",
+       "ar": "بروتين بول 1 غ/يوم"
+      },
+      {
        "en": "Refractory hyperkalaemia or pulmonary oedema despite diuretics",
        "ar": "فرط بوتاسيوم عاتٍ أو وذمة رئوية رغم المدرات"
       },
       {
        "en": "Haemoglobin 11 g/dL",
        "ar": "هيموغلوبين 11"
-      },
-      {
-       "en": "Proteinuria 1 g/day",
-       "ar": "بروتين بول 1 غ/يوم"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Dialysis is indicated for refractory hyperkalaemia, fluid overload, acidosis, uraemic symptoms or pericarditis — not for a GFR number alone.",
       "ar": "الغسيل يُستطب لفرط البوتاسيوم أو الحمل الحجمي أو الحماض أو أعراض البولينا أو التهاب التامور العاتية — لا لرقم GFR وحده."
@@ -793,19 +793,19 @@
        "ar": "أسطوانات كرية حمراء"
       },
       {
+       "en": "Bland sediment with hyaline casts",
+       "ar": "رواسب هادئة بأسطوانات شفافة"
+      },
+      {
        "en": "Muddy-brown granular casts",
        "ar": "أسطوانات حبيبية طينية بنية"
       },
       {
        "en": "White cell casts with eosinophils",
        "ar": "أسطوانات كريات بيض مع حمضيات"
-      },
-      {
-       "en": "Bland sediment with hyaline casts",
-       "ar": "رواسب هادئة بأسطوانات شفافة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Sloughed tubular cells form pigmented granular casts in ATN; RBC casts indicate glomerulonephritis and eosinophilic casts interstitial nephritis.",
       "ar": "الخلايا الأنبوبية المتساقطة تشكّل أسطوانات حبيبية مصطبغة في ATN؛ والأسطوانات الكرية تدل على التهاب الكبيبات والحمضية على التهاب الكلى الخلالي."
@@ -818,23 +818,23 @@
      },
      "options": [
       {
-       "en": "Post-renal obstruction",
-       "ar": "انسداد بعد كلوي"
-      },
-      {
        "en": "Loss of prostaglandin and angiotensin-mediated autoregulation causing pre-renal AKI",
        "ar": "فقد تنظيم الترشيح بوساطة البروستاغلاندين والأنجيوتنسين مسبباً AKI قبل كلوي"
       },
       {
-       "en": "Acute interstitial nephritis",
-       "ar": "التهاب الكلى الخلالي الحاد"
-      },
-      {
        "en": "Rapidly progressive glomerulonephritis",
        "ar": "التهاب كبيبات متسارع"
+      },
+      {
+       "en": "Post-renal obstruction",
+       "ar": "انسداد بعد كلوي"
+      },
+      {
+       "en": "Acute interstitial nephritis",
+       "ar": "التهاب الكلى الخلالي الحاد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "NSAIDs block afferent vasodilatation and ACE inhibitors block efferent constriction; hypovolaemia then drops GFR sharply — a classic 'triple whammy' with diuretics.",
       "ar": "مضادات الالتهاب تحجب توسّع الشرين الوارد ومثبطات ACE تحجب تقبّض الصادر؛ فينهار GFR مع نقص الحجم — خاصة مع المدرات."
@@ -847,23 +847,23 @@
      },
      "options": [
       {
-       "en": "Uraemic pericarditis",
-       "ar": "التهاب التامور البوليني"
-      },
-      {
        "en": "Refractory pulmonary oedema",
        "ar": "وذمة رئوية عاتية"
       },
       {
-       "en": "Creatinine 3.5 mg/dL with normal potassium and good urine output",
-       "ar": "كرياتينين 3.5 مع بوتاسيوم طبيعي وبول جيد"
+       "en": "Uraemic pericarditis",
+       "ar": "التهاب التامور البوليني"
       },
       {
        "en": "Severe metabolic acidosis pH 7.05",
        "ar": "حماض أيضي شديد pH 7.05"
+      },
+      {
+       "en": "Creatinine 3.5 mg/dL with normal potassium and good urine output",
+       "ar": "كرياتينين 3.5 مع بوتاسيوم طبيعي وبول جيد"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Dialysis depends on complications (AEIOU), not the creatinine value alone; a stable patient with preserved output can be managed medically.",
       "ar": "الغسيل يعتمد على المضاعفات (AEIOU) لا على قيمة الكرياتينين وحدها؛ والمريض المستقر بإخراج جيد يمكن تدبيره دوائياً."
@@ -1207,23 +1207,23 @@
      },
      "options": [
       {
-       "en": "Haematuria with red cell casts and hypertension",
-       "ar": "بيلة دموية بأسطوانات كرية حمراء وارتفاع ضغط"
-      },
-      {
-       "en": "Sudden nephrotic oedema with normal BP and renal function in a child",
-       "ar": "وذمة نفروزية مفاجئة بضغط ووظيفة كلوية طبيعية عند طفل"
-      },
-      {
        "en": "Slowly progressive renal failure with haematuria and family history",
        "ar": "فشل كلوي تدريجي مع بيلة دموية وتاريخ عائلي"
       },
       {
+       "en": "Haematuria with red cell casts and hypertension",
+       "ar": "بيلة دموية بأسطوانات كرية حمراء وارتفاع ضغط"
+      },
+      {
        "en": "Nephrotic syndrome with positive anti-PLA2R",
        "ar": "متلازمة كلوية مع anti-PLA2R موجب"
+      },
+      {
+       "en": "Sudden nephrotic oedema with normal BP and renal function in a child",
+       "ar": "وذمة نفروزية مفاجئة بضغط ووظيفة كلوية طبيعية عند طفل"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "MCD typically affects children with sudden oedema, selective albuminuria and preserved BP and creatinine; haematuria and hypertension suggest nephritic or other causes.",
       "ar": "MCD يصيب الأطفال عادة بوذمة مفاجئة وألبومينية انتقائية مع ضغط وكرياتينين طبيعيين؛ والبيلة الدموية وارتفاع الضغط ترجّح أسباباً أخرى."
@@ -1236,8 +1236,8 @@
      },
      "options": [
       {
-       "en": "Renal vein thrombosis",
-       "ar": "خثار الوريد الكلوي"
+       "en": "Polycystic rupture",
+       "ar": "انفجار كيسة"
       },
       {
        "en": "Renal stone",
@@ -1248,11 +1248,11 @@
        "ar": "التهاب الكلى والحويض"
       },
       {
-       "en": "Polycystic rupture",
-       "ar": "انفجار كيسة"
+       "en": "Renal vein thrombosis",
+       "ar": "خثار الوريد الكلوي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Loss of antithrombin and hypercoagulability make renal vein thrombosis the classic complication; confirm with Doppler ultrasound.",
       "ar": "فقد الأنتيثرومبين وفرط التخثر يجعلان خثار الوريد الكلوي المضاعفة الكلاسيكية؛ ويُؤكَّد بالدوبلر."
@@ -1265,10 +1265,6 @@
      },
      "options": [
       {
-       "en": "Pneumococcal vaccine",
-       "ar": "لقاح المكورات الرئوية"
-      },
-      {
        "en": "Rabies vaccine",
        "ar": "لقاح داء الكلب"
       },
@@ -1279,9 +1275,13 @@
       {
        "en": "Yellow fever",
        "ar": "الحمى الصفراء"
+      },
+      {
+       "en": "Pneumococcal vaccine",
+       "ar": "لقاح المكورات الرئوية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Immunoglobulin loss predisposes to encapsulated organisms; pneumococcal vaccination reduces peritonitis and sepsis.",
       "ar": "فقد الغلوبولينات يهيّئ للجراثيم المحفظة؛ ولقاح المكورات الرئوية يقلل الالتهاب البريتوني والإنتان."
@@ -1294,23 +1294,23 @@
      },
      "options": [
       {
-       "en": "Prednisolone 60 mg/m²/day",
-       "ar": "بريدنيزولون 60 مغ/م²/يوم"
-      },
-      {
-       "en": "Cyclophosphamide alone",
-       "ar": "سيكلوفوسفاميد وحده"
-      },
-      {
        "en": "Rituximab first line",
        "ar": "ريتوكسيماب أولاً"
       },
       {
        "en": "Renal transplant",
        "ar": "زرع كلية"
+      },
+      {
+       "en": "Cyclophosphamide alone",
+       "ar": "سيكلوفوسفاميد وحده"
+      },
+      {
+       "en": "Prednisolone 60 mg/m²/day",
+       "ar": "بريدنيزولون 60 مغ/م²/يوم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Corticosteroids induce remission in > 90% of children; rituximab and calcineurin inhibitors are second-line or steroid-sparing.",
       "ar": "الكورتيكوستيرويدات تحقق الشفاء في > 90% من الأطفال؛ والريتوكسيماب ومثبطات الكالسينورين خيارات ثانية أو مقللات للستيرويد."
@@ -1646,23 +1646,23 @@
      },
      "options": [
       {
-       "en": "IgA nephropathy",
-       "ar": "اعتلال IgA"
-      },
-      {
-       "en": "Post-streptococcal glomerulonephritis",
-       "ar": "التهاب كلية بعد عقدي"
-      },
-      {
        "en": "Minimal change disease",
        "ar": "الداء الكلوي الأدنى"
       },
       {
        "en": "Alport syndrome",
        "ar": "متلازمة ألبورت"
+      },
+      {
+       "en": "Post-streptococcal glomerulonephritis",
+       "ar": "التهاب كلية بعد عقدي"
+      },
+      {
+       "en": "IgA nephropathy",
+       "ar": "اعتلال IgA"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A 1–3 week latency after streptococcal infection with low C3 and raised ASOT is typical of PSGN; IgA presents within 1–3 days with normal complement.",
       "ar": "الكمون 1–3 أسابيع بعد عدوى عقدية مع نقص C3 وارتفاع ASOT نمطي لـPSGN؛ أما IgA فيظهر خلال 1–3 أيام بمتممة طبيعية."
@@ -1675,23 +1675,23 @@
      },
      "options": [
       {
-       "en": "Anti-PLA2R",
-       "ar": "anti-PLA2R"
-      },
-      {
        "en": "Anti-GBM",
        "ar": "anti-GBM"
       },
       {
-       "en": "Anti-DNase B",
-       "ar": "anti-DNase B"
+       "en": "Anti-PLA2R",
+       "ar": "anti-PLA2R"
       },
       {
        "en": "Anti-THSD7A",
        "ar": "anti-THSD7A"
+      },
+      {
+       "en": "Anti-DNase B",
+       "ar": "anti-DNase B"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Anti-GBM antibodies cause Goodpasture disease — pulmonary haemorrhage and RPGN with linear IgG on the GBM; requires urgent plasma exchange.",
       "ar": "أجسام anti-GBM تسبب مرض غودباستشر — نزف رئوي وفشل كلوي متسارع مع IgG خطي؛ ويحتاج تبادل بلازما عاجلاً."
@@ -1704,6 +1704,10 @@
      },
      "options": [
       {
+       "en": "Hyperlipidaemia",
+       "ar": "فرط الدهون"
+      },
+      {
        "en": "Oedema",
        "ar": "الوذمة"
       },
@@ -1712,15 +1716,11 @@
        "ar": "أسطوانات كرية حمراء وارتفاع ضغط"
       },
       {
-       "en": "Hyperlipidaemia",
-       "ar": "فرط الدهون"
-      },
-      {
        "en": "Proteinuria",
        "ar": "البروتينية"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Nephritic syndrome is defined by glomerular inflammation — haematuria with RBC casts, hypertension and fluid retention — whereas nephrotic syndrome is dominated by heavy proteinuria and hypoalbuminaemia.",
       "ar": "المتلازمة الالتهابية تُعرّف بالتهاب كبيبي — بيلة دموية بأسطوانات كرية وارتفاع ضغط واحتباس سوائل — بينما تهيمن البروتينية الغزيرة ونقص الألبومين على النفروزية."
@@ -2046,23 +2046,23 @@
      },
      "options": [
       {
-       "en": "IgA nephropathy",
-       "ar": "اعتلال الكلية IgA"
-      },
-      {
        "en": "Post-streptococcal glomerulonephritis",
        "ar": "التهاب الكلية البعد عقدي"
+      },
+      {
+       "en": "Membranous nephropathy",
+       "ar": "اعتلال الكلية الغشائي"
       },
       {
        "en": "Minimal change disease",
        "ar": "الداء الكلوي الأدنى"
       },
       {
-       "en": "Membranous nephropathy",
-       "ar": "اعتلال الكلية الغشائي"
+       "en": "IgA nephropathy",
+       "ar": "اعتلال الكلية IgA"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Haematuria within 1–3 days of a mucosal infection with normal C3 is characteristic of IgA nephropathy; PSGN appears after 1–3 weeks with low C3.",
       "ar": "البيلة الدموية خلال 1–3 أيام من عدوى مخاطية مع C3 طبيعي مميزة لاعتلال IgA؛ وPSGN يظهر بعد 1–3 أسابيع بنقص C3."
@@ -2079,16 +2079,16 @@
        "ar": "أكسفورد MEST-C"
       },
       {
-       "en": "ISN/RPS lupus classes",
-       "ar": "صفوف ISN/RPS للذئبة"
-      },
-      {
        "en": "Banff classification",
        "ar": "تصنيف بانف"
       },
       {
        "en": "Child–Pugh",
        "ar": "تشايلد-بيو"
+      },
+      {
+       "en": "ISN/RPS lupus classes",
+       "ar": "صفوف ISN/RPS للذئبة"
       }
      ],
      "answer": 0,
@@ -2104,20 +2104,20 @@
      },
      "options": [
       {
-       "en": "Sore throat before haematuria",
-       "ar": "التهاب حلق قبل البيلة الدموية"
+       "en": "Normal complement levels",
+       "ar": "مستويات متممة طبيعية"
       },
       {
        "en": "Cirrhosis with abnormal liver tests",
        "ar": "تشمع مع وظائف كبد غير طبيعية"
       },
       {
-       "en": "Normal complement levels",
-       "ar": "مستويات متممة طبيعية"
-      },
-      {
        "en": "Mesangial IgA on biopsy",
        "ar": "ترسّب IgA مسراقي في الخزعة"
+      },
+      {
+       "en": "Sore throat before haematuria",
+       "ar": "التهاب حلق قبل البيلة الدموية"
       }
      ],
      "answer": 1,
@@ -2436,23 +2436,23 @@
      },
      "options": [
       {
-       "en": "Sudden nephrotic syndrome",
-       "ar": "متلازمة نفروزية مفاجئة"
-      },
-      {
-       "en": "Sub-nephrotic proteinuria with obesity or reflux scars",
-       "ar": "بروتينية دون النفروزية مع سمنة أو ندب ارتجاعية"
-      },
-      {
        "en": "Steroid responsiveness",
        "ar": "الاستجابة للستيرويد"
       },
       {
        "en": "Normal BP",
        "ar": "ضغط طبيعي"
+      },
+      {
+       "en": "Sudden nephrotic syndrome",
+       "ar": "متلازمة نفروزية مفاجئة"
+      },
+      {
+       "en": "Sub-nephrotic proteinuria with obesity or reflux scars",
+       "ar": "بروتينية دون النفروزية مع سمنة أو ندب ارتجاعية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Secondary FSGS arises from hyperfiltration (obesity, reflux, reduced nephron mass) and presents with sub-nephrotic proteinuria, hypertension and no response to immunosuppression.",
       "ar": "FSGS الثانوي ينشأ من فرط الترشيح (سمنة، ارتجاع، نقص كتلة النفرونات) ويظهر ببروتينية دون النفروزية وارتفاع ضغط وبلا استجابة للمثبطات."
@@ -2469,16 +2469,16 @@
        "ar": "استمرار بروتينية نفروزية وانخفاض eGFR"
       },
       {
-       "en": "Haematuria alone",
-       "ar": "بيلة دموية وحدها"
-      },
-      {
        "en": "Normal complement",
        "ar": "متممة طبيعية"
       },
       {
        "en": "Mild ankle oedema",
        "ar": "وذمة كاحل خفيفة"
+      },
+      {
+       "en": "Haematuria alone",
+       "ar": "بيلة دموية وحدها"
       }
      ],
      "answer": 0,
@@ -2494,12 +2494,12 @@
      },
      "options": [
       {
-       "en": "High-dose prednisolone",
-       "ar": "بريدنيزولون عالي الجرعة"
-      },
-      {
        "en": "ACE inhibitor or ARB",
        "ar": "مثبط ACE أو ARB"
+      },
+      {
+       "en": "High-dose prednisolone",
+       "ar": "بريدنيزولون عالي الجرعة"
       },
       {
        "en": "Cyclophosphamide",
@@ -2510,7 +2510,7 @@
        "ar": "ريتوكسيماب"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "RAAS blockade reduces intraglomerular pressure and proteinuria; secondary FSGS is a hyperfiltration disorder so immunosuppression is ineffective.",
       "ar": "حجب RAAS يقلل الضغط داخل الكبيبة والبروتينية؛ وFSGS الثانوي اضطراب فرط ترشيح فالمثبطات غير فعالة."
@@ -2822,23 +2822,23 @@
      },
      "options": [
       {
-       "en": "Haematuria and hypertension",
-       "ar": "بيلة دموية وارتفاع ضغط"
-      },
-      {
-       "en": "Sudden nephrotic oedema, normal BP, steroid response in > 90%",
-       "ar": "وذمة نفروزية مفاجئة، ضغط طبيعي، استجابة للستيرويد > 90%"
+       "en": "Progressive renal failure over years",
+       "ar": "فشل كلوي متقدّم خلال سنوات"
       },
       {
        "en": "Low C3 complement",
        "ar": "نقص C3"
       },
       {
-       "en": "Progressive renal failure over years",
-       "ar": "فشل كلوي متقدّم خلال سنوات"
+       "en": "Haematuria and hypertension",
+       "ar": "بيلة دموية وارتفاع ضغط"
+      },
+      {
+       "en": "Sudden nephrotic oedema, normal BP, steroid response in > 90%",
+       "ar": "وذمة نفروزية مفاجئة، ضغط طبيعي، استجابة للستيرويد > 90%"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "MCD presents with abrupt nephrotic syndrome, preserved BP and renal function, normal complement, and remission with corticosteroids in most children.",
       "ar": "MCD يظهر بمتلازمة نفروزية مفاجئة مع ضغط ووظيفة طبيعيين ومتممة طبيعية، وشفاء بالستيرويد في معظم الأطفال."
@@ -2880,16 +2880,16 @@
      },
      "options": [
       {
-       "en": "Renal biopsy in every child",
-       "ar": "خزعة كلوية لكل طفل"
+       "en": "Genetic testing for NPHS2",
+       "ar": "فحص جيني لـNPHS2"
       },
       {
        "en": "Urinalysis, BP, creatinine and complement to confirm typical features",
        "ar": "تحليل بول وضغط وكرياتينين ومتممة لتأكيد السمات النمطية"
       },
       {
-       "en": "Genetic testing for NPHS2",
-       "ar": "فحص جيني لـNPHS2"
+       "en": "Renal biopsy in every child",
+       "ar": "خزعة كلوية لكل طفل"
       },
       {
        "en": "MRI abdomen",
@@ -3212,12 +3212,12 @@
        "ar": "anti-PLA2R"
       },
       {
-       "en": "Anti-GBM",
-       "ar": "anti-GBM"
-      },
-      {
        "en": "Anti-DNase B",
        "ar": "anti-DNase B"
+      },
+      {
+       "en": "Anti-GBM",
+       "ar": "anti-GBM"
       },
       {
        "en": "ANCA-PR3",
@@ -3237,23 +3237,23 @@
      },
      "options": [
       {
-       "en": "Renal vein thrombosis",
-       "ar": "خثار الوريد الكلوي"
-      },
-      {
        "en": "Acute pyelonephritis",
        "ar": "التهاب الكلى والحويض الحاد"
       },
       {
-       "en": "Renal cell carcinoma",
-       "ar": "سرطان الخلية الكلوية"
+       "en": "Renal vein thrombosis",
+       "ar": "خثار الوريد الكلوي"
       },
       {
        "en": "Nephrotic crisis",
        "ar": "أزمة نفروزية"
+      },
+      {
+       "en": "Renal cell carcinoma",
+       "ar": "سرطان الخلية الكلوية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Nephrotic-range proteinuria with hypoalbuminaemia causes loss of anticoagulant proteins; renal vein thrombosis presents with flank pain and haematuria.",
       "ar": "البروتينية النفروزية مع نقص الألبومين تفقد بروتينات مضادة للتخثر؛ وخثار الوريد الكلوي يظهر بألم خاصرة وبيلة دموية."
@@ -3266,8 +3266,8 @@
      },
      "options": [
       {
-       "en": "Proteinuria 2 g/day with normal albumin and eGFR",
-       "ar": "بروتينية 2 غ/يوم بألبومين وeGFR طبيعيين"
+       "en": "All patients at diagnosis",
+       "ar": "كل المرضى عند التشخيص"
       },
       {
        "en": "Proteinuria > 8 g/day or declining eGFR",
@@ -3278,8 +3278,8 @@
        "ar": "anti-PLA2R موجب ببروتينية 1 غ/يوم"
       },
       {
-       "en": "All patients at diagnosis",
-       "ar": "كل المرضى عند التشخيص"
+       "en": "Proteinuria 2 g/day with normal albumin and eGFR",
+       "ar": "بروتينية 2 غ/يوم بألبومين وeGFR طبيعيين"
       }
      ],
      "answer": 1,
@@ -3612,6 +3612,10 @@
      },
      "options": [
       {
+       "en": "COL4A5",
+       "ar": "COL4A5"
+      },
+      {
        "en": "PKD1",
        "ar": "PKD1"
       },
@@ -3620,15 +3624,11 @@
        "ar": "PKD2"
       },
       {
-       "en": "COL4A5",
-       "ar": "COL4A5"
-      },
-      {
        "en": "PKHD1",
        "ar": "PKHD1"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "PKD1 mutations account for ~85% of ADPKD and cause earlier ESKD (mean age ~54) than PKD2 (~74 years).",
       "ar": "طفرات PKD1 تمثل ~85% وتسبب فشلاً نهائياً أبكر (وسيط 54 سنة) من PKD2 (~74 سنة)."
@@ -3641,10 +3641,6 @@
      },
      "options": [
       {
-       "en": "Vasopressin V2 receptor antagonist reducing cAMP and cyst growth",
-       "ar": "مضاد مستقبلات فازوبريسين V2 يقلل cAMP ونمو الأكياس"
-      },
-      {
        "en": "ACE inhibitor reducing intraglomerular pressure",
        "ar": "مثبط ACE يقلل الضغط داخل الكبيبة"
       },
@@ -3655,9 +3651,13 @@
       {
        "en": "SGLT2 inhibitor",
        "ar": "مثبط SGLT2"
+      },
+      {
+       "en": "Vasopressin V2 receptor antagonist reducing cAMP and cyst growth",
+       "ar": "مضاد مستقبلات فازوبريسين V2 يقلل cAMP ونمو الأكياس"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Tolvaptan blocks V2 receptors in collecting-duct cells, lowering cAMP-driven cyst fluid secretion and proliferation; the main adverse effects are aquaresis and hepatotoxicity.",
       "ar": "تولفابتان يحجب مستقبلات V2 في خلايا القناة الجامعة فيقلل إفراز سوائل الكيس وتكاثره المعتمد على cAMP؛ وأهم أعراضه إدرار الماء والسمية الكبدية."
@@ -3670,23 +3670,23 @@
      },
      "options": [
       {
-       "en": "Intracranial berry aneurysm",
-       "ar": "أم الدم الدماغية"
+       "en": "Medullary thyroid cancer",
+       "ar": "سرطان درق نخاعي"
       },
       {
        "en": "Renal cell carcinoma",
        "ar": "سرطان الخلية الكلوية"
       },
       {
-       "en": "Pheochromocytoma",
-       "ar": "ورم قواتم"
+       "en": "Intracranial berry aneurysm",
+       "ar": "أم الدم الدماغية"
       },
       {
-       "en": "Medullary thyroid cancer",
-       "ar": "سرطان درق نخاعي"
+       "en": "Pheochromocytoma",
+       "ar": "ورم قواتم"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Intracranial aneurysms occur in 8–12% of ADPKD patients, clustering in families with subarachnoid haemorrhage; screen with MRA/CTA.",
       "ar": "المد الدماغية توجد في 8–12% من مرضى ADPKD وتتجمّع في عائلات النزف تحت العنكبوتية؛ يُحرّى بـMRA/CTA."
@@ -3699,23 +3699,23 @@
      },
      "options": [
       {
-       "en": "110/75 mmHg",
-       "ar": "110/75"
+       "en": "No specific target",
+       "ar": "لا هدف محدد"
       },
       {
-       "en": "150/90 mmHg",
-       "ar": "150/90"
+       "en": "110/75 mmHg",
+       "ar": "110/75"
       },
       {
        "en": "140/90 mmHg",
        "ar": "140/90"
       },
       {
-       "en": "No specific target",
-       "ar": "لا هدف محدد"
+       "en": "150/90 mmHg",
+       "ar": "150/90"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "HALT-PKD showed intensive BP control (110/75) slowed kidney growth and left ventricular hypertrophy in young patients with preserved eGFR.",
       "ar": "أظهر HALT-PKD أن الضبط المكثّف (110/75) أبطأ نمو الكلى وتضخم البطين الأيسر في الشباب ذوي eGFR محفوظ."
@@ -4041,23 +4041,23 @@
      },
      "options": [
       {
-       "en": "SGLT2 inhibitor with maximised ACE inhibitor/ARB",
-       "ar": "مثبط SGLT2 مع أقصى جرعة ACEi/ARB"
-      },
-      {
        "en": "High-dose furosemide",
        "ar": "فوروسيميد عالي الجرعة"
       },
       {
-       "en": "Metformin",
-       "ar": "ميتفورمين"
-      },
-      {
        "en": "NSAIDs",
        "ar": "مضادات الالتهاب"
+      },
+      {
+       "en": "SGLT2 inhibitor with maximised ACE inhibitor/ARB",
+       "ar": "مثبط SGLT2 مع أقصى جرعة ACEi/ARB"
+      },
+      {
+       "en": "Metformin",
+       "ar": "ميتفورمين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "SGLT2 inhibitors plus RAAS blockade reduce intraglomerular pressure, albuminuria and progression; finerenone adds benefit in residual albuminuria.",
       "ar": "مثبطات SGLT2 مع حجب RAAS تقلل الضغط داخل الكبيبة والألبومينية والتقدّم؛ وفينيرينون يضيف فائدة مع بقاء الألبومينية."
@@ -4070,23 +4070,23 @@
      },
      "options": [
       {
-       "en": "Renal biopsy",
-       "ar": "خزعة كلوية"
-      },
-      {
        "en": "Start dialysis",
        "ar": "بدء الغسيل"
+      },
+      {
+       "en": "Start high-dose steroids",
+       "ar": "بدء ستيرويدات عالية"
       },
       {
        "en": "Reassure — diabetic nephropathy is expected",
        "ar": "طمأنة — الاعتلال السكري متوقع"
       },
       {
-       "en": "Start high-dose steroids",
-       "ar": "بدء ستيرويدات عالية"
+       "en": "Renal biopsy",
+       "ar": "خزعة كلوية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Short duration, nephrotic syndrome and active sediment are atypical for diabetic nephropathy; biopsy is needed to exclude another glomerular disease.",
       "ar": "القِصر الزمني والمتلازمة النفروزية والرواسب النشطة غير نمطية للاعتلال السكري؛ والخزعة ضرورية لاستبعاد مرض كبيبي آخر."
@@ -4099,20 +4099,20 @@
      },
      "options": [
       {
-       "en": "It is always preceded by 10 years of diabetes",
-       "ar": "يُسبق دائماً بعشر سنوات من السكري"
+       "en": "Haematuria is typical",
+       "ar": "البيلة الدموية نمطية"
       },
       {
        "en": "It may be present at diagnosis because diabetes is often diagnosed late",
        "ar": "قد يكون موجوداً عند التشخيص لأن السكري يُشخّص غالباً متأخراً"
       },
       {
-       "en": "Retinopathy is never present",
-       "ar": "لا يوجد اعتلال شبكية أبداً"
+       "en": "It is always preceded by 10 years of diabetes",
+       "ar": "يُسبق دائماً بعشر سنوات من السكري"
       },
       {
-       "en": "Haematuria is typical",
-       "ar": "البيلة الدموية نمطية"
+       "en": "Retinopathy is never present",
+       "ar": "لا يوجد اعتلال شبكية أبداً"
       }
      ],
      "answer": 1,
@@ -4128,23 +4128,23 @@
      },
      "options": [
       {
-       "en": "Double the dose during diarrhoea",
-       "ar": "مضاعفة الجرعة أثناء الإسهال"
-      },
-      {
-       "en": "Temporarily stop both during vomiting or dehydration",
-       "ar": "إيقافهما مؤقتاً عند القيء أو التجفاف"
+       "en": "Stop insulin",
+       "ar": "إيقاف الإنسولين"
       },
       {
        "en": "Add NSAIDs for pain",
        "ar": "إضافة مضادات الالتهاب للألم"
       },
       {
-       "en": "Stop insulin",
-       "ar": "إيقاف الإنسولين"
+       "en": "Temporarily stop both during vomiting or dehydration",
+       "ar": "إيقافهما مؤقتاً عند القيء أو التجفاف"
+      },
+      {
+       "en": "Double the dose during diarrhoea",
+       "ar": "مضاعفة الجرعة أثناء الإسهال"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "During acute illness with poor intake, hold ACEi/ARB, SGLT2 inhibitors, diuretics and metformin to prevent AKI; never stop insulin in type 1 diabetes.",
       "ar": "أثناء المرض الحاد مع قلة الأكل تُوقف ACEi/ARB ومثبطات SGLT2 والمدرات والميتفورمين لتجنّب AKI؛ ولا يوقف الإنسولين في النوع 1."
@@ -4460,23 +4460,23 @@
      },
      "options": [
       {
-       "en": "Red cell casts on urine microscopy",
-       "ar": "أسطوانات كرية حمراء في مجهر البول"
-      },
-      {
-       "en": "Mild proteinuria with bland sediment and long-standing hypertension",
-       "ar": "بروتينية خفيفة برواسب هادئة وارتفاع ضغط قديم"
-      },
-      {
        "en": "Low C3 complement",
        "ar": "نقص C3"
       },
       {
        "en": "Rapid decline in eGFR over weeks",
        "ar": "تدهور سريع لـeGFR خلال أسابيع"
+      },
+      {
+       "en": "Red cell casts on urine microscopy",
+       "ar": "أسطوانات كرية حمراء في مجهر البول"
+      },
+      {
+       "en": "Mild proteinuria with bland sediment and long-standing hypertension",
+       "ar": "بروتينية خفيفة برواسب هادئة وارتفاع ضغط قديم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Nephrosclerosis causes slow CKD with mild proteinuria and bland urine; active sediment, low complement or rapid decline suggest glomerular disease.",
       "ar": "التصلّب الضغطي يسبب قصوراً بطيئاً ببروتينية خفيفة وبول هادئ؛ والرواسب النشطة ونقص المتممة والتدهور السريع ترجّح مرضاً كببيّاً."
@@ -4493,19 +4493,19 @@
        "ar": "تطبيع الضغط خلال ساعة"
       },
       {
-       "en": "Reduce mean arterial pressure by 10–25% in the first hours and slowly over 24–48 hours",
-       "ar": "خفض الضغط الشرياني المتوسط 10–25% في الساعات الأولى ثم تدريجياً خلال 24–48 ساعة"
+       "en": "Only oral nifedipine",
+       "ar": "نيفيديبين فموي فقط"
       },
       {
        "en": "No treatment until creatinine normalises",
        "ar": "لا علاج حتى يعود الكرياتينين"
       },
       {
-       "en": "Only oral nifedipine",
-       "ar": "نيفيديبين فموي فقط"
+       "en": "Reduce mean arterial pressure by 10–25% in the first hours and slowly over 24–48 hours",
+       "ar": "خفض الضغط الشرياني المتوسط 10–25% في الساعات الأولى ثم تدريجياً خلال 24–48 ساعة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Rapid normalisation risks cerebral, myocardial and optic ischaemia; controlled gradual reduction with titratable IV agents is standard.",
       "ar": "التطبيع السريع يهدد بنقص تروية دماغية وقلبية وبصرية؛ والخفض التدريجي المضبوط بأدوية وريدية قابلة للمعايرة هو المعيار."
@@ -4518,10 +4518,6 @@
      },
      "options": [
       {
-       "en": "ACE inhibitor or ARB",
-       "ar": "مثبط ACE أو ARB"
-      },
-      {
        "en": "Non-selective beta-blocker alone",
        "ar": "حاصر بيتا غير انتقائي وحده"
       },
@@ -4530,11 +4526,15 @@
        "ar": "مضادات الالتهاب"
       },
       {
+       "en": "ACE inhibitor or ARB",
+       "ar": "مثبط ACE أو ARB"
+      },
+      {
        "en": "Alpha-blocker alone",
        "ar": "حاصر ألفا وحده"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "ACE inhibitors and ARBs reduce intraglomerular pressure and proteinuria with proven renoprotection, monitoring creatinine and potassium.",
       "ar": "مثبطات ACE وARB تقلل الضغط داخل الكبيبة والبروتينية مع حماية كلوية مثبتة، مع مراقبة الكرياتينين والبوتاسيوم."
@@ -4860,23 +4860,23 @@
      },
      "options": [
       {
-       "en": "Escherichia coli",
-       "ar": "الإشريكية القولونية"
-      },
-      {
        "en": "Staphylococcus aureus",
        "ar": "المكورات العنقودية الذهبية"
       },
       {
-       "en": "Pseudomonas aeruginosa",
-       "ar": "الزائفة الزنجارية"
-      },
-      {
        "en": "Candida albicans",
        "ar": "المبيضات البيضاء"
+      },
+      {
+       "en": "Escherichia coli",
+       "ar": "الإشريكية القولونية"
+      },
+      {
+       "en": "Pseudomonas aeruginosa",
+       "ar": "الزائفة الزنجارية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Uropathogenic E. coli accounts for 75–90% of uncomplicated lower UTIs; other Enterobacterales occur more in complicated cases.",
       "ar": "الإشريكية القولونية الممرضة للبول تسبب 75–90% من التهابات المسالك السفلية البسيطة؛ وغيرها أشيع في المعقّدة."
@@ -4889,16 +4889,16 @@
      },
      "options": [
       {
-       "en": "Ciprofloxacin 7 days",
-       "ar": "سيبروفلوكساسين 7 أيام"
+       "en": "IV ceftriaxone",
+       "ar": "سيفترياكسون وريدي"
       },
       {
        "en": "Nitrofurantoin 5 days",
        "ar": "نيتروفورانتوين 5 أيام"
       },
       {
-       "en": "IV ceftriaxone",
-       "ar": "سيفترياكسون وريدي"
+       "en": "Ciprofloxacin 7 days",
+       "ar": "سيبروفلوكساسين 7 أيام"
       },
       {
        "en": "Amoxicillin 14 days",
@@ -4918,23 +4918,23 @@
      },
      "options": [
       {
-       "en": "Repeat oral antibiotics",
-       "ar": "تكرار مضاد حيوي فموي"
-      },
-      {
-       "en": "Urgent imaging to exclude obstruction or emphysematous pyelonephritis and decompression if needed",
-       "ar": "تصوير عاجل لاستبعاد الانسداد أو الالتهاب الفقاعي وفكّ الانسداد عند اللزوم"
-      },
-      {
        "en": "Discharge with analgesia",
        "ar": "تخريج مع مسكنات"
       },
       {
        "en": "Start long-term prophylaxis",
        "ar": "بدء وقاية طويلة الأمد"
+      },
+      {
+       "en": "Repeat oral antibiotics",
+       "ar": "تكرار مضاد حيوي فموي"
+      },
+      {
+       "en": "Urgent imaging to exclude obstruction or emphysematous pyelonephritis and decompression if needed",
+       "ar": "تصوير عاجل لاستبعاد الانسداد أو الالتهاب الفقاعي وفكّ الانسداد عند اللزوم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Failure to improve within 48–72 hours or sepsis mandates imaging for obstruction, abscess or emphysematous pyelonephritis, with drainage/decompression and broad-spectrum antibiotics.",
       "ar": "عدم التحسّن خلال 48–72 ساعة أو الإنتان يستدعي تصويراً للانسداد أو الخراج أو الالتهاب الفقاعي مع البزل/فكّ الانسداد ومضادات واسعة."
@@ -5261,12 +5261,12 @@
      },
      "options": [
       {
-       "en": "Dysuria",
-       "ar": "الحرقة"
-      },
-      {
        "en": "Fever with flank pain and rigors",
        "ar": "حمى مع ألم خاصرة ورعشة"
+      },
+      {
+       "en": "Dysuria",
+       "ar": "الحرقة"
       },
       {
        "en": "Frequency",
@@ -5277,7 +5277,7 @@
        "ar": "بول عكر"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Fever, rigors and costovertebral angle tenderness indicate upper tract infection; cystitis is confined to lower urinary symptoms without systemic features.",
       "ar": "الحمى والرعشة وإيلام الزاوية الضلعية الفقرية تدل على إصابة علوية؛ والتهاب المثانة يقتصر على أعراض سفلية بلا سمات جهازية."
@@ -5290,16 +5290,16 @@
      },
      "options": [
       {
-       "en": "Switch to a different oral antibiotic only",
-       "ar": "تغيير المضاد الفموي فقط"
+       "en": "Discharge and reassure",
+       "ar": "تخريج وطمأنة"
       },
       {
        "en": "Urgent imaging to exclude obstruction or abscess",
        "ar": "تصوير عاجل لاستبعاد الانسداد أو الخراج"
       },
       {
-       "en": "Discharge and reassure",
-       "ar": "تخريج وطمأنة"
+       "en": "Switch to a different oral antibiotic only",
+       "ar": "تغيير المضاد الفموي فقط"
       },
       {
        "en": "Start steroids",
@@ -5323,19 +5323,19 @@
        "ar": "تفتيت مبرمج بعد المضادات"
       },
       {
-       "en": "Urgent decompression with stent or nephrostomy plus antibiotics",
-       "ar": "فكّ انسداد عاجل بدعامة أو نفروستومي مع مضادات"
-      },
-      {
        "en": "Oral antibiotics and outpatient review",
        "ar": "مضادات فموية ومراجعة عيادية"
+      },
+      {
+       "en": "Urgent decompression with stent or nephrostomy plus antibiotics",
+       "ar": "فكّ انسداد عاجل بدعامة أو نفروستومي مع مضادات"
       },
       {
        "en": "Nephrectomy immediately",
        "ar": "استئصال كلية فوراً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "An infected obstructed system is a urological emergency; drainage plus antibiotics prevents sepsis and loss of the kidney. Lithotripsy is contraindicated during infection.",
       "ar": "الجهاز المسدود الملتهب طارئ بولي؛ والبزل مع المضادات يمنع الإنتان وفقد الكلية. والتفتيت ممنوع أثناء العدوى."
@@ -5665,23 +5665,23 @@
      },
      "options": [
       {
-       "en": "NSAID (e.g. diclofenac)",
-       "ar": "مضاد التهاب غير ستيرويدي (ديكلوفيناك)"
+       "en": "Alpha-blocker alone",
+       "ar": "حاصر ألفا وحده"
       },
       {
-       "en": "Oral codeine only",
-       "ar": "كودايين فموي فقط"
+       "en": "NSAID (e.g. diclofenac)",
+       "ar": "مضاد التهاب غير ستيرويدي (ديكلوفيناك)"
       },
       {
        "en": "Antibiotics",
        "ar": "مضادات حيوية"
       },
       {
-       "en": "Alpha-blocker alone",
-       "ar": "حاصر ألفا وحده"
+       "en": "Oral codeine only",
+       "ar": "كودايين فموي فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "NSAIDs reduce prostaglandin-mediated ureteric spasm and are superior to opioids; avoid in AKI or dehydration.",
       "ar": "مضادات الالتهاب تقلل تشنّج الحالب بوساطة البروستاغلاندين وهي أفضل من الأفيونيات؛ وتُتجنّب في الفشل الكلوي أو التجفاف."
@@ -5694,6 +5694,10 @@
      },
      "options": [
       {
+       "en": "ESWL now",
+       "ar": "تفتيت صدمي الآن"
+      },
+      {
        "en": "Discharge with oral antibiotics",
        "ar": "تخريج بمضاد حيوي فموي"
       },
@@ -5702,15 +5706,11 @@
        "ar": "فكّ انسداد عاجل (دعامة أو نفروستومي) مع مضادات وريدية"
       },
       {
-       "en": "ESWL now",
-       "ar": "تفتيت صدمي الآن"
-      },
-      {
        "en": "Repeat ultrasound in a week",
        "ar": "إعادة السونار بعد أسبوع"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "An infected obstructed kidney is a urological emergency requiring immediate drainage and antibiotics; lithotripsy is contraindicated while infected.",
       "ar": "الكلية المسدودة الملتهبة طارئ بولي يحتاج بزلاً فورياً ومضادات؛ والتفتيت ممنوع أثناء العدوى."
@@ -5727,19 +5727,19 @@
        "ar": "تقليل الكالسيوم الغذائي < 400 مغ/يوم"
       },
       {
-       "en": "High fluid intake and normal dietary calcium with low salt",
-       "ar": "شرب سوائل كثيرة وكالسيوم غذائي طبيعي مع ملح قليل"
+       "en": "High oxalate diet",
+       "ar": "غذاء عالي الأوكسالات"
       },
       {
        "en": "High animal protein diet",
        "ar": "غذاء عالي البروتين الحيواني"
       },
       {
-       "en": "High oxalate diet",
-       "ar": "غذاء عالي الأوكسالات"
+       "en": "High fluid intake and normal dietary calcium with low salt",
+       "ar": "شرب سوائل كثيرة وكالسيوم غذائي طبيعي مع ملح قليل"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Calcium restriction paradoxically raises oxaluria; high fluid intake and normal calcium bind dietary oxalate, while low salt and normal protein reduce calciuria.",
       "ar": "تقييد الكالسيوم يرفع الأوكسالوريا عكسياً؛ وكثرة السوائل والكالسيوم الطبيعي يربطان الأوكسالات الغذائي، وقلة الملح والبروتين المعتدل تقللان الكالسيوريا."
@@ -5760,12 +5760,12 @@
        "ar": "حمض البوليك"
       },
       {
-       "en": "Struvite",
-       "ar": "ستروفيت"
-      },
-      {
        "en": "Cystine",
        "ar": "سيستين"
+      },
+      {
+       "en": "Struvite",
+       "ar": "ستروفيت"
       }
      ],
      "answer": 1,
@@ -6094,10 +6094,6 @@
      },
      "options": [
       {
-       "en": "Blood positive on dipstick with few red cells on microscopy",
-       "ar": "دم موجب على الشريط مع كريات حمر قليلة في المجهر"
-      },
-      {
        "en": "Red cell casts",
        "ar": "أسطوانات كرية حمراء"
       },
@@ -6106,11 +6102,15 @@
        "ar": "أسطوانات كريات بيض"
       },
       {
+       "en": "Blood positive on dipstick with few red cells on microscopy",
+       "ar": "دم موجب على الشريط مع كريات حمر قليلة في المجهر"
+      },
+      {
        "en": "Muddy-brown casts with large numbers of RBCs",
        "ar": "أسطوانات طينية بنية مع كريات حمر كثيرة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Myoglobin reacts like haem on the dipstick but there are few RBCs on microscopy; haematuria shows many RBCs.",
       "ar": "الميوجلوبين يتفاعل كالهيم على الشريط مع قلة كريات حمر مجهرياً؛ والبيلة الدموية تُظهر كريات كثيرة."
@@ -6127,16 +6127,16 @@
        "ar": "سوائل بلورية وريدية مكثفة مبكرة للحفاظ على إدرار بول عالٍ"
       },
       {
-       "en": "Loop diuretics alone",
-       "ar": "مدرات عروية وحدها"
+       "en": "High-dose NSAIDs",
+       "ar": "مضادات التهاب عالية الجرعة"
       },
       {
        "en": "Restricting fluids",
        "ar": "تقييد السوائل"
       },
       {
-       "en": "High-dose NSAIDs",
-       "ar": "مضادات التهاب عالية الجرعة"
+       "en": "Loop diuretics alone",
+       "ar": "مدرات عروية وحدها"
       }
      ],
      "answer": 0,
@@ -6152,23 +6152,23 @@
      },
      "options": [
       {
-       "en": "Calcium",
-       "ar": "الكالسيوم"
+       "en": "Chloride",
+       "ar": "الكلوريد"
       },
       {
        "en": "Sodium",
        "ar": "الصوديوم"
       },
       {
-       "en": "Chloride",
-       "ar": "الكلوريد"
-      },
-      {
        "en": "Magnesium",
        "ar": "المغنيزيوم"
+      },
+      {
+       "en": "Calcium",
+       "ar": "الكالسيوم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Hypocalcaemia is usually early and asymptomatic; routine calcium risks soft-tissue calcification, so give only for tetany or hyperkalaemic ECG changes.",
       "ar": "نقص الكالسيوم مبكر وغير عرضي عادة؛ والكالسيوم الروتيني يخاطر بالتكلّس النسجي، فيُعطى فقط للتشنّج أو تغيّرات البوتاسيوم في التخطيط."
@@ -6513,23 +6513,23 @@
      },
      "options": [
       {
-       "en": "IV calcium gluconate",
-       "ar": "غلوكونات الكالسيوم وريدياً"
-      },
-      {
-       "en": "Oral potassium binder",
-       "ar": "رابطة بوتاسيوم فموية"
-      },
-      {
        "en": "Insulin–dextrose",
        "ar": "إنسولين-دكستروز"
       },
       {
        "en": "Furosemide",
        "ar": "فوروسيميد"
+      },
+      {
+       "en": "IV calcium gluconate",
+       "ar": "غلوكونات الكالسيوم وريدياً"
+      },
+      {
+       "en": "Oral potassium binder",
+       "ar": "رابطة بوتاسيوم فموية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Calcium stabilises the myocardium within minutes when ECG changes are present; insulin–dextrose and salbutamol then shift potassium intracellularly.",
       "ar": "الكالسيوم يثبّت عضلة القلب خلال دقائق عند وجود تغيّرات التخطيط؛ ثم الإنسولين-دكستروز والسالبوتامول ينقلان البوتاسيوم لداخل الخلايا."
@@ -6542,23 +6542,23 @@
      },
      "options": [
       {
-       "en": "1 hour",
-       "ar": "ساعة واحدة"
-      },
-      {
        "en": "At least 6 hours",
        "ar": "6 ساعات على الأقل"
+      },
+      {
+       "en": "24 hours only if diabetic",
+       "ar": "24 ساعة فقط إن كان سكرياً"
       },
       {
        "en": "No monitoring needed",
        "ar": "لا حاجة للمراقبة"
       },
       {
-       "en": "24 hours only if diabetic",
-       "ar": "24 ساعة فقط إن كان سكرياً"
+       "en": "1 hour",
+       "ar": "ساعة واحدة"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Hypoglycaemia may occur several hours after the insulin effect, especially in renal impairment; monitor glucose hourly for at least 6 hours.",
       "ar": "نقص السكر قد يحدث بعد ساعات من أثر الإنسولين خاصة في الخلل الكلوي؛ راقب الغلوكوز كل ساعة 6 ساعات على الأقل."
@@ -6571,23 +6571,23 @@
      },
      "options": [
       {
-       "en": "Haemolysed blood sample",
-       "ar": "عينة دم منحلة"
-      },
-      {
-       "en": "Rhabdomyolysis",
-       "ar": "انحلال الربيدات"
-      },
-      {
        "en": "Adrenal insufficiency",
        "ar": "نقص الكظر"
       },
       {
+       "en": "Haemolysed blood sample",
+       "ar": "عينة دم منحلة"
+      },
+      {
        "en": "Metabolic acidosis",
        "ar": "الحماض الأيضي"
+      },
+      {
+       "en": "Rhabdomyolysis",
+       "ar": "انحلال الربيدات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Haemolysis releases intracellular potassium into the sample; repeat sampling with careful technique before treating.",
       "ar": "انحلال الدم يطلق البوتاسيوم داخل الخلية إلى العينة؛ أعد السحب بتقنية دقيقة قبل العلاج."
@@ -6600,23 +6600,23 @@
      },
      "options": [
       {
-       "en": "ACE inhibitor plus spironolactone",
-       "ar": "مثبط ACE مع سبيرونولاكتون"
+       "en": "Atorvastatin plus aspirin",
+       "ar": "أتورفاستاتين مع أسبرين"
       },
       {
        "en": "Amlodipine plus furosemide",
        "ar": "أملوديبين مع فوروسيميد"
       },
       {
-       "en": "Atorvastatin plus aspirin",
-       "ar": "أتورفاستاتين مع أسبرين"
+       "en": "ACE inhibitor plus spironolactone",
+       "ar": "مثبط ACE مع سبيرونولاكتون"
       },
       {
        "en": "Metformin plus insulin",
        "ar": "ميتفورمين مع إنسولين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Both reduce aldosterone-mediated potassium excretion; combined with CKD and dietary potassium this is the classic precipitant. Monitor and use binders rather than stopping renoprotection.",
       "ar": "كلاهما يقلل إطراح البوتاسيوم بوساطة الألدوستيرون؛ ومع القصور والغذاء هذا المحرّض الكلاسيكي. راقب واستخدم رابطات بدل إيقاف الحماية."
@@ -6942,23 +6942,23 @@
      },
      "options": [
       {
-       "en": "8 mmol/L",
-       "ar": "8 ممول/ل"
+       "en": "30 mmol/L",
+       "ar": "30 ممول/ل"
       },
       {
        "en": "20 mmol/L",
        "ar": "20 ممول/ل"
       },
       {
-       "en": "30 mmol/L",
-       "ar": "30 ممول/ل"
-      },
-      {
        "en": "No limit",
        "ar": "بلا حد"
+      },
+      {
+       "en": "8 mmol/L",
+       "ar": "8 ممول/ل"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Overcorrection risks osmotic demyelination; limit the rise to 8 mmol/L in 24 hours (4–6 mmol/L in the first hours if symptomatic).",
       "ar": "الإفراط في التصحيح يخاطر بانحلال الميالين الأسموزي؛ حدّد الصعود 8 ممول/ل في 24 ساعة (4–6 في الساعات الأولى إن كان عرضياً)."
@@ -6975,16 +6975,16 @@
        "ar": "نقص صوديوم ناقص التوتر، أسمولية بول > 100، صوديوم بول > 30، تساوي حجم، درق وكظر طبيعيان"
       },
       {
-       "en": "Hyponatraemia with low urine sodium and dry mucosae",
-       "ar": "نقص صوديوم بصوديوم بول منخفض وأغشية جافة"
+       "en": "Hyperglycaemia with normal serum osmolality",
+       "ar": "فرط سكر مع أسمولية طبيعية"
       },
       {
        "en": "Hyponatraemia with oedema and raised JVP",
        "ar": "نقص صوديوم مع وذمة وارتفاع وداجي"
       },
       {
-       "en": "Hyperglycaemia with normal serum osmolality",
-       "ar": "فرط سكر مع أسمولية طبيعية"
+       "en": "Hyponatraemia with low urine sodium and dry mucosae",
+       "ar": "نقص صوديوم بصوديوم بول منخفض وأغشية جافة"
       }
      ],
      "answer": 0,
@@ -7000,6 +7000,10 @@
      },
      "options": [
       {
+       "en": "Oral salt tablets",
+       "ar": "أقراص ملح فموية"
+      },
+      {
        "en": "Fluid restriction only",
        "ar": "تقييد السوائل فقط"
       },
@@ -7010,13 +7014,9 @@
       {
        "en": "5% dextrose",
        "ar": "دكستروز 5%"
-      },
-      {
-       "en": "Oral salt tablets",
-       "ar": "أقراص ملح فموية"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Symptomatic severe hyponatraemia (seizures, coma) needs immediate hypertonic saline to raise sodium 4–6 mmol/L; then correct slowly.",
       "ar": "النقص الشديد العرضي (نوبات، غيبوبة) يحتاج محلولاً مفرط التوتر فوراً لرفع الصوديوم 4–6؛ ثم التصحيح البطيء."
@@ -7332,23 +7332,23 @@
      },
      "options": [
       {
-       "en": "Onset after age 55 with resistant hypertension and abdominal bruit",
-       "ar": "بداية بعد 55 مع ضغط مقاوم وخرير بطني"
-      },
-      {
-       "en": "Gradual onset at age 40 with family history",
-       "ar": "بداية تدريجية بعمر 40 مع تاريخ عائلي"
+       "en": "Symmetrical small kidneys",
+       "ar": "كلى صغيرة متناظرة"
       },
       {
        "en": "Normal creatinine on ACE inhibitor",
        "ar": "كرياتينين طبيعي على مثبط ACE"
       },
       {
-       "en": "Symmetrical small kidneys",
-       "ar": "كلى صغيرة متناظرة"
+       "en": "Onset after age 55 with resistant hypertension and abdominal bruit",
+       "ar": "بداية بعد 55 مع ضغط مقاوم وخرير بطني"
+      },
+      {
+       "en": "Gradual onset at age 40 with family history",
+       "ar": "بداية تدريجية بعمر 40 مع تاريخ عائلي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Resistant or late-onset hypertension with a bruit, or rise in creatinine on ACE inhibitor, points to renal artery stenosis.",
       "ar": "الضغط المقاوم أو المتأخر مع خرير، أو ارتفاع الكرياتينين على مثبط ACE، يرجّح تضيّق الشريان الكلوي."
@@ -7361,6 +7361,10 @@
      },
      "options": [
       {
+       "en": "Pulmonary embolism",
+       "ar": "انصمام رئوي"
+      },
+      {
        "en": "Acute kidney injury due to loss of efferent arteriolar tone",
        "ar": "فشل كلوي حاد لفقد تقبّض الشرين الصادر"
       },
@@ -7371,13 +7375,9 @@
       {
        "en": "Hypoglycaemia",
        "ar": "نقص سكر"
-      },
-      {
-       "en": "Pulmonary embolism",
-       "ar": "انصمام رئوي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "In bilateral disease, GFR depends on angiotensin II-mediated efferent vasoconstriction; ACE inhibition drops filtration pressure and precipitates AKI.",
       "ar": "في المرض الثنائي يعتمد GFR على تقبّض الشرين الصادر بوساطة أنجيوتنسين II؛ وحجب ACE يخفض ضغط الترشيح فيسبب فشلاً كلوياً."
@@ -7390,23 +7390,23 @@
      },
      "options": [
       {
-       "en": "ASTRAL and CORAL",
-       "ar": "ASTRAL وCORAL"
+       "en": "SPRINT",
+       "ar": "SPRINT"
       },
       {
        "en": "HALT-PKD",
        "ar": "HALT-PKD"
       },
       {
-       "en": "STOP-IgAN",
-       "ar": "STOP-IgAN"
+       "en": "ASTRAL and CORAL",
+       "ar": "ASTRAL وCORAL"
       },
       {
-       "en": "SPRINT",
-       "ar": "SPRINT"
+       "en": "STOP-IgAN",
+       "ar": "STOP-IgAN"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Both ASTRAL and CORAL found no significant benefit of revascularisation over optimal medical therapy in stable atherosclerotic renal artery stenosis.",
       "ar": "أظهرت ASTRAL وCORAL عدم فائدة ملحوظة لإعادة التروية على العلاج الدوائي الأمثل في التضيّق العصيدي المستقر."
@@ -7732,23 +7732,23 @@
      },
      "options": [
       {
-       "en": "COL4A5",
-       "ar": "COL4A5"
-      },
-      {
-       "en": "PKD1",
-       "ar": "PKD1"
-      },
-      {
        "en": "NPHS2",
        "ar": "NPHS2"
       },
       {
+       "en": "COL4A5",
+       "ar": "COL4A5"
+      },
+      {
        "en": "UMOD",
        "ar": "UMOD"
+      },
+      {
+       "en": "PKD1",
+       "ar": "PKD1"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "X-linked COL4A5 mutations cause ~80% of Alport syndrome; COL4A3/COL4A4 mutations cause autosomal recessive or dominant forms.",
       "ar": "طفرات COL4A5 المرتبطة بـX تسبب ~80% من ألبورت؛ وCOL4A3/COL4A4 تسبب الأشكال المتنحية أو السائدة جسمياً."
@@ -7761,23 +7761,23 @@
      },
      "options": [
       {
-       "en": "Anterior lenticonus",
-       "ar": "القرنية المخروطية الأمامية"
-      },
-      {
-       "en": "Kayser–Fleischer ring",
-       "ar": "حلقة كايزر-فليشر"
-      },
-      {
        "en": "Cherry-red spot",
        "ar": "البقعة الكرزية"
       },
       {
        "en": "Band keratopathy",
        "ar": "اعتلال القرنية الشريطي"
+      },
+      {
+       "en": "Kayser–Fleischer ring",
+       "ar": "حلقة كايزر-فليشر"
+      },
+      {
+       "en": "Anterior lenticonus",
+       "ar": "القرنية المخروطية الأمامية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Anterior lenticonus and dot-and-fleck retinopathy are typical of Alport; KF rings occur in Wilson disease.",
       "ar": "القرنية المخروطية الأمامية والاعتلال المنقّط نمطيان لألبورت؛ وحلقة كايزر-فليشر في مرض ويلسون."
@@ -7790,23 +7790,23 @@
      },
      "options": [
       {
-       "en": "Early ACE inhibitor or ARB",
-       "ar": "مثبط ACE أو ARB مبكر"
-      },
-      {
-       "en": "High-dose steroids",
-       "ar": "ستيرويدات عالية"
+       "en": "Rituximab",
+       "ar": "ريتوكسيماب"
       },
       {
        "en": "Cyclophosphamide",
        "ar": "سيكلوفوسفاميد"
       },
       {
-       "en": "Rituximab",
-       "ar": "ريتوكسيماب"
+       "en": "High-dose steroids",
+       "ar": "ستيرويدات عالية"
+      },
+      {
+       "en": "Early ACE inhibitor or ARB",
+       "ar": "مثبط ACE أو ARB مبكر"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Early RAAS blockade reduces proteinuria and delays ESKD; immunosuppression has no role because this is not immune-mediated.",
       "ar": "حجب RAAS المبكر يقلل البروتينية ويؤخر الفشل النهائي؛ والمثبطات لا دور لها لأنه غير مناعي."
@@ -8132,23 +8132,23 @@
      },
      "options": [
       {
-       "en": "Anti-dsDNA",
-       "ar": "anti-dsDNA"
-      },
-      {
        "en": "Anti-histone",
        "ar": "anti-histone"
       },
       {
-       "en": "Anti-SSA/Ro",
-       "ar": "anti-SSA/Ro"
+       "en": "Anti-dsDNA",
+       "ar": "anti-dsDNA"
       },
       {
        "en": "Rheumatoid factor",
        "ar": "عامل الروماتويد"
+      },
+      {
+       "en": "Anti-SSA/Ro",
+       "ar": "anti-SSA/Ro"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Anti-dsDNA titre correlates with disease activity and nephritis flares; low C3/C4 supports active disease. Anti-histone suggests drug-induced lupus.",
       "ar": "عيار anti-dsDNA يترابط بنشاط المرض ونوبات الكلية؛ ونقص C3/C4 يدعم النشاط. وanti-histone يرجّح الذئبة الدوائية."
@@ -8161,23 +8161,23 @@
      },
      "options": [
       {
-       "en": "Prednisolone alone",
-       "ar": "بريدنيزولون وحده"
+       "en": "Rituximab monotherapy first-line",
+       "ar": "ريتوكسيماب وحده خط أول"
       },
       {
-       "en": "Steroids plus mycophenolate mofetil or low-dose cyclophosphamide",
-       "ar": "ستيرويدات مع ميكوفينولات موفيتيل أو سيكلوفوسفاميد منخفض"
+       "en": "Prednisolone alone",
+       "ar": "بريدنيزولون وحده"
       },
       {
        "en": "Hydroxychloroquine alone",
        "ar": "هيدروكسي كلوروكين وحده"
       },
       {
-       "en": "Rituximab monotherapy first-line",
-       "ar": "ريتوكسيماب وحده خط أول"
+       "en": "Steroids plus mycophenolate mofetil or low-dose cyclophosphamide",
+       "ar": "ستيرويدات مع ميكوفينولات موفيتيل أو سيكلوفوسفاميد منخفض"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Induction requires glucocorticoids plus MMF or cyclophosphamide; add belimumab or voclosporin for extra efficacy; hydroxychloroquine is adjunctive in all patients.",
       "ar": "التحفيز يحتاج كورتيكوستيرويدات مع MMF أو سيكلوفوسفاميد؛ ويُضاف بيليموماب أو فوكلوسبورين لفعالية أكبر؛ وهيدروكسي كلوروكين مساعد للجميع."
@@ -8219,10 +8219,6 @@
      },
      "options": [
       {
-       "en": "Wire loops and hyaline thrombi",
-       "ar": "العُرى السلكية والخثرات الزجاجية"
-      },
-      {
        "en": "Cellular crescents",
        "ar": "هلالات خلوية"
       },
@@ -8231,11 +8227,15 @@
        "ar": "هلالات ليفية وتصلّب كبيبي"
       },
       {
+       "en": "Wire loops and hyaline thrombi",
+       "ar": "العُرى السلكية والخثرات الزجاجية"
+      },
+      {
        "en": "Full-house immunofluorescence",
        "ar": "تألق البيت الكامل"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "Chronicity indices — glomerulosclerosis, fibrous crescents, tubular atrophy and interstitial fibrosis — predict irreversible damage; cellular lesions indicate active inflammation.",
       "ar": "مؤشرات المزمنة — التصلّب الكبيبي والهلالات الليفية وضمور الأنابيب والتليّف الخلالي — تتنبأ بالتلف غير القابل للعكس؛ والآفات الخلوية تدل على التهاب نشط."
@@ -8537,23 +8537,23 @@
      },
      "options": [
       {
-       "en": "Start empirical broad-spectrum antibiotics",
-       "ar": "ابدأ مضادات حيوية عريضة تجريبية"
-      },
-      {
-       "en": "Stop the offending drugs and support fluid and electrolyte balance",
-       "ar": "أوقف الأدوية المسببة وادعم توازن السوائل والشوارد"
-      },
-      {
        "en": "Give high-dose loop diuretic to increase urine output",
        "ar": "أعطِ مدراً عروياً بجرعة عالية لزيادة البول"
       },
       {
        "en": "Order an immediate kidney biopsy before any change",
        "ar": "اطلب خزع كلى فورياً قبل أي تغيير"
+      },
+      {
+       "en": "Stop the offending drugs and support fluid and electrolyte balance",
+       "ar": "أوقف الأدوية المسببة وادعم توازن السوائل والشوارد"
+      },
+      {
+       "en": "Start empirical broad-spectrum antibiotics",
+       "ar": "ابدأ مضادات حيوية عريضة تجريبية"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Withdrawal of the culprit drug is the single most important intervention in drug-induced AIN; supportive care and monitoring follow, and biopsy is reserved for uncertain diagnoses or lack of recovery. Antibiotics are unnecessary with a sterile culture, and diuretics do not treat the interstitial inflammation.",
       "ar": "إيقاف الدواء المسبب هو أهم تدخّل في الالتهاب الخلالي الدوائي؛ ثم الرعاية الداعمة والمراقبة، ويُحفظ الخزع للتشخيصات الغامضة أو غياب التحسن. المضادات الحيوية لا لزوم لها مع مزرعة سلبية، والمدرات لا تعالج الالتهاب الخلالي."
@@ -8566,23 +8566,23 @@
      },
      "options": [
       {
-       "en": "Dysmorphic red cells with red-cell casts",
-       "ar": "كريات حمر مشوهة مع مسبوكات حمر"
-      },
-      {
        "en": "Sterile pyuria with white-cell casts",
        "ar": "بيلة قيحية معقمة مع مسبوكات كريات بيض"
       },
       {
-       "en": "Muddy brown granular casts",
-       "ar": "مسبوكات حبيبية طينية اللون"
-      },
-      {
        "en": "Broad waxy casts with lipiduria",
        "ar": "مسبوكات شمعية عريضة مع بيلة دهنية"
+      },
+      {
+       "en": "Dysmorphic red cells with red-cell casts",
+       "ar": "كريات حمر مشوهة مع مسبوكات حمر"
+      },
+      {
+       "en": "Muddy brown granular casts",
+       "ar": "مسبوكات حبيبية طينية اللون"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Sterile pyuria with white-cell casts reflects tubulointerstitial inflammation. Red-cell casts indicate glomerulonephritis, muddy brown casts indicate ATN, and broad waxy casts suggest advanced chronic kidney disease.",
       "ar": "البيلة القيحية المعقمة مع مسبوكات الكريات البيض تعكس التهاب الأنابيب والخلال؛ ومسبوكات الحمر تشير إلى التهاب الكبيبات، والطينية إلى التنخّر الأنبوبي الحاد، والشمعية العريضة إلى قصور كلوي مزمن متقدم."
@@ -8599,19 +8599,19 @@
        "ar": "فرط الحمضات المحيطي وحده"
       },
       {
-       "en": "Persistent AKI despite withdrawal with active inflammation on biopsy",
-       "ar": "استمرار الإصابة رغم الإيقاف مع التهاب نشط في الخزع"
-      },
-      {
        "en": "A positive urine culture",
        "ar": "مزرعة بول موجبة"
       },
       {
        "en": "Peak serum creatinine greater than 2 mg/dL",
        "ar": "ذروة كرياتينين أكبر من 2 مغ/دل"
+      },
+      {
+       "en": "Persistent AKI despite withdrawal with active inflammation on biopsy",
+       "ar": "استمرار الإصابة رغم الإيقاف مع التهاب نشط في الخزع"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Corticosteroids are reasonable when AKI does not improve after drug withdrawal and biopsy shows active interstitial inflammation, or in immune-mediated causes such as checkpoint inhibitors. Eosinophilia alone is neither sensitive nor specific, and infection must be excluded first.",
       "ar": "الستيروئيدات معقولة إذا لم تتحسن الإصابة بعد إيقاف الدواء وأظهر الخزع التهاباً خلالياً نشطاً، أو في الأسباب المناعية مثل مثبطات نقاط التفتيش. فرط الحمضات وحده لا حساس له ولا نوعية، ويجب استبعاد العدوى أولاً."
@@ -8624,20 +8624,20 @@
      },
      "options": [
       {
-       "en": "Proton-pump inhibitors",
-       "ar": "مثبطات مضخة البروتون"
+       "en": "Penicillins",
+       "ar": "البنسلينات"
       },
       {
        "en": "NSAIDs",
        "ar": "مضادات الالتهاب غير الستيروئيدية"
       },
       {
-       "en": "Penicillins",
-       "ar": "البنسلينات"
-      },
-      {
        "en": "Sulfonamides",
        "ar": "السلفوناميدات"
+      },
+      {
+       "en": "Proton-pump inhibitors",
+       "ar": "مثبطات مضخة البروتون"
       }
      ],
      "answer": 1,
@@ -8943,23 +8943,23 @@
      },
      "options": [
       {
-       "en": "Renal ultrasound",
-       "ar": "الموجات فوق الصوتية للكلى"
-      },
-      {
-       "en": "DMSA renal scintigraphy",
-       "ar": "المسح الكلوي بالـDMSA"
-      },
-      {
        "en": "Plain abdominal radiograph",
        "ar": "صورة بطن بسيطة"
       },
       {
        "en": "CT without contrast",
        "ar": "تصوير مقطعي بلا صبغة"
+      },
+      {
+       "en": "DMSA renal scintigraphy",
+       "ar": "المسح الكلوي بالـDMSA"
+      },
+      {
+       "en": "Renal ultrasound",
+       "ar": "الموجات فوق الصوتية للكلى"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "DMSA scintigraphy is the reference standard for cortical scarring and differential renal function. Ultrasound detects size, hydronephrosis and calyceal dilatation but misses small scars, while VCUG is used to grade reflux rather than to detect scars.",
       "ar": "مسح DMSA هو المعيار المرجعي للتندب القشري والوظيفة التفاضلية. الموجات فوق الصوتية تكشف الحجم والموه وتوسع الكؤوس لكنها تفوت الندبات الصغيرة، وتصوير التبول يُستخدم لتصنيف القلس لا لكشف الندبات."
@@ -8972,10 +8972,6 @@
      },
      "options": [
       {
-       "en": "Volume overload from bilateral renal failure",
-       "ar": "فرط الحمل الحجمي من فشل كلوي ثنائي"
-      },
-      {
        "en": "Renin release from ischaemic scarred tissue",
        "ar": "إفراز الرينين من نسيج متندب إقفاري"
       },
@@ -8986,9 +8982,13 @@
       {
        "en": "Deficiency of atrial natriuretic peptide",
        "ar": "نقص الببتيد الأذيني المدر للصوديوم"
+      },
+      {
+       "en": "Volume overload from bilateral renal failure",
+       "ar": "فرط الحمل الحجمي من فشل كلوي ثنائي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Scarred, underperfused segments release renin and drive angiotensin-dependent hypertension even with a normal contralateral kidney and preserved overall GFR. This is why ACE inhibitors or ARBs are first-line and why unilateral nephrectomy is occasionally considered for refractory cases.",
       "ar": "القطاعات المتندبة ناقصة التروية تفرز الرينين وتسبب ارتفاع ضغط يعتمد على الأنجيوتنسين حتى مع كلية مقابلة طبيعية وGFR كلي محفوظ. لهذا تعد مثبطات الإنزيم المحول أو حاصرات الأنجيوتنسين خطاً أول، ولهذا يُدرس استئصال الكلية الأحادي أحياناً في الحالات المقاومة."
@@ -9001,20 +9001,20 @@
      },
      "options": [
       {
-       "en": "A prominent column of Bertin",
-       "ar": "عمود بيرتن بارز"
+       "en": "A simple cortical cyst",
+       "ar": "كيس قشري بسيط"
       },
       {
        "en": "Focal cortical thinning over a clubbed calyx",
        "ar": "ترقّق قشري بؤري فوق كأس مفلطح"
       },
       {
-       "en": "A simple cortical cyst",
-       "ar": "كيس قشري بسيط"
-      },
-      {
        "en": "Mild pelvicalyceal fullness after drinking water",
        "ar": "امتلاء حوضي كأسي خفيف بعد شرب الماء"
+      },
+      {
+       "en": "A prominent column of Bertin",
+       "ar": "عمود بيرتن بارز"
       }
      ],
      "answer": 1,
@@ -9030,20 +9030,20 @@
      },
      "options": [
       {
-       "en": "Immediate open ureteric reimplantation",
-       "ar": "إعادة زرع الحالب الجراحية الفورية"
+       "en": "Unilateral nephrectomy",
+       "ar": "استئصال كلية أحادي"
       },
       {
        "en": "Observation with treatment of bladder-bowel dysfunction",
        "ar": "المراقبة مع علاج خلل المثانة والأمعاء"
       },
       {
-       "en": "Long-term high-dose antibiotics for 5 years",
-       "ar": "مضادات حيوية عالية الجرعة 5 سنوات"
+       "en": "Immediate open ureteric reimplantation",
+       "ar": "إعادة زرع الحالب الجراحية الفورية"
       },
       {
-       "en": "Unilateral nephrectomy",
-       "ar": "استئصال كلية أحادي"
+       "en": "Long-term high-dose antibiotics for 5 years",
+       "ar": "مضادات حيوية عالية الجرعة 5 سنوات"
       }
      ],
      "answer": 1,
@@ -9349,23 +9349,23 @@
      },
      "options": [
       {
-       "en": "Repeat a standard urine culture and give another antibiotic course",
-       "ar": "أعد مزرعة بول قياسية وأعطِ دورة مضاد حيوي أخرى"
-      },
-      {
-       "en": "Send early-morning urine for mycobacterial PCR and culture with CT urography",
-       "ar": "أرسل بول الصباح الباكر لـPCR والمزرعة السلية مع تصوير مقطعي بولي"
-      },
-      {
        "en": "Start high-dose corticosteroids",
        "ar": "ابدأ ستيروئيدات بجرعة عالية"
       },
       {
        "en": "Reassure and review in 6 months",
        "ar": "طمئنه وأعد المراجعة بعد 6 أشهر"
+      },
+      {
+       "en": "Send early-morning urine for mycobacterial PCR and culture with CT urography",
+       "ar": "أرسل بول الصباح الباكر لـPCR والمزرعة السلية مع تصوير مقطعي بولي"
+      },
+      {
+       "en": "Repeat a standard urine culture and give another antibiotic course",
+       "ar": "أعد مزرعة بول قياسية وأعطِ دورة مضاد حيوي أخرى"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Sterile pyuria with chronic irritative voiding symptoms in a tuberculosis-endemic setting is a classic presentation of renal tuberculosis. Mycobacterial PCR and culture plus CT urography establish the diagnosis and extent; repeated standard antibiotics delay treatment.",
       "ar": "البيلة القيحية المعقمة مع أعراض تهيّج بولية مزمنة في بيئة موبوءة بالسل هي صورة كلاسيكية للسل الكلوي. الـPCR والمزرعة السلية مع التصوير المقطعي تحدد التشخيص والامتداد؛ وتكرار المضادات القياسية يؤخر العلاج."
@@ -9378,8 +9378,8 @@
      },
      "options": [
       {
-       "en": "Bilateral enlarged kidneys with multiple cysts",
-       "ar": "كلى متضخمة ثنائية بأكياس متعددة"
+       "en": "Diffuse cortical thinning with normal calyces",
+       "ar": "ترقّق قشري منتشر مع كؤوس طبيعية"
       },
       {
        "en": "Calyceal cavities with infundibular stricture and uneven caliectasis",
@@ -9390,8 +9390,8 @@
        "ar": "حصوة قرنية مع كتلة منخفضة الكثافة"
       },
       {
-       "en": "Diffuse cortical thinning with normal calyces",
-       "ar": "ترقّق قشري منتشر مع كؤوس طبيعية"
+       "en": "Bilateral enlarged kidneys with multiple cysts",
+       "ar": "كلى متضخمة ثنائية بأكياس متعددة"
       }
      ],
      "answer": 1,
@@ -9407,23 +9407,23 @@
      },
      "options": [
       {
-       "en": "Isoniazid and rifampicin alone for 9 months",
-       "ar": "إيزونيازيد وريفامبيسين فقط لمدة 9 أشهر"
-      },
-      {
-       "en": "2 months HRZE followed by 4 months HR",
-       "ar": "شهران HRZE ثم 4 أشهر HR"
-      },
-      {
        "en": "6 months of streptomycin alone",
        "ar": "6 أشهر ستريبتوميسين فقط"
       },
       {
        "en": "2 weeks of ethambutol then stop if urine clears",
        "ar": "أسبوعان إيثامبوتول ثم إيقاف إذا صفا البول"
+      },
+      {
+       "en": "Isoniazid and rifampicin alone for 9 months",
+       "ar": "إيزونيازيد وريفامبيسين فقط لمدة 9 أشهر"
+      },
+      {
+       "en": "2 months HRZE followed by 4 months HR",
+       "ar": "شهران HRZE ثم 4 أشهر HR"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "WHO recommends 2HRZE/4HR for drug-susceptible tuberculosis, with pyridoxine to prevent isoniazid neuropathy; extensive renal disease is often treated for 9 months. Single or two-drug regimens promote resistance and relapse.",
       "ar": "توصي منظمة الصحة العالمية بـ2HRZE/4HR للسل الحساس، مع البيريدوكسين لوقاية اعتلال الإيزونيازيد العصبي؛ والمرض الكلوي الواسع غالباً يُعالج 9 أشهر. الأنظمة الأحادية أو الثنائية تعزز المقاومة والانتكاس."
@@ -9436,23 +9436,23 @@
      },
      "options": [
       {
-       "en": "Increase the steroid dose only",
-       "ar": "زيادة جرعة الستيروئيد فقط"
-      },
-      {
        "en": "Decompress the obstructed kidney by stent or percutaneous nephrostomy",
        "ar": "تخفيف الضغط عن الكلية المسدودة بدعامة أو فغر كلية عن طريق الجلد"
       },
       {
-       "en": "Start long-term dialysis immediately",
-       "ar": "ابدأ التحال طويل الأمد فوراً"
+       "en": "Increase the steroid dose only",
+       "ar": "زيادة جرعة الستيروئيد فقط"
       },
       {
        "en": "Wait 6 months for medical therapy to work",
        "ar": "انتظر 6 أشهر حتى يعمل العلاج الدوائي"
+      },
+      {
+       "en": "Start long-term dialysis immediately",
+       "ar": "ابدأ التحال طويل الأمد فوراً"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Obstructed infected kidneys require prompt drainage to preserve function and control infection; stenting, percutaneous nephrostomy or balloon dilatation is combined with anti-tuberculosis therapy, and corticosteroids may reduce stricture recurrence. Waiting risks irreversible loss of the kidney.",
       "ar": "الكلية المسدودة المصابة تحتاج تصريفاً عاجلاً لحفظ الوظيفة وضبط العدوى؛ وتُجمع الدعامة أو فغر الكلية أو توسيع البالون مع العلاج المضاد للسل، وقد تقلل الستيروئيدات تكرار التضيّق. والانتظار يخاطر بفقدان الكلية نهائياً."
@@ -9755,23 +9755,23 @@
      },
      "options": [
       {
-       "en": "Serum complement C3 and C4",
-       "ar": "متممات المصل C3 وC4"
-      },
-      {
-       "en": "Serum and urine immunofixation with serum free light chains",
-       "ar": "التثبيت المناعي للمصل والبول مع السلاسل الخفيفة الحرة"
-      },
-      {
        "en": "Antinuclear antibody and anti-dsDNA",
        "ar": "الأجسام المضادة النووية وanti-dsDNA"
       },
       {
        "en": "24-hour urine calcium",
        "ar": "كالسيوم البول لـ24 ساعة"
+      },
+      {
+       "en": "Serum and urine immunofixation with serum free light chains",
+       "ar": "التثبيت المناعي للمصل والبول مع السلاسل الخفيفة الحرة"
+      },
+      {
+       "en": "Serum complement C3 and C4",
+       "ar": "متممات المصل C3 وC4"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Immunofixation and free light-chain assay identify a monoclonal light chain, which points to AL amyloidosis and triggers bone-marrow evaluation. AA is suspected from chronic inflammation and raised serum amyloid A, while hereditary forms need genetic testing and family history.",
       "ar": "التثبيت المناعي وفحص السلاسل الخفيفة الحرة يكشفان سلسلة خفيفة وحيدة النسيلة مما يشير إلى AL ويستدعي تقييم نقي العظم. ويُشتبه AA من الالتهاب المزمن وارتفاع أميلويد المصل A، أما الأشكال الوراثية فتحتاج فحصاً جينياً وتاريخاً عائلياً."
@@ -9784,23 +9784,23 @@
      },
      "options": [
       {
-       "en": "Macroglossia",
-       "ar": "ضخامة اللسان"
+       "en": "Recurrent fever and serositis",
+       "ar": "حمى متكررة والمصلّيات"
       },
       {
        "en": "Long-standing untreated familial Mediterranean fever",
        "ar": "حمى البحر المتوسط العائلية المهملة طويلاً"
       },
       {
-       "en": "Chronic osteomyelitis",
-       "ar": "التهاب العظم والنقي المزمن"
+       "en": "Macroglossia",
+       "ar": "ضخامة اللسان"
       },
       {
-       "en": "Recurrent fever and serositis",
-       "ar": "حمى متكررة والمصلّيات"
+       "en": "Chronic osteomyelitis",
+       "ar": "التهاب العظم والنقي المزمن"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Macroglossia, periorbital purpura and carpal tunnel syndrome are classic for AL amyloidosis. AA amyloidosis is associated with chronic inflammatory or infectious diseases such as familial Mediterranean fever, tuberculosis, rheumatoid arthritis and osteomyelitis.",
       "ar": "ضخامة اللسان والفرفرية حول الحجاج ومتلازمة النفق الرسغي كلاسيكية لـAL. ويرتبط AA بأمراض التهابية أو معدية مزمنة كحمى البحر المتوسط العائلية والسل والتهاب المفاصل الرثوي والتهاب العظم والنقي."
@@ -9817,19 +9817,19 @@
        "ar": "ميلفالان عالي الجرعة وزرع الخلايا الجذعية"
       },
       {
-       "en": "Control the underlying chronic inflammatory disease and lower serum amyloid A",
-       "ar": "ضبط المرض الالتهابي المزمن الكامن وخفض أميلويد المصل A"
-      },
-      {
        "en": "Corticosteroids alone for 5 years",
        "ar": "ستيروئيدات وحدها لمدة 5 سنوات"
+      },
+      {
+       "en": "Control the underlying chronic inflammatory disease and lower serum amyloid A",
+       "ar": "ضبط المرض الالتهابي المزمن الكامن وخفض أميلويد المصل A"
       },
       {
        "en": "Immediate bilateral nephrectomy",
        "ar": "استئصال الكليتين الفوري"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "AA amyloidosis is driven by sustained serum amyloid A production; treating the underlying infection or inflammation (colchicine for familial Mediterranean fever, biologics for inflammatory disease) can halt or slow progression. High-dose melphalan and transplant belong to AL therapy for a plasma-cell clone.",
       "ar": "نشواني AA يدفعه إنتاج مستمر لأميلويد المصل A؛ وعلاج العدوى أو الالتهاب الكامن (كولشيسين لحمى البحر المتوسط، أو مضادات حيوية لمرض التهابي) قد يوقف التقدم أو يبطئه. أما الميلفالان عالي الجرعة والزرع فمن علاج AL لمستنسخ البلازما."
@@ -9842,23 +9842,23 @@
      },
      "options": [
       {
-       "en": "Dilated left ventricle with reduced ejection fraction",
-       "ar": "بطين أيسر متسع مع كسر قذف منخفض"
-      },
-      {
        "en": "Thickened ventricular walls with restrictive filling and low ECG voltages",
        "ar": "جدران بطينية مثخنة مع امتلاء تضييقي وجهود تخطيط منخفضة"
+      },
+      {
+       "en": "Pericardial effusion with normal walls",
+       "ar": "انصباب تاموري مع جدران طبيعية"
       },
       {
        "en": "Mitral valve prolapse with thin leaflets",
        "ar": "تدلّي الصمام التاجي بشرفات رقيقة"
       },
       {
-       "en": "Pericardial effusion with normal walls",
-       "ar": "انصباب تاموري مع جدران طبيعية"
+       "en": "Dilated left ventricle with reduced ejection fraction",
+       "ar": "بطين أيسر متسع مع كسر قذف منخفض"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Cardiac amyloid shows concentric wall thickening with diastolic or restrictive dysfunction, often with effusion and disproportionately low ECG voltage. Dilated thin-walled ventricles suggest dilated cardiomyopathy, and isolated pericardial effusion without thickening is non-specific.",
       "ar": "نشواني القلب يُظهر تثخناً متحدة المركز للجدران مع خلل انبساطي أو تضييقي، غالباً مع انصباب وجهود تخطيط منخفضة بشكل غير متناسب. البطين المتسع الرقيق يرجّح اعتلالاً عضلياً متوسعاً، والانصباب التاموري المعزول بلا تثخّن غير نوعي."
@@ -10161,23 +10161,23 @@
      },
      "options": [
       {
-       "en": "Serum free light chain ratio above 100 with involved chain elevated",
-       "ar": "نسبة السلاسل الخفيفة الحرة في المصل فوق 100 مع ارتفاع السلسلة المعنية"
-      },
-      {
-       "en": "Positive antinuclear antibody",
-       "ar": "أجسام مضادة نووية موجبة"
-      },
-      {
        "en": "Low serum complement C3",
        "ar": "انخفاض المتمم C3 في المصل"
       },
       {
        "en": "Hyperuricaemia alone",
        "ar": "فرط حمض اليوريك وحده"
+      },
+      {
+       "en": "Serum free light chain ratio above 100 with involved chain elevated",
+       "ar": "نسبة السلاسل الخفيفة الحرة في المصل فوق 100 مع ارتفاع السلسلة المعنية"
+      },
+      {
+       "en": "Positive antinuclear antibody",
+       "ar": "أجسام مضادة نووية موجبة"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A markedly abnormal free light-chain ratio with a high involved chain reflects a large clonal burden and is strongly associated with cast nephropathy; biopsy showing fractured casts confirms it. ANA and low complement suggest autoimmune or post-infectious glomerulonephritis, and hyperuricaemia is non-specific.",
       "ar": "نسبة السلاسل الخفيفة الشاذة بشدة مع سلسلة معنية مرتفعة تعكس حملاً مستنسخاً كبيراً وترتبط بقوة باعتلال المسبوكات؛ وخزع يُظهر مسبوكات متكسّرة يؤكدها. الأجسام النووية ونقص المتمم يرجّحان التهاب كبيبات مناعياً أو بعد عدوى، وفرط حمض اليوريك غير نوعي."
@@ -10190,10 +10190,6 @@
      },
      "options": [
       {
-       "en": "Give a loop diuretic to increase urine flow",
-       "ar": "أعطِ مدراً عروياً لزيادة تدفق البول"
-      },
-      {
        "en": "Give intravenous isotonic saline guided by volume status",
        "ar": "أعطِ محلولاً ملحياً وريدياً متساوي التوتر موجهاً بحالة الحجم"
       },
@@ -10202,11 +10198,15 @@
        "ar": "قيّد كل السوائل لتجنّب الحمل"
       },
       {
+       "en": "Give a loop diuretic to increase urine flow",
+       "ar": "أعطِ مدراً عروياً لزيادة تدفق البول"
+      },
+      {
        "en": "Give NSAIDs for bone pain",
        "ar": "أعطِ مضادات الالتهاب لألم العظام"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Restoring intravascular volume with isotonic saline lowers light-chain concentration in the distal nephron and reduces cast precipitation; loop diuretics may worsen volume depletion and cast formation, fluid restriction is harmful in hypovolaemia, and NSAIDs are nephrotoxic.",
       "ar": "استعادة حجم الدم داخل الأوعية بمحلول ملحي متساوي التوتر تخفض تركيز السلاسل الخفيفة في النفرون البعيد وتقلل ترسّب المسبوكات؛ ومدرات العروة قد تزيد نقص الحجم والمسبوكات، وتقييد السوائل ضار في نقص الحجم، ومضادات الالتهاب سامة للكلى."
@@ -10219,23 +10219,23 @@
      },
      "options": [
       {
-       "en": "Long-term corticosteroid monotherapy",
-       "ar": "ستيروئيدات وحدها طويل الأمد"
-      },
-      {
        "en": "Rapid reduction of free light chains with prompt anti-myeloma therapy",
        "ar": "الخفض السريع للسلاسل الخفيفة الحرة بعلاج مضاد للنقيلة عاجل"
       },
       {
-       "en": "Repeated contrast imaging to monitor the kidneys",
-       "ar": "تصوير متكرر بالصبغة لمتابعة الكلى"
+       "en": "Long-term corticosteroid monotherapy",
+       "ar": "ستيروئيدات وحدها طويل الأمد"
       },
       {
        "en": "Immediate bilateral nephrectomy",
        "ar": "استئصال الكليتين الفوري"
+      },
+      {
+       "en": "Repeated contrast imaging to monitor the kidneys",
+       "ar": "تصوير متكرر بالصبغة لمتابعة الكلى"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Renal recovery correlates with the speed and depth of free light-chain reduction, so bortezomib-based therapy is started as soon as possible alongside volume and calcium correction. Repeated contrast is harmful, and corticosteroids alone are inadequate.",
       "ar": "تعافي الكلى يرتبط بسرعة وعمق خفض السلاسل الخفيفة، لذا يُبدأ علاج قائم على البوريتيزوميب في أسرع وقت مع تصحيح الحجم والكالسيوم. والصبغة المتكررة ضارة، والستيروئيدات وحدها غير كافية."
@@ -10248,20 +10248,20 @@
      },
      "options": [
       {
-       "en": "Apple-green birefringence on Congo red staining",
-       "ar": "انكسار أخضر تفاحي في صبغة الكونغو"
+       "en": "Subepithelial spikes on silver stain",
+       "ar": "نتوءات تحت ظهارية في صبغة الفضة"
       },
       {
        "en": "Fractured PAS-positive distal tubular casts with giant-cell reaction and light-chain restriction",
        "ar": "مسبوكات أنبوبية بعيدة متكسّرة موجبة PAS مع تفاعل خلايا عملاقة وتقييد سلسلة خفيفة"
       },
       {
-       "en": "Subepithelial spikes on silver stain",
-       "ar": "نتوءات تحت ظهارية في صبغة الفضة"
-      },
-      {
        "en": "Mesangial IgA deposits on immunofluorescence",
        "ar": "ترسّبات IgA مسراقية في التألق المناعي"
+      },
+      {
+       "en": "Apple-green birefringence on Congo red staining",
+       "ar": "انكسار أخضر تفاحي في صبغة الكونغو"
       }
      ],
      "answer": 1,
@@ -10567,23 +10567,23 @@
      },
      "options": [
       {
-       "en": "Oral N-acetylcysteine 1200 mg twice daily",
-       "ar": "N-acetylcysteine فموي 1200 ملغ مرتين يومياً"
-      },
-      {
-       "en": "Intravenous isotonic saline volume expansion",
-       "ar": "توسيع الحجم بمحلول ملحي وريدي متساوي التوتر"
+       "en": "Give a loop diuretic before the scan",
+       "ar": "إعطاء مدر عروي قبل المسح"
       },
       {
        "en": "Sodium bicarbonate infusion routinely",
        "ar": "تسريب بيكربونات الصوديوم روتينياً"
       },
       {
-       "en": "Give a loop diuretic before the scan",
-       "ar": "إعطاء مدر عروي قبل المسح"
+       "en": "Intravenous isotonic saline volume expansion",
+       "ar": "توسيع الحجم بمحلول ملحي وريدي متساوي التوتر"
+      },
+      {
+       "en": "Oral N-acetylcysteine 1200 mg twice daily",
+       "ar": "N-acetylcysteine فموي 1200 ملغ مرتين يومياً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Intravenous isotonic saline before and after contrast is the best-supported preventive measure. N-acetylcysteine and sodium bicarbonate have not shown consistent benefit, and diuretics may worsen volume depletion and kidney injury.",
       "ar": "المحلول الملحي الوريدي متساوي التوتر قبل الصبغة وبعدها هو أفضل تدبير وقائي مدعوم بالأدلة. ولم يثبت لـN-acetylcysteine ولا البيكربونات فائدة ثابتة، والمدرات قد تزيد نقص الحجم وإصابة الكلى."
@@ -10596,12 +10596,12 @@
      },
      "options": [
       {
-       "en": "A 55-year-old with eGFR 85 and no diabetes receiving 60 mL of low-osmolar contrast",
-       "ar": "رجل 55 سنة بـeGFR 85 بلا سكري يتلقى 60 مل صبغة منخفضة الأسمولية"
-      },
-      {
        "en": "A 78-year-old with diabetic CKD eGFR 25 receiving 150 mL",
        "ar": "رجل 78 سنة بقصور سكري مزمن eGFR 25 يتلقى 150 مل"
+      },
+      {
+       "en": "A 55-year-old with eGFR 85 and no diabetes receiving 60 mL of low-osmolar contrast",
+       "ar": "رجل 55 سنة بـeGFR 85 بلا سكري يتلقى 60 مل صبغة منخفضة الأسمولية"
       },
       {
        "en": "A dehydrated patient with heart failure receiving intra-arterial contrast",
@@ -10612,7 +10612,7 @@
        "ar": "مريض على مضاد التهاب ومثبط إنزيم محول بـeGFR 45 يتلقى مسحين متتاليين في 24 ساعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Normal kidney function without diabetes and a small volume of low-osmolar contrast carries very low risk. Advanced CKD, diabetes, dehydration, heart failure, nephrotoxic drugs, large contrast volume and repeated studies are the main risk multipliers.",
       "ar": "وظيفة كلوية طبيعية بلا سكري وحجم صغير من صبغة منخفضة الأسمولية يحمل خطراً ضئيلاً. والقصور المتقدم والسكري والجفاف وقصور القلب والأدوية السامة وكبر الحجم والدراسات المتكررة هي مضاعفات الخطر الرئيسية."
@@ -10629,19 +10629,19 @@
        "ar": "استمر بالميتفورمين دون تغيير طوال الإجراء"
       },
       {
-       "en": "Withhold metformin at the time of contrast and restart after 48 hours if renal function remains stable",
-       "ar": "أوقف الميتفورمين وقت الصبغة وأعد استئنافه بعد 48 ساعة إذا بقيت الكلية مستقرة"
-      },
-      {
        "en": "Double the metformin dose to protect the kidney",
        "ar": "ضاعف جرعة الميتفورمين لحماية الكلى"
       },
       {
        "en": "Stop metformin permanently",
        "ar": "أوقف الميتفورمين نهائياً"
+      },
+      {
+       "en": "Withhold metformin at the time of contrast and restart after 48 hours if renal function remains stable",
+       "ar": "أوقف الميتفورمين وقت الصبغة وأعد استئنافه بعد 48 ساعة إذا بقيت الكلية مستقرة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Metformin is held around contrast in patients with eGFR below 30 or AKI to avoid lactic acidosis if renal function worsens, and restarted after 48 hours when creatinine is stable. It is not stopped permanently and has no renal protective effect.",
       "ar": "يُوقف الميتفورمين حول الصبغة عند eGFR تحت 30 أو الإصابة الكلوية الحادة لتجنّب الحماض اللبني إذا تدهورت الكلية، ويُستأنف بعد 48 ساعة عند استقرار الكرياتينين. ولا يُوقف نهائياً وليس له أثر واقٍ للكلى."
@@ -10654,6 +10654,10 @@
      },
      "options": [
       {
+       "en": "Prerenal AKI from dehydration",
+       "ar": "إصابة أولية من الجفاف"
+      },
+      {
        "en": "Contrast-associated AKI",
        "ar": "الإصابة الكلوية الحادة المرتبطة بالصبغة"
       },
@@ -10664,13 +10668,9 @@
       {
        "en": "Acute interstitial nephritis from contrast",
        "ar": "التهاب كلية خلالي حاد من الصبغة"
-      },
-      {
-       "en": "Prerenal AKI from dehydration",
-       "ar": "إصابة أولية من الجفاف"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Delayed, stepwise renal decline with livedo, blue toes and eosinophilia after arterial instrumentation is classic for cholesterol atheroembolism, which does not recover within the usual 1–2 week contrast timeline. Contrast AKI peaks at 3–5 days and resolves; it does not cause digital ischaemia.",
       "ar": "التدهور الكلوي المتأخر المتدرج مع الشبكية المبقعة والأصابع الزرقاء وفرط الحمضات بعد التدخل الشرياني كلاسيكي للانصمام الصمّي الكوليسترولي، ولا يتعافى في الجدول الزمني المعتاد 1–2 أسبوع للصبغة. وإصابة الصبغة تبلغ الذروة في 3–5 أيام وتتحسن ولا تسبب إقفار الأصابع."
@@ -10973,23 +10973,23 @@
      },
      "options": [
       {
-       "en": "Start antibiotics for spontaneous bacterial peritonitis and albumin, then assess renal response",
-       "ar": "ابدأ مضادات حيوية لالتهاب البريتوان التلقائي والألبومين ثم قيّم استجابة الكلى"
-      },
-      {
        "en": "Increase diuretics to reduce ascites",
        "ar": "زد المدرات لتقليل الحبن"
       },
       {
-       "en": "Give NSAIDs for abdominal discomfort",
-       "ar": "أعطِ مضادات الالتهاب لانزعاج البطن"
-      },
-      {
        "en": "Proceed directly to haemodialysis",
        "ar": "انتقل مباشرة للتحال الدموي"
+      },
+      {
+       "en": "Start antibiotics for spontaneous bacterial peritonitis and albumin, then assess renal response",
+       "ar": "ابدأ مضادات حيوية لالتهاب البريتوان التلقائي والألبومين ثم قيّم استجابة الكلى"
+      },
+      {
+       "en": "Give NSAIDs for abdominal discomfort",
+       "ar": "أعطِ مضادات الالتهاب لانزعاج البطن"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Spontaneous bacterial peritonitis is the commonest precipitant of HRS-AKI and requires immediate antibiotics with albumin; renal function often improves after infection control. Diuretics and NSAIDs worsen kidney injury, and dialysis is reserved for refractory complications or transplant candidates.",
       "ar": "التهاب البريتوان التلقائي أشيع مهيّج للإصابة الحادة ويحتاج مضادات حيوية فورية مع الألبومين؛ ووظيفة الكلى غالباً تتحسن بعد ضبط العدوى. والمدرات ومضادات الالتهاب تزيد إصابة الكلى، والتحال يُحفظ للمضاعفات المقاومة أو مرشحي الزرع."
@@ -11002,23 +11002,23 @@
      },
      "options": [
       {
-       "en": "Terlipressin plus albumin",
-       "ar": "تيرليبريسين مع ألبومين"
+       "en": "Nephrotoxic aminoglycosides",
+       "ar": "أمينوغليكوزيدات سامة للكلى"
       },
       {
-       "en": "High-dose furosemide plus fluid restriction",
-       "ar": "فوروسيميد عالي الجرعة مع تقييد سوائل"
+       "en": "Terlipressin plus albumin",
+       "ar": "تيرليبريسين مع ألبومين"
       },
       {
        "en": "Dopamine infusion alone",
        "ar": "تسريب دوبامين وحده"
       },
       {
-       "en": "Nephrotoxic aminoglycosides",
-       "ar": "أمينوغليكوزيدات سامة للكلى"
+       "en": "High-dose furosemide plus fluid restriction",
+       "ar": "فوروسيميد عالي الجرعة مع تقييد سوائل"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Terlipressin, a vasopressin analogue, constricts splanchnic vessels and improves effective arterial volume; combined with albumin it reverses HRS-AKI in a substantial proportion and improves survival. Noradrenaline in ICU or midodrine-octreotide are alternatives when terlipressin is unavailable.",
       "ar": "تيرليبريسين نظير فازوبريسين يقبض أوعية الأحشاء ويحسّن الحجم الشرياني الفعّال؛ ومع الألبومين يعكس الإصابة في نسبة معتبرة ويحسّن البقيا. والنورأدرينالين في العناية أو مارفيدرين-أوكتريوتيد بدائل عند عدم توفره."
@@ -11031,10 +11031,6 @@
      },
      "options": [
       {
-       "en": "Rapid improvement in creatinine after 2 litres of saline",
-       "ar": "تحسن سريع للكرياتينين بعد 2 لتر محلول ملحي"
-      },
-      {
        "en": "Persistent creatinine elevation after diuretic withdrawal and albumin challenge with low urine sodium",
        "ar": "استمرار ارتفاع الكرياتينين بعد إيقاف المدرات وتحدي الألبومين مع نقص صوديوم البول"
       },
@@ -11045,9 +11041,13 @@
       {
        "en": "Hydronephrosis on ultrasound",
        "ar": "موه كلوي في التصوير"
+      },
+      {
+       "en": "Rapid improvement in creatinine after 2 litres of saline",
+       "ar": "تحسن سريع للكرياتينين بعد 2 لتر محلول ملحي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "HRS-AKI is diagnosed when creatinine does not fall after at least 2 days of diuretic withdrawal and albumin, with low urine sodium, bland sediment and absence of shock or nephrotoxins. Rapid response to fluids indicates prerenal injury; high urine sodium and muddy casts suggest ATN, and hydronephrosis indicates obstruction.",
       "ar": "تُشخّص الإصابة الحادة عندما لا ينخفض الكرياتينين بعد يومين على الأقل من إيقاف المدرات والألبومين مع نقص صوديوم البول وراسب غير ملتهب وغياب الصدمة أو السموم. والاستجابة السريعة للسوائل تعني إصابة أولية؛ وارتفاع صوديوم البول والمسبوكات الطينية ترجّح التنخّر الأنبوبي، والموه يرجّح الانسداد."
@@ -11060,20 +11060,20 @@
      },
      "options": [
       {
-       "en": "Long-term haemodialysis",
-       "ar": "التحال الدموي طويل الأمد"
+       "en": "Bilateral nephrectomy",
+       "ar": "استئصال الكليتين"
       },
       {
        "en": "Liver transplantation",
        "ar": "زرع الكبد"
       },
       {
-       "en": "Bilateral nephrectomy",
-       "ar": "استئصال الكليتين"
-      },
-      {
        "en": "Permanent fluid restriction",
        "ar": "تقييد السوائل الدائم"
+      },
+      {
+       "en": "Long-term haemodialysis",
+       "ar": "التحال الدموي طويل الأمد"
       }
      ],
      "answer": 1,
@@ -11379,16 +11379,16 @@
      },
      "options": [
       {
-       "en": "Low cardiac output alone",
-       "ar": "نقص النتاج القلبي وحده"
+       "en": "High serum potassium",
+       "ar": "ارتفاع البوتاسيوم في المصل"
       },
       {
        "en": "Raised central venous pressure and renal congestion",
        "ar": "ارتفاع الضغط الوريدي المركزي والاحتقان الكلوي"
       },
       {
-       "en": "High serum potassium",
-       "ar": "ارتفاع البوتاسيوم في المصل"
+       "en": "Low cardiac output alone",
+       "ar": "نقص النتاج القلبي وحده"
       },
       {
        "en": "Anaemia alone",
@@ -11408,23 +11408,23 @@
      },
      "options": [
       {
-       "en": "Stop all diuretics immediately",
-       "ar": "أوقف كل المدرات فوراً"
-      },
-      {
-       "en": "Continue decongestion with monitoring, since effective decongestion can raise creatinine modestly",
-       "ar": "استمر بإزالة الاحتقان مع المراقبة لأن الإزالة الفعالة قد ترفع الكرياتينين قليلاً"
-      },
-      {
        "en": "Start high-dose dopamine",
        "ar": "ابدأ دوبامين عالي الجرعة"
       },
       {
        "en": "Begin dialysis for acute kidney injury",
        "ar": "ابدأ التحال للإصابة الكلوية الحادة"
+      },
+      {
+       "en": "Continue decongestion with monitoring, since effective decongestion can raise creatinine modestly",
+       "ar": "استمر بإزالة الاحتقان مع المراقبة لأن الإزالة الفعالة قد ترفع الكرياتينين قليلاً"
+      },
+      {
+       "en": "Stop all diuretics immediately",
+       "ar": "أوقف كل المدرات فوراً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A modest creatinine rise during effective decongestion reflects reduced filling pressures and is associated with improved outcomes when congestion resolves; stopping diuretics leaves the patient congested. Dialysis is reserved for refractory overload, hyperkalaemia or uraemia.",
       "ar": "الارتفاع الطفيف للكرياتينين أثناء إزالة الاحتقان الفعالة يعكس انخفاض ضغوط الامتلاء ويرتبط بنتائج أفضل عند زوال الاحتقان؛ وإيقاف المدرات يترك المريض محتقناً. والتحال يُحفظ للحمل المقاوم أو فرط البوتاسيوم أو البولينا."
@@ -11437,12 +11437,12 @@
      },
      "options": [
       {
-       "en": "NSAIDs",
-       "ar": "مضادات الالتهاب غير الستيروئيدية"
-      },
-      {
        "en": "SGLT2 inhibitors",
        "ar": "مثبطات SGLT2"
+      },
+      {
+       "en": "NSAIDs",
+       "ar": "مضادات الالتهاب غير الستيروئيدية"
       },
       {
        "en": "High-dose thiazolidinediones",
@@ -11453,7 +11453,7 @@
        "ar": "مدرات العروة وحدها طويلة الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "SGLT2 inhibitors reduce heart failure hospitalisation and slow CKD progression with a low risk of hyperkalaemia, and are recommended across the heart failure spectrum. NSAIDs worsen fluid retention and kidney function, thiazolidinediones cause fluid overload, and loop diuretics relieve symptoms but do not improve survival.",
       "ar": "مثبطات SGLT2 تقلل إدخالات قصور القلب وتُبطئ تقدم القصور الكلوي بخطر منخفض لفرط البوتاسيوم وتُوصى بها على طيف قصور القلب. ومضادات الالتهاب تزيد احتباس السوائل وتضر الكلى، والثيازوليدينيديونات تسبب فرط حمل، ومدرات العروة تخفف الأعراض لكنها لا تحسّن البقيا."
@@ -11466,8 +11466,8 @@
      },
      "options": [
       {
-       "en": "Type 3 is chronic heart failure causing CKD",
-       "ar": "النمط 3 قصور قلب مزمن يسبب قصوراً كلوياً مزمناً"
+       "en": "Type 3 is CKD causing chronic cardiac disease",
+       "ar": "النمط 3 قصور كلوي مزمن يسبب مرضاً قلبياً مزمناً"
       },
       {
        "en": "Type 3 is primary acute kidney injury causing acute cardiac dysfunction",
@@ -11478,8 +11478,8 @@
        "ar": "النمط 3 فشل أعضاء متعلق بالإنتان"
       },
       {
-       "en": "Type 3 is CKD causing chronic cardiac disease",
-       "ar": "النمط 3 قصور كلوي مزمن يسبب مرضاً قلبياً مزمناً"
+       "en": "Type 3 is chronic heart failure causing CKD",
+       "ar": "النمط 3 قصور قلب مزمن يسبب قصوراً كلوياً مزمناً"
       }
      ],
      "answer": 1,
@@ -11785,23 +11785,23 @@
      },
      "options": [
       {
-       "en": "Serum sodium before treatment",
-       "ar": "صوديوم المصل قبل العلاج"
+       "en": "Renal ultrasound",
+       "ar": "تصوير الكلى"
       },
       {
-       "en": "Urine osmolality response to desmopressin after water deprivation",
-       "ar": "استجابة أسمولية البول للديسموبريسين بعد الحرمان من الماء"
+       "en": "Serum sodium before treatment",
+       "ar": "صوديوم المصل قبل العلاج"
       },
       {
        "en": "24-hour urine calcium",
        "ar": "كالسيوم البول لـ24 ساعة"
       },
       {
-       "en": "Renal ultrasound",
-       "ar": "تصوير الكلى"
+       "en": "Urine osmolality response to desmopressin after water deprivation",
+       "ar": "استجابة أسمولية البول للديسموبريسين بعد الحرمان من الماء"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "In central DI, desmopressin produces a marked rise in urine osmolality, whereas in nephrogenic DI the kidneys remain resistant and urine stays dilute. Serum sodium and ultrasound are non-specific, and urine calcium does not differentiate the two.",
       "ar": "في المركزي يُحدث الديسموبريسين ارتفاعاً ملحوظاً في أسمولية البول، بينما في الكلوي تبقى الكلى مقاومة والبول مخففاً. وصوديوم المصل والتصوير غير نوعيين وكالسيوم البول لا يميز بينهما."
@@ -11814,23 +11814,23 @@
      },
      "options": [
       {
-       "en": "Lithium",
-       "ar": "الليثيوم"
-      },
-      {
-       "en": "Metformin",
-       "ar": "الميتفورمين"
-      },
-      {
        "en": "Atorvastatin",
        "ar": "أتورفاستاتين"
       },
       {
        "en": "Amlodipine",
        "ar": "أملوديبين"
+      },
+      {
+       "en": "Metformin",
+       "ar": "الميتفورمين"
+      },
+      {
+       "en": "Lithium",
+       "ar": "الليثيوم"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Lithium is the classic cause: it enters principal cells via ENaC channels and impairs aquaporin-2 signalling, causing polyuria in a substantial proportion of long-term users. Metformin, statins and calcium channel blockers do not cause NDI.",
       "ar": "الليثيوم هو السبب الكلاسيكي: يدخل الخلايا الرئيسة عبر ENaC ويضر إشارة أكوابورين-2 فيسبب كثرة بول في نسبة معتبرة من مستخدميه طويلاً. والميتفورمين والستاتينات وحاصرات الكالسيوم لا تسبب المرض."
@@ -11843,20 +11843,20 @@
      },
      "options": [
       {
-       "en": "Rapidly infuse 5% dextrose to lower sodium within 6 hours",
-       "ar": "تسريب سريع لدكستروز 5% لخفض الصوديوم خلال 6 ساعات"
+       "en": "Restrict all fluids until sodium falls",
+       "ar": "قيّد كل السوائل حتى ينخفض الصوديوم"
       },
       {
        "en": "Correct slowly at no more than 0.5 mmol/L per hour or 10–12 mmol/L per day",
        "ar": "التصحيح ببطء لا أسرع من 0.5 ممول/ل/ساعة أو 10–12 ممول/ل/يوم"
       },
       {
-       "en": "Give hypertonic saline to raise sodium further",
-       "ar": "أعطِ محلولاً ملحياً مفرط التوتر لرفع الصوديوم أكثر"
+       "en": "Rapidly infuse 5% dextrose to lower sodium within 6 hours",
+       "ar": "تسريب سريع لدكستروز 5% لخفض الصوديوم خلال 6 ساعات"
       },
       {
-       "en": "Restrict all fluids until sodium falls",
-       "ar": "قيّد كل السوائل حتى ينخفض الصوديوم"
+       "en": "Give hypertonic saline to raise sodium further",
+       "ar": "أعطِ محلولاً ملحياً مفرط التوتر لرفع الصوديوم أكثر"
       }
      ],
      "answer": 1,
@@ -11876,19 +11876,19 @@
        "ar": "بخاخ ديسموبريسين أنفي مع تقييد سوائل"
       },
       {
-       "en": "Low-salt, low-protein diet plus a thiazide diuretic",
-       "ar": "حمية قليلة الملح والبروتين مع مدر ثيازيدي"
+       "en": "Fluid restriction alone",
+       "ar": "تقييد السوائل وحده"
       },
       {
        "en": "High-salt diet plus loop diuretic",
        "ar": "حمية عالية الملح مع مدر عروي"
       },
       {
-       "en": "Fluid restriction alone",
-       "ar": "تقييد السوائل وحده"
+       "en": "Low-salt, low-protein diet plus a thiazide diuretic",
+       "ar": "حمية قليلة الملح والبروتين مع مدر ثيازيدي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Reducing solute load with a low-salt, low-protein diet and adding a thiazide creates mild volume contraction that enhances proximal water reabsorption and reduces polyuria. Desmopressin is ineffective in NDI, and fluid restriction is dangerous.",
       "ar": "تقليل الحمل الذائب بحمية قليلة الملح والبروتين وإضافة ثيازيد يحدث نقص حجم خفيفاً يعزز امتصاص الماء القريب ويقلل كثرة البول. والديسموبريسين غير فعّال في المرض، وتقييد السوائل خطير."
@@ -12191,23 +12191,23 @@
      },
      "options": [
       {
-       "en": "Type 1 (distal) renal tubular acidosis",
-       "ar": "الحماض الأنبوبي الكلوي البعيد (النمط 1)"
-      },
-      {
-       "en": "Type 4 renal tubular acidosis",
-       "ar": "الحماض الأنبوبي الكلوي النمط 4"
+       "en": "Chronic diarrhoea",
+       "ar": "الإسهال المزمن"
       },
       {
        "en": "Diabetic ketoacidosis",
        "ar": "الحماض الكيتوني السكري"
       },
       {
-       "en": "Chronic diarrhoea",
-       "ar": "الإسهال المزمن"
+       "en": "Type 4 renal tubular acidosis",
+       "ar": "الحماض الأنبوبي الكلوي النمط 4"
+      },
+      {
+       "en": "Type 1 (distal) renal tubular acidosis",
+       "ar": "الحماض الأنبوبي الكلوي البعيد (النمط 1)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Failure to lower urine pH below 5.5 during systemic acidosis with hypokalaemia, hypercalciuria and nephrocalcinosis is classic for distal (type 1) RTA. Type 4 causes hyperkalaemia and usually occurs in adults with CKD; ketoacidosis has a high anion gap, and diarrhoea produces appropriately acidic urine.",
       "ar": "العجز عن خفض pH البول تحت 5.5 أثناء الحماض الجهازي مع نقص البوتاسيوم وفرط كالسيوم البول والتكلّس الكلوي كلاسيكي للحماض البعيد (النمط 1). والنمط 4 يسبب فرط بوتاسيوم ويحدث عادة عند بالغين بقصور مزمن؛ والكيتوني فجوته مرتفعة والإسهال يعطي بولاً حامضياً مناسباً."
@@ -12220,10 +12220,6 @@
      },
      "options": [
       {
-       "en": "Type 1 distal",
-       "ar": "النمط 1 البعيد"
-      },
-      {
        "en": "Type 2 proximal",
        "ar": "النمط 2 القريب"
       },
@@ -12234,9 +12230,13 @@
       {
        "en": "Type 3 mixed only",
        "ar": "النمط 3 المختلط فقط"
+      },
+      {
+       "en": "Type 1 distal",
+       "ar": "النمط 1 البعيد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Proximal (type 2) RTA results from generalized proximal tubular dysfunction with bicarbonate, glucose, phosphate, amino acid and urate wasting, which is Fanconi syndrome. It is associated with cystinosis, Wilson disease, tenofovir and ifosfamide.",
       "ar": "الحماض القريب (النمط 2) ينتج من خلل قريب معمم بإهدار البيكربونات والغلوكوز والفوسفات والأحماض الأمينية واليورات وهو متلازمة فانكوني. ويرتبط بالسيسينوز وداء ويلسون والتينوفوفير والإيفوسفاميد."
@@ -12257,12 +12257,12 @@
        "ar": "حماض فرط كلوريدي بفرط بوتاسيوم مع بول حامضي"
       },
       {
-       "en": "High-anion-gap acidosis with normal potassium",
-       "ar": "حماض بفجوة مرتفعة مع بوتاسيوم طبيعي"
-      },
-      {
        "en": "Metabolic alkalosis with hypokalaemia",
        "ar": "قلاء أيضي مع نقص بوتاسيوم"
+      },
+      {
+       "en": "High-anion-gap acidosis with normal potassium",
+       "ar": "حماض بفجوة مرتفعة مع بوتاسيوم طبيعي"
       }
      ],
      "answer": 1,
@@ -12278,10 +12278,6 @@
      },
      "options": [
       {
-       "en": "Fluid restriction and low calcium diet",
-       "ar": "تقييد سوائل وحمية قليلة كالسيوم"
-      },
-      {
        "en": "Potassium citrate or sodium bicarbonate replacement titrated to normal bicarbonate and growth",
        "ar": "تعويض سترات البوتاسيوم أو بيكربونات الصوديوم معايرة لتطبيع البيكربونات والنمو"
       },
@@ -12292,9 +12288,13 @@
       {
        "en": "Long-term antibiotics",
        "ar": "مضادات حيوية طويلة الأمد"
+      },
+      {
+       "en": "Fluid restriction and low calcium diet",
+       "ar": "تقييد سوائل وحمية قليلة كالسيوم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Alkali replacement corrects acidosis, reduces hypercalciuria and nephrocalcinosis and restores growth; potassium should be given as citrate when hypokalaemic. Vitamin D alone does not correct the acidosis, and fluid restriction worsens stone risk.",
       "ar": "التعويض القلوي يصحح الحماض ويقلل فرط كالسيوم البول والتكلّس الكلوي ويستعيد النمو؛ ويُعطى البوتاسيوم كسترات عند نقصه. وفيتامين D وحده لا يصحح الحماض وتقييد السوائل يزيد خطر الحصوات."
@@ -12597,16 +12597,16 @@
      },
      "options": [
       {
-       "en": "Hypercalciuria and nephrocalcinosis",
-       "ar": "فرط كالسيوم بولي وتكلّس كلوي"
+       "en": "Hyperkalaemia and acidosis",
+       "ar": "فرط بوتاسيوم وحماض"
       },
       {
        "en": "Hypomagnesaemia with hypocalciuria",
        "ar": "نقص مغنيزيوم مع نقص كالسيوم بولي"
       },
       {
-       "en": "Hyperkalaemia and acidosis",
-       "ar": "فرط بوتاسيوم وحماض"
+       "en": "Hypercalciuria and nephrocalcinosis",
+       "ar": "فرط كالسيوم بولي وتكلّس كلوي"
       },
       {
        "en": "Hypertension with suppressed renin",
@@ -12655,23 +12655,23 @@
      },
      "options": [
       {
-       "en": "Thiazide diuretic",
-       "ar": "مدر ثيازيدي"
-      },
-      {
-       "en": "Indomethacin (prostaglandin inhibition)",
-       "ar": "إندوميثاسين (تثبيط البروستاغلاندين)"
+       "en": "Fluid restriction",
+       "ar": "تقييد السوائل"
       },
       {
        "en": "High-dose loop diuretic",
        "ar": "مدر عروي عالي الجرعة"
       },
       {
-       "en": "Fluid restriction",
-       "ar": "تقييد السوائل"
+       "en": "Thiazide diuretic",
+       "ar": "مدر ثيازيدي"
+      },
+      {
+       "en": "Indomethacin (prostaglandin inhibition)",
+       "ar": "إندوميثاسين (تثبيط البروستاغلاندين)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Renal prostaglandin E2 excess drives salt wasting and hyperreninaemia in Bartter syndrome, so indomethacin or another NSAID reduces polyuria and improves growth in antenatal forms. Diuretics worsen salt loss, and fluid restriction is dangerous.",
       "ar": "فرط البروستاغلاندين E2 الكلوي يدفع فقد الملح وفرط الرينين في بارتر، لذا يقلل الإندوميثاسين أو مضاد التهاب آخر كثرة البول ويحسن النمو في الأشكال قبل الولادة. والمدرات تزيد فقد الملح وتقييد السوائل خطير."
@@ -12688,19 +12688,19 @@
        "ar": "ضغط طبيعي مع شهية ملح"
       },
       {
-       "en": "Hypertension with suppressed plasma renin",
-       "ar": "ارتفاع ضغط مع كبت رينين البلازما"
-      },
-      {
        "en": "High urine chloride",
        "ar": "كلور بولي مرتفع"
+      },
+      {
+       "en": "Hypertension with suppressed plasma renin",
+       "ar": "ارتفاع ضغط مع كبت رينين البلازما"
       },
       {
        "en": "Hypercalciuria",
        "ar": "فرط كالسيوم بولي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Primary hyperaldosteronism causes hypertension with suppressed renin and high aldosterone, whereas Bartter and Gitelman have normal or low blood pressure with high renin and aldosterone. Salt craving, high urine chloride and hypercalciuria fit Bartter.",
       "ar": "فرط الألدوستيرون الأولي يسبب ارتفاع ضغط مع كبت رينين وألدوستيرون مرتفع، بينما بارتر وجيتلمان ضغطهما طبيعي أو منخفض مع رينين وألدوستيرون مرتفعين. وشهية الملح وكلور البول المرتفع وفرط الكالسيوم البولي تناسب بارتر."
@@ -13003,20 +13003,20 @@
      },
      "options": [
       {
-       "en": "Large cortical cysts with kidney enlargement",
-       "ar": "أكياس قشرية كبيرة مع تضخم الكلى"
+       "en": "Diffuse cortical thinning with small kidneys",
+       "ar": "ترقّق قشري منتشر مع كلى صغيرة"
       },
       {
        "en": "Linear papillary striations and medullary cysts on CT urography",
        "ar": "خطوط حلمية شريطية وأكياس لبية في التصوير المقطعي البولي"
       },
       {
-       "en": "Hydronephrosis with a staghorn calculus",
-       "ar": "موه كلوي مع حصوة قرنية"
+       "en": "Large cortical cysts with kidney enlargement",
+       "ar": "أكياس قشرية كبيرة مع تضخم الكلى"
       },
       {
-       "en": "Diffuse cortical thinning with small kidneys",
-       "ar": "ترقّق قشري منتشر مع كلى صغيرة"
+       "en": "Hydronephrosis with a staghorn calculus",
+       "ar": "موه كلوي مع حصوة قرنية"
       }
      ],
      "answer": 1,
@@ -13032,23 +13032,23 @@
      },
      "options": [
       {
-       "en": "Hypercalciuria and hypocitraturia",
-       "ar": "فرط كالسيوم البول ونقص السيترات"
-      },
-      {
-       "en": "Hyperuricaemia with gout",
-       "ar": "فرط حمض اليوريك مع النقرس"
+       "en": "Hyperlipidaemia",
+       "ar": "فرط دهون الدم"
       },
       {
        "en": "Hyperkalaemia with acidosis",
        "ar": "فرط بوتاسيوم مع حماض"
       },
       {
-       "en": "Hyperlipidaemia",
-       "ar": "فرط دهون الدم"
+       "en": "Hyperuricaemia with gout",
+       "ar": "فرط حمض اليوريك مع النقرس"
+      },
+      {
+       "en": "Hypercalciuria and hypocitraturia",
+       "ar": "فرط كالسيوم البول ونقص السيترات"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MSK is associated with hypercalciuria, hypocitraturia and impaired urinary acidification, favouring calcium phosphate and calcium oxalate stones. Hyperuricaemia and hyperlipidaemia are unrelated, and hyperkalaemia is not typical.",
       "ar": "ترتبط الكلية الإسفنجية بفرط كالسيوم البول ونقص السيترات وضعف تحميض البول ما يفضل حصوات فوسفات وأوكسالات الكالسيوم. وفرط حمض اليوريك والدهون غير مرتبطين وفرط البوتاسيوم غير نمطي."
@@ -13061,23 +13061,23 @@
      },
      "options": [
       {
-       "en": "Elective shock-wave lithotripsy in 2 weeks",
-       "ar": "تفتيت بالموجات التصادمية اختياري بعد أسبوعين"
-      },
-      {
        "en": "Urgent drainage of the obstructed infected kidney plus antibiotics",
        "ar": "تصريف عاجل للكلية المسدودة المصابة مع مضادات حيوية"
+      },
+      {
+       "en": "Oral potassium citrate alone",
+       "ar": "سترات بوتاسيوم فموية وحدها"
       },
       {
        "en": "High-dose NSAIDs and discharge",
        "ar": "مضادات التهاب عالية الجرعة وخروج"
       },
       {
-       "en": "Oral potassium citrate alone",
-       "ar": "سترات بوتاسيوم فموية وحدها"
+       "en": "Elective shock-wave lithotripsy in 2 weeks",
+       "ar": "تفتيت بالموجات التصادمية اختياري بعد أسبوعين"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "An obstructed infected kidney is a urological emergency; prompt decompression by stent or nephrostomy plus antibiotics prevents sepsis and loss of the kidney. Lithotripsy is deferred until infection is controlled, and NSAIDs do not treat infection.",
       "ar": "الكلية المسدودة المصابة حالة بولية طارئة؛ التخفيف العاجل بالدعامة أو فغر الكلية مع المضادات يمنع الإنتان وفقدان الكلية. ويُؤجّل التفتيت حتى ضبط العدوى ومضادات الالتهاب لا تعالج العدوى."
@@ -13094,19 +13094,19 @@
        "ar": "حالة سابقة للخباثة تستوجب استئصال الكلية"
       },
       {
+       "en": "It is caused by chronic NSAID use",
+       "ar": "تسببها مضادات الالتهاب المزمنة"
+      },
+      {
        "en": "Most cases are asymptomatic and renal function is usually preserved",
        "ar": "معظم الحالات بلا أعراض ووظيفة الكلى عادة محفوظة"
       },
       {
        "en": "It always causes end-stage kidney disease by age 40",
        "ar": "تسبب دائماً فشلاً كلوياً نهائياً بحلول عمر 40"
-      },
-      {
-       "en": "It is caused by chronic NSAID use",
-       "ar": "تسببها مضادات الالتهاب المزمنة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "MSK is a benign congenital anomaly; most patients are asymptomatic and function is preserved, though stones, infection and nephrocalcinosis can cause morbidity in a minority. It is not premalignant and is not caused by NSAIDs (analgesic nephropathy causes papillary necrosis).",
       "ar": "الكلية الإسفنجية شذوذ خلقي حميد؛ معظم المرضى بلا أعراض والوظيفة محفوظة رغم أن الحصوات والعدوى والتكلّس قد تسبب مراضة في أقلية. ليست سابقة للخباثة ولا تسببها مضادات الالتهاب (اعتلال المسكنات يسبب تنخّر الحلمات)."
@@ -13409,23 +13409,23 @@
      },
      "options": [
       {
-       "en": "Minimal change disease",
-       "ar": "داء التغيّر الأدنى"
-      },
-      {
-       "en": "Membranous nephropathy",
-       "ar": "الاعتلال الغشائي"
+       "en": "Alport syndrome",
+       "ar": "متلازمة ألبورت"
       },
       {
        "en": "IgA nephropathy",
        "ar": "اعتلال الكلية IgA"
       },
       {
-       "en": "Alport syndrome",
-       "ar": "متلازمة ألبورت"
+       "en": "Membranous nephropathy",
+       "ar": "الاعتلال الغشائي"
+      },
+      {
+       "en": "Minimal change disease",
+       "ar": "داء التغيّر الأدنى"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Membranous nephropathy has the strongest association with renal vein thrombosis, particularly in nephrotic patients with severe hypoalbuminaemia; minimal change disease can also cause thrombosis but less frequently, while IgA nephropathy and Alport syndrome are not typically nephrotic or thrombotic.",
       "ar": "الاعتلال الغشائي هو الأقوى ارتباطاً بخثار الوريد الكلوي خاصة عند المرضى الكلائيين بنقص ألبومين شديد؛ وداء التغيّر الأدنى قد يسببه لكن أقل تكراراً، بينما اعتلال IgA وألبورت ليسا عادة كلائيين أو خثاريين."
@@ -13438,23 +13438,23 @@
      },
      "options": [
       {
-       "en": "Plain abdominal radiograph",
-       "ar": "صورة بطن بسيطة"
-      },
-      {
        "en": "Doppler ultrasound of the renal veins followed by CT or MR venography if needed",
        "ar": "دوبلر أوردة الكلى ثم تصوير الأوردة المقطعي أو بالرنين عند الحاجة"
       },
       {
-       "en": "Intravenous urography",
-       "ar": "تصوير المسالك بالوريد"
-      },
-      {
        "en": "Bone scan",
        "ar": "مسح العظام"
+      },
+      {
+       "en": "Plain abdominal radiograph",
+       "ar": "صورة بطن بسيطة"
+      },
+      {
+       "en": "Intravenous urography",
+       "ar": "تصوير المسالك بالوريد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Doppler ultrasound is the first-line non-invasive test for renal vein thrombosis, with CT or MR venography for confirmation and extension assessment. Plain radiograph and intravenous urography are insensitive, and bone scan has no role.",
       "ar": "دوبلر الموجات فوق الصوتية هو الفحص الأولي غير الباضع لخثار الوريد الكلوي مع التصوير المقطعي أو الرنين للتأكيد وتقييم الامتداد. والصورة البسيطة والتصوير الوريدي غير حساسين ومسح العظام بلا دور."
@@ -13467,23 +13467,23 @@
      },
      "options": [
       {
-       "en": "2 weeks only",
-       "ar": "أسبوعان فقط"
-      },
-      {
        "en": "At least 6 months, often longer while nephrotic syndrome persists",
        "ar": "6 أشهر على الأقل وغالباً أطول ما دامت المتلازمة الكلائية مستمرة"
       },
       {
-       "en": "No anticoagulation is needed",
-       "ar": "لا حاجة لمضاد التخثّر"
+       "en": "2 weeks only",
+       "ar": "أسبوعان فقط"
       },
       {
        "en": "Lifelong anticoagulation for every patient",
        "ar": "مضاد تخثّر مدى الحياة لكل مريض"
+      },
+      {
+       "en": "No anticoagulation is needed",
+       "ar": "لا حاجة لمضاد التخثّر"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "KDIGO recommends at least 6 months of anticoagulation in nephrotic patients with RVT, extended while nephrotic syndrome persists or when thrombophilia is present; duration is individualised by bleeding and recurrence risk, not fixed for all.",
       "ar": "يوصي KDIGO بستة أشهر على الأقل من مضاد التخثّر في المرضى الكلائيين بخثار وريدي كلوي ويُمدّ ما دامت المتلازمة أو فرط التخثّر قائماً؛ والمدة تُفرد حسب خطر النزف والتكرار وليست ثابتة للجميع."
@@ -13496,23 +13496,23 @@
      },
      "options": [
       {
-       "en": "Enhancement within the thrombus and a contiguous renal mass",
-       "ar": "تعزيز داخل الخثرة وكتلة كلوية مجاورة"
-      },
-      {
-       "en": "Absent flow on Doppler only",
-       "ar": "غياب التدفق في دوبلر فقط"
+       "en": "Low serum albumin",
+       "ar": "انخفاض ألبومين المصل"
       },
       {
        "en": "Bilateral atrophic kidneys",
        "ar": "كلى ضامرة ثنائية"
       },
       {
-       "en": "Low serum albumin",
-       "ar": "انخفاض ألبومين المصل"
+       "en": "Absent flow on Doppler only",
+       "ar": "غياب التدفق في دوبلر فقط"
+      },
+      {
+       "en": "Enhancement within the thrombus and a contiguous renal mass",
+       "ar": "تعزيز داخل الخثرة وكتلة كلوية مجاورة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Tumour thrombus from renal cell carcinoma enhances after contrast and is contiguous with a solid renal mass, whereas bland thrombus is non-enhancing and seen in hypercoagulable states. Low albumin and Doppler findings alone do not distinguish the two.",
       "ar": "الخثرة الورمية من سرطانة الخلية الكلوية تتعزز بالصبغة وتتصل بكتلة كلوية صلبة بينما الخثرة غير الورمية لا تتعزز وتوجد في حالات فرط التخثّر. ونقص الألبومين ونتائج دوبلر وحدها لا تميز بينهما."
@@ -13815,23 +13815,23 @@
      },
      "options": [
       {
-       "en": "Increase immunosuppression to prevent rejection",
-       "ar": "زيادة الكبت المناعي لمنع الرفض"
-      },
-      {
-       "en": "Reduce immunosuppression and monitor viral load",
-       "ar": "تقليل الكبت المناعي ومراقبة الحمل الفيروسي"
-      },
-      {
        "en": "Start fluoroquinolone prophylaxis",
        "ar": "ابدأ وقاية بالفلوروكينولونات"
       },
       {
+       "en": "Increase immunosuppression to prevent rejection",
+       "ar": "زيادة الكبت المناعي لمنع الرفض"
+      },
+      {
        "en": "Immediate transplant nephrectomy",
        "ar": "استئصال الطعم فوراً"
+      },
+      {
+       "en": "Reduce immunosuppression and monitor viral load",
+       "ar": "تقليل الكبت المناعي ومراقبة الحمل الفيروسي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Reducing immunosuppression restores antiviral immunity and is the cornerstone of treatment, with careful monitoring for rejection. Increasing immunosuppression worsens viral replication, fluoroquinolones are not recommended, and nephrectomy is reserved for irreversible graft failure.",
       "ar": "تقليل الكبت المناعي يستعيد المناعة المضادة للفيروس وهو حجر العلاج مع مراقبة الرفض؛ وزيادة الكبت تزيد التكاثر الفيروسي والفلوروكينولونات غير موصى بها والاستئصال يُحفظ لفشل الطعم الذي لا رجعة فيه."
@@ -13848,19 +13848,19 @@
        "ar": "IgG خطي على الغشاء القاعدي الكبيبي"
       },
       {
+       "en": "Apple-green birefringence on Congo red",
+       "ar": "انكسار أخضر تفاحي في الكونغو الحمراء"
+      },
+      {
        "en": "SV40-positive tubular epithelial cells with viral cytopathic changes",
        "ar": "خلايا ظهارة أنبوبية موجبة SV40 مع تغيّرات خلوية فيروسية"
       },
       {
        "en": "C4d deposition in peritubular capillaries only",
        "ar": "ترسّب C4d في الشعيرات حول الأنبوبية فقط"
-      },
-      {
-       "en": "Apple-green birefringence on Congo red",
-       "ar": "انكسار أخضر تفاحي في الكونغو الحمراء"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "SV40 large T-antigen immunohistochemistry highlighting tubular epithelial nuclei with viral cytopathic changes is diagnostic of polyomavirus nephropathy. Linear IgG indicates anti-GBM disease, C4d suggests antibody-mediated rejection, and Congo red indicates amyloid.",
       "ar": "الكيمياء النسيجية المناعية لمستضد SV40 الكبير التي تُبرز نوى الظهارة الأنبوبية مع تغيّرات خلوية فيروسية تشخيصية لاعتلال الفيروس القزم. وIgG الخطي يدل على anti-GBM وC4d على رفض بوساطة الأجسام المضادة والكونغو على النشواني."
@@ -13877,19 +13877,19 @@
        "ar": "فقط عند حمى المريض"
       },
       {
-       "en": "At 1, 3, 6 and 12 months and then annually, and whenever creatinine rises",
-       "ar": "في الأشهر 1 و3 و6 و12 ثم سنوياً وعند أي ارتفاع للكرياتينين"
-      },
-      {
        "en": "Only at 5 years",
        "ar": "فقط بعد 5 سنوات"
+      },
+      {
+       "en": "At 1, 3, 6 and 12 months and then annually, and whenever creatinine rises",
+       "ar": "في الأشهر 1 و3 و6 و12 ثم سنوياً وعند أي ارتفاع للكرياتينين"
       },
       {
        "en": "Never if the donor is seronegative",
        "ar": "أبداً إذا كان المتبرع سلبياً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "KDIGO and AST guidelines recommend plasma BK PCR screening at 1, 3, 6 and 12 months and then yearly, plus whenever graft function changes, because viraemia precedes nephropathy and early reduction of immunosuppression improves outcomes.",
       "ar": "توصي إرشادات KDIGO وAST بمسح PCR البلازما في الأشهر 1 و3 و6 و12 ثم سنوياً وعند أي تغيّر في وظيفة الطعم لأن الفيروسية تسبق الاعتلال والتقليل المبكر للكبت المناعي يحسّن النتائج."
@@ -13902,23 +13902,23 @@
      },
      "options": [
       {
-       "en": "Treat rejection with the least intense regimen and monitor viral load closely",
-       "ar": "علاج الرفض بأقل نظام شدة ومراقبة الحمل الفيروسي بدقة"
+       "en": "Start fluoroquinolones for both conditions",
+       "ar": "ابدأ الفلوروكينولونات للحالتين"
       },
       {
        "en": "Restore full high-dose triple immunosuppression",
        "ar": "استعادة الكبت الثلاثي العالي الكامل"
       },
       {
-       "en": "Stop all immunosuppression permanently",
-       "ar": "إيقاف كل الكبت المناعي نهائياً"
+       "en": "Treat rejection with the least intense regimen and monitor viral load closely",
+       "ar": "علاج الرفض بأقل نظام شدة ومراقبة الحمل الفيروسي بدقة"
       },
       {
-       "en": "Start fluoroquinolones for both conditions",
-       "ar": "ابدأ الفلوروكينولونات للحالتين"
+       "en": "Stop all immunosuppression permanently",
+       "ar": "إيقاف كل الكبت المناعي نهائياً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "When rejection coexists with BKVN, pulse corticosteroids or other least intensive therapy are preferred while monitoring BK replication, because full-dose intensification may precipitate graft loss from uncontrolled virus. Stopping all immunosuppression risks severe rejection and graft loss.",
       "ar": "عند تزامن الرفض مع اعتلال الفيروس يُفضّل نبض الستيروئيدات أو أقل علاج شدة مع مراقبة التكاثر الفيروسي لأن تكثيف الجرعات الكامل قد يسرّع فقد الطعم بالفيروس غير المضبوط. وإيقاف كل الكبت يخاطر برفض شديد وفقد الطعم."
@@ -14225,19 +14225,19 @@
        "ar": "اعتلال الكلية IgA"
       },
       {
-       "en": "Thin basement membrane disease",
-       "ar": "داء الغشاء القاعدي الرقيق"
-      },
-      {
        "en": "Alport syndrome",
        "ar": "متلازمة ألبورت"
       },
       {
        "en": "Post-infectious glomerulonephritis",
        "ar": "التهاب الكبيبات بعد العدوى"
+      },
+      {
+       "en": "Thin basement membrane disease",
+       "ar": "داء الغشاء القاعدي الرقيق"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Persistent isolated microscopic haematuria with dysmorphic red cells, normal blood pressure and function and minimal proteinuria is typical of TBMD; Alport syndrome usually has deafness, ocular changes or progressive proteinuria, IgA nephropathy often has synpharyngitic gross haematuria, and post-infectious GN resolves with low complement.",
       "ar": "البيلة الدموية المجهرية المعزولة المستمرة بكريات مشوهة وضغط ووظيفة طبيعيين وبروتينية ضئيلة نمطية لداء الغشاء الرقيق؛ وألبورت عادة له صمم أو تغيّرات عينية أو بروتينية متقدمة، وIgA غالباً ببيلة ظاهرة بعد البلعوم، والتهاب ما بعد العدوى يتحسن بانخفاض المتمم."
@@ -14250,6 +14250,10 @@
      },
      "options": [
       {
+       "en": "Mesangial electron-dense deposits",
+       "ar": "ترسّبات مسراقية كثيفة الإلكترون"
+      },
+      {
        "en": "Diffuse uniform thinning of the glomerular basement membrane",
        "ar": "ترقّق منتشر منتظم للغشاء القاعدي الكبيبي"
       },
@@ -14258,15 +14262,11 @@
        "ar": "ترسّبات تحت ظهارية كثيفة الإلكترون بنتوءات"
       },
       {
-       "en": "Mesangial electron-dense deposits",
-       "ar": "ترسّبات مسراقية كثيفة الإلكترون"
-      },
-      {
        "en": "Irregular thickening and lamellation with splitting",
        "ar": "تثخّن غير منتظم وتطبّق مع تشقّق"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "TBMD shows diffuse, uniform thinning of the glomerular basement membrane without lamellation. Subepithelial deposits with spikes indicate membranous nephropathy, mesangial deposits indicate IgA nephropathy, and irregular thickening with splitting indicates Alport syndrome.",
       "ar": "داء الغشاء الرقيق يُظهر ترقّقاً منتشراً منتظماً للغشاء القاعدي بلا تطبّق. والترسّبات تحت الظهارية مع النتوءات تعني اعتلالاً غشائياً، والمسراقية تعني اعتلال IgA، والتثخّن غير المنتظم مع التشقّق يعني ألبورت."
@@ -14283,19 +14283,19 @@
        "ar": "ستيروئيدات عالية الجرعة"
       },
       {
-       "en": "An ACE inhibitor or ARB with monitoring",
-       "ar": "مثبط الإنزيم المحول أو حاصر الأنجيوتنسين مع المراقبة"
-      },
-      {
        "en": "Cytotoxic therapy",
        "ar": "علاج سام للخلايا"
       },
       {
        "en": "Immediate dialysis",
        "ar": "التحال الفوري"
+      },
+      {
+       "en": "An ACE inhibitor or ARB with monitoring",
+       "ar": "مثبط الإنزيم المحول أو حاصر الأنجيوتنسين مع المراقبة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Proteinuria signals a higher risk of progression and should be treated with an ACE inhibitor or ARB, which lowers intraglomerular pressure and proteinuria; immunosuppression is not indicated for TBMD, and dialysis is reserved for end-stage disease.",
       "ar": "البروتينية تشير إلى خطر تقدم أعلى وتُعالج بمثبط الإنزيم المحول أو حاصر الأنجيوتنسين الذي يخفض الضغط داخل الكبيبة والبروتينية؛ والكبت المناعي غير مستطب لداء الغشاء الرقيق والتحال يُحفظ للمرحلة النهائية."
@@ -14308,12 +14308,12 @@
      },
      "options": [
       {
-       "en": "Isolated microscopic haematuria with normal hearing",
-       "ar": "بيلة دموية مجهرية معزولة مع سمع طبيعي"
-      },
-      {
        "en": "Sensorineural hearing loss and anterior lenticonus",
        "ar": "صمم عصبي حسي والعدسة الأمامية المخروطية"
+      },
+      {
+       "en": "Isolated microscopic haematuria with normal hearing",
+       "ar": "بيلة دموية مجهرية معزولة مع سمع طبيعي"
       },
       {
        "en": "Normal kidney function at age 30",
@@ -14324,7 +14324,7 @@
        "ar": "مستويات متمم طبيعية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Sensorineural deafness, anterior lenticonus and progressive proteinuria with declining renal function favour Alport syndrome; isolated haematuria with normal hearing and preserved function over years is more consistent with TBMD.",
       "ar": "الصمم العصبي الحسي والعدسة الأمامية المخروطية والبروتينية المتقدمة مع تدهور الكلى ترجّح ألبورت؛ والبيلة المعزولة مع سمع طبيعي ووظيفة محفوظة سنوات أوفق لداء الغشاء الرقيق."
@@ -14627,12 +14627,12 @@
      },
      "options": [
       {
-       "en": "Antibody against the NC1 domain of the alpha-3 chain of type IV collagen",
-       "ar": "جسم مضاد ضد نطاق NC1 من سلسلة ألفا-3 للكولاجين النمط الرابع"
-      },
-      {
        "en": "Anti-PLA2R antibody",
        "ar": "جسم مضاد anti-PLA2R"
+      },
+      {
+       "en": "Antibody against the NC1 domain of the alpha-3 chain of type IV collagen",
+       "ar": "جسم مضاد ضد نطاق NC1 من سلسلة ألفا-3 للكولاجين النمط الرابع"
       },
       {
        "en": "Anti-dsDNA antibody",
@@ -14643,7 +14643,7 @@
        "ar": "جسم مضاد لمستقبل TSH"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Anti-GBM antibodies target the NC1 domain of the alpha-3 chain of type IV collagen in glomerular and alveolar basement membranes. Anti-PLA2R indicates primary membranous nephropathy, anti-dsDNA indicates lupus, and anti-TSH receptor indicates Graves disease.",
       "ar": "أجسام anti-GBM تستهدف نطاق NC1 من سلسلة ألفا-3 للكولاجين النمط الرابع في الأغشية القاعدية الكبيبية والسنخية. وanti-PLA2R يدل على اعتلال غشائي أولي وanti-dsDNA على الذئبة ومستقبل TSH على داء غريفز."
@@ -14660,19 +14660,19 @@
        "ar": "مضادات حيوية وحدها"
       },
       {
-       "en": "Plasmapheresis plus pulse corticosteroids and cyclophosphamide or rituximab",
-       "ar": "فصادة البلازما مع نبض ستيروئيدات وسيكلوفوسفاميد أو ريتوكسيماب"
-      },
-      {
        "en": "NSAIDs and fluid restriction",
        "ar": "مضادات التهاب وتقييد سوائل"
+      },
+      {
+       "en": "Plasmapheresis plus pulse corticosteroids and cyclophosphamide or rituximab",
+       "ar": "فصادة البلازما مع نبض ستيروئيدات وسيكلوفوسفاميد أو ريتوكسيماب"
       },
       {
        "en": "Observation with repeat creatinine in 2 weeks",
        "ar": "مراقبة وإعادة الكرياتينين بعد أسبوعين"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Severe anti-GBM disease with pulmonary haemorrhage requires urgent plasmapheresis to remove antibodies plus high-dose corticosteroids and cyclophosphamide or rituximab. Delay leads to irreversible renal failure and fatal haemorrhage; antibiotics and NSAIDs do not treat the autoimmune process.",
       "ar": "مرض anti-GBM الشديد مع نزف رئوي يحتاج فصادة بلازما عاجلة لإزالة الأجسام مع ستيروئيدات عالية وسيكلوفوسفاميد أو ريتوكسيماب. والتأخير يؤدي لفشل كلوي لا رجعة فيه ونزف قاتل؛ والمضادات ومضادات الالتهاب لا تعالج العملية المناعية."
@@ -14685,23 +14685,23 @@
      },
      "options": [
       {
-       "en": "Linear IgG deposition along the glomerular basement membrane",
-       "ar": "ترسّب IgG خطي على طول الغشاء القاعدي الكبيبي"
+       "en": "Pauci-immune crescentic GN with no deposits",
+       "ar": "التهاب كبيبات هلالي قليل المناعة بلا ترسّبات"
       },
       {
-       "en": "Granular IgA in the mesangium",
-       "ar": "IgA حبيبي في المسراق"
+       "en": "Linear IgG deposition along the glomerular basement membrane",
+       "ar": "ترسّب IgG خطي على طول الغشاء القاعدي الكبيبي"
       },
       {
        "en": "Subepithelial immune complexes with spikes",
        "ar": "معقدات مناعية تحت ظهارية بنتوءات"
       },
       {
-       "en": "Pauci-immune crescentic GN with no deposits",
-       "ar": "التهاب كبيبات هلالي قليل المناعة بلا ترسّبات"
+       "en": "Granular IgA in the mesangium",
+       "ar": "IgA حبيبي في المسراق"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Linear IgG along the glomerular basement membrane on immunofluorescence is the hallmark of anti-GBM disease, usually with crescents on light microscopy. Granular IgA indicates IgA nephropathy, subepithelial deposits indicate membranous nephropathy, and pauci-immune GN indicates ANCA vasculitis.",
       "ar": "IgG الخطي على الغشاء القاعدي الكبيبي في التألق المناعي هو سمة مرض anti-GBM غالباً مع أهلة في المجهر الضوئي. وIgA الحبيبي يعني اعتلال IgA والترسّبات تحت الظهارية تعني اعتلالاً غشائياً والتهاب الكبيبات قليل المناعة يعني التهاب أوعية ANCA."
@@ -14714,23 +14714,23 @@
      },
      "options": [
       {
-       "en": "Immediately once dialysis is started",
-       "ar": "فوراً بمجرد بدء التحال"
-      },
-      {
        "en": "After anti-GBM antibodies have been negative for at least 6–12 months",
        "ar": "بعد سلبية أجسام anti-GBM لمدة 6–12 شهراً على الأقل"
+      },
+      {
+       "en": "Never, because recurrence is universal",
+       "ar": "أبداً لأن التكرار شامل"
       },
       {
        "en": "Only if ANCA is positive",
        "ar": "فقط إذا كان ANCA موجباً"
       },
       {
-       "en": "Never, because recurrence is universal",
-       "ar": "أبداً لأن التكرار شامل"
+       "en": "Immediately once dialysis is started",
+       "ar": "فوراً بمجرد بدء التحال"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Transplantation is deferred until anti-GBM antibodies are undetectable for 6–12 months because circulating antibodies can cause recurrent crescentic GN in the graft; recurrence after documented clearance is uncommon.",
       "ar": "يُؤجّل الزرع حتى تختفي أجسام anti-GBM لمدة 6–12 شهراً لأن الأجسام المتداولة قد تسبب التهاب كبيبات هلالياً متكرراً في الطعم؛ والتكرار بعد الإزالة الموثقة غير شائع."
@@ -15066,16 +15066,16 @@
        "ar": "PR3-ANCA"
       },
       {
+       "en": "Anti-PLA2R antibody",
+       "ar": "جسم anti-PLA2R"
+      },
+      {
        "en": "MPO-ANCA",
        "ar": "MPO-ANCA"
       },
       {
        "en": "Anti-GBM antibody",
        "ar": "جسم anti-GBM"
-      },
-      {
-       "en": "Anti-PLA2R antibody",
-       "ar": "جسم anti-PLA2R"
       }
      ],
      "answer": 0,
@@ -15095,19 +15095,19 @@
        "ar": "بريدنيزولون فموي وحده"
       },
       {
-       "en": "High-dose glucocorticoids plus rituximab or cyclophosphamide, with plasma exchange considered",
-       "ar": "قشرانيات عالية الجرعة مع ريتوكسيماب أو سيكلوفوسفاميد مع دراسة تبادل البلازما"
+       "en": "Wait for ANCA titres to normalize before treatment",
+       "ar": "انتظر تطبيع عيارات ANCA قبل العلاج"
       },
       {
        "en": "Azathioprine monotherapy",
        "ar": "أزاثيوبرين وحده"
       },
       {
-       "en": "Wait for ANCA titres to normalize before treatment",
-       "ar": "انتظر تطبيع عيارات ANCA قبل العلاج"
+       "en": "High-dose glucocorticoids plus rituximab or cyclophosphamide, with plasma exchange considered",
+       "ar": "قشرانيات عالية الجرعة مع ريتوكسيماب أو سيكلوفوسفاميد مع دراسة تبادل البلازما"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Severe AAV with pulmonary haemorrhage requires high-dose steroids plus rituximab or cyclophosphamide, and plasma exchange may be added for life-threatening haemorrhage. Monotherapy or delay risks fatal bleeding; azathioprine is a maintenance drug, not induction.",
       "ar": "AAV الشديد مع نزف رئوي يحتاج ستيروئيدات عالية مع ريتوكسيماب أو سيكلوفوسفاميد وقد يُضاف تبادل البلازما للنزف المهدد للحياة. والعلاج الأحادي أو التأخير يخاطر بنزف قاتل؛ والأزاثيوبرين دواء صيانة لا تحريض."
@@ -15124,16 +15124,16 @@
        "ar": "نسبة عالية من الكبيبات الطبيعية أو الأهلة النشطة بتليف قليل"
       },
       {
-       "en": "Extensive interstitial fibrosis and tubular atrophy",
-       "ar": "تليف خلالي واسع وضمور أنبوبي"
+       "en": "Presence of anti-GBM antibodies",
+       "ar": "وجود أجسام anti-GBM"
       },
       {
        "en": "100% crescents with global sclerosis",
        "ar": "أهلة 100% مع تصلّب شامل"
       },
       {
-       "en": "Presence of anti-GBM antibodies",
-       "ar": "وجود أجسام anti-GBM"
+       "en": "Extensive interstitial fibrosis and tubular atrophy",
+       "ar": "تليف خلالي واسع وضمور أنبوبي"
       }
      ],
      "answer": 0,
@@ -15472,19 +15472,19 @@
        "ar": "لابيتالول"
       },
       {
+       "en": "Methyldopa",
+       "ar": "ميثيلدوبا"
+      },
+      {
        "en": "Nifedipine",
        "ar": "نيفيديبين"
       },
       {
        "en": "Enalapril",
        "ar": "إينالابريل"
-      },
-      {
-       "en": "Methyldopa",
-       "ar": "ميثيلدوبا"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "ACE inhibitors and ARBs are contraindicated in pregnancy because they cause fetal renal dysplasia, oligohydramnios and skull hypoplasia; labetalol, nifedipine and methyldopa are safe first-line options.",
       "ar": "مثبطات الإنزيم المحول وحاصرات الأنجيوتنسين ممنوعة في الحمل لأنها تسبب خلل تكوّن الكلى الجنيني وقلة السائل الأمنيوسي ونقص تكوّن الجمجمة؛ واللابيتالول والنيفيديبين والميثيلدوبا خيارات أولى آمنة."
@@ -15497,23 +15497,23 @@
      },
      "options": [
       {
-       "en": "HELLP syndrome",
-       "ar": "متلازمة HELLP"
-      },
-      {
-       "en": "Acute fatty liver of pregnancy",
-       "ar": "الكبد الدهني الحاد للحمل"
+       "en": "Pyelonephritis",
+       "ar": "التهاب الكلية والحويضة"
       },
       {
        "en": "Simple gestational hypertension",
        "ar": "ارتفاع ضغط الحمل البسيط"
       },
       {
-       "en": "Pyelonephritis",
-       "ar": "التهاب الكلية والحويضة"
+       "en": "Acute fatty liver of pregnancy",
+       "ar": "الكبد الدهني الحاد للحمل"
+      },
+      {
+       "en": "HELLP syndrome",
+       "ar": "متلازمة HELLP"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Haemolysis (schistocytes), elevated liver enzymes and low platelets define HELLP syndrome, which requires delivery and close monitoring; acute fatty liver often has hypoglycaemia and coagulopathy, gestational hypertension has no organ dysfunction, and pyelonephritis presents with fever and positive urine culture.",
       "ar": "انحلال الدم (كريات مكسّرة) وارتفاع إنزيمات الكبد ونقص الصفيحات تُعرّف متلازمة HELLP التي تحتاج ولادة ومراقبة دقيقة؛ والكبد الدهني الحاد غالباً بنقص سكر واعتلال تخثّر، وارتفاع ضغط الحمل بلا خلل عضوي، والتهاب الكلية بحمى ومزرعة بول موجبة."
@@ -15526,8 +15526,8 @@
      },
      "options": [
       {
-       "en": "No follow-up if she feels well",
-       "ar": "لا متابعة إن كانت تشعر بخير"
+       "en": "Stop all blood pressure monitoring after discharge",
+       "ar": "إيقاف كل مراقبة الضغط بعد الخروج"
       },
       {
        "en": "Check blood pressure, urinalysis, proteinuria and creatinine at 6–12 weeks postpartum and annually",
@@ -15538,8 +15538,8 @@
        "ar": "إعادة خزع الكلية بعد سنة للجميع"
       },
       {
-       "en": "Stop all blood pressure monitoring after discharge",
-       "ar": "إيقاف كل مراقبة الضغط بعد الخروج"
+       "en": "No follow-up if she feels well",
+       "ar": "لا متابعة إن كانت تشعر بخير"
       }
      ],
      "answer": 1,
@@ -15845,23 +15845,23 @@
      },
      "options": [
       {
-       "en": "Dialysis disequilibrium syndrome",
-       "ar": "متلازمة اللاتوازن التحالي"
+       "en": "Hyperkalaemia",
+       "ar": "فرط البوتاسيوم"
       },
       {
        "en": "Dialysis-related amyloidosis",
        "ar": "النشواني المرتبط بالتحال"
       },
       {
-       "en": "Hyperkalaemia",
-       "ar": "فرط البوتاسيوم"
-      },
-      {
        "en": "Peritonitis",
        "ar": "التهاب البريتوان"
+      },
+      {
+       "en": "Dialysis disequilibrium syndrome",
+       "ar": "متلازمة اللاتوازن التحالي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Rapid urea removal in a severely uraemic patient creates an osmotic gradient that draws water into the brain, causing cerebral oedema and disequilibrium syndrome; slowing dialysis, lower blood flow and mannitol prevent or treat it. Amyloidosis is chronic, and hyperkalaemia causes arrhythmia rather than focal seizures.",
       "ar": "الإزالة السريعة لليوريا عند مريض ببولينا شديدة تخلق مدروجاً أسموزياً يسحب الماء للدماغ فيسبب وذمة دماغية ومتلازمة اللاتوازن؛ وإبطاء التحال وتقليل التدفق والمانيتول يمنعها أو يعالجها. والنشواني مزمن وفرط البوتاسيوم يسبب اضطراب نظم لا اختلاجات."
@@ -15878,16 +15878,16 @@
        "ar": "سائل عكر بكريات بيض فوق 100/ميكرولتر و50% عدلات على الأقل"
       },
       {
-       "en": "Bloody effluent alone",
-       "ar": "سائل دموي وحده"
+       "en": "Low serum albumin",
+       "ar": "انخفاض ألبومين المصل"
       },
       {
        "en": "Elevated serum potassium",
        "ar": "ارتفاع بوتاسيوم المصل"
       },
       {
-       "en": "Low serum albumin",
-       "ar": "انخفاض ألبومين المصل"
+       "en": "Bloody effluent alone",
+       "ar": "سائل دموي وحده"
       }
      ],
      "answer": 0,
@@ -15903,16 +15903,16 @@
      },
      "options": [
       {
-       "en": "Maximise ultrafiltration rate to reach dry weight quickly",
-       "ar": "تكبير معدل الترشيح الفوقي للوصول للوزن الجاف بسرعة"
+       "en": "Give antihypertensives immediately before dialysis",
+       "ar": "إعطاء خافضات الضغط قبل التحال مباشرة"
       },
       {
        "en": "Limit interdialytic weight gain, slow ultrafiltration and adjust dry weight",
        "ar": "تقييد زيادة الوزن بين الجلسات وإبطاء الترشيح وتعديل الوزن الجاف"
       },
       {
-       "en": "Give antihypertensives immediately before dialysis",
-       "ar": "إعطاء خافضات الضغط قبل التحال مباشرة"
+       "en": "Maximise ultrafiltration rate to reach dry weight quickly",
+       "ar": "تكبير معدل الترشيح الفوقي للوصول للوزن الجاف بسرعة"
       },
       {
        "en": "Increase dialysate sodium to 160 mmol/L routinely",
@@ -15940,12 +15940,12 @@
        "ar": "طمئنه واستمر بالتحال بلا مزارع"
       },
       {
-       "en": "Give oral iron and observe",
-       "ar": "أعطِ حديداً فموياً وراقب"
-      },
-      {
        "en": "Stop all antibiotics and await culture for 1 week",
        "ar": "أوقف كل المضادات وانتظر المزرعة أسبوعاً"
+      },
+      {
+       "en": "Give oral iron and observe",
+       "ar": "أعطِ حديداً فموياً وراقب"
       }
      ],
      "answer": 0,
@@ -16255,16 +16255,16 @@
        "ar": "نبض ميثيل بريدنيزولون"
       },
       {
-       "en": "Increase calcineurin inhibitor to toxic levels",
-       "ar": "رفع مثبط الكالسينورين لمستويات سامة"
+       "en": "Immediate transplant nephrectomy",
+       "ar": "استئصال الطعم فوراً"
       },
       {
        "en": "Plasmapheresis alone",
        "ar": "تبادل البلازما وحده"
       },
       {
-       "en": "Immediate transplant nephrectomy",
-       "ar": "استئصال الطعم فوراً"
+       "en": "Increase calcineurin inhibitor to toxic levels",
+       "ar": "رفع مثبط الكالسينورين لمستويات سامة"
       }
      ],
      "answer": 0,
@@ -16280,23 +16280,23 @@
      },
      "options": [
       {
-       "en": "Tubulitis with intimal arteritis",
-       "ar": "التهاب أنابيب مع التهاب شغاف باطني"
-      },
-      {
-       "en": "Glomerulitis, peritubular capillaritis and C4d positivity",
-       "ar": "التهاب كبيبات والتهاب شعيرات حول أنبوبية وإيجابية C4d"
+       "en": "SV40-positive tubular cells",
+       "ar": "خلايا أنبوبية موجبة SV40"
       },
       {
        "en": "Isometric vacuolisation of tubular cells",
        "ar": "تفجوات متساوية الحجم في الخلايا الأنبوبية"
       },
       {
-       "en": "SV40-positive tubular cells",
-       "ar": "خلايا أنبوبية موجبة SV40"
+       "en": "Tubulitis with intimal arteritis",
+       "ar": "التهاب أنابيب مع التهاب شغاف باطني"
+      },
+      {
+       "en": "Glomerulitis, peritubular capillaritis and C4d positivity",
+       "ar": "التهاب كبيبات والتهاب شعيرات حول أنبوبية وإيجابية C4d"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Microvascular inflammation (glomerulitis and peritubular capillaritis) with C4d deposition and donor-specific antibodies defines antibody-mediated rejection. Tubulitis and endarteritis indicate T-cell rejection, vacuolisation indicates calcineurin toxicity, and SV40 indicates BK nephropathy.",
       "ar": "الالتهاب الوعائي الدقيق (التهاب كبيبات وشعيرات حول أنبوبية) مع ترسّب C4d والأجسام المضادة للمتبرع يُعرّف الرفض بوساطة الأجسام. والتهاب الأنابيب والشغاف يدل على الرفض الخلوي والتفجوات على سمية الكالسينورين وSV40 على اعتلال BK."
@@ -16309,10 +16309,6 @@
      },
      "options": [
       {
-       "en": "Give pulse methylprednisolone",
-       "ar": "أعطِ نبض ميثيل بريدنيزولون"
-      },
-      {
        "en": "Reduce the calcineurin inhibitor dose and monitor",
        "ar": "خفّض جرعة مثبط الكالسينورين وراقب"
       },
@@ -16321,11 +16317,15 @@
        "ar": "ابدأ تبادل البلازما"
       },
       {
+       "en": "Give pulse methylprednisolone",
+       "ar": "أعطِ نبض ميثيل بريدنيزولون"
+      },
+      {
        "en": "Increase tacrolimus to prevent rejection",
        "ar": "ارفع التاكروليمس لمنع الرفض"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Isometric vacuolisation and hyaline arteriolopathy with high tacrolimus levels indicate calcineurin inhibitor toxicity, not rejection; dose reduction with monitoring of creatinine and levels is correct. Escalating immunosuppression or plasmapheresis would worsen toxicity.",
       "ar": "التفجوات المتساوية والاعتلال الشرياني الزجاجي مع مستويات تاكروليمس عالية تدل على سمية مثبط الكالسينورين لا الرفض؛ وخفض الجرعة مع مراقبة الكرياتينين والمستويات هو الصحيح. وتكثيف الكبت أو تبادل البلازما يزيد السمية."
@@ -16342,19 +16342,19 @@
        "ar": "إيقاف الكبت المناعي عندما يكون الكرياتينين طبيعياً"
       },
       {
+       "en": "Avoiding all biopsies",
+       "ar": "تجنّب كل الخزعات"
+      },
+      {
        "en": "Supporting adherence, monitoring drug levels and treating infections without over-immunosuppression",
        "ar": "دعم الالتزام ومراقبة مستويات الأدوية وعلاج العدوى بلا فرط كبت مناعي"
       },
       {
        "en": "Using high-dose steroids indefinitely without monitoring",
        "ar": "استخدام ستيروئيدات عالية بلا مراقبة"
-      },
-      {
-       "en": "Avoiding all biopsies",
-       "ar": "تجنّب كل الخزعات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Adherence support, therapeutic drug monitoring and balanced infection management prevent both rejection and over-immunosuppression; non-adherence is a leading cause of late rejection and graft loss, and biopsy guides correct treatment of rising creatinine.",
       "ar": "دعم الالتزام والمراقبة العلاجية للأدوية وتدبير العدوى المتوازن تمنع الرفض وفرط الكبت معاً؛ وعدم الالتزام سبب رئيسي للرفض المتأخر وفقد الطعم والخزع يوجّه العلاج الصحيح لارتفاع الكرياتينين."

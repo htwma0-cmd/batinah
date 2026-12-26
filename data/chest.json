@@ -355,19 +355,19 @@
        "ar": "سعال مزمن 3 أشهر في سنتين"
       },
       {
-       "en": "Post-bronchodilator FEV1/FVC < 0.70",
-       "ar": "FEV1/FVC بعد الموسع < 0.70"
-      },
-      {
        "en": "Hyperinflation on chest X-ray",
        "ar": "فرط انتفاخ في صورة الصدر"
+      },
+      {
+       "en": "Post-bronchodilator FEV1/FVC < 0.70",
+       "ar": "FEV1/FVC بعد الموسع < 0.70"
       },
       {
        "en": "Reduced DLCO",
        "ar": "انخفاض DLCO"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Persistent post-bronchodilator airflow limitation (FEV1/FVC < 0.70) is the diagnostic criterion; symptoms and imaging support it.",
       "ar": "الانسداد الهوائي الثابت بعد الموسع (FEV1/FVC < 0.70) هو معيار التشخيص؛ والأعراض والصور داعمة."
@@ -380,23 +380,23 @@
      },
      "options": [
       {
-       "en": "Oxygen only during exacerbations",
-       "ar": "أكسجين فقط أثناء النوبات"
-      },
-      {
-       "en": "Long-term oxygen therapy ≥ 15 hours/day",
-       "ar": "أكسجين طويل الأمد ≥ 15 ساعة/يوم"
-      },
-      {
        "en": "High-flow oxygen continuously",
        "ar": "أكسجين عالي التدفق باستمرار"
       },
       {
        "en": "No oxygen, only bronchodilators",
        "ar": "لا أكسجين، موسعات فقط"
+      },
+      {
+       "en": "Oxygen only during exacerbations",
+       "ar": "أكسجين فقط أثناء النوبات"
+      },
+      {
+       "en": "Long-term oxygen therapy ≥ 15 hours/day",
+       "ar": "أكسجين طويل الأمد ≥ 15 ساعة/يوم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Long-term oxygen improves survival when PaO2 ≤ 7.3 kPa, or ≤ 8 kPa with pulmonary hypertension or polycythaemia, used at least 15 h/day.",
       "ar": "الأكسجين طويل الأمد يحسّن البقاء عند PaO2 ≤ 7.3 كيلوباسكال، أو ≤ 8 مع ارتفاع ضغط رئوي أو كثرة حمر، لمدة 15 ساعة/يوم على الأقل."
@@ -413,19 +413,19 @@
        "ar": "ستيرويد فموي بجرعة عالية لأسبوعين"
       },
       {
-       "en": "Non-invasive ventilation",
-       "ar": "التهوية غير الباضعة"
-      },
-      {
        "en": "Prophylactic antibiotics for 14 days",
        "ar": "مضاد حيوي وقائي 14 يوماً"
+      },
+      {
+       "en": "Non-invasive ventilation",
+       "ar": "التهوية غير الباضعة"
       },
       {
        "en": "Chest physiotherapy alone",
        "ar": "علاج فيزيائي صدري وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "NIV in acute hypercapnic failure (pH 7.25–7.35) reduces mortality, intubation and length of stay.",
       "ar": "التهوية غير الباضعة في الفشل المفرط الكربنة الحاد (pH 7.25–7.35) تقلل الوفيات والتنبيب ومدة الإقامة."
@@ -438,10 +438,6 @@
      },
      "options": [
       {
-       "en": "Apical bullous emphysema in a smoker",
-       "ar": "نفاخ فقاعي قمي في مدخن"
-      },
-      {
        "en": "Basal panlobular emphysema in a 35-year-old non-smoker",
        "ar": "نفاخ قاعدي شامل الفصوص في غير مدخن عمره 35"
       },
@@ -452,9 +448,13 @@
       {
        "en": "Bronchiectasis with clubbing",
        "ar": "توسع قصبات مع تعجّر"
+      },
+      {
+       "en": "Apical bullous emphysema in a smoker",
+       "ar": "نفاخ فقاعي قمي في مدخن"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Alpha-1 deficiency causes early-onset basal panlobular emphysema, especially in non-smokers or light smokers.",
       "ar": "عوز ألفا-1 يسبب نفاخاً قاعدياً شاملاً مبكراً، خاصة في غير المدخنين أو المدخنين الخفيفين."
@@ -795,6 +795,10 @@
      },
      "options": [
       {
+       "en": "Eosinophil count 0.6×10⁹/L",
+       "ar": "عدد يوزينيات 0.6×10⁹/ل"
+      },
+      {
        "en": "Chest X-ray hyperinflation",
        "ar": "فرط انتفاخ في صورة الصدر"
       },
@@ -805,13 +809,9 @@
       {
        "en": "Positive skin-prick test",
        "ar": "اختبار وخز جلدي إيجابي"
-      },
-      {
-       "en": "Eosinophil count 0.6×10⁹/L",
-       "ar": "عدد يوزينيات 0.6×10⁹/ل"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Reversibility ≥ 12% and 200 mL on top of an obstructive ratio is the defining criterion; atopy and eosinophilia are supportive only.",
       "ar": "التحسن ≥ 12% و200 مل فوق نسبة انسدادية هو المعيار المحدد؛ والتأتب واليوزينيا دعامتان فقط."
@@ -824,20 +824,20 @@
      },
      "options": [
       {
-       "en": "The attack is mild and can be discharged",
-       "ar": "النوبة خفيفة ويمكن خروجه"
+       "en": "Metabolic alkalosis is present",
+       "ar": "وجود قلاء استقلابي"
       },
       {
        "en": "Impending respiratory failure — urgent intensive care",
        "ar": "فشل تنفسي وشيك — عناية مركزة عاجلة"
       },
       {
-       "en": "Chronic hypercapnia is established",
-       "ar": "فرط كربنة مزمن مستقر"
+       "en": "The attack is mild and can be discharged",
+       "ar": "النوبة خفيفة ويمكن خروجه"
       },
       {
-       "en": "Metabolic alkalosis is present",
-       "ar": "وجود قلاء استقلابي"
+       "en": "Chronic hypercapnia is established",
+       "ar": "فرط كربنة مزمن مستقر"
       }
      ],
      "answer": 1,
@@ -853,23 +853,23 @@
      },
      "options": [
       {
-       "en": "SABA alone as needed",
-       "ar": "موسّع قصير المفعول عند الحاجة فقط"
-      },
-      {
-       "en": "Oral montelukast monotherapy",
-       "ar": "مونتيلوكاست فموي وحده"
-      },
-      {
        "en": "Low-dose ICS/formoterol as maintenance and reliever (MART)",
        "ar": "جرعة منخفضة ICS/فورميتيرول علاجاً ودوائياً مخلّصاً (MART)"
       },
       {
+       "en": "SABA alone as needed",
+       "ar": "موسّع قصير المفعول عند الحاجة فقط"
+      },
+      {
        "en": "Long-term oral prednisolone",
        "ar": "بريدنيزولون فموي طويل الأمد"
+      },
+      {
+       "en": "Oral montelukast monotherapy",
+       "ar": "مونتيلوكاست فموي وحده"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "GINA no longer recommends SABA-only treatment; low-dose ICS/formoterol as both maintenance and reliever reduces exacerbations.",
       "ar": "GINA لم تعد توصي بالموسع قصير المفعول وحده؛ وICS/فورميتيرول بجرعة منخفضة علاجاً ودوائياً يقلل النوبات."
@@ -882,10 +882,6 @@
      },
      "options": [
       {
-       "en": "Exercise-induced asthma",
-       "ar": "ربو الجهد"
-      },
-      {
        "en": "Vocal cord dysfunction",
        "ar": "اختلال وظيفة الأحبال الصوتية"
       },
@@ -894,11 +890,15 @@
        "ar": "استنشاق جسم غريب"
       },
       {
+       "en": "Exercise-induced asthma",
+       "ar": "ربو الجهد"
+      },
+      {
        "en": "Anaphylaxis",
        "ar": "التأق"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Inspiratory stridor with normal spirometry and poor bronchodilator response points to paradoxical vocal cord adduction.",
       "ar": "الصرير الشهيقي مع وظائف طبيعية وضعف الاستجابة للموسع يشير إلى تقريب متعاكس للأحبال الصوتية."
@@ -1239,23 +1239,23 @@
      },
      "options": [
       {
-       "en": "1",
-       "ar": "1"
-      },
-      {
        "en": "2",
        "ar": "2"
       },
       {
-       "en": "4",
-       "ar": "4"
-      },
-      {
        "en": "5",
        "ar": "5"
+      },
+      {
+       "en": "1",
+       "ar": "1"
+      },
+      {
+       "en": "4",
+       "ar": "4"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Confusion, urea > 7, RR ≥ 30 and age ≥ 65 each score 1; BP is not < 90/60 → total 4.",
       "ar": "الارتباك واليوريا > 7 والتنفس ≥ 30 والعمر ≥ 65 كل منها نقطة؛ والضغط ليس < 90/60 ← المجموع 4."
@@ -1268,6 +1268,10 @@
      },
      "options": [
       {
+       "en": "Pleuritic chest pain",
+       "ar": "ألم جنبي"
+      },
+      {
        "en": "Rusty sputum",
        "ar": "بلغم صدئ"
       },
@@ -1278,13 +1282,9 @@
       {
        "en": "Lobar consolidation",
        "ar": "تكثّف فصي"
-      },
-      {
-       "en": "Pleuritic chest pain",
-       "ar": "ألم جنبي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Legionella characteristically causes hyponatraemia, gastrointestinal symptoms and neurological features.",
       "ar": "الفيلقية تسبب نمطياً نقص صوديوم وأعراض هضمية وعصبية."
@@ -1301,16 +1301,16 @@
        "ar": "أموكسيسيلين"
       },
       {
+       "en": "Meropenem",
+       "ar": "ميروبينيم"
+      },
+      {
        "en": "Ceftriaxone",
        "ar": "سيفترياكسون"
       },
       {
        "en": "Vancomycin",
        "ar": "فانكومايسين"
-      },
-      {
-       "en": "Meropenem",
-       "ar": "ميروبينيم"
       }
      ],
      "answer": 0,
@@ -1326,6 +1326,10 @@
      },
      "options": [
       {
+       "en": "Only if fever persists beyond 24 hours",
+       "ar": "فقط إذا استمرت الحمى أكثر من 24 ساعة"
+      },
+      {
        "en": "Routinely at 48 hours",
        "ar": "روتينياً بعد 48 ساعة"
       },
@@ -1334,15 +1338,11 @@
        "ar": "بعد 6 أسابيع في المدخنين أو عند استمرار الأعراض لاستبعاد الخباثة"
       },
       {
-       "en": "Only if fever persists beyond 24 hours",
-       "ar": "فقط إذا استمرت الحمى أكثر من 24 ساعة"
-      },
-      {
        "en": "Never",
        "ar": "أبداً"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Radiographic resolution may lag for weeks; a 6-week film excludes obstructing lesion in smokers or non-resolving cases.",
       "ar": "الشفاء الشعاعي قد يتأخر أسابيع؛ وصورة 6 أسابيع تستبعد الآفة المسدّة في المدخنين أو الحالات غير الزائلة."
@@ -1649,10 +1649,6 @@
      },
      "options": [
       {
-       "en": "Within 48 hours of admission",
-       "ar": "خلال 48 ساعة من الدخول"
-      },
-      {
        "en": "≥ 48 hours after admission",
        "ar": "بعد ≥ 48 ساعة من الدخول"
       },
@@ -1663,9 +1659,13 @@
       {
        "en": "Only in ventilated patients",
        "ar": "فقط في المرضى المتنبّبين"
+      },
+      {
+       "en": "Within 48 hours of admission",
+       "ar": "خلال 48 ساعة من الدخول"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "HAP starts ≥ 48 h after admission and was not incubating at admission; VAP is a subset after intubation ≥ 48 h.",
       "ar": "يبدأ HAP بعد ≥ 48 ساعة من الدخول ولم يكن كامناً عند الدخول؛ وVAP مجموعة فرعية بعد التنبيب ≥ 48 ساعة."
@@ -1678,23 +1678,23 @@
      },
      "options": [
       {
-       "en": "Flat supine position",
-       "ar": "وضعية الاستلقاء المسطحة"
-      },
-      {
-       "en": "Routine daily change of endotracheal tube",
-       "ar": "تغيير الأنبوب الرغامي يومياً"
-      },
-      {
        "en": "Head of bed elevation 30–45°",
        "ar": "رفع رأس السرير 30–45°"
       },
       {
        "en": "Prophylactic broad-spectrum antibiotics",
        "ar": "مضادات حيوية واسعة وقائية"
+      },
+      {
+       "en": "Flat supine position",
+       "ar": "وضعية الاستلقاء المسطحة"
+      },
+      {
+       "en": "Routine daily change of endotracheal tube",
+       "ar": "تغيير الأنبوب الرغامي يومياً"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Head-up positioning reduces aspiration; tube changes are not routine and prophylactic antibiotics increase resistance.",
       "ar": "رفع الرأس يقلل الشفط؛ وتغيير الأنبوب ليس روتينياً والمضادات الوقائية تزيد المقاومة."
@@ -1707,23 +1707,23 @@
      },
      "options": [
       {
-       "en": "Amoxicillin alone",
-       "ar": "أموكسيسيلين وحده"
-      },
-      {
-       "en": "Piperacillin-tazobactam",
-       "ar": "بيبراسيلين-تازوباكتام"
+       "en": "Metronidazole",
+       "ar": "ميترونيدازول"
       },
       {
        "en": "Vancomycin alone",
        "ar": "فانكومايسين وحده"
       },
       {
-       "en": "Metronidazole",
-       "ar": "ميترونيدازول"
+       "en": "Amoxicillin alone",
+       "ar": "أموكسيسيلين وحده"
+      },
+      {
+       "en": "Piperacillin-tazobactam",
+       "ar": "بيبراسيلين-تازوباكتام"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "ATS/IDSA recommends an anti-pseudomonal beta-lactam (e.g., piperacillin-tazobactam) for low-risk HAP.",
       "ar": "ATS/IDSA توصي ببيتالاكتام مضاد للزائفة (مثل بيبراسيلين-تازوباكتام) لـHAP منخفض الخطورة."
@@ -1740,19 +1740,19 @@
        "ar": "بعد 14 يوماً"
       },
       {
-       "en": "At 48–72 hours based on cultures and clinical response",
-       "ar": "بعد 48–72 ساعة حسب المزارع والاستجابة السريرية"
-      },
-      {
        "en": "Only if fever persists > 1 week",
        "ar": "فقط إذا استمرت الحمى أكثر من أسبوع"
       },
       {
        "en": "Never",
        "ar": "أبداً"
+      },
+      {
+       "en": "At 48–72 hours based on cultures and clinical response",
+       "ar": "بعد 48–72 ساعة حسب المزارع والاستجابة السريرية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Early de-escalation or narrowing at 48–72 h reduces resistance and cost without worsening outcomes.",
       "ar": "التخفيض المبكر بعد 48–72 ساعة يقلل المقاومة والتكلفة دون تدهور النتائج."
@@ -2059,19 +2059,19 @@
        "ar": "اختبار التوبركولين الجلدي"
       },
       {
+       "en": "IGRA blood test",
+       "ar": "فحص IGRA الدموي"
+      },
+      {
        "en": "GeneXpert MTB/RIF on sputum",
        "ar": "GeneXpert MTB/RIF على البلغم"
       },
       {
        "en": "Chest radiograph",
        "ar": "صورة الصدر"
-      },
-      {
-       "en": "IGRA blood test",
-       "ar": "فحص IGRA الدموي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "GeneXpert detects M. tuberculosis DNA and rifampicin resistance within hours; skin/IGRA tests cannot distinguish latent from active disease.",
       "ar": "GeneXpert يكشف DNA السل ومقاومة الريفامبيسين خلال ساعات؛ واختبارات الجلد/IGRA لا تميز الكامن من النشط."
@@ -2084,6 +2084,10 @@
      },
      "options": [
       {
+       "en": "Ethambutol",
+       "ar": "إيثامبوتول"
+      },
+      {
        "en": "Isoniazid only",
        "ar": "أيزونيازيد فقط"
       },
@@ -2094,13 +2098,9 @@
       {
        "en": "Rifampicin, isoniazid or pyrazinamide — stop hepatotoxic drugs until LFT normalises",
        "ar": "الريفامبيسين أو أيزونيازيد أو بيرازيناميد — أوقف الأدوية السامة للكبد حتى تعود الوظائف"
-      },
-      {
-       "en": "Ethambutol",
-       "ar": "إيثامبوتول"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "All three first-line drugs are hepatotoxic; stop them, support the liver, and reintroduce sequentially once ALT < 2× normal.",
       "ar": "الأدوية الثلاثة الأولى كلها سامة للكبد؛ أوقفها وادعم الكبد ثم أعدها بالتتابع بعد عودة ALT < ضعف الحد."
@@ -2117,12 +2117,12 @@
        "ar": "أيزونيازيد + ريفابنتين أسبوعياً 12 أسبوعاً"
       },
       {
-       "en": "RIPE daily for 6 months",
-       "ar": "RIPE يومياً 6 أشهر"
-      },
-      {
        "en": "Ethambutol alone for 3 months",
        "ar": "إيثامبوتول وحده 3 أشهر"
+      },
+      {
+       "en": "RIPE daily for 6 months",
+       "ar": "RIPE يومياً 6 أشهر"
       },
       {
        "en": "Bedaquiline for 6 months",
@@ -2142,12 +2142,12 @@
      },
      "options": [
       {
-       "en": "Pulmonary TB",
-       "ar": "السل الرئوي"
-      },
-      {
        "en": "Sarcoidosis",
        "ar": "الساركويد"
+      },
+      {
+       "en": "Pulmonary TB",
+       "ar": "السل الرئوي"
       },
       {
        "en": "Lung cancer",
@@ -2158,7 +2158,7 @@
        "ar": "أمراض الرئة المهنية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Symmetric bilateral hilar nodes without caseation or positive microbiology, with raised ACE, fit sarcoidosis.",
       "ar": "العقد السويقية الثنائية المتناظرة بلا تنخّر أو ميكروبيولوجيا موجبة مع ACE مرتفع تناسب الساركويد."
@@ -2451,20 +2451,20 @@
      },
      "options": [
       {
-       "en": "Transudate",
-       "ar": "نضّ"
+       "en": "Haemothorax",
+       "ar": "توراكس دموي"
       },
       {
        "en": "Exudate by Light's criteria",
        "ar": "رشيح بمعايير لايت"
       },
       {
-       "en": "Chylothorax",
-       "ar": "كيلوثوراكس"
+       "en": "Transudate",
+       "ar": "نضّ"
       },
       {
-       "en": "Haemothorax",
-       "ar": "توراكس دموي"
+       "en": "Chylothorax",
+       "ar": "كيلوثوراكس"
       }
      ],
      "answer": 1,
@@ -2480,8 +2480,8 @@
      },
      "options": [
       {
-       "en": "pH 7.40 and glucose 5 mmol/L",
-       "ar": "pH 7.40 وغلوكوز 5"
+       "en": "Transudate with protein 15 g/L",
+       "ar": "نضّ ببروتين 15"
       },
       {
        "en": "pH < 7.20, glucose < 3.3 mmol/L and loculation on ultrasound",
@@ -2492,8 +2492,8 @@
        "ar": "رشيح بغلبة لمفاويات مع ADA 50"
       },
       {
-       "en": "Transudate with protein 15 g/L",
-       "ar": "نضّ ببروتين 15"
+       "en": "pH 7.40 and glucose 5 mmol/L",
+       "ar": "pH 7.40 وغلوكوز 5"
       }
      ],
      "answer": 1,
@@ -2513,19 +2513,19 @@
        "ar": "رشيح"
       },
       {
-       "en": "Transudate",
-       "ar": "نضّ"
+       "en": "Tuberculous pleurisy",
+       "ar": "ذات الجنب السلية"
       },
       {
        "en": "Chylothorax",
        "ar": "كيلوثوراكس"
       },
       {
-       "en": "Tuberculous pleurisy",
-       "ar": "ذات الجنب السلية"
+       "en": "Transudate",
+       "ar": "نضّ"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "A serum–pleural albumin gradient > 12 g/L identifies transudates, especially in heart failure, more accurately than Light's criteria.",
       "ar": "فارق الألبومين > 12 غ/ل يحدد النضّ، خاصة في قصور القلب، بدقة أعلى من معايير لايت."
@@ -2538,20 +2538,20 @@
      },
      "options": [
       {
-       "en": "Up to 5 L",
-       "ar": "حتى 5 لتر"
+       "en": "100 mL maximum",
+       "ar": "100 مل كحد أقصى"
       },
       {
        "en": "1–1.5 L to avoid re-expansion pulmonary oedema",
        "ar": "1–1.5 لتر لتجنب وذمة إعادة التوسع"
       },
       {
-       "en": "100 mL maximum",
-       "ar": "100 مل كحد أقصى"
-      },
-      {
        "en": "Unlimited",
        "ar": "بلا حد"
+      },
+      {
+       "en": "Up to 5 L",
+       "ar": "حتى 5 لتر"
       }
      ],
      "answer": 1,
@@ -2857,8 +2857,8 @@
      },
      "options": [
       {
-       "en": "Urgent CT chest",
-       "ar": "CT صدر عاجل"
+       "en": "Wait for chest X-ray",
+       "ar": "انتظار صورة الصدر"
       },
       {
        "en": "Immediate needle decompression",
@@ -2869,8 +2869,8 @@
        "ar": "بدء المضادات الحيوية"
       },
       {
-       "en": "Wait for chest X-ray",
-       "ar": "انتظار صورة الصدر"
+       "en": "Urgent CT chest",
+       "ar": "CT صدر عاجل"
       }
      ],
      "answer": 1,
@@ -2886,23 +2886,23 @@
      },
      "options": [
       {
-       "en": "Meniscus sign at the base",
-       "ar": "علامة الهلال في القاعدة"
-      },
-      {
-       "en": "Visible visceral pleural line with absent peripheral lung markings",
-       "ar": "خط جنبة حشوي مرئي مع غياب التخطيط الرئوي المحيطي"
+       "en": "Deep sulcus sign upright",
+       "ar": "علامة الجيب العميق قائماً"
       },
       {
        "en": "Air bronchograms",
        "ar": "خطوط هوائية قصبية"
       },
       {
-       "en": "Deep sulcus sign upright",
-       "ar": "علامة الجيب العميق قائماً"
+       "en": "Visible visceral pleural line with absent peripheral lung markings",
+       "ar": "خط جنبة حشوي مرئي مع غياب التخطيط الرئوي المحيطي"
+      },
+      {
+       "en": "Meniscus sign at the base",
+       "ar": "علامة الهلال في القاعدة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A visible visceral pleural edge with no lung markings beyond it is diagnostic; the deep sulcus sign appears on supine films.",
       "ar": "حدّ الجنبة الحشوي المرئي مع غياب التخطيط خلفه تشخيصي؛ وعلامة الجيب العميق تظهر في المستلقي."
@@ -2919,16 +2919,16 @@
        "ar": "استمرار التدخين"
       },
       {
-       "en": "Female sex",
-       "ar": "الجنس الأنثوي"
-      },
-      {
        "en": "Mild asthma",
        "ar": "ربو خفيف"
       },
       {
        "en": "Obesity",
        "ar": "السمنة"
+      },
+      {
+       "en": "Female sex",
+       "ar": "الجنس الأنثوي"
       }
      ],
      "answer": 0,
@@ -2944,23 +2944,23 @@
      },
      "options": [
       {
-       "en": "Discharge with analgesia",
-       "ar": "الخروج بمسكنات"
-      },
-      {
-       "en": "Admit with oxygen and consider aspiration or chest drain",
-       "ar": "الإدخال مع أكسجين والتفكير بالشفط أو أنبوب الصدر"
+       "en": "Observe 48 hours without oxygen",
+       "ar": "مراقبة 48 ساعة بلا أكسجين"
       },
       {
        "en": "Immediate thoracotomy",
        "ar": "فتح صدر فوري"
       },
       {
-       "en": "Observe 48 hours without oxygen",
-       "ar": "مراقبة 48 ساعة بلا أكسجين"
+       "en": "Admit with oxygen and consider aspiration or chest drain",
+       "ar": "الإدخال مع أكسجين والتفكير بالشفط أو أنبوب الصدر"
+      },
+      {
+       "en": "Discharge with analgesia",
+       "ar": "الخروج بمسكنات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Secondary pneumothorax carries higher risk; admit, give oxygen and drain or aspirate according to symptoms and size.",
       "ar": "الثانوي أعلى خطراً؛ أدخل وأعطِ أكسجيناً وصرّف أو اشفط حسب الأعراض والحجم."
@@ -3263,23 +3263,23 @@
      },
      "options": [
       {
-       "en": "Ground-glass opacity",
-       "ar": "عتامة زجاجية"
-      },
-      {
-       "en": "Bronchial lumen larger than adjacent pulmonary artery (signet-ring sign)",
-       "ar": "لمعة القصبة أكبر من الشريان الرئوي المجاور (علامة الخاتم)"
-      },
-      {
        "en": "Honeycombing",
        "ar": "التليف العسلي"
       },
       {
        "en": "Upper-lobe emphysema",
        "ar": "نفاخ الفص العلوي"
+      },
+      {
+       "en": "Ground-glass opacity",
+       "ar": "عتامة زجاجية"
+      },
+      {
+       "en": "Bronchial lumen larger than adjacent pulmonary artery (signet-ring sign)",
+       "ar": "لمعة القصبة أكبر من الشريان الرئوي المجاور (علامة الخاتم)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Bronchial dilatation (lumen > artery), lack of tapering and signet-ring sign are the classic HRCT criteria.",
       "ar": "توسع القصبة (لمعة > شريان) وغياب التناقص وعلامة الخاتم هي معايير HRCT الكلاسيكية."
@@ -3325,19 +3325,19 @@
        "ar": "سالبوتامول مستنشق فقط"
       },
       {
-       "en": "Amoxicillin-clavulanate or doxycycline for 14 days",
-       "ar": "أموكسيسيلين-كلافولانيت أو دوكسيسيكلين 14 يوماً"
-      },
-      {
        "en": "IV vancomycin",
        "ar": "فانكومايسين وريدي"
+      },
+      {
+       "en": "Amoxicillin-clavulanate or doxycycline for 14 days",
+       "ar": "أموكسيسيلين-كلافولانيت أو دوكسيسيكلين 14 يوماً"
       },
       {
        "en": "No antibiotics, physiotherapy only",
        "ar": "لا مضاد، فيزيائي فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "BTS recommends 14 days of oral antibiotics targeting common organisms (H. influenzae, S. pneumoniae), based on prior cultures.",
       "ar": "BTS توصي بـ14 يوماً فموية تستهدف الشائع (المستدمية والمكورة الرئوية) حسب المزارع السابقة."
@@ -3350,23 +3350,23 @@
      },
      "options": [
       {
-       "en": "Oral antibiotics",
-       "ar": "مضاد حيوي فموي"
-      },
-      {
-       "en": "Bronchial artery embolisation",
-       "ar": "قسطرة انسداد الشريان القصبي"
-      },
-      {
        "en": "Pneumonectomy",
        "ar": "استئصال رئة"
       },
       {
        "en": "Chest physiotherapy",
        "ar": "علاج فيزيائي صدري"
+      },
+      {
+       "en": "Bronchial artery embolisation",
+       "ar": "قسطرة انسداد الشريان القصبي"
+      },
+      {
+       "en": "Oral antibiotics",
+       "ar": "مضاد حيوي فموي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Bronchial artery embolisation controls most major haemoptysis; surgery reserved for failed embolisation or focal resectable lesion.",
       "ar": "قسطرة انسداد الشريان القصبي تسيطر على معظم حالات النفث الكبير؛ والجراحة عند فشل القسطرة أو آفة موضعية قابلة للاستئصال."
@@ -3669,23 +3669,23 @@
      },
      "options": [
       {
-       "en": "CT pulmonary angiography",
-       "ar": "CT رئوي وعائي"
-      },
-      {
        "en": "PE excluded — no imaging needed",
        "ar": "استُبعد الانصمام — لا حاجة لتصوير"
       },
       {
-       "en": "Start thrombolysis",
-       "ar": "ابدأ حل الخثرة"
+       "en": "CT pulmonary angiography",
+       "ar": "CT رئوي وعائي"
       },
       {
        "en": "Repeat D-dimer in 1 week",
        "ar": "أعد D-dimer بعد أسبوع"
+      },
+      {
+       "en": "Start thrombolysis",
+       "ar": "ابدأ حل الخثرة"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "With a low/intermediate Wells score (≤ 4), a negative high-sensitivity D-dimer safely excludes PE.",
       "ar": "مع مقياس ويلز منخفض/متوسط (≤ 4)، D-dimer الحساس السلبي يستبعد الانصمام بأمان."
@@ -3702,19 +3702,19 @@
        "ar": "ريفاروكسابان فموي وحده"
       },
       {
-       "en": "Systemic thrombolysis",
-       "ar": "حل الخثرة الجهازي"
+       "en": "Observation only",
+       "ar": "المراقبة فقط"
       },
       {
        "en": "Aspirin",
        "ar": "الأسبرين"
       },
       {
-       "en": "Observation only",
-       "ar": "المراقبة فقط"
+       "en": "Systemic thrombolysis",
+       "ar": "حل الخثرة الجهازي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Haemodynamic instability defines high-risk PE; immediate reperfusion with systemic thrombolysis is indicated.",
       "ar": "عدم الاستقرار الدموي يعرّف الخطورة العالية؛ ويُستطب إعادة التروية الفورية بحل الخثرة الجهازي."
@@ -3727,6 +3727,10 @@
      },
      "options": [
       {
+       "en": "Hyperacute T waves in V1–V3 only",
+       "ar": "موجات T فرط حادة في V1–V3 فقط"
+      },
+      {
        "en": "S1Q3T3 pattern",
        "ar": "نمط S1Q3T3"
       },
@@ -3737,13 +3741,9 @@
       {
        "en": "Delta wave",
        "ar": "موجة دلتا"
-      },
-      {
-       "en": "Hyperacute T waves in V1–V3 only",
-       "ar": "موجات T فرط حادة في V1–V3 فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "S1Q3T3, sinus tachycardia, RBBB and anterior T-wave inversion are recognised ECG features of acute PE.",
       "ar": "S1Q3T3 وتسرع الجيب والحصار الأيمن وانقلاب T الأمامي ملامح معروفة للانصمام الحاد."
@@ -4075,23 +4075,23 @@
      },
      "options": [
       {
-       "en": "mPAP > 20 mmHg with PAWP ≤ 15 mmHg and PVR > 2 WU",
-       "ar": "mPAP > 20 مع PAWP ≤ 15 وPVR > 2"
-      },
-      {
-       "en": "mPAP > 20 mmHg with PAWP > 15 mmHg",
-       "ar": "mPAP > 20 مع PAWP > 15"
-      },
-      {
        "en": "RVSP > 35 mmHg on echo alone",
        "ar": "RVSP > 35 بالإيكو وحده"
       },
       {
        "en": "Systolic PA pressure > 30 mmHg on echo",
        "ar": "ضغط الشريان الرئوي الانقباضي > 30 بالإيكو"
+      },
+      {
+       "en": "mPAP > 20 mmHg with PAWP > 15 mmHg",
+       "ar": "mPAP > 20 مع PAWP > 15"
+      },
+      {
+       "en": "mPAP > 20 mmHg with PAWP ≤ 15 mmHg and PVR > 2 WU",
+       "ar": "mPAP > 20 مع PAWP ≤ 15 وPVR > 2"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Current definition: mPAP > 20 mmHg, PAWP ≤ 15 and PVR > 2 WU; echocardiography is only a screening tool.",
       "ar": "التعريف الحالي: mPAP > 20، PAWP ≤ 15، PVR > 2؛ والإيكو أداة مسح فقط."
@@ -4104,6 +4104,10 @@
      },
      "options": [
       {
+       "en": "Spirometry",
+       "ar": "وظائف التنفس"
+      },
+      {
        "en": "CT pulmonary angiography",
        "ar": "CT رئوي وعائي"
       },
@@ -4114,13 +4118,9 @@
       {
        "en": "Chest radiograph",
        "ar": "صورة الصدر"
-      },
-      {
-       "en": "Spirometry",
-       "ar": "وظائف التنفس"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "V/Q scanning showing mismatched segmental defects is more sensitive than CTPA for CTEPH and is recommended after PE follow-up.",
       "ar": "مسح V/Q بعيوب قطاعية غير متناظرة أكثر حساسية من CTPA لـCTEPH ويُوصى به في متابعة الانصمام."
@@ -4137,19 +4137,19 @@
        "ar": "بوسنتان"
       },
       {
-       "en": "Optimised heart failure therapy",
-       "ar": "علاج قصور القلب الأمثل"
-      },
-      {
        "en": "Sildenafil",
        "ar": "سيلدينافيل"
+      },
+      {
+       "en": "Optimised heart failure therapy",
+       "ar": "علاج قصور القلب الأمثل"
       },
       {
        "en": "Epoprostenol",
        "ar": "إيبوبروستينول"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "PAH-specific drugs may worsen congestion in group 2; treat the left heart disease with guideline-directed medical therapy.",
       "ar": "أدوية PAH قد تزيد الاحتقان في المجموعة 2؛ عالج مرض القلب الأيسر بالعلاج الدوائي الموجه."
@@ -4162,23 +4162,23 @@
      },
      "options": [
       {
-       "en": "Raised FEV1/FVC",
-       "ar": "ارتفاع FEV1/FVC"
-      },
-      {
-       "en": "Unexplained dyspnoea with RVSP > 40 mmHg on echo",
-       "ar": "ضيق نفس غير مفسر مع RVSP > 40 في الإيكو"
+       "en": "Elevated ESR",
+       "ar": "ارتفاع ESR"
       },
       {
        "en": "Positive rheumatoid factor",
        "ar": "عامل روماتويدي موجب"
       },
       {
-       "en": "Elevated ESR",
-       "ar": "ارتفاع ESR"
+       "en": "Raised FEV1/FVC",
+       "ar": "ارتفاع FEV1/FVC"
+      },
+      {
+       "en": "Unexplained dyspnoea with RVSP > 40 mmHg on echo",
+       "ar": "ضيق نفس غير مفسر مع RVSP > 40 في الإيكو"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Scleroderma-associated PAH presents with exertional dyspnoea and elevated RVSP; annual echo screening is recommended.",
       "ar": "PAH المصاحب للتصلّب يظهر بضيق نفس جهدي وارتفاع RVSP؛ ويُنصح بمسح الإيكو سنوياً."
@@ -4471,23 +4471,23 @@
      },
      "options": [
       {
-       "en": "Centrilobular nodules with air trapping",
-       "ar": "عقيدات مركزية فصيصية مع احتباس هواء"
-      },
-      {
        "en": "Subpleural basal honeycombing with traction bronchiectasis",
        "ar": "تليف عسلي تحت جنبي قاعدي مع توسع قصبي شدي"
       },
       {
-       "en": "Upper-lobe cavitation",
-       "ar": "تجويف في الفص العلوي"
-      },
-      {
        "en": "Diffuse ground-glass without fibrosis",
        "ar": "عتامة زجاجية منتشرة بلا تليف"
+      },
+      {
+       "en": "Centrilobular nodules with air trapping",
+       "ar": "عقيدات مركزية فصيصية مع احتباس هواء"
+      },
+      {
+       "en": "Upper-lobe cavitation",
+       "ar": "تجويف في الفص العلوي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Definite UIP on HRCT is basal/subpleural reticulation and honeycombing with traction bronchiectasis.",
       "ar": "UIP المؤكد في HRCT هو شبكية قاعدية/تحت جنبية وتليف عسلي مع توسع قصبي شدي."
@@ -4508,12 +4508,12 @@
        "ar": "نينتيدانيب"
       },
       {
-       "en": "Azathioprine",
-       "ar": "أزاثيوبرين"
-      },
-      {
        "en": "Methotrexate",
        "ar": "ميثوتريكسات"
+      },
+      {
+       "en": "Azathioprine",
+       "ar": "أزاثيوبرين"
       }
      ],
      "answer": 1,
@@ -4529,20 +4529,20 @@
      },
      "options": [
       {
-       "en": "Pulmonary embolism",
-       "ar": "الانصمام الرئوي"
+       "en": "Lung cancer",
+       "ar": "سرطان الرئة"
       },
       {
        "en": "Acute exacerbation of IPF",
        "ar": "النوبة الحادة لـIPF"
       },
       {
-       "en": "Pneumothorax",
-       "ar": "استرواح الصدر"
+       "en": "Pulmonary embolism",
+       "ar": "الانصمام الرئوي"
       },
       {
-       "en": "Lung cancer",
-       "ar": "سرطان الرئة"
+       "en": "Pneumothorax",
+       "ar": "استرواح الصدر"
       }
      ],
      "answer": 1,
@@ -4562,19 +4562,19 @@
        "ar": "صورة صدر سنوياً"
       },
       {
-       "en": "Serial FVC and DLCO",
-       "ar": "FVC وDLCO المتسلسلان"
+       "en": "CRP",
+       "ar": "CRP"
       },
       {
        "en": "Sputum culture",
        "ar": "مزرعة البلغم"
       },
       {
-       "en": "CRP",
-       "ar": "CRP"
+       "en": "Serial FVC and DLCO",
+       "ar": "FVC وDLCO المتسلسلان"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Decline in FVC (≥ 10%) and DLCO (≥ 15%) over 6–12 months predicts mortality and guides transplant timing.",
       "ar": "هبوط FVC (≥ 10%) وDLCO (≥ 15%) خلال 6–12 شهراً يتنبأ بالوفيات ويوجه توقيت الزرع."
@@ -4875,15 +4875,15 @@
        "ar": "≥ 15/س"
       },
       {
-       "en": "≥ 30/h",
-       "ar": "≥ 30/س"
-      },
-      {
        "en": "≥ 60/h",
        "ar": "≥ 60/س"
+      },
+      {
+       "en": "≥ 30/h",
+       "ar": "≥ 30/س"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Severity: mild 5–14, moderate 15–29, severe ≥ 30 events per hour.",
       "ar": "الشدة: خفيف 5–14، متوسط 15–29، شديد ≥ 30 حدثاً في الساعة."
@@ -4900,12 +4900,12 @@
        "ar": "CPAP"
       },
       {
-       "en": "Antihistamines",
-       "ar": "مضادات الهيستامين"
-      },
-      {
        "en": "Modafinil alone",
        "ar": "مودافينيل وحده"
+      },
+      {
+       "en": "Antihistamines",
+       "ar": "مضادات الهيستامين"
       },
       {
        "en": "Oxygen at night",
@@ -4929,19 +4929,19 @@
        "ar": "إبيوورث 12"
       },
       {
-       "en": "Daytime PaCO2 > 6 kPa with BMI ≥ 30",
-       "ar": "PaCO2 نهاري > 6 مع BMI ≥ 30"
+       "en": "AHI 25/h",
+       "ar": "AHI 25/س"
       },
       {
        "en": "Neck circumference 42 cm",
        "ar": "محيط رقبة 42 سم"
       },
       {
-       "en": "AHI 25/h",
-       "ar": "AHI 25/س"
+       "en": "Daytime PaCO2 > 6 kPa with BMI ≥ 30",
+       "ar": "PaCO2 نهاري > 6 مع BMI ≥ 30"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Daytime hypercapnia in obesity defines obesity hypoventilation syndrome, which may require NIV rather than CPAP alone.",
       "ar": "فرط الكربنة النهارية في السمنة تعرّف تناذر نقص تهوية السمنة الذي قد يحتاج تهوية غير باضعة بدل CPAP وحده."
@@ -4958,16 +4958,16 @@
        "ar": "ارتفاع ضغط مقاوم ورجفان أذيني"
       },
       {
-       "en": "Mitral stenosis only",
-       "ar": "تضيق الصمام التاجي فقط"
-      },
-      {
        "en": "Constrictive pericarditis",
        "ar": "التهاب التامور المخصّر"
       },
       {
        "en": "Atrial septal defect",
        "ar": "عيب الحاجز الأذيني"
+      },
+      {
+       "en": "Mitral stenosis only",
+       "ar": "تضيق الصمام التاجي فقط"
       }
      ],
      "answer": 0,
@@ -5243,8 +5243,8 @@
      },
      "options": [
       {
-       "en": "Amoxicillin",
-       "ar": "أموكسيسيلين"
+       "en": "Oral steroids",
+       "ar": "ستيرويد فموي"
       },
       {
        "en": "Symptomatic treatment only",
@@ -5255,8 +5255,8 @@
        "ar": "ليفوفلوكساسين"
       },
       {
-       "en": "Oral steroids",
-       "ar": "ستيرويد فموي"
+       "en": "Amoxicillin",
+       "ar": "أموكسيسيلين"
       }
      ],
      "answer": 1,
@@ -5272,23 +5272,23 @@
      },
      "options": [
       {
-       "en": "Productive cough",
-       "ar": "سعال منتج"
-      },
-      {
        "en": "Focal crackles and tachypnoea > 24/min",
        "ar": "خراخر موضعية وتسرع تنفس > 24"
+      },
+      {
+       "en": "Mild wheeze",
+       "ar": "صفير خفيف"
       },
       {
        "en": "Sore throat",
        "ar": "التهاب حلق"
       },
       {
-       "en": "Mild wheeze",
-       "ar": "صفير خفيف"
+       "en": "Productive cough",
+       "ar": "سعال منتج"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Focal signs, tachypnoea, hypoxia or high fever warrant chest imaging and pneumonia management.",
       "ar": "العلامات الموضعية وتسرع التنفس ونقص الأكسجة أو الحمى العالية تستوجب تصوير الصدر وعلاج ذات الرئة."
@@ -5301,10 +5301,6 @@
      },
      "options": [
       {
-       "en": "Asthma",
-       "ar": "الربو"
-      },
-      {
        "en": "Bordetella pertussis infection",
        "ar": "عدوى البورديتيلة الشاهوقية"
       },
@@ -5315,9 +5311,13 @@
       {
        "en": "GORD",
        "ar": "الارتجاع المعدي المريئي"
+      },
+      {
+       "en": "Asthma",
+       "ar": "الربو"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Paroxysmal cough with inspiratory whoop and post-tussive vomiting in an adult with waning immunity is classic pertussis; confirm by PCR.",
       "ar": "السعال الانتيابي مع الشهقة والقيء البعدي في بالغ بانخفاض المناعة نمط شاهوق كلاسيكي؛ ويُؤكد بـPCR."
@@ -5604,16 +5604,16 @@
        "ar": "زواريم فموية لاهوائية"
       },
       {
+       "en": "Aspergillus fumigatus",
+       "ar": "الرشاشية الدخانية"
+      },
+      {
        "en": "Mycobacterium tuberculosis",
        "ar": "المتفطرة السلية"
       },
       {
        "en": "Pneumocystis jirovecii",
        "ar": "المتكة الرئوية"
-      },
-      {
-       "en": "Aspergillus fumigatus",
-       "ar": "الرشاشية الدخانية"
       }
      ],
      "answer": 0,
@@ -5629,6 +5629,10 @@
      },
      "options": [
       {
+       "en": "Bilateral hilar lymphadenopathy",
+       "ar": "تضخم عقد سويقي ثنائي"
+      },
+      {
        "en": "Cavity with air-fluid level",
        "ar": "تجويف بمستوى هوائي-سائلي"
       },
@@ -5637,15 +5641,11 @@
        "ar": "تنقيط دبني"
       },
       {
-       "en": "Bilateral hilar lymphadenopathy",
-       "ar": "تضخم عقد سويقي ثنائي"
-      },
-      {
        "en": "Honeycombing",
        "ar": "تليف عسلي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "A thick-walled cavity with air-fluid level within consolidation is the hallmark; CT delineates extent and complications.",
       "ar": "التجويف ذو الجدار السميك بمستوى هوائي-سائلي داخل التكثّف هو العلامة المميزة؛ وCT يحدد الامتداد والمضاعفات."
@@ -5658,23 +5658,23 @@
      },
      "options": [
       {
-       "en": "Amoxicillin-clavulanate for 4–6 weeks",
-       "ar": "أموكسيسيلين-كلافولانيت 4–6 أسابيع"
+       "en": "Nitrofurantoin",
+       "ar": "نيتروفورانتوين"
       },
       {
        "en": "Azithromycin for 3 days",
        "ar": "أزيثرومايسين 3 أيام"
       },
       {
-       "en": "Nitrofurantoin",
-       "ar": "نيتروفورانتوين"
+       "en": "Amoxicillin-clavulanate for 4–6 weeks",
+       "ar": "أموكسيسيلين-كلافولانيت 4–6 أسابيع"
       },
       {
        "en": "No antibiotics needed",
        "ar": "لا حاجة لمضادات"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Prolonged anaerobic coverage (4–6 weeks) with drainage of large collections is the mainstay.",
       "ar": "التغطية اللاهوائية المطوّلة (4–6 أسابيع) مع تصريف التجمعات الكبيرة هي الأساس."
@@ -5687,23 +5687,23 @@
      },
      "options": [
       {
-       "en": "Reassurance",
-       "ar": "طمأنة"
-      },
-      {
        "en": "Evaluation for bronchogenic carcinoma including bronchoscopy/biopsy",
        "ar": "تقييم سرطان الرئة القصبي بتنظير/خزعة"
       },
       {
-       "en": "Repeat antibiotics indefinitely",
-       "ar": "إعادة مضادات بلا نهاية"
+       "en": "Reassurance",
+       "ar": "طمأنة"
       },
       {
        "en": "Chest physiotherapy alone",
        "ar": "علاج فيزيائي فقط"
+      },
+      {
+       "en": "Repeat antibiotics indefinitely",
+       "ar": "إعادة مضادات بلا نهاية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Malignancy must be excluded in smokers with thick-walled persistent cavities; bronchoscopy and biopsy are diagnostic.",
       "ar": "يجب استبعاد الخباثة في المدخنين بتجاويف سميكة مستمرة؛ والتنظير والخزعة تشخيصيان."
@@ -5996,6 +5996,10 @@
      },
      "options": [
       {
+       "en": "Triglycerides 200 mg/dL",
+       "ar": "شحوم ثلاثية 200 ملغ/دل"
+      },
+      {
        "en": "pH 7.42, glucose 5.5 mmol/L",
        "ar": "pH 7.42، غلوكوز 5.5"
       },
@@ -6006,13 +6010,9 @@
       {
        "en": "Lymphocytes 95% with ADA 50",
        "ar": "لمفاويات 95% مع ADA 50"
-      },
-      {
-       "en": "Triglycerides 200 mg/dL",
-       "ar": "شحوم ثلاثية 200 ملغ/دل"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Empyema is defined by pus, positive microbiology or a complicated parapneumonic profile (low pH, low glucose, high LDH).",
       "ar": "الدبيلة تعرّف بالقيح أو ميكروبيولوجيا موجبة أو نمط معقّد (pH منخفض، غلوكوز منخفض، LDH مرتفع)."
@@ -6029,16 +6029,16 @@
        "ar": "tPA + DNase"
       },
       {
+       "en": "Streptokinase + aspirin",
+       "ar": "ستربتوكيناز + أسبرين"
+      },
+      {
        "en": "Heparin alone",
        "ar": "هيبارين وحده"
       },
       {
        "en": "Saline irrigation alone",
        "ar": "غسل بالمحلول الملحي فقط"
-      },
-      {
-       "en": "Streptokinase + aspirin",
-       "ar": "ستربتوكيناز + أسبرين"
       }
      ],
      "answer": 0,
@@ -6054,23 +6054,23 @@
      },
      "options": [
       {
-       "en": "Prolonged oral antibiotics only",
-       "ar": "مضادات فموية مطوّلة فقط"
-      },
-      {
-       "en": "VATS debridement/decortication",
-       "ar": "تنظير الصدر مع التنضير/التقشير"
+       "en": "Chest physiotherapy",
+       "ar": "علاج فيزيائي صدري"
       },
       {
        "en": "Thoracentesis alone",
        "ar": "بزل جنبي وحده"
       },
       {
-       "en": "Chest physiotherapy",
-       "ar": "علاج فيزيائي صدري"
+       "en": "VATS debridement/decortication",
+       "ar": "تنظير الصدر مع التنضير/التقشير"
+      },
+      {
+       "en": "Prolonged oral antibiotics only",
+       "ar": "مضادات فموية مطوّلة فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Surgical decortication removes the peel and drains loculations, allowing lung re-expansion.",
       "ar": "التقشير الجراحي يزيل القشرة ويصرّف التجيبات فيعيد توسع الرئة."
@@ -6091,12 +6091,12 @@
        "ar": "المكورة العنقودية/سلبية الغرام بما فيها اللاهوائيات"
       },
       {
-       "en": "Mycoplasma pneumoniae",
-       "ar": "المفطورة الرئوية"
-      },
-      {
        "en": "Legionella",
        "ar": "الفيلقية"
+      },
+      {
+       "en": "Mycoplasma pneumoniae",
+       "ar": "المفطورة الرئوية"
       }
      ],
      "answer": 1,
@@ -6422,23 +6422,23 @@
      },
      "options": [
       {
-       "en": "Hypovolaemic shock",
-       "ar": "الصدمة نقص الحجم"
-      },
-      {
        "en": "Asphyxiation",
        "ar": "الاختناق"
       },
       {
-       "en": "Tension pneumothorax",
-       "ar": "استرواح ضغطي"
+       "en": "Hypovolaemic shock",
+       "ar": "الصدمة نقص الحجم"
       },
       {
        "en": "Pulmonary embolism",
        "ar": "الانصمام الرئوي"
+      },
+      {
+       "en": "Tension pneumothorax",
+       "ar": "استرواح ضغطي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Blood flooding the alveoli impairs gas exchange; asphyxiation, not blood loss, is the usual lethal mechanism.",
       "ar": "الدم الذي يغمر الحويصلات يعيق تبادل الغازات؛ والاختناق لا فقدان الدم هو الميكانيزم القاتل عادة."
@@ -6451,23 +6451,23 @@
      },
      "options": [
       {
-       "en": "Pulmonary artery",
-       "ar": "الشريان الرئوي"
-      },
-      {
-       "en": "Bronchial artery",
-       "ar": "الشريان القصبي"
+       "en": "Subclavian artery",
+       "ar": "الشريان تحت الترقوة"
       },
       {
        "en": "Internal mammary artery",
        "ar": "الشريان الثديي الداخلي"
       },
       {
-       "en": "Subclavian artery",
-       "ar": "الشريان تحت الترقوة"
+       "en": "Bronchial artery",
+       "ar": "الشريان القصبي"
+      },
+      {
+       "en": "Pulmonary artery",
+       "ar": "الشريان الرئوي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Bronchial arteries (systemic pressure) supply the bleeding in most massive haemoptysis and are targeted by embolisation.",
       "ar": "الشرايين القصبية (ضغط جهازي) تغذي النزف في معظم الحالات الغزيرة وتستهدفها القسطرة."
@@ -6484,19 +6484,19 @@
        "ar": "مستلق برفع الرأس"
       },
       {
-       "en": "Right lateral decubitus (bleeding side down)",
-       "ar": "وضعية جانبية يمنى (المصدر للأسفل)"
-      },
-      {
        "en": "Prone position",
        "ar": "وضعية البطن"
+      },
+      {
+       "en": "Right lateral decubitus (bleeding side down)",
+       "ar": "وضعية جانبية يمنى (المصدر للأسفل)"
       },
       {
        "en": "Sitting upright only",
        "ar": "الجلوس فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Keeping the bleeding side down prevents blood from spilling into the good lung and preserves gas exchange.",
       "ar": "إبقاء الجانب النازف للأسفل يمنع تسرب الدم إلى الرئة السليمة ويحافظ على تبادل الغازات."
@@ -6509,23 +6509,23 @@
      },
      "options": [
       {
-       "en": "Tuberculosis",
-       "ar": "السل"
-      },
-      {
-       "en": "Granulomatosis with polyangiitis (GPA)",
-       "ar": "الورم الحبيبي مع التهاب الأوعية (GPA)"
+       "en": "Mitral stenosis",
+       "ar": "تضيق الصمام التاجي"
       },
       {
        "en": "Bronchiectasis",
        "ar": "توسّع القصبات"
       },
       {
-       "en": "Mitral stenosis",
-       "ar": "تضيق الصمام التاجي"
+       "en": "Tuberculosis",
+       "ar": "السل"
+      },
+      {
+       "en": "Granulomatosis with polyangiitis (GPA)",
+       "ar": "الورم الحبيبي مع التهاب الأوعية (GPA)"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The triad of upper airway (sinusitis), lung nodules/cavitation and glomerulonephritis with ANCA positivity points to GPA.",
       "ar": "ثلاثية المجرى العلوي (جيوب) وعقيدات/تجاويف رئوية والتهاب كبيبات مع ANCA موجب تشير إلى GPA."
@@ -6832,19 +6832,19 @@
        "ar": "PaO2 < 8 مع PaCO2 طبيعي أو منخفض"
       },
       {
-       "en": "PaO2 < 8 kPa with PaCO2 > 6 kPa",
-       "ar": "PaO2 < 8 مع PaCO2 > 6"
-      },
-      {
        "en": "PaO2 normal with pH > 7.45",
        "ar": "PaO2 طبيعي مع pH > 7.45"
+      },
+      {
+       "en": "PaO2 < 8 kPa with PaCO2 > 6 kPa",
+       "ar": "PaO2 < 8 مع PaCO2 > 6"
       },
       {
        "en": "PaCO2 < 4 kPa with alkalosis",
        "ar": "PaCO2 < 4 مع قلاء"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Type 2 is hypoxaemia with hypercapnia (PaCO2 > 6 kPa / 45 mmHg), usually from alveolar hypoventilation.",
       "ar": "النمط 2 نقص أكسجة مع فرط كربنة (PaCO2 > 6)، غالباً من نقص التهوية السنخي."
@@ -6857,8 +6857,8 @@
      },
      "options": [
       {
-       "en": "Immediate intubation",
-       "ar": "تنبيب فوري"
+       "en": "Chest physiotherapy only",
+       "ar": "علاج فيزيائي فقط"
       },
       {
        "en": "Non-invasive ventilation (BiPAP)",
@@ -6869,8 +6869,8 @@
        "ar": "أكسجين عالي التدفق فقط"
       },
       {
-       "en": "Chest physiotherapy only",
-       "ar": "علاج فيزيائي فقط"
+       "en": "Immediate intubation",
+       "ar": "تنبيب فوري"
       }
      ],
      "answer": 1,
@@ -6886,23 +6886,23 @@
      },
      "options": [
       {
-       "en": "94–98%",
-       "ar": "94–98%"
+       "en": "100% always",
+       "ar": "100% دائماً"
       },
       {
-       "en": "88–92%",
-       "ar": "88–92%"
+       "en": "94–98%",
+       "ar": "94–98%"
       },
       {
        "en": "80–85%",
        "ar": "80–85%"
       },
       {
-       "en": "100% always",
-       "ar": "100% دائماً"
+       "en": "88–92%",
+       "ar": "88–92%"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Controlled oxygen 88–92% avoids worsening hypercapnia while correcting hypoxaemia.",
       "ar": "الأكسجين المضبوط 88–92% يتجنب تفاقم فرط الكربنة مع تصحيح نقص الأكسجة."
@@ -6915,20 +6915,20 @@
      },
      "options": [
       {
-       "en": "Tidal volume 10–12 mL/kg",
-       "ar": "حجم مدّي 10–12 مل/كغ"
+       "en": "High FiO2 alone without PEEP",
+       "ar": "FiO2 عالٍ وحده بلا PEEP"
       },
       {
        "en": "Tidal volume 6 mL/kg predicted body weight with plateau < 30 cmH2O",
        "ar": "حجم مدّي 6 مل/كغ من الوزن المتوقع مع هضبة < 30 سم ماء"
       },
       {
-       "en": "High FiO2 alone without PEEP",
-       "ar": "FiO2 عالٍ وحده بلا PEEP"
-      },
-      {
        "en": "No PEEP at all",
        "ar": "بلا PEEP مطلقاً"
+      },
+      {
+       "en": "Tidal volume 10–12 mL/kg",
+       "ar": "حجم مدّي 10–12 مل/كغ"
       }
      ],
      "answer": 1,
@@ -7224,6 +7224,10 @@
      },
      "options": [
       {
+       "en": "Symptoms > 4 weeks duration",
+       "ar": "أعراض > 4 أسابيع"
+      },
+      {
        "en": "PaO2/FiO2 ≤ 300 mmHg with PEEP ≥ 5 cmH2O",
        "ar": "PaO2/FiO2 ≤ 300 مع PEEP ≥ 5"
       },
@@ -7232,15 +7236,11 @@
        "ar": "PAWP > 18"
       },
       {
-       "en": "Symptoms > 4 weeks duration",
-       "ar": "أعراض > 4 أسابيع"
-      },
-      {
        "en": "Unilateral consolidation",
        "ar": "تكثّف أحادي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Berlin criteria: onset within 1 week, bilateral opacities, not fully explained by heart failure, and PaO2/FiO2 ≤ 300 on PEEP ≥ 5.",
       "ar": "معايير برلين: البدء خلال أسبوع، عتامات ثنائية، لا يفسرها قصور القلب، وPaO2/FiO2 ≤ 300 على PEEP ≥ 5."
@@ -7253,23 +7253,23 @@
      },
      "options": [
       {
-       "en": "High tidal volume ventilation",
-       "ar": "تهوية بحجم مدّي عالٍ"
-      },
-      {
-       "en": "Prone positioning for ≥ 16 hours/day",
-       "ar": "وضعية البطن ≥ 16 ساعة/يوم"
-      },
-      {
        "en": "Routine high-dose steroids",
        "ar": "ستيرويدات عالية الجرعة روتينياً"
       },
       {
        "en": "Liberal fluid administration",
        "ar": "سوائل بغزارة"
+      },
+      {
+       "en": "High tidal volume ventilation",
+       "ar": "تهوية بحجم مدّي عالٍ"
+      },
+      {
+       "en": "Prone positioning for ≥ 16 hours/day",
+       "ar": "وضعية البطن ≥ 16 ساعة/يوم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Prone positioning improves oxygenation and mortality in moderate–severe ARDS; high tidal volumes and liberal fluids are harmful.",
       "ar": "وضعية البطن تحسّن الأكسجة والوفيات في ARDS المتوسط–الشديد؛ والأحجام العالية والسوائل الغزيرة ضارة."
@@ -7290,12 +7290,12 @@
        "ar": "> 45 سم ماء"
       },
       {
-       "en": "60 cmH2O",
-       "ar": "60 سم ماء"
-      },
-      {
        "en": "No limit",
        "ar": "بلا حد"
+      },
+      {
+       "en": "60 cmH2O",
+       "ar": "60 سم ماء"
       }
      ],
      "answer": 0,
@@ -7311,23 +7311,23 @@
      },
      "options": [
       {
-       "en": "Bilateral crackles",
-       "ar": "خراخر ثنائية"
-      },
-      {
        "en": "Normal left ventricular function with no raised filling pressures",
        "ar": "وظيفة بطين أيسر طبيعية بلا ارتفاع ضغوط الامتلاء"
       },
       {
-       "en": "Dyspnoea",
-       "ar": "ضيق نفس"
-      },
-      {
        "en": "Tachycardia",
        "ar": "تسرع قلب"
+      },
+      {
+       "en": "Bilateral crackles",
+       "ar": "خراخر ثنائية"
+      },
+      {
+       "en": "Dyspnoea",
+       "ar": "ضيق نفس"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "ARDS is non-cardiogenic: echo shows normal LV function and normal PAWP, unlike cardiogenic oedema.",
       "ar": "ARDS غير قلبي المنشأ: الإيكو يُظهر وظيفة بطين أيسر طبيعية وPAWP طبيعي بخلاف الوذمة القلبية."
@@ -7630,10 +7630,6 @@
      },
      "options": [
       {
-       "en": "Adenocarcinoma",
-       "ar": "السرطان الغدي"
-      },
-      {
        "en": "Squamous cell carcinoma",
        "ar": "السرطان الحرشفي"
       },
@@ -7644,9 +7640,13 @@
       {
        "en": "Large cell carcinoma",
        "ar": "كبير الخلايا"
+      },
+      {
+       "en": "Adenocarcinoma",
+       "ar": "السرطان الغدي"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Squamous cell carcinoma secretes PTH-related peptide causing hypercalcaemia; SIADH and Lambert-Eaton are typical of small cell.",
       "ar": "الحرشفي يفرز ببتيد PTHrP مسبباً فرط كالسيوم؛ وSIADH ولامبرت-إيتون نمطيان في صغير الخلايا."
@@ -7659,23 +7659,23 @@
      },
      "options": [
       {
-       "en": "EGFR, ALK and ROS1 alterations",
-       "ar": "تغيرات EGFR وALK وROS1"
-      },
-      {
-       "en": "Asbestos exposure",
-       "ar": "التعرض للأسبست"
-      },
-      {
        "en": "Tuberculin skin test",
        "ar": "اختبار التوبركولين"
       },
       {
        "en": "Serum ACE",
        "ar": "ACE المصل"
+      },
+      {
+       "en": "EGFR, ALK and ROS1 alterations",
+       "ar": "تغيرات EGFR وALK وROS1"
+      },
+      {
+       "en": "Asbestos exposure",
+       "ar": "التعرض للأسبست"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Targetable driver mutations (EGFR, ALK, ROS1) are enriched in young never-smoking adenocarcinoma and guide first-line targeted therapy.",
       "ar": "الطفرات القابلة للاستهداف (EGFR، ALK، ROS1) أكثر في الغدي عند الشباب غير المدخنين وتوجه العلاج الموجّه الأولي."
@@ -7688,6 +7688,10 @@
      },
      "options": [
       {
+       "en": "SIADH",
+       "ar": "SIADH"
+      },
+      {
        "en": "Horner syndrome with shoulder pain and hand wasting",
        "ar": "متلازمة هورنر مع ألم كتف وضمور اليد"
       },
@@ -7698,13 +7702,9 @@
       {
        "en": "Pleural effusion",
        "ar": "انصباب جنبي"
-      },
-      {
-       "en": "SIADH",
-       "ar": "SIADH"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Apical (superior sulcus) tumours invade the brachial plexus and sympathetic chain, causing Horner syndrome and arm pain/weakness.",
       "ar": "الأورام القمية (الجيب العلوي) تغزو الضفيرة العضدية والسلسلة الودية فتسبب هورنر وألم/ضعف الذراع."
@@ -7717,20 +7717,20 @@
      },
      "options": [
       {
-       "en": "Surgical lobectomy alone",
-       "ar": "استئصال فصي وحده"
+       "en": "Observation",
+       "ar": "المراقبة"
       },
       {
        "en": "Concurrent chemoradiotherapy ± prophylactic cranial irradiation",
        "ar": "كيميائي إشعاعي متزامن ± إشعاع دماغي وقائي"
       },
       {
-       "en": "Targeted EGFR inhibitor",
-       "ar": "مثبط EGFR موجّه"
+       "en": "Surgical lobectomy alone",
+       "ar": "استئصال فصي وحده"
       },
       {
-       "en": "Observation",
-       "ar": "المراقبة"
+       "en": "Targeted EGFR inhibitor",
+       "ar": "مثبط EGFR موجّه"
       }
      ],
      "answer": 1,
@@ -8022,16 +8022,16 @@
      },
      "options": [
       {
-       "en": "Bilateral hilar lymphadenopathy only",
-       "ar": "تضخم عقد سويقي ثنائي فقط"
+       "en": "Parenchymal infiltrates only",
+       "ar": "ارتشاحات نسيجية فقط"
       },
       {
        "en": "Bilateral hilar nodes with parenchymal infiltrates",
        "ar": "عقد سويقية ثنائية مع ارتشاحات نسيجية"
       },
       {
-       "en": "Parenchymal infiltrates only",
-       "ar": "ارتشاحات نسيجية فقط"
+       "en": "Bilateral hilar lymphadenopathy only",
+       "ar": "تضخم عقد سويقي ثنائي فقط"
       },
       {
        "en": "Fibrosis with volume loss",
@@ -8051,6 +8051,10 @@
      },
      "options": [
       {
+       "en": "Renal failure",
+       "ar": "فشل كلوي"
+      },
+      {
        "en": "Elevated PTH",
        "ar": "ارتفاع PTH"
       },
@@ -8061,13 +8065,9 @@
       {
        "en": "Low vitamin D binding protein",
        "ar": "انخفاض بروتين رابط فيتامين د"
-      },
-      {
-       "en": "Renal failure",
-       "ar": "فشل كلوي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Granuloma macrophages express 1α-hydroxylase, converting 25-OH vitamin D to active calcitriol and causing hypercalcaemia/hypercalciuria.",
       "ar": "بلاعم الأورام الحبيبية تعبّر عن 1α-هيدروكسيلاز فتحول 25-OH لفيتامين د النشط مسببة فرط كالسيوم/بيلة كالسيوم."
@@ -8080,23 +8080,23 @@
      },
      "options": [
       {
-       "en": "Progressive dyspnoea with falling FVC",
-       "ar": "ضيق نفس متدرج مع هبوط FVC"
-      },
-      {
-       "en": "Asymptomatic stage I with normal spirometry",
-       "ar": "مرحلة I بلا أعراض مع وظائف طبيعية"
-      },
-      {
        "en": "Cardiac sarcoidosis with heart block",
        "ar": "ساركويد قلبي مع حصار قلب"
       },
       {
+       "en": "Progressive dyspnoea with falling FVC",
+       "ar": "ضيق نفس متدرج مع هبوط FVC"
+      },
+      {
        "en": "Severe uveitis",
        "ar": "التهاب عنبة شديد"
+      },
+      {
+       "en": "Asymptomatic stage I with normal spirometry",
+       "ar": "مرحلة I بلا أعراض مع وظائف طبيعية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Asymptomatic stage I often remits spontaneously; treatment is reserved for progressive, symptomatic or organ-threatening disease.",
       "ar": "المرحلة I بلا أعراض كثيراً ما تزول تلقائياً؛ والعلاج للمرض المتقدم أو العرضي أو المهدد للأعضاء."
@@ -8109,10 +8109,6 @@
      },
      "options": [
       {
-       "en": "Caseating granulomas with AFB",
-       "ar": "أورام حبيبية جبنية مع عصيات حامضية"
-      },
-      {
        "en": "Non-caseating epithelial granulomas",
        "ar": "أورام حبيبية ظهارية غير جبنية"
       },
@@ -8123,9 +8119,13 @@
       {
        "en": "Atypical squamous cells",
        "ar": "خلايا حرشفية لانمطية"
+      },
+      {
+       "en": "Caseating granulomas with AFB",
+       "ar": "أورام حبيبية جبنية مع عصيات حامضية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Non-caseating granulomas with exclusion of infection and malignancy establish the diagnosis.",
       "ar": "الأورام الحبيبية غير الجبنية مع استبعاد العدوى والخباثة تثبت التشخيص."
@@ -8428,23 +8428,23 @@
      },
      "options": [
       {
-       "en": "Normal total IgE and positive sputum culture for Candida",
-       "ar": "IgE كلي طبيعي ومزرعة بلغم موجبة للمبيضات"
-      },
-      {
        "en": "Total IgE above 1000 IU/mL, Aspergillus-specific IgE positivity and central bronchiectasis",
        "ar": "IgE كلي فوق 1000 وحدة/مل وإيجابية IgE النوعي للرشاشية وتوسّع قصبات مركزي"
+      },
+      {
+       "en": "Sweat chloride above 60 mmol/L alone",
+       "ar": "كلوريد عرق فوق 60 وحدة/لتر وحده"
       },
       {
        "en": "Positive galactomannan antigen with cavitation in neutropenia",
        "ar": "مستضد غالاكتومانان موجب مع تجويف في نقص العدلات"
       },
       {
-       "en": "Sweat chloride above 60 mmol/L alone",
-       "ar": "كلوريد عرق فوق 60 وحدة/لتر وحده"
+       "en": "Normal total IgE and positive sputum culture for Candida",
+       "ar": "IgE كلي طبيعي ومزرعة بلغم موجبة للمبيضات"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "ABPA requires a predisposing condition (asthma or CF), Aspergillus sensitisation with total IgE above 1000 IU/mL, and supporting features; central bronchiectasis with high-attenuation mucus is characteristic, whereas galactomannan with neutropenia points to invasive aspergillosis.",
       "ar": "ABPA يشترط مرضاً مهيّئاً (ربو أو تليّف كيسي)، وتحسساً للرشاشية مع IgE كلي فوق 1000 وحدة/مل، وعلامات داعمة؛ وتوسّع القصبات المركزي مع المخاط عالي الكثافة مميز، بينما الغالاكتومانان مع نقص العدلات يشير إلى الداء الرشاشي الغازي."
@@ -8457,6 +8457,10 @@
      },
      "options": [
       {
+       "en": "Triple antibiotic therapy for Pseudomonas",
+       "ar": "علاج ثلاثي بالمضادات للزنجاري"
+      },
+      {
        "en": "Inhaled corticosteroid alone",
        "ar": "كورتيزون استنشاقي فقط"
       },
@@ -8465,15 +8469,11 @@
        "ar": "كورتيزون فموي مع أزول كالإيتراكونازول"
       },
       {
-       "en": "Triple antibiotic therapy for Pseudomonas",
-       "ar": "علاج ثلاثي بالمضادات للزنجاري"
-      },
-      {
        "en": "Urgent lobectomy of the affected lobe",
        "ar": "استئصال فوري للفص المصاب"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Oral prednisone 0.5 mg/kg daily with a slow taper is the backbone, and itraconazole 200 mg twice daily for 4–6 months reduces fungal burden and relapse; antibiotics or surgery are reserved for other indications or complications.",
       "ar": "بريدنيزون فموي 0.5 ملغ/كغ يومياً بتخفيض بطيء هو الأساس، وإيتراكونازول 200 ملغ مرتين يومياً 4–6 أشهر يقلل الحمل الفطري والانتكاس؛ وتُحفظ المضادات أو الجراحة لمضاعفات أخرى."
@@ -8486,6 +8486,10 @@
      },
      "options": [
       {
+       "en": "Serial galactomannan",
+       "ar": "الغالاكتومانان المتسلسل"
+      },
+      {
        "en": "Serial total IgE",
        "ar": "IgE الكلي المتسلسل"
       },
@@ -8494,15 +8498,11 @@
        "ar": "كلوريد العرق المتسلسل"
       },
       {
-       "en": "Serial galactomannan",
-       "ar": "الغالاكتومانان المتسلسل"
-      },
-      {
        "en": "Serial alpha-1 antitrypsin",
        "ar": "ألفا-1 أنتيتريبسين المتسلسل"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Total IgE reflects the immune response to Aspergillus: levels rise with activity and fall by 25–50% with effective treatment, so serial measurement every 6–8 weeks guides steroid tapering and detects relapse.",
       "ar": "IgE الكلي يعكس الاستجابة المناعية للرشاشية: يرتفع مع النشاط وينخفض 25–50% مع العلاج الفعّال، فقياسه المتسلسل كل 6–8 أسابيع يوجّه تخفيض الستيرويد ويكشف الانتكاس."
@@ -8835,23 +8835,23 @@
      },
      "options": [
       {
-       "en": "20 mmol/L or more",
-       "ar": "20 ملّيمول/ل أو أكثر"
+       "en": "Any value with positive family history",
+       "ar": "أي قيمة مع تاريخ عائلي موجب"
       },
       {
        "en": "30 mmol/L or more",
        "ar": "30 ملّيمول/ل أو أكثر"
       },
       {
-       "en": "60 mmol/L or more on two tests",
-       "ar": "60 ملّيمول/ل أو أكثر في فحصين"
+       "en": "20 mmol/L or more",
+       "ar": "20 ملّيمول/ل أو أكثر"
       },
       {
-       "en": "Any value with positive family history",
-       "ar": "أي قيمة مع تاريخ عائلي موجب"
+       "en": "60 mmol/L or more on two tests",
+       "ar": "60 ملّيمول/ل أو أكثر في فحصين"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "A sweat chloride of 60 mmol/L or more on two separate tests is diagnostic; 30–59 mmol/L is intermediate and requires CFTR sequencing and clinical review, and values below 30 make CF unlikely.",
       "ar": "كلوريد العرق 60 ملّيمول/ل أو أكثر في فحصين منفصلين تشخيصي؛ و30–59 وسط ويحتاج تسلسل CFTR ومراجعة سريرية، وأقل من 30 يجعل التليّف غير محتمل."
@@ -8872,12 +8872,12 @@
        "ar": "إليكساكافتور-تيزاكافتور-إيفاكافتور"
       },
       {
-       "en": "Pancreatic enzyme replacement",
-       "ar": "بديل إنزيمات البنكرياس"
-      },
-      {
        "en": "Inhaled tobramycin",
        "ar": "توبراميسين استنشاقي"
+      },
+      {
+       "en": "Pancreatic enzyme replacement",
+       "ar": "بديل إنزيمات البنكرياس"
       }
      ],
      "answer": 1,
@@ -8893,23 +8893,23 @@
      },
      "options": [
       {
-       "en": "Cystic fibrosis",
-       "ar": "التليّف الكيسي"
-      },
-      {
        "en": "Primary ciliary dyskinesia",
        "ar": "خلل الأهداب الأولي"
       },
       {
-       "en": "Alpha-1 antitrypsin deficiency",
-       "ar": "عجز ألفا-1 أنتيتريبسين"
+       "en": "Cystic fibrosis",
+       "ar": "التليّف الكيسي"
       },
       {
        "en": "Allergic bronchopulmonary aspergillosis",
        "ar": "الرشافة القصبية التحسسية"
+      },
+      {
+       "en": "Alpha-1 antitrypsin deficiency",
+       "ar": "عجز ألفا-1 أنتيتريبسين"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Situs inversus, chronic sinusitis and bronchiectasis with a normal sweat test form Kartagener syndrome, the classic triad of primary ciliary dyskinesia; nasal nitric oxide is low and ciliary beat is abnormal on biopsy.",
       "ar": "انقلاب الأحشاء وتهاب الجيوب المزمن وتوسّع القصبات مع عرق طبيعي تشكّل متلازمة كارتاجنر، الثالوث الكلاسيكي لخلل الأهداب الأولي؛ وأحادي أكسيد النيتريك الأنفي منخفض وضربات الأهداب غير طبيعية في الخزعة."
@@ -8922,20 +8922,20 @@
      },
      "options": [
       {
-       "en": "Serum amylase",
-       "ar": "أميليز المصل"
+       "en": "Sweat chloride",
+       "ar": "كلوريد العرق"
       },
       {
        "en": "Faecal elastase below 200 µg/g",
        "ar": "إيلاستاز البراز أقل من 200 ميكروغرام/غ"
       },
       {
-       "en": "Sweat chloride",
-       "ar": "كلوريد العرق"
-      },
-      {
        "en": "Serum IgE",
        "ar": "IgE المصلي"
+      },
+      {
+       "en": "Serum amylase",
+       "ar": "أميليز المصل"
       }
      ],
      "answer": 1,
@@ -9242,23 +9242,23 @@
      },
      "options": [
       {
-       "en": "Basal subpleural honeycombing without air trapping",
-       "ar": "تندّب قاعدي تحت جنبي بلا احتباس هواء"
-      },
-      {
-       "en": "Ground-glass opacity with centrilobular nodules and mosaic air trapping",
-       "ar": "عتامة زجاجية مع عقد حول مركزية واحتباس هواء فسيفسائي"
-      },
-      {
        "en": "Bilateral hilar lymphadenopathy",
        "ar": "ضخامة عقد نقيرية ثنائية"
       },
       {
+       "en": "Basal subpleural honeycombing without air trapping",
+       "ar": "تندّب قاعدي تحت جنبي بلا احتباس هواء"
+      },
+      {
        "en": "Calcified pleural plaques",
        "ar": "لويحات جنبية متكلسة"
+      },
+      {
+       "en": "Ground-glass opacity with centrilobular nodules and mosaic air trapping",
+       "ar": "عتامة زجاجية مع عقد حول مركزية واحتباس هواء فسيفسائي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The combination of ground-glass opacity, ill-defined centrilobular nodules and mosaic attenuation with air trapping on expiration is the classic non-fibrotic HP pattern; honeycombing without air trapping suggests UIP/IPF.",
       "ar": "اجتماع العتامة الزجاجية والعقد حول المركزية غير المحددة والعتامة الفسيفسائية مع احتباس الهواء في الزفير هو النمط الكلاسيكي لـHP غير المتليّف؛ أما التندّب بلا احتباس فيرجّح UIP/IPF."
@@ -9271,10 +9271,6 @@
      },
      "options": [
       {
-       "en": "High-dose inhaled steroid",
-       "ar": "كورتيزون استنشاقي عالي الجرعة"
-      },
-      {
        "en": "Identify and remove the offending antigen",
        "ar": "تحديد المستضد المسؤول وإزالته"
       },
@@ -9283,11 +9279,15 @@
        "ar": "مضادات فطرية تجريبية"
       },
       {
+       "en": "High-dose inhaled steroid",
+       "ar": "كورتيزون استنشاقي عالي الجرعة"
+      },
+      {
        "en": "Long-term macrolide",
        "ar": "ماكروليد طويل الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Removing the antigen is essential and can produce remission by itself in non-fibrotic HP; corticosteroids treat the inflammation but do not replace avoidance, and antifungals or macrolides have no established role.",
       "ar": "إزالة المستضد أساسية وقد تعطي هدوءاً وحدها في HP غير المتليّف؛ والستيرويدات تعالج الالتهاب ولا تُغني عن التجنّب، ولا دور مثبتاً للمضادات الفطرية أو الماكروليدات."
@@ -9300,8 +9300,8 @@
      },
      "options": [
       {
-       "en": "Nintedanib",
-       "ar": "نينتيدانيب"
+       "en": "Azathioprine with high-dose prednisone",
+       "ar": "أزاثيوبرين مع بريدنيزون عالي الجرعة"
       },
       {
        "en": "Continuous oral prednisone 40 mg",
@@ -9312,11 +9312,11 @@
        "ar": "إيتراكونازول استنشاقي"
       },
       {
-       "en": "Azathioprine with high-dose prednisone",
-       "ar": "أزاثيوبرين مع بريدنيزون عالي الجرعة"
+       "en": "Nintedanib",
+       "ar": "نينتيدانيب"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Nintedanib slows decline in progressive fibrotic HP (INBUILD trial); long-term high-dose steroids or azathioprine are harmful in fibrotic interstitial disease and should not be used.",
       "ar": "نينتيدانيب يبطئ التدهور في HP المتليّف المتقدم (تجربة INBUILD)؛ والستيرويدات العالية المطولة أو الأزاثيوبرين مضرة في أمراض الرئة الخلالية المتليّفة ولا تُستعمل."
@@ -9333,19 +9333,19 @@
        "ar": "عدلات فوق 80%"
       },
       {
-       "en": "Lymphocytosis above 20–30%",
-       "ar": "لمفاويات فوق 20–30%"
-      },
-      {
        "en": "Eosinophilia above 40%",
        "ar": "حمضات فوق 40%"
       },
       {
        "en": "CD4/CD8 ratio above 4",
        "ar": "نسبة CD4/CD8 فوق 4"
+      },
+      {
+       "en": "Lymphocytosis above 20–30%",
+       "ar": "لمفاويات فوق 20–30%"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "BAL lymphocytosis above 20–30% is typical of non-fibrotic HP; a high CD4/CD8 ratio favours sarcoidosis, marked eosinophilia suggests eosinophilic pneumonia, and neutrophilia suggests infection.",
       "ar": "زيادة اللمفاويات في الغسالة فوق 20–30% نموذجية لـHP غير المتليّف؛ ونسبة CD4/CD8 العالية ترجّح الساركويد، وفرط الحمضات الواضح يشير إلى الالتهاب الرئوي اليوزيني، والعدلات إلى العدوى."
@@ -9649,12 +9649,12 @@
      },
      "options": [
       {
-       "en": "Basal subpleural honeycombing",
-       "ar": "تندّب قاعدي تحت جنبي"
-      },
-      {
        "en": "Upper-zone nodules with eggshell hilar calcification",
        "ar": "عقد في الفصوص العلوية بتكلّس قشري نقيري"
+      },
+      {
+       "en": "Basal subpleural honeycombing",
+       "ar": "تندّب قاعدي تحت جنبي"
       },
       {
        "en": "Unilateral pleural effusion",
@@ -9665,7 +9665,7 @@
        "ar": "عقد حول لمفاوية مع ضخامة عقد نقيرية ثنائية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Upper-zone small rounded nodules and eggshell calcification of hilar nodes are classic for silicosis; basal honeycombing suggests asbestosis or IPF, and bilateral hilar adenopathy suggests sarcoidosis.",
       "ar": "العقد الدائرية الصغيرة في الفصوص العلوية والتكلّس القشري للعقد النقيرية كلاسيكيان للسيليكوز؛ والتندّب القاعدي يرجّح الأسبستوز أو IPF، وضخامة العقد النقيرية الثنائية ترجّح الساركويد."
@@ -9678,23 +9678,23 @@
      },
      "options": [
       {
-       "en": "Malignant mesothelioma",
-       "ar": "ورماً متوسّطياً خبيثاً"
-      },
-      {
        "en": "Benign marker of asbestos exposure needing no specific treatment",
        "ar": "مؤشراً حميداً للتعرّض للأسبست لا يحتاج علاجاً نوعياً"
       },
       {
-       "en": "Active tuberculosis",
-       "ar": "سلاً نشطاً"
+       "en": "Malignant mesothelioma",
+       "ar": "ورماً متوسّطياً خبيثاً"
       },
       {
        "en": "Silicosis",
        "ar": "سيليكوز"
+      },
+      {
+       "en": "Active tuberculosis",
+       "ar": "سلاً نشطاً"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Pleural plaques are benign collagenous lesions of the parietal pleura and a marker of past asbestos exposure; they do not become mesothelioma but the patient is at risk, so new pain, effusion or weight loss needs assessment.",
       "ar": "اللويحات الجنبية آفات كولاجينية حميدة في الجنبة الجدارية ومؤشر تعرّض سابق للأسبست؛ لا تتحول إلى ورم متوسّططي لكن المريض معرض للخطر، فأي ألم أو انصباب أو فقدان وزن جديد يحتاج تقييماً."
@@ -9707,10 +9707,6 @@
      },
      "options": [
       {
-       "en": "Silicosis causes caseating granulomas that mimic TB",
-       "ar": "السيليكوز يسبب أوراماً حبيبية متجبّنة تحاكي السل"
-      },
-      {
        "en": "Silica impairs macrophage function and raises the risk of tuberculosis several-fold",
        "ar": "السيليكا تشل وظيفة البلاعم وترفع خطر السل أضعافاً"
       },
@@ -9721,9 +9717,13 @@
       {
        "en": "TB makes silicosis irreversible",
        "ar": "السل يجعل السيليكوز غير عكوس"
+      },
+      {
+       "en": "Silicosis causes caseating granulomas that mimic TB",
+       "ar": "السيليكوز يسبب أوراماً حبيبية متجبّنة تحاكي السل"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Silica damages alveolar macrophages and impairs mycobacterial killing, so silicotuberculosis is common and carries high mortality; sputum smear, culture and nucleic acid testing are needed in symptomatic patients.",
       "ar": "السيليكا تتلف بلاعم الأسناخ وتضعف قتل المتفطرات، فيشيع السل السيليكي وعالي الوفيات؛ ويلزم فحص البلغم بالصبغة والمزرعة والاختبار الجزيئي عند المرضى ذوي الأعراض."
@@ -9740,19 +9740,19 @@
        "ar": "عقد في الفصوص العلوية مع تجويف"
       },
       {
+       "en": "Bilateral hilar lymphadenopathy with eggshell calcification",
+       "ar": "ضخامة عقد نقيرية ثنائية مع تكلّس قشري"
+      },
+      {
        "en": "Basal subpleural reticulation with honeycombing and pleural plaques",
        "ar": "شبكية قاعدية تحت جنبية مع تندّب ولويحات جنبية"
       },
       {
        "en": "Centrilobular nodules with mosaic air trapping",
        "ar": "عقد حول مركزية مع احتباس هواء فسيفسائي"
-      },
-      {
-       "en": "Bilateral hilar lymphadenopathy with eggshell calcification",
-       "ar": "ضخامة عقد نقيرية ثنائية مع تكلّس قشري"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Asbestosis is a lower-zone subpleural fibrosis with traction bronchiectasis and honeycombing, accompanied by parietal pleural plaques in most exposed workers.",
       "ar": "الأسبستوز تليّف تحت جنبي في الفصوص السفلية مع توسّع قصبات شدّي وتندّب، ويصحبه لويحات جنبية جدارية عند معظم العمال المعرضين."
@@ -10085,16 +10085,16 @@
      },
      "options": [
       {
-       "en": "Nocturnal oxygen alone",
-       "ar": "أكسجين ليلي فقط"
+       "en": "Inhaled bronchodilator",
+       "ar": "موسّع استنشاقي"
       },
       {
        "en": "Bilevel positive airway pressure",
        "ar": "ضغط هوائي موجب ثنائي المستوى"
       },
       {
-       "en": "Inhaled bronchodilator",
-       "ar": "موسّع استنشاقي"
+       "en": "Nocturnal oxygen alone",
+       "ar": "أكسجين ليلي فقط"
       },
       {
        "en": "Acetazolamide alone",
@@ -10114,23 +10114,23 @@
      },
      "options": [
       {
-       "en": "Serum bicarbonate",
-       "ar": "بيكربونات المصل"
-      },
-      {
-       "en": "Serum potassium",
-       "ar": "بوتاسيوم المصل"
-      },
-      {
        "en": "Haemoglobin",
        "ar": "الهيموغلوبين"
       },
       {
        "en": "NT-proBNP",
        "ar": "NT-proBNP"
+      },
+      {
+       "en": "Serum bicarbonate",
+       "ar": "بيكربونات المصل"
+      },
+      {
+       "en": "Serum potassium",
+       "ar": "بوتاسيوم المصل"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A bicarbonate above 27 mmol/L reflects renal compensation for chronic hypercapnia; haemoglobin and NT-proBNP reflect consequences and arterial blood gas is definitive.",
       "ar": "بيكربونات فوق 27 ملّيمول/ل تعكس تعويضاً كلوياً لفرط كربون مزمن؛ والهيموغلوبين وNT-proBNP يعكسان النتائج وغازات الدم الشرياني حاسمة."
@@ -10143,20 +10143,20 @@
      },
      "options": [
       {
-       "en": "Long-term diuretics",
-       "ar": "مدرّات طويلة الأمد"
+       "en": "Low-flow oxygen",
+       "ar": "أكسجين منخفض التدفق"
       },
       {
        "en": "Substantial weight loss including bariatric surgery",
        "ar": "فقدان وزن كبير بما فيه جراحة السمنة"
       },
       {
-       "en": "Low-flow oxygen",
-       "ar": "أكسجين منخفض التدفق"
-      },
-      {
        "en": "Theophylline",
        "ar": "ثيوفيلين"
+      },
+      {
+       "en": "Long-term diuretics",
+       "ar": "مدرّات طويلة الأمد"
       }
      ],
      "answer": 1,
@@ -10463,6 +10463,10 @@
      },
      "options": [
       {
+       "en": "Mitral stenosis with left atrial enlargement",
+       "ar": "تضيق تاجي مع ضخامة أذين أيسر"
+      },
+      {
        "en": "Dilated left ventricle with low ejection fraction",
        "ar": "بطين أيسر متوسع بكسر قذف منخفض"
       },
@@ -10471,15 +10475,11 @@
        "ar": "بطين أيمن متوسع مع قلس تاجي وارتفاع ضغط رئوي مقدّر"
       },
       {
-       "en": "Mitral stenosis with left atrial enlargement",
-       "ar": "تضيق تاجي مع ضخامة أذين أيسر"
-      },
-      {
        "en": "Left ventricular hypertrophy",
        "ar": "تضخم بطين أيسر"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Right ventricular dilatation and hypertrophy with tricuspid regurgitation and a raised estimated systolic pulmonary pressure are the core features; left-sided findings point to left heart disease.",
       "ar": "توسّع وتضخم البطين الأيمن مع القلس التاجي وارتفاع الضغط الرئوي الانقباضي المقدّر ملامح أساسية؛ والموجودات اليسرى تشير إلى مرض القلب الأيسر."
@@ -10492,23 +10492,23 @@
      },
      "options": [
       {
-       "en": "V/Q scan or CT pulmonary angiography for CTEPH",
-       "ar": "مسح التهوية/التروية أو التصوير المقطعي للـCTEPH"
-      },
-      {
-       "en": "Alpha-1 antitrypsin",
-       "ar": "ألفا-1 أنتيتريبسين"
-      },
-      {
        "en": "Sputum culture",
        "ar": "مزرعة البلغم"
       },
       {
        "en": "Bone scan",
        "ar": "مسح العظم"
+      },
+      {
+       "en": "Alpha-1 antitrypsin",
+       "ar": "ألفا-1 أنتيتريبسين"
+      },
+      {
+       "en": "V/Q scan or CT pulmonary angiography for CTEPH",
+       "ar": "مسح التهوية/التروية أو التصوير المقطعي للـCTEPH"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Chronic thromboembolic pulmonary hypertension is curable with pulmonary endarterectomy and must be excluded by V/Q scanning or CT pulmonary angiography; a normal V/Q scan effectively rules it out.",
       "ar": "ارتفاع الضغط الرئوي الخثاري المزمن قابل للشفاء باستئصال الخثرة ويجب استبعاده بالمسح أو التصوير المقطعي؛ والمسح الطبيعي ينفيه فعلياً."
@@ -10525,19 +10525,19 @@
        "ar": "لا أكسجين تجنباً لاحتباس CO2"
       },
       {
-       "en": "Long-term oxygen at least 15 hours daily targeting 88–92%",
-       "ar": "أكسجين طويل الأمد 15 ساعة يومياً على الأقل مستهدفاً 88–92%"
+       "en": "Oxygen during exercise only",
+       "ar": "أكسجين أثناء التمرين فقط"
       },
       {
        "en": "High-flow oxygen continuously",
        "ar": "أكسجين عالي التدفق مستمر"
       },
       {
-       "en": "Oxygen during exercise only",
-       "ar": "أكسجين أثناء التمرين فقط"
+       "en": "Long-term oxygen at least 15 hours daily targeting 88–92%",
+       "ar": "أكسجين طويل الأمد 15 ساعة يومياً على الأقل مستهدفاً 88–92%"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Long-term oxygen for resting hypoxaemia improves survival in COPD and slows pulmonary hypertension; controlled flow targeting 88–92% avoids worsening hypercapnia.",
       "ar": "الأكسجين طويل الأمد لنقص الأكسجة الراحي يحسّن البقيا في COPD ويبطئ ارتفاع الضغط الرئوي؛ والتدفق المتحكم المستهدف 88–92% يتجنب سوء فرط الكربون."
@@ -10550,23 +10550,23 @@
      },
      "options": [
       {
-       "en": "Lifelong diuretics",
-       "ar": "مدرّات مدى الحياة"
-      },
-      {
        "en": "Pulmonary endarterectomy",
        "ar": "استئصال الخثرة الرئوي"
       },
       {
-       "en": "Inhaled prostacyclin alone",
-       "ar": "بروستاسكلين استنشاقي وحده"
-      },
-      {
        "en": "Anticoagulation alone",
        "ar": "مضاد تخثر وحده"
+      },
+      {
+       "en": "Lifelong diuretics",
+       "ar": "مدرّات مدى الحياة"
+      },
+      {
+       "en": "Inhaled prostacyclin alone",
+       "ar": "بروستاسكلين استنشاقي وحده"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Pulmonary endarterectomy removes organised thromboembolic material and is potentially curative; balloon angioplasty and riociguat are for inoperable or residual disease.",
       "ar": "استئصال الخثرة الرئوي يزيل المادة الخثارية المنظمة وهو شافٍ محتمل؛ والرأب البالوني والريوسيغوات للمرض غير القابل للجراحة أو المتبقي."
@@ -10870,16 +10870,16 @@
      },
      "options": [
       {
-       "en": "Diffuse calcification",
-       "ar": "تكلّس منتشر"
+       "en": "Fat density",
+       "ar": "كثافة شحمية"
       },
       {
        "en": "Spiculated margin in an older smoker",
        "ar": "حافة متشرنقة عند مدخن كبير"
       },
       {
-       "en": "Fat density",
-       "ar": "كثافة شحمية"
+       "en": "Diffuse calcification",
+       "ar": "تكلّس منتشر"
       },
       {
        "en": "Stability for 2 years",
@@ -10899,23 +10899,23 @@
      },
      "options": [
       {
-       "en": "Repeat radiograph in 5 years",
-       "ar": "صورة صدر بعد 5 سنوات"
-      },
-      {
-       "en": "FDG PET-CT and tissue diagnosis or multidisciplinary review",
-       "ar": "FDG PET-CT وتشخيص نسيجي أو مراجعة متعددة التخصصات"
+       "en": "Immediate pneumonectomy",
+       "ar": "استئصال رئة فوري"
       },
       {
        "en": "Empirical antibiotics with no follow-up",
        "ar": "مضادات حيوية بلا متابعة"
       },
       {
-       "en": "Immediate pneumonectomy",
-       "ar": "استئصال رئة فوري"
+       "en": "Repeat radiograph in 5 years",
+       "ar": "صورة صدر بعد 5 سنوات"
+      },
+      {
+       "en": "FDG PET-CT and tissue diagnosis or multidisciplinary review",
+       "ar": "FDG PET-CT وتشخيص نسيجي أو مراجعة متعددة التخصصات"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "For nodules above 8 mm with intermediate probability, Fleischner guidance is PET-CT and/or tissue sampling; low probability gets CT at 3 months and high probability goes to resection.",
       "ar": "للعقد فوق 8 ملم باحتمال متوسط يوصي فليشنر بـPET-CT و/أو أخذ نسيج؛ والمنخفض يُتابع بالتصوير في 3 أشهر والعالي يُستأصل."
@@ -10928,23 +10928,23 @@
      },
      "options": [
       {
-       "en": "5 days",
-       "ar": "5 أيام"
+       "en": "10 years",
+       "ar": "10 سنوات"
       },
       {
-       "en": "60–300 days",
-       "ar": "60–300 يوم"
+       "en": "5 days",
+       "ar": "5 أيام"
       },
       {
        "en": "5 years",
        "ar": "5 سنوات"
       },
       {
-       "en": "10 years",
-       "ar": "10 سنوات"
+       "en": "60–300 days",
+       "ar": "60–300 يوم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Malignant solid nodules usually double between 20 and 400 days; very rapid growth suggests infection or infarction and 2-year stability suggests a benign lesion.",
       "ar": "العقد الصلبة الخبيثة تضاعف عادةً بين 20 و400 يوم؛ والنمو السريع جداً يشير إلى عدوى أو احتشاء والثبات سنتين إلى آفة حميدة."
@@ -10957,10 +10957,6 @@
      },
      "options": [
       {
-       "en": "Adenocarcinoma",
-       "ar": "سرطان غدي"
-      },
-      {
        "en": "Hamartoma",
        "ar": "ورم وعائي رئوي"
       },
@@ -10969,11 +10965,15 @@
        "ar": "سرطان صغير الخلايا"
       },
       {
+       "en": "Adenocarcinoma",
+       "ar": "سرطان غدي"
+      },
+      {
        "en": "Lymphoma",
        "ar": "لمفوما"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Fat density with a smooth margin and popcorn calcification is diagnostic of a hamartoma, which needs no treatment or follow-up.",
       "ar": "كثافة الشحم مع حافة ملساء وتكلّس مفرقع تشخيصية للورم الوعائي، ولا يحتاج علاجاً ولا متابعة."
@@ -11277,23 +11277,23 @@
      },
      "options": [
       {
-       "en": "Limited versus extensive disease",
-       "ar": "المرض المحدود مقابل المنتشر"
-      },
-      {
        "en": "Tumour size only",
        "ar": "حجم الورم فقط"
       },
       {
-       "en": "Karnofsky score alone",
-       "ar": "مقياس كارنوفسكي وحده"
-      },
-      {
        "en": "Number of brain metastases",
        "ar": "عدد نقائل الدماغ"
+      },
+      {
+       "en": "Limited versus extensive disease",
+       "ar": "المرض المحدود مقابل المنتشر"
+      },
+      {
+       "en": "Karnofsky score alone",
+       "ar": "مقياس كارنوفسكي وحده"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Although TNM is recorded, treatment uses limited disease (confined to one hemithorax and regional nodes coverable in one radiotherapy field) versus extensive disease (beyond that, including distant metastasis).",
       "ar": "رغم تسجيل TNM يستعمل العلاج المرض المحدود (محصور في نصف صدري واحد والعقد الإقليمية التي تُغطى بحقل إشعاعي واحد) مقابل المنتشر (خارج ذلك بما فيه النقيلة البعيدة)."
@@ -11310,19 +11310,19 @@
        "ar": "بيميتريكسيد مع كاربوبلاتين"
       },
       {
+       "en": "Docetaxel alone",
+       "ar": "دوسيتاكسيل وحده"
+      },
+      {
        "en": "Platinum plus etoposide with an anti-PD-L1 agent",
        "ar": "بلاتين مع إيتوبوسيد ومضاد PD-L1"
       },
       {
        "en": "Gefitinib",
        "ar": "جيفيتينيب"
-      },
-      {
-       "en": "Docetaxel alone",
-       "ar": "دوسيتاكسيل وحده"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Platinum-etoposide plus atezolizumab or durvalumab is the standard first line in extensive disease; pemetrexed belongs to non-squamous NSCLC and EGFR inhibitors are not indicated in SCLC.",
       "ar": "بلاتين-إيتوبوسيد مع أتيزوليزوماب أو دورفالوماب هو المعيار الأول في المنتشر؛ والبيميتريكسيد لـNSCLC غير الحرشفي ومثبطات EGFR غير مستطبة في SCLC."
@@ -11339,19 +11339,19 @@
        "ar": "ACTH خارج الرحم"
       },
       {
+       "en": "Addison disease",
+       "ar": "داء أديسون"
+      },
+      {
        "en": "SIADH from ectopic ADH",
        "ar": "SIADH من ADH خارج الرحم"
       },
       {
        "en": "Hypercalcaemia",
        "ar": "فرط كالسيوم"
-      },
-      {
-       "en": "Addison disease",
-       "ar": "داء أديسون"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Ectopic ADH causes SIADH with dilutional hyponatraemia, low serum osmolality and inappropriately concentrated urine; ectopic ACTH causes Cushing syndrome with hypokalaemia.",
       "ar": "ADH خارج الرحم يسبب SIADH بنقص صوديوم تخفيفي وأسمولية مصل منخفضة وبول مركّز بشكل غير مناسب؛ وACTH خارج الرحم يسبب كوشينغ بنقص بوتاسيوم."
@@ -11364,12 +11364,12 @@
      },
      "options": [
       {
-       "en": "Lambert-Eaton myasthenic syndrome",
-       "ar": "متلازمة لامبرت-إيتون"
-      },
-      {
        "en": "Guillain-Barré syndrome",
        "ar": "متلازمة غيلان-باريه"
+      },
+      {
+       "en": "Lambert-Eaton myasthenic syndrome",
+       "ar": "متلازمة لامبرت-إيتون"
       },
       {
        "en": "Multiple sclerosis",
@@ -11380,7 +11380,7 @@
        "ar": "التهاب العضلات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Antibodies to voltage-gated calcium channels cause Lambert-Eaton syndrome with proximal weakness, hyporeflexia and autonomic features, strongly associated with SCLC; it improves with tumour treatment.",
       "ar": "أضداد قنوات الكالسيوم تسبب لامبرت-إيتون بضعف قريب ونقص منعكسات وملامح ذاتية، وترتبط بقوة بـSCLC وتتحسن بعلاج الورم."
@@ -11684,6 +11684,10 @@
      },
      "options": [
       {
+       "en": "20–40 years",
+       "ar": "20–40 سنة"
+      },
+      {
        "en": "1–2 years",
        "ar": "1–2 سنة"
       },
@@ -11692,15 +11696,11 @@
        "ar": "5–10 سنوات"
       },
       {
-       "en": "20–40 years",
-       "ar": "20–40 سنة"
-      },
-      {
        "en": "More than 70 years",
        "ar": "أكثر من 70 سنة"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Mesothelioma usually appears 20–40 years after first exposure; this long latency is why cases are still rising in countries that used asbestos decades ago.",
       "ar": "يظهر الورم المتوسّطي عادةً بعد 20–40 سنة من أول تعرّض؛ وطول الكمون هو سبب استمرار ارتفاع الحالات في بلدان استعملت الأسبست منذ عقود."
@@ -11713,20 +11713,20 @@
      },
      "options": [
       {
-       "en": "TTF-1 and napsin positive, calretinin negative",
-       "ar": "TTF-1 ونابسين موجبان وكالريتينين سالب"
+       "en": "CEA and GATA3 positive",
+       "ar": "CEA وGATA3 موجبة"
       },
       {
        "en": "Calretinin, WT1 and CK5/6 positive, TTF-1 and napsin negative",
        "ar": "كالريتينين وWT1 وCK5/6 موجبة وTTF-1 ونابسين سالبة"
       },
       {
-       "en": "CEA and GATA3 positive",
-       "ar": "CEA وGATA3 موجبة"
-      },
-      {
        "en": "CDX2 and CK20 positive",
        "ar": "CDX2 وCK20 موجبة"
+      },
+      {
+       "en": "TTF-1 and napsin positive, calretinin negative",
+       "ar": "TTF-1 ونابسين موجبان وكالريتينين سالب"
       }
      ],
      "answer": 1,
@@ -11742,10 +11742,6 @@
      },
      "options": [
       {
-       "en": "Carboplatin plus pemetrexed",
-       "ar": "كاربوبلاتين مع بيميتريكسيد"
-      },
-      {
        "en": "Carboplatin plus paclitaxel",
        "ar": "كاربوبلاتين مع باكليتاكسيل"
       },
@@ -11756,9 +11752,13 @@
       {
        "en": "Gemcitabine alone",
        "ar": "جيمسيتابين وحده"
+      },
+      {
+       "en": "Carboplatin plus pemetrexed",
+       "ar": "كاربوبلاتين مع بيميتريكسيد"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Platinum (cisplatin or carboplatin) with pemetrexed is the standard first-line for fit patients; adding immunotherapy or using checkpoint combinations is an option in selected patients at experienced centres.",
       "ar": "البلاتين (سيسبلاتين أو كاربوبلاتين) مع بيميتريكسيد هو الخط الأول المعياري للمؤهلين؛ وإضافة العلاج المناعي أو تركيبات نقاط التفتيش خيار لمرضى مختارين بمراكز ذات خبرة."
@@ -11771,6 +11771,10 @@
      },
      "options": [
       {
+       "en": "Systemic chemotherapy alone",
+       "ar": "كيماوي جهازي وحده"
+      },
+      {
        "en": "Repeated talc pleurodesis",
        "ar": "تلاصق التلك المتكرر"
       },
@@ -11779,15 +11783,11 @@
        "ar": "قسطرة جنبية نفقية دائمة"
       },
       {
-       "en": "Systemic chemotherapy alone",
-       "ar": "كيماوي جهازي وحده"
-      },
-      {
        "en": "Decortication in all cases",
        "ar": "إزالة القشرة في كل الحالات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "When the lung is trapped and cannot re-expand, pleurodesis fails; an indwelling tunnelled catheter provides reliable symptom relief and can be managed at home.",
       "ar": "عندما تكون الرئة محتبسة ولا تتوسع يفشل التلاصق؛ والقسطرة النفقية الدائمة تعطي راحة موثوقة ويمكن إدارتها في المنزل."
@@ -12120,12 +12120,12 @@
      },
      "options": [
       {
-       "en": "The paradoxical chest wall movement alone",
-       "ar": "الحركة المتناقضة لجدار الصدر وحدها"
-      },
-      {
        "en": "Underlying pulmonary contusion and atelectasis",
        "ar": "الكدمة الرئوية والانخماص تحته"
+      },
+      {
+       "en": "The paradoxical chest wall movement alone",
+       "ar": "الحركة المتناقضة لجدار الصدر وحدها"
       },
       {
        "en": "Pain alone",
@@ -12136,7 +12136,7 @@
        "ar": "فقر الدم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Pulmonary contusion with alveolar haemorrhage, oedema and atelectasis is the main driver; the paradox contributes but treating the lung injury and pain matters most.",
       "ar": "الكدمة الرئوية مع نزف ووذمة أسناخ وانخماص هي المحرك الرئيسي؛ والحركة المتناقضة تساهم لكن علاج إصابة الرئة والألم أهم."
@@ -12149,10 +12149,6 @@
      },
      "options": [
       {
-       "en": "Immediate surgical fixation of all ribs",
-       "ar": "تثبيت جراحي فوري لكل الأضلاع"
-      },
-      {
        "en": "Multimodal analgesia with chest physiotherapy and early mobilisation",
        "ar": "تسكين متعدد مع علاج طبيعي صدري وتعبئة مبكرة"
       },
@@ -12163,9 +12159,13 @@
       {
        "en": "Fluid loading to improve perfusion",
        "ar": "تحميل سوائل لتحسين التروية"
+      },
+      {
+       "en": "Immediate surgical fixation of all ribs",
+       "ar": "تثبيت جراحي فوري لكل الأضلاع"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Effective analgesia, chest physiotherapy, incentive spirometry and early mobilisation prevent pneumonia and respiratory failure; ventilation and surgery are reserved for those who fail or have specific indications.",
       "ar": "التسكين الفعال والعلاج الطبيعي الصدري والسبيرومتري التحفيزي والتعبئة المبكرة تمنع الالتهاب الرئوي والفشل التنفسي؛ والتهوية والجراحة تُحفظان لمن فشل أو لديه دواعٍ محددة."
@@ -12178,23 +12178,23 @@
      },
      "options": [
       {
-       "en": "A stable patient breathing comfortably on air",
-       "ar": "مريض مستقر يتنفس بارتياح على الهواء"
-      },
-      {
        "en": "A patient who cannot be weaned from ventilation with severe chest wall deformity",
        "ar": "مريض يتعذر فصله عن التهوية مع تشوه شديد في جدار الصدر"
+      },
+      {
+       "en": "Every patient with three rib fractures",
+       "ar": "كل مريض بثلاثة كسور أضلاع"
       },
       {
        "en": "A patient with a small pneumothorax only",
        "ar": "مريض بريح صدرية صغيرة فقط"
       },
       {
-       "en": "Every patient with three rib fractures",
-       "ar": "كل مريض بثلاثة كسور أضلاع"
+       "en": "A stable patient breathing comfortably on air",
+       "ar": "مريض مستقر يتنفس بارتياح على الهواء"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Surgical stabilization is considered for failure to wean, severe deformity, non-union or intractable pain; it is not routine and does not benefit stable patients managed medically.",
       "ar": "يُنظر في التثبيت الجراحي لفشل الفصل أو التشوه الشديد أو عدم الالتحام أو الألم المعنّد؛ وليس روتينياً ولا يفيد المرضى المستقرين المُدارين طبياً."
@@ -12498,23 +12498,23 @@
      },
      "options": [
       {
-       "en": "Blind finger sweep of the mouth",
-       "ar": "مسح الفم بالإصبع عشوائياً"
+       "en": "Lie him flat and start chest compressions",
+       "ar": "إرقاده وبدء ضغطات الصدر"
       },
       {
-       "en": "Up to 5 back blows then up to 5 abdominal thrusts",
-       "ar": "حتى 5 ضربات ظهر ثم حتى 5 ضغطات بطنية"
+       "en": "Blind finger sweep of the mouth",
+       "ar": "مسح الفم بالإصبع عشوائياً"
       },
       {
        "en": "Give water to swallow the object",
        "ar": "إعطاء ماء ليبلع الجسم"
       },
       {
-       "en": "Lie him flat and start chest compressions",
-       "ar": "إرقاده وبدء ضغطات الصدر"
+       "en": "Up to 5 back blows then up to 5 abdominal thrusts",
+       "ar": "حتى 5 ضربات ظهر ثم حتى 5 ضغطات بطنية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "For complete airway obstruction in a conscious adult, deliver back blows and abdominal thrusts alternately until the object is expelled or consciousness is lost, then start CPR; blind finger sweeps can push the object deeper.",
       "ar": "في الانسداد الكامل للطريق الهوائي عند بالغ واعٍ تُعطى ضربات الظهر والضغطات البطنية بالتناوب حتى خروج الجسم أو فقدان الوعي ثم يبدأ الإنعاش؛ والمسح بالإصبع قد يدفع الجسم أعمق."
@@ -12527,6 +12527,10 @@
      },
      "options": [
       {
+       "en": "Blind finger sweep",
+       "ar": "المسح بالإصبع"
+      },
+      {
        "en": "Abdominal thrusts",
        "ar": "الضغطات البطنية"
       },
@@ -12535,15 +12539,11 @@
        "ar": "ضربات الظهر ثم الضغطات الصدرية"
       },
       {
-       "en": "Blind finger sweep",
-       "ar": "المسح بالإصبع"
-      },
-      {
        "en": "Hold upside down by the ankles",
        "ar": "حمله مقلوباً من الكاحلين"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Infants receive 5 back slaps and then 5 chest thrusts; abdominal thrusts are avoided because of the risk of visceral injury in small children.",
       "ar": "الرضيع يتلقى 5 ضربات ظهر ثم 5 ضغطات صدرية؛ وتُتجنب الضغطات البطنية لخطر إصابة الأحشاء عند الأطفال الصغار."
@@ -12560,19 +12560,19 @@
        "ar": "القصبة الرئيسية اليسرى"
       },
       {
-       "en": "Right main bronchus",
-       "ar": "القصبة الرئيسية اليمنى"
-      },
-      {
        "en": "Oesophagus",
        "ar": "المريء"
       },
       {
        "en": "Pleural space",
        "ar": "الحيز الجنبي"
+      },
+      {
+       "en": "Right main bronchus",
+       "ar": "القصبة الرئيسية اليمنى"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The right main bronchus is wider, shorter and more vertical, so most aspirated objects lodge there; oesophageal impaction is a different clinical picture with dysphagia and drooling.",
       "ar": "القصبة الرئيسية اليمنى أوسع وأقصر وأكثر عمودية فتستقر بها معظم الأجسام؛ واستقرارها في المريء صورة سريرية مختلفة بعسر البلع وسيلان اللعاب."
@@ -12585,23 +12585,23 @@
      },
      "options": [
       {
-       "en": "Repeat chest radiograph in 6 months",
-       "ar": "إعادة صورة الصدر بعد 6 أشهر"
-      },
-      {
-       "en": "Bronchoscopy",
-       "ar": "التنظير القصبي"
-      },
-      {
        "en": "Sweat chloride test",
        "ar": "اختبار كلوريد العرق"
       },
       {
+       "en": "Repeat chest radiograph in 6 months",
+       "ar": "إعادة صورة الصدر بعد 6 أشهر"
+      },
+      {
        "en": "Echocardiography",
        "ar": "إيكو القلب"
+      },
+      {
+       "en": "Bronchoscopy",
+       "ar": "التنظير القصبي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Recurrent same-lobe infection suggests a retained foreign body or focal obstruction, and bronchoscopy is diagnostic and therapeutic; it also allows removal of granulation tissue.",
       "ar": "العدوى المتكررة في نفس الفص ترجّح جسماً محتبساً أو انسداداً بؤرياً، والتنظير القصبي تشخيصي وعلاجي؛ ويسمح أيضاً بإزالة النسيج الحبيبي."
@@ -12905,23 +12905,23 @@
      },
      "options": [
       {
-       "en": "Cherry-red lips",
-       "ar": "شفاه كرزية"
-      },
-      {
-       "en": "Hoarseness with soot in the oropharynx after an enclosed-space fire",
-       "ar": "بحة صوت مع سواد في البلعوم بعد حريق في مكان مغلق"
-      },
-      {
        "en": "Normal pulse oximetry",
        "ar": "مقياس إشباع طبيعي"
       },
       {
        "en": "Clear chest radiograph",
        "ar": "صورة صدر صافية"
+      },
+      {
+       "en": "Cherry-red lips",
+       "ar": "شفاه كرزية"
+      },
+      {
+       "en": "Hoarseness with soot in the oropharynx after an enclosed-space fire",
+       "ar": "بحة صوت مع سواد في البلعوم بعد حريق في مكان مغلق"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Hoarseness, stridor and soot in the airway after an enclosed fire indicate inhalation injury; cherry-red lips are late and unreliable, and normal oximetry and a clear radiograph do not exclude it.",
       "ar": "البحة والصرير والسواد في الطريق الهوائي بعد حريق مغلق تدل على إصابة الاستنشاق؛ والشفاه الكرزية متأخرة وغير موثوقة، والإشباع الطبيعي والصورة الصافية لا يستبعدانها."
@@ -12934,10 +12934,6 @@
      },
      "options": [
       {
-       "en": "Arterial carboxyhaemoglobin by co-oximetry",
-       "ar": "كربوكسي هيموغلوبين الشرياني بالقياس المتعدد"
-      },
-      {
        "en": "Sputum culture",
        "ar": "مزرعة البلغم"
       },
@@ -12946,11 +12942,15 @@
        "ar": "ذروة الجريان"
       },
       {
+       "en": "Arterial carboxyhaemoglobin by co-oximetry",
+       "ar": "كربوكسي هيموغلوبين الشرياني بالقياس المتعدد"
+      },
+      {
        "en": "Chest CT",
        "ar": "التصوير المقطعي للصدر"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Pulse oximetry cannot distinguish carboxyhaemoglobin from oxyhaemoglobin; co-oximetry is needed and may show a level above 10–25% explaining the confusion.",
       "ar": "مقياس الإشباع لا يميز كربوكسي هيموغلوبين من أوكسي هيموغلوبين؛ ويلزم القياس المتعدد وقد يُظهر مستوى فوق 10–25% يفسر التخليط."
@@ -12963,23 +12963,23 @@
      },
      "options": [
       {
-       "en": "A patient with a clear voice and no stridor",
-       "ar": "مريض بصوت واضح وبلا صرير"
-      },
-      {
-       "en": "A patient with hoarseness, drooling and oropharyngeal oedema",
-       "ar": "مريض ببحة وسيلان لعاب ووذمة في البلعوم"
+       "en": "A patient with a normal chest radiograph",
+       "ar": "مريض بصورة صدر طبيعية"
       },
       {
        "en": "A patient with normal carboxyhaemoglobin",
        "ar": "مريض بكربوكسي هيموغلوبين طبيعي"
       },
       {
-       "en": "A patient with a normal chest radiograph",
-       "ar": "مريض بصورة صدر طبيعية"
+       "en": "A patient with a clear voice and no stridor",
+       "ar": "مريض بصوت واضح وبلا صرير"
+      },
+      {
+       "en": "A patient with hoarseness, drooling and oropharyngeal oedema",
+       "ar": "مريض ببحة وسيلان لعاب ووذمة في البلعوم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Hoarseness, drooling, stridor and oropharyngeal burns or oedema predict rapid airway obstruction, and intubation must precede the oedema rather than wait for deterioration.",
       "ar": "البحة وسيلان اللعاب والصرير وحروق أو وذمة البلعوم تتنبأ بانسداد سريع للطريق الهوائي، والتنبيب يجب أن يسبق الوذمة لا ينتظر التدهور."
@@ -12996,19 +12996,19 @@
        "ar": "أسيتيلسيستئين"
       },
       {
-       "en": "Hydroxocobalamin",
-       "ar": "هيدروكسوكوبالامين"
+       "en": "Flumazenil",
+       "ar": "فلومازينيل"
       },
       {
        "en": "Naloxone",
        "ar": "نالوكسون"
       },
       {
-       "en": "Flumazenil",
-       "ar": "فلومازينيل"
+       "en": "Hydroxocobalamin",
+       "ar": "هيدروكسوكوبالامين"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Hydroxocobalamin binds cyanide to form cyanocobalamin and is given for severe lactic acidosis with soot and altered consciousness in enclosed-space fires; sodium thiosulfate is an alternative.",
       "ar": "هيدروكسوكوبالامين يرتبط بالسيانيد مكوناً سيانوكوبالامين ويُعطى للحماض اللاكتيكي الشديد مع سواد واضطراب وعي في الحرائق المغلقة؛ وثيوكبريتات الصوديوم بديل."
@@ -13312,12 +13312,12 @@
      },
      "options": [
       {
-       "en": "Headache",
-       "ar": "صداع"
-      },
-      {
        "en": "Nausea",
        "ar": "غثيان"
+      },
+      {
+       "en": "Headache",
+       "ar": "صداع"
       },
       {
        "en": "Ataxia and altered consciousness",
@@ -13341,20 +13341,20 @@
      },
      "options": [
       {
-       "en": "Diuretics and nitrates",
-       "ar": "مدرّات ونترات"
+       "en": "Beta-blockers",
+       "ar": "حاصرات بيتا"
       },
       {
        "en": "Descent and oxygen, with nifedipine if descent is delayed",
        "ar": "النزول والأكسجين مع نيفيديبين إن تأخر النزول"
       },
       {
-       "en": "Beta-blockers",
-       "ar": "حاصرات بيتا"
-      },
-      {
        "en": "Antibiotics alone",
        "ar": "مضادات حيوية وحده"
+      },
+      {
+       "en": "Diuretics and nitrates",
+       "ar": "مدرّات ونترات"
       }
      ],
      "answer": 1,
@@ -13370,12 +13370,12 @@
      },
      "options": [
       {
-       "en": "Acetazolamide",
-       "ar": "أسيتازولاميد"
-      },
-      {
        "en": "Dexamethasone",
        "ar": "ديكساميثازون"
+      },
+      {
+       "en": "Acetazolamide",
+       "ar": "أسيتازولاميد"
       },
       {
        "en": "Nifedipine",
@@ -13386,7 +13386,7 @@
        "ar": "فوروسيميد"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Acetazolamide, a carbonic anhydrase inhibitor, induces a metabolic acidosis that increases ventilation and speeds acclimatisation; dexamethasone is for HACE and nifedipine for HAPE.",
       "ar": "أسيتازولاميد مثبط الأنهيدراز الكربونية يحدث حماضاً أيضياً يزيد التهوية ويسرّع التأقلم؛ وديكساميثازون لـHACE ونيفيديبين لـHAPE."
@@ -13407,12 +13407,12 @@
        "ar": "لا يزيد على 300–500 م يومياً مع يوم راحة كل 3–4 أيام"
       },
       {
-       "en": "1000 m per day without rest",
-       "ar": "1000 م يومياً بلا راحة"
-      },
-      {
        "en": "Any rate with acetazolamide",
        "ar": "أي معدل مع أسيتازولاميد"
+      },
+      {
+       "en": "1000 m per day without rest",
+       "ar": "1000 م يومياً بلا راحة"
       }
      ],
      "answer": 1,
@@ -13719,23 +13719,23 @@
      },
      "options": [
       {
-       "en": "Dalton's law",
-       "ar": "قانون دالتون"
-      },
-      {
-       "en": "Boyle's law",
-       "ar": "قانون بويل"
-      },
-      {
        "en": "Henry's law",
        "ar": "قانون هنري"
       },
       {
        "en": "Charles's law",
        "ar": "قانون شارل"
+      },
+      {
+       "en": "Boyle's law",
+       "ar": "قانون بويل"
+      },
+      {
+       "en": "Dalton's law",
+       "ar": "قانون دالتون"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Boyle's law states that gas volume increases as pressure falls, so expanding alveolar gas during a rapid ascent can rupture alveoli and cause pneumothorax, pneumomediastinum or gas embolism; Henry's law explains bubbles from dissolved nitrogen.",
       "ar": "قانون بويل: حجم الغاز يزيد بانخفاض الضغط، فتمدد غاز الأسناخ أثناء الصعود السريع يمزقها ويسبب ريحاً صدرية أو منصفية أو انصماماً غازياً؛ وقانون هنري يفسر فقاعات النيتروجين المذاب."
@@ -13756,12 +13756,12 @@
        "ar": "انصمام غازي شرياني؛ أكسجين 100% وإعادة ضغط عاجلة"
       },
       {
-       "en": "Middle ear barotrauma; decongestants",
-       "ar": "رضح الأذن الوسطى؛ مزيلات احتقان"
-      },
-      {
        "en": "Alcohol intoxication; observation",
        "ar": "تسمم كحولي؛ مراقبة"
+      },
+      {
+       "en": "Middle ear barotrauma; decongestants",
+       "ar": "رضح الأذن الوسطى؛ مزيلات احتقان"
       }
      ],
      "answer": 1,
@@ -13777,23 +13777,23 @@
      },
      "options": [
       {
-       "en": "Patent foramen ovale",
-       "ar": "الثقبة البيضية المفتوحة"
+       "en": "High haemoglobin",
+       "ar": "ارتفاع الهيموغلوبين"
       },
       {
        "en": "Ankle sprain",
        "ar": "التواء الكاحل"
       },
       {
-       "en": "High haemoglobin",
-       "ar": "ارتفاع الهيموغلوبين"
+       "en": "Patent foramen ovale",
+       "ar": "الثقبة البيضية المفتوحة"
       },
       {
        "en": "Wearing a wetsuit",
        "ar": "لبس بدلة الغوص"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A right-to-left shunt such as a patent foramen ovale lets venous nitrogen bubbles bypass the lungs and reach the brain and spinal cord, raising the risk of neurological decompression illness.",
       "ar": "التحويلة يمين-يسار كالثقبة البيضية المفتوحة تسمح لفقاعات النيتروجين الوريدية بتجاوز الرئتين والوصول للدماغ والنخاع فترفع خطر داء انحلال الضغط العصبي."
@@ -13810,19 +13810,19 @@
        "ar": "إعادة ضغط عاجلة"
       },
       {
+       "en": "Myringotomy in all cases",
+       "ar": "بضع طبلة في كل الحالات"
+      },
+      {
        "en": "Analgesia and decongestants, no diving until the ear recovers, otology review if persistent",
        "ar": "مسكنات ومزيلات احتقان ولا غوص حتى تعود الأذن مع تقييم أذن إن استمر"
       },
       {
        "en": "Oral antibiotics for 7 days",
        "ar": "مضادات حيوية فموية 7 أيام"
-      },
-      {
-       "en": "Myringotomy in all cases",
-       "ar": "بضع طبلة في كل الحالات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Isolated middle ear barotrauma does not need recompression; treat symptomatically, avoid diving until the tympanic membrane and hearing recover, and refer persistent or severe cases to otology.",
       "ar": "رضح الأذن الوسطى المعزول لا يحتاج إعادة ضغط؛ يُعالج عرضياً ويُمنع الغوص حتى تعود الطبلة والسمع ويُحوّل المستمر أو الشديد للأذن."
@@ -14126,23 +14126,23 @@
      },
      "options": [
       {
-       "en": "Respiratory syncytial virus",
-       "ar": "فيروس الجهاز التنفسي المخلوي"
+       "en": "Streptococcus pneumoniae",
+       "ar": "المكورات الرئوية"
       },
       {
        "en": "Influenza A",
        "ar": "الإنفلونزا A"
       },
       {
-       "en": "Streptococcus pneumoniae",
-       "ar": "المكورات الرئوية"
+       "en": "Respiratory syncytial virus",
+       "ar": "فيروس الجهاز التنفسي المخلوي"
       },
       {
        "en": "Mycoplasma pneumoniae",
        "ar": "المفطورة الرئوية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "RSV causes the majority of acute bronchiolitis in infants, with rhinovirus, parainfluenza, human metapneumovirus and influenza accounting for the rest.",
       "ar": "RSV يسبب أغلب حالات التهاب القصيبات الحاد عند الرضع، والفيروسات الأنفية والمجارية والالتهابية البشرية والإنفلونزا تشكل الباقي."
@@ -14159,19 +14159,19 @@
        "ar": "سالبوتامول مرذذ وأموكسيسيلين فموي"
       },
       {
-       "en": "Supportive care with oxygen and hydration",
-       "ar": "رعاية داعمة بالأكسجين والإرواء"
+       "en": "Chest physiotherapy",
+       "ar": "علاج طبيعي صدري"
       },
       {
        "en": "Oral corticosteroids",
        "ar": "ستيرويدات فموية"
       },
       {
-       "en": "Chest physiotherapy",
-       "ar": "علاج طبيعي صدري"
+       "en": "Supportive care with oxygen and hydration",
+       "ar": "رعاية داعمة بالأكسجين والإرواء"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Oxygen and maintaining hydration are the mainstay; bronchodilators, steroids, antibiotics and chest physiotherapy are not routine in viral bronchiolitis.",
       "ar": "الأكسجين وجفاف الإرواء هما الأساس؛ والموسعات والستيرويدات والمضادات الحيوية والعلاج الطبيعي الصدري ليست روتينية في التهاب القصيبات الفيروسي."
@@ -14184,8 +14184,8 @@
      },
      "options": [
       {
-       "en": "A 9-month-old with clear chest and feeding well",
-       "ar": "رضيع 9 أشهر بصدر صافٍ ويرضع جيداً"
+       "en": "A 14-month-old with a cold and mild wheeze",
+       "ar": "طفل 14 شهراً بزكام وأزيز خفيف"
       },
       {
        "en": "A 6-week-old with apnoea and saturation 88%",
@@ -14196,8 +14196,8 @@
        "ar": "رضيع 10 أشهر بسعال وأكسجين طبيعي"
       },
       {
-       "en": "A 14-month-old with a cold and mild wheeze",
-       "ar": "طفل 14 شهراً بزكام وأزيز خفيف"
+       "en": "A 9-month-old with clear chest and feeding well",
+       "ar": "رضيع 9 أشهر بصدر صافٍ ويرضع جيداً"
       }
      ],
      "answer": 1,
@@ -14217,19 +14217,19 @@
        "ar": "روتينية لكل الرضع"
       },
       {
-       "en": "None unless bacterial infection is proven or strongly suspected",
-       "ar": "لا دور لها إلا عند عدوى جرثومية مؤكدة أو مشتبهة بقوة"
-      },
-      {
        "en": "Only in infants over 6 months",
        "ar": "فقط عند الرضع فوق 6 أشهر"
       },
       {
        "en": "Only if the chest radiograph is abnormal",
        "ar": "فقط إذا كانت صورة الصدر غير طبيعية"
+      },
+      {
+       "en": "None unless bacterial infection is proven or strongly suspected",
+       "ar": "لا دور لها إلا عند عدوى جرثومية مؤكدة أو مشتبهة بقوة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Bronchiolitis is viral and antibiotics do not help complications-free disease; give them for coexisting bacterial infection such as pneumonia or otitis media or for sepsis.",
       "ar": "التهاب القصيبات فيروسي والمضادات الحيوية لا تفيد المرض بلا مضاعفات؛ وتُعطى للعدوى الجرثومية المصاحبة كالالتهاب الرئوي أو التهاب الأذن أو الإنتان."
@@ -14543,23 +14543,23 @@
      },
      "options": [
       {
-       "en": "Oral dexamethasone with nebulised adrenaline",
-       "ar": "ديكساميثازون فموي مع أدرينالين مرذذ"
-      },
-      {
-       "en": "Oral antibiotics",
-       "ar": "مضادات حيوية فموية"
-      },
-      {
        "en": "Steam inhalation alone",
        "ar": "استنشاق البخار وحده"
       },
       {
+       "en": "Oral dexamethasone with nebulised adrenaline",
+       "ar": "ديكساميثازون فموي مع أدرينالين مرذذ"
+      },
+      {
        "en": "Nebulised salbutamol alone",
        "ar": "سالبوتامول مرذذ وحده"
+      },
+      {
+       "en": "Oral antibiotics",
+       "ar": "مضادات حيوية فموية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "A single dose of dexamethasone is given to all children with croup, and nebulised adrenaline is added for moderate or severe stridor at rest; observation for 3–4 hours is needed after adrenaline.",
       "ar": "تُعطى جرعة واحدة من ديكساميثازون لكل طفل بخانوق ويُضاف الأدرينالين المرذذ للصرير في الراحة المتوسط أو الشديد؛ ويلزم مراقبة 3–4 ساعات بعد الأدرينالين."
@@ -14576,19 +14576,19 @@
        "ar": "إبقاء الطفل هادئاً"
       },
       {
-       "en": "Examining the throat with a tongue depressor",
-       "ar": "فحص الحلق بمخفض اللسان"
-      },
-      {
        "en": "Calling anaesthesia and ENT",
        "ar": "استدعاء التخدير والأنف والأذن"
       },
       {
        "en": "Giving oxygen gently",
        "ar": "إعطاء الأكسجين بلطف"
+      },
+      {
+       "en": "Examining the throat with a tongue depressor",
+       "ar": "فحص الحلق بمخفض اللسان"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Throat examination with a tongue depressor or lying the child flat can precipitate complete obstruction in epiglottitis; the airway must be secured in theatre by an experienced team.",
       "ar": "فحص الحلق بمخفض اللسان أو إرقاد الطفل قد يحرّض انسداداً كاملاً في التهاب لسان المزمار؛ ويجب تأمين الطريق الهوائي في غرفة العمليات بفريق خبير."
@@ -14601,6 +14601,10 @@
      },
      "options": [
       {
+       "en": "Air-fluid level in the pleural space",
+       "ar": "مستوى سائل-هواء في الحيز الجنبي"
+      },
+      {
        "en": "Thumb sign on lateral neck radiograph",
        "ar": "علامة الإبهام في صورة الرقبة الجانبية"
       },
@@ -14611,13 +14615,9 @@
       {
        "en": "Widened mediastinum",
        "ar": "اتساع المنصف"
-      },
-      {
-       "en": "Air-fluid level in the pleural space",
-       "ar": "مستوى سائل-هواء في الحيز الجنبي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "The steeple sign is subglottic narrowing on an anteroposterior neck film in croup; the thumb sign is an enlarged epiglottis on a lateral film in epiglottitis.",
       "ar": "علامة البرج هي تضيّق تحت المزمار في صورة الرقبة الأمامية الخلفية في الخانوق؛ وعلامة الإبهام لسان مزمار متضخم في الصورة الجانبية لالتهاب لسان المزمار."
@@ -14630,8 +14630,8 @@
      },
      "options": [
       {
-       "en": "Because it causes lasting sedation",
-       "ar": "لأنه يسبب تهدئة طويلة"
+       "en": "Because it needs an empty stomach",
+       "ar": "لأنه يحتاج معدة فارغة"
       },
       {
        "en": "Because its effect wears off within about 2 hours and stridor can recur",
@@ -14642,8 +14642,8 @@
        "ar": "لأنه يسبب فرط بوتاسيوم ببطء"
       },
       {
-       "en": "Because it needs an empty stomach",
-       "ar": "لأنه يحتاج معدة فارغة"
+       "en": "Because it causes lasting sedation",
+       "ar": "لأنه يسبب تهدئة طويلة"
       }
      ],
      "answer": 1,
@@ -14950,23 +14950,23 @@
      },
      "options": [
       {
-       "en": "Only within 12 hours of onset",
-       "ar": "خلال 12 ساعة من البداية فقط"
-      },
-      {
-       "en": "Without delay, even if more than 48 hours have passed",
-       "ar": "بلا تأخير ولو مرت أكثر من 48 ساعة"
-      },
-      {
        "en": "Only after bacterial cultures are negative",
        "ar": "فقط بعد سلبية مزارع الجراثيم"
       },
       {
        "en": "Only if the PCR is negative",
        "ar": "فقط إذا كان الاختبار الجزيئي سالباً"
+      },
+      {
+       "en": "Only within 12 hours of onset",
+       "ar": "خلال 12 ساعة من البداية فقط"
+      },
+      {
+       "en": "Without delay, even if more than 48 hours have passed",
+       "ar": "بلا تأخير ولو مرت أكثر من 48 ساعة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "In hospitalised, severe, pregnant or immunocompromised patients antiviral treatment should start immediately without waiting for test results or the 48-hour window; the benefit declines with delay but persists in severe disease.",
       "ar": "في المرضى المُدخلين أو الشديدين أو الحوامل أو ناقصي المناعة يبدأ العلاج المضاد للفيروس فوراً دون انتظار النتائج أو نافذة 48 ساعة؛ والفائدة تقل بالتأخير لكنها تبقى في المرض الشديد."
@@ -14979,23 +14979,23 @@
      },
      "options": [
       {
-       "en": "Secondary bacterial pneumonia",
-       "ar": "التهاب رئوي جرثومي ثانوي"
+       "en": "Iron deficiency",
+       "ar": "نقص حديد"
       },
       {
-       "en": "Post-influenza cough only",
-       "ar": "سعال ما بعد الإنفلونزا فقط"
+       "en": "Secondary bacterial pneumonia",
+       "ar": "التهاب رئوي جرثومي ثانوي"
       },
       {
        "en": "Allergic rhinitis",
        "ar": "التهاب أنف تحسسي"
       },
       {
-       "en": "Iron deficiency",
-       "ar": "نقص حديد"
+       "en": "Post-influenza cough only",
+       "ar": "سعال ما بعد الإنفلونزا فقط"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "A second fever spike after a few days of improvement suggests secondary bacterial infection (pneumonia, otitis or sinusitis) from S. pneumoniae, S. aureus or H. influenzae; cultures and antibiotics are then indicated.",
       "ar": "ارتفاع الحرارة ثانية بعد أيام من التحسن يرجّح عدوى جرثومية ثانوية (التهاب رئوي أو أذن أو جيوب) بالمكورات الرئوية أو العنقودية أو المستدمية؛ فتلزم المزارع والمضادات الحيوية."
@@ -15008,23 +15008,23 @@
      },
      "options": [
       {
-       "en": "Paracetamol",
-       "ar": "باراسيتامول"
+       "en": "Aspirin",
+       "ar": "أسبرين"
       },
       {
        "en": "Ibuprofen",
        "ar": "إيبوبروفين"
       },
       {
-       "en": "Aspirin",
-       "ar": "أسبرين"
+       "en": "Paracetamol",
+       "ar": "باراسيتامول"
       },
       {
        "en": "Saline nasal drops",
        "ar": "قطرات أنفية ملحية"
       }
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": {
       "en": "Aspirin in children with influenza is associated with Reye syndrome (encephalopathy and fatty liver), so paracetamol or ibuprofen is used instead.",
       "ar": "الأسبرين عند الأطفال المصابين بالإنفلونزا يرتبط بمتلازمة راي (اعتلال دماغي وكبد دهني)، فيُستعمل الباراسيتامول أو الإيبوبروفين بدلاً منه."
@@ -15045,12 +15045,12 @@
        "ar": "بعد أسبوع"
       },
       {
-       "en": "Only if the rapid test is positive",
-       "ar": "فقط إذا كان الاختبار السريع موجباً"
-      },
-      {
        "en": "Only in the second week",
        "ar": "فقط في الأسبوع الثاني"
+      },
+      {
+       "en": "Only if the rapid test is positive",
+       "ar": "فقط إذا كان الاختبار السريع موجباً"
       }
      ],
      "answer": 0,
@@ -15357,23 +15357,23 @@
      },
      "options": [
       {
-       "en": "Alveolar rupture with air dissecting along bronchovascular sheaths (Macklin effect)",
-       "ar": "تمزق الأسناخ مع تسلل الهواء على طول أغلفة القصبات والأوعية (تأثير ماكلين)"
+       "en": "Tracheal transection",
+       "ar": "قطع الرغامى"
       },
       {
-       "en": "Oesophageal perforation",
-       "ar": "انثقاب المريء"
+       "en": "Alveolar rupture with air dissecting along bronchovascular sheaths (Macklin effect)",
+       "ar": "تمزق الأسناخ مع تسلل الهواء على طول أغلفة القصبات والأوعية (تأثير ماكلين)"
       },
       {
        "en": "Pleural fluid leaking into the mediastinum",
        "ar": "تسرب سائل الجنبة إلى المنصف"
       },
       {
-       "en": "Tracheal transection",
-       "ar": "قطع الرغامى"
+       "en": "Oesophageal perforation",
+       "ar": "انثقاب المريء"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "A sudden rise in intra-alveolar pressure ruptures alveoli and air tracks along the bronchovascular sheaths to the mediastinum (Macklin effect); oesophageal perforation and tracheal injury are secondary causes.",
       "ar": "الارتفاع المفاجئ في ضغط الأسناخ يمزقها ويتتبع الهواء أغلفة القصبات والأوعية حتى المنصف (تأثير ماكلين)؛ وانثقاب المريء وأذية الرغامى أسباب ثانوية."
@@ -15386,23 +15386,23 @@
      },
      "options": [
       {
-       "en": "Hamman sign (crunch synchronous with the heartbeat)",
-       "ar": "علامة هامان (فرقعة متزامنة مع نبض القلب)"
-      },
-      {
        "en": "Pleuritic friction rub",
        "ar": "خرخرة جنبية"
       },
       {
-       "en": "Duroziez murmur",
-       "ar": "لغط دوروزييه"
+       "en": "Hamman sign (crunch synchronous with the heartbeat)",
+       "ar": "علامة هامان (فرقعة متزامنة مع نبض القلب)"
       },
       {
        "en": "Traube sign",
        "ar": "علامة تراوب"
+      },
+      {
+       "en": "Duroziez murmur",
+       "ar": "لغط دوروزييه"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Hamman sign is a crunching or clicking sound synchronous with the heartbeat from air in the mediastinum and pericardium; friction rubs and vascular murmurs belong to other conditions.",
       "ar": "علامة هامان صوت فرقعة أو نقر متزامن مع نبض القلب من هواء المنصف والتامور؛ والخراخر الجنبية واللغط الوعائي لحالات أخرى."
@@ -15415,23 +15415,23 @@
      },
      "options": [
       {
-       "en": "Discharge with analgesia",
-       "ar": "الخروج بمسكنات"
-      },
-      {
-       "en": "Urgent surgical assessment for oesophageal perforation with resuscitation and antibiotics",
-       "ar": "تقييم جراحي عاجل لانثقاب المريء مع إنعاش ومضادات حيوية"
+       "en": "Oral contrast drink and observe at home",
+       "ar": "صبغة فموية ومراقبة في المنزل"
       },
       {
        "en": "Repeat chest radiograph in 1 week",
        "ar": "إعادة صورة الصدر بعد أسبوع"
       },
       {
-       "en": "Oral contrast drink and observe at home",
-       "ar": "صبغة فموية ومراقبة في المنزل"
+       "en": "Urgent surgical assessment for oesophageal perforation with resuscitation and antibiotics",
+       "ar": "تقييم جراحي عاجل لانثقاب المريء مع إنعاش ومضادات حيوية"
+      },
+      {
+       "en": "Discharge with analgesia",
+       "ar": "الخروج بمسكنات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Boerhaave syndrome is a surgical emergency with high mortality; resuscitation, nil by mouth, broad-spectrum antibiotics and urgent specialist repair, stenting or drainage are needed.",
       "ar": "متلازمة بورهاف طارئ جراحي عالي الوفيات؛ ويلزم الإنعاش والصيام والمضادات واسعة الطيف وإصلاح اختصاصي عاجل أو دعامة أو تصريف."
@@ -15452,12 +15452,12 @@
        "ar": "علامة الإبهام"
       },
       {
-       "en": "Steeple sign",
-       "ar": "علامة البرج"
-      },
-      {
        "en": "Double bubble sign",
        "ar": "علامة الفقاعتين"
+      },
+      {
+       "en": "Steeple sign",
+       "ar": "علامة البرج"
       }
      ],
      "answer": 0,
@@ -15764,23 +15764,23 @@
      },
      "options": [
       {
-       "en": "Crushing central pain radiating to the arm",
-       "ar": "ألم عاصر مركزي يمتد للذراع"
-      },
-      {
-       "en": "Sharp pain worse on inspiration and coughing",
-       "ar": "ألم حاد يسوء بالشهيق والسعال"
+       "en": "Pain reproduced by costochondral palpation",
+       "ar": "ألم يُستنسخ بجسّ الوصلة الضلعية الغضروفية"
       },
       {
        "en": "Burning retrosternal pain after meals",
        "ar": "حرقة خلف القص بعد الطعام"
       },
       {
-       "en": "Pain reproduced by costochondral palpation",
-       "ar": "ألم يُستنسخ بجسّ الوصلة الضلعية الغضروفية"
+       "en": "Sharp pain worse on inspiration and coughing",
+       "ar": "ألم حاد يسوء بالشهيق والسعال"
+      },
+      {
+       "en": "Crushing central pain radiating to the arm",
+       "ar": "ألم عاصر مركزي يمتد للذراع"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Pleuritic pain is sharp or stabbing and worsens with breathing, coughing and trunk movement; crushing pain suggests ischaemia, burning pain reflux, and palpation-reproduced pain costochondritis.",
       "ar": "الألم الجنبي حاد أو كطعنات ويسوء بالتنفس والسعال وحركة الجذع؛ والعاصر يرجّح نقص التروية والحرقة الارتجاع والألم بالجس التهاب الغضروف."
@@ -15793,16 +15793,16 @@
      },
      "options": [
       {
-       "en": "Pulmonary embolism",
-       "ar": "الانصمام الرئوي"
+       "en": "Viral pleurisy",
+       "ar": "التهاب الجنبة الفيروسي"
       },
       {
        "en": "Tuberculosis",
        "ar": "السل"
       },
       {
-       "en": "Viral pleurisy",
-       "ar": "التهاب الجنبة الفيروسي"
+       "en": "Pulmonary embolism",
+       "ar": "الانصمام الرئوي"
       },
       {
        "en": "Costochondritis",
@@ -15822,23 +15822,23 @@
      },
      "options": [
       {
-       "en": "Antibiotics for everyone",
-       "ar": "مضادات حيوية للجميع"
-      },
-      {
-       "en": "Non-steroidal anti-inflammatory drugs or paracetamol",
-       "ar": "مضادات الالتهاب غير الستيرويدية أو الباراسيتامول"
-      },
-      {
        "en": "Long-term corticosteroids",
        "ar": "ستيرويدات طويلة الأمد"
       },
       {
+       "en": "Antibiotics for everyone",
+       "ar": "مضادات حيوية للجميع"
+      },
+      {
        "en": "Chest drainage for everyone",
        "ar": "تصريف صدري للجميع"
+      },
+      {
+       "en": "Non-steroidal anti-inflammatory drugs or paracetamol",
+       "ar": "مضادات الالتهاب غير الستيرويدية أو الباراسيتامول"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Analgesia with an NSAID or paracetamol relieves pain and allows deep breathing; antibiotics, steroids and drainage depend on the underlying cause.",
       "ar": "التسكين بمضاد التهاب غير ستيرويدي أو باراسيتامول يخفف الألم ويسمح بالتنفس العميق؛ والمضادات الحيوية والستيرويدات والتصريف تعتمد على السبب."
@@ -15855,19 +15855,19 @@
        "ar": "بدء مضادات حيوية بلا أخذ عينة"
       },
       {
+       "en": "Reassure as viral pleurisy",
+       "ar": "التطمين كانه التهاب جنبة فيروسي"
+      },
+      {
        "en": "Pleural ultrasound and aspiration for fluid analysis",
        "ar": "سونار الجنبة وبزل لتحليل السائل"
       },
       {
        "en": "Discharge with analgesia",
        "ar": "الخروج بمسكنات"
-      },
-      {
-       "en": "Reassure as viral pleurisy",
-       "ar": "التطمين كانه التهاب جنبة فيروسي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A new effusion requires diagnostic aspiration: protein, LDH, glucose, pH, cell count, culture and cytology distinguish transudate, parapneumonic effusion, empyema, tuberculosis and malignancy.",
       "ar": "الانصباب الجديد يحتاج بزلاً تشخيصياً: البروتين وLDH والغلوكوز وpH والخلية والمزرعة والخلية الخلوية تميز النضّ والانصباب المجاور للالتهاب والدبيلة والسل والخباثة."
@@ -16175,16 +16175,16 @@
        "ar": "الرصف المجنون (عتامة زجاجية مع تثخن الحواجز)"
       },
       {
+       "en": "Unilateral pleural effusion",
+       "ar": "انصباب جنبي أحادي"
+      },
+      {
        "en": "Basal honeycombing",
        "ar": "تندّب قاعدي"
       },
       {
        "en": "Centrilobular nodules with tree-in-bud",
        "ar": "عقد حول مركزية مع شجرة في برعم"
-      },
-      {
-       "en": "Unilateral pleural effusion",
-       "ar": "انصباب جنبي أحادي"
       }
      ],
      "answer": 0,
@@ -16200,23 +16200,23 @@
      },
      "options": [
       {
-       "en": "Haemosiderin-laden macrophages",
-       "ar": "بلاعم محملة بالهيموسيدرين"
-      },
-      {
-       "en": "PAS-positive lipoproteinaceous material with foamy macrophages",
-       "ar": "مادة دهنية بروتينية موجبة لـPAS مع بلاعم رغوية"
+       "en": "Eosinophils above 25%",
+       "ar": "حمضات فوق 25%"
       },
       {
        "en": "CD4/CD8 ratio above 4",
        "ar": "نسبة CD4/CD8 فوق 4"
       },
       {
-       "en": "Eosinophils above 25%",
-       "ar": "حمضات فوق 25%"
+       "en": "Haemosiderin-laden macrophages",
+       "ar": "بلاعم محملة بالهيموسيدرين"
+      },
+      {
+       "en": "PAS-positive lipoproteinaceous material with foamy macrophages",
+       "ar": "مادة دهنية بروتينية موجبة لـPAS مع بلاعم رغوية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The lavage is milky and contains foamy macrophages and PAS-positive lipoproteinaceous material; haemosiderin suggests haemorrhage, a high CD4/CD8 suggests sarcoidosis and eosinophilia suggests eosinophilic pneumonia.",
       "ar": "الغسالة حليبية وتحتوي بلاعم رغوية ومادة دهنية بروتينية موجبة لـPAS؛ والهيموسيدرين يرجّح النزف وارتفاع CD4/CD8 الساركويد والحمضات الالتهاب الرئوي اليوزيني."
@@ -16229,23 +16229,23 @@
      },
      "options": [
       {
-       "en": "Whole-lung lavage",
-       "ar": "غسل الرئة الكامل"
+       "en": "Long-term antibiotics",
+       "ar": "مضادات حيوية طويلة الأمد"
       },
       {
        "en": "Systemic corticosteroids",
        "ar": "ستيرويدات جهازية"
       },
       {
-       "en": "Long-term antibiotics",
-       "ar": "مضادات حيوية طويلة الأمد"
-      },
-      {
        "en": "Diuretics",
        "ar": "مدرّات"
+      },
+      {
+       "en": "Whole-lung lavage",
+       "ar": "غسل الرئة الكامل"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Whole-lung lavage physically removes the accumulated lipoproteinaceous material and improves gas exchange; steroids are not effective and GM-CSF is an alternative or adjunct in selected cases.",
       "ar": "غسل الرئة الكامل يزيل المادة المتراكمة فيزيائياً ويحسّن تبادل الغازات؛ والستيرويدات غير فعالة وGM-CSF بديل أو مساعد لمرضى مختارين."
@@ -16258,23 +16258,23 @@
      },
      "options": [
       {
-       "en": "Superimposed Nocardia or mycobacterial infection",
-       "ar": "عدوى مضافة بالنوكارديا أو المتفطرات"
-      },
-      {
-       "en": "Progression of PAP alone",
-       "ar": "تقدم PAP وحده"
-      },
-      {
        "en": "Pulmonary embolism",
        "ar": "انصمام رئوي"
       },
       {
+       "en": "Superimposed Nocardia or mycobacterial infection",
+       "ar": "عدوى مضافة بالنوكارديا أو المتفطرات"
+      },
+      {
        "en": "Sarcoidosis",
        "ar": "ساركويد"
+      },
+      {
+       "en": "Progression of PAP alone",
+       "ar": "تقدم PAP وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Macrophage dysfunction in PAP predisposes to opportunistic infection, particularly Nocardia, mycobacteria and fungi; fever with cavitation needs culture and targeted antibiotics.",
       "ar": "خلل البلاعم في PAP يهيئ لعدوى انتهازية خاصة النوكارديا والمتفطرات والفطور؛ والحرارة مع التجويف تحتاج مزرعة ومضادات موجهة."

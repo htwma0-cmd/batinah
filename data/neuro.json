@@ -322,6 +322,10 @@
      },
      "options": [
       {
+       "en": "Start anticoagulation with warfarin",
+       "ar": "ابدأ مضاد التخثّر بالوارفارين"
+      },
+      {
        "en": "Give IV alteplase immediately regardless of perfusion",
        "ar": "أعطِ ألتيبلاز وريدياً فوراً بغض النظر عن التروية"
       },
@@ -330,15 +334,11 @@
        "ar": "قيّم انسداد الوعاء الكبير وعدم تناسب التروية لأجل استخراج الخثرة"
       },
       {
-       "en": "Start anticoagulation with warfarin",
-       "ar": "ابدأ مضاد التخثّر بالوارفارين"
-      },
-      {
        "en": "Discharge with aspirin alone",
        "ar": "خرّجه بأسبرين فقط"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Beyond 4.5 hours intravenous thrombolysis is not routine; CT angiography and perfusion imaging identify patients with large-vessel occlusion and salvageable penumbra who benefit from mechanical thrombectomy up to 6 hours (24 hours in selected cases).",
       "ar": "بعد 4.5 ساعات ليست إذابة الخثرة الوريدية روتينية؛ وتصوير الأوعية والتروية يحدّد مرضى انسداد الوعاء الكبير والمنطقة الهامشية القابلة للإنقاذ المستفيدين من استخراج الخثرة حتى 6 ساعات (24 في حالات مختارة)."
@@ -351,23 +351,23 @@
      },
      "options": [
       {
-       "en": "Hyperdense MCA sign",
-       "ar": "علامة الشريان الدماغي الأوسط الكثيف"
-      },
-      {
-       "en": "Ventricular enlargement",
-       "ar": "توسّع البطينات"
+       "en": "Diffuse cerebral atrophy",
+       "ar": "ضمور دماغي منتشر"
       },
       {
        "en": "Calcified choroid plexus",
        "ar": "تكلّس الضفيرة المشيمية"
       },
       {
-       "en": "Diffuse cerebral atrophy",
-       "ar": "ضمور دماغي منتشر"
+       "en": "Ventricular enlargement",
+       "ar": "توسّع البطينات"
+      },
+      {
+       "en": "Hyperdense MCA sign",
+       "ar": "علامة الشريان الدماغي الأوسط الكثيف"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Hyperdense MCA sign (thrombus in the M1 segment), loss of the insular ribbon and blurred grey-white differentiation are early signs; atrophy and calcification are chronic and unrelated.",
       "ar": "الشريان الأوسط الكثيف (خثرة في الجزء M1)، وفقد شريط الجزيرة، وضبابية تمييز الرمادي والأبيض علامات مبكرة؛ والضمور والتكلّس مزمنان وغير متعلقين."
@@ -384,19 +384,19 @@
        "ar": "خلال ساعتين من بداية الأعراض"
       },
       {
-       "en": "After 4–14 days depending on infarct size and haemorrhagic risk",
-       "ar": "بعد 4–14 يوماً حسب حجم الاحتشاء وخطر النزف"
-      },
-      {
        "en": "Never, because of bleeding risk",
        "ar": "أبداً بسبب خطر النزف"
+      },
+      {
+       "en": "After 4–14 days depending on infarct size and haemorrhagic risk",
+       "ar": "بعد 4–14 يوماً حسب حجم الاحتشاء وخطر النزف"
       },
       {
        "en": "Only after 6 months",
        "ar": "فقط بعد 6 أشهر"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Early anticoagulation increases haemorrhagic transformation; guidelines advise starting a DOAC 4–14 days after a cardioembolic stroke, the delay depending on infarct size and bleeding risk, with aspirin bridging sometimes used in between.",
       "ar": "التخثّر المبكر يزيد التحوّل النزفي؛ تنصح الأدلة ببدء مضاد التخثّر الفموي المباشر بعد 4–14 يوماً من الجلطة القلبية المنشأ، والفارق يعتمد على حجم الاحتشاء وخطر النزف، وقد يُستخدم الأسبرين جسراً بينهما."
@@ -409,23 +409,23 @@
      },
      "options": [
       {
-       "en": "Lower to below 185/110 mmHg with IV labetalol or nicardipine before lysis",
-       "ar": "اخفضه إلى أقل من 185/110 بمضاد لابيتالول أو نيكارديبين وريدي قبل الإذابة"
-      },
-      {
        "en": "Give no antihypertensive and proceed if below 220/120",
        "ar": "لا تعطِ خافض ضغط وابدأ إن كان أقل من 220/120"
       },
       {
-       "en": "Lower to below 120/80 immediately",
-       "ar": "اخفضه إلى أقل من 120/80 فوراً"
-      },
-      {
        "en": "Give sublingual nifedipine and wait 2 hours",
        "ar": "أعطِ نيفيديبين تحت اللسان وانتظر ساعتين"
+      },
+      {
+       "en": "Lower to below 185/110 mmHg with IV labetalol or nicardipine before lysis",
+       "ar": "اخفضه إلى أقل من 185/110 بمضاد لابيتالول أو نيكارديبين وريدي قبل الإذابة"
+      },
+      {
+       "en": "Lower to below 120/80 immediately",
+       "ar": "اخفضه إلى أقل من 120/80 فوراً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "For IV thrombolysis the pressure must be below 185/110 mmHg before treatment and kept below 180/105 for 24 hours; rapid aggressive lowering is harmful because it reduces penumbral perfusion.",
       "ar": "لإذابة الخثرة يجب أن يكون الضغط أقل من 185/110 قبل العلاج ويبقى تحت 180/105 لمدة 24 ساعة؛ والخفض السريع العنيف ضار لأنه يقلّل تروية المنطقة الهامشية."
@@ -752,8 +752,8 @@
      },
      "options": [
       {
-       "en": "Carotid imaging and brain imaging within 24 hours",
-       "ar": "تصوير السباتي والدماغ خلال 24 ساعة"
+       "en": "No tests if symptoms are gone",
+       "ar": "لا فحوصات إذا زالت الأعراض"
       },
       {
        "en": "Routine outpatient MRI in 6 weeks",
@@ -764,11 +764,11 @@
        "ar": "رسم دماغي فقط"
       },
       {
-       "en": "No tests if symptoms are gone",
-       "ar": "لا فحوصات إذا زالت الأعراض"
+       "en": "Carotid imaging and brain imaging within 24 hours",
+       "ar": "تصوير السباتي والدماغ خلال 24 ساعة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Anterior circulation TIA with motor or speech symptoms carries the highest early stroke risk; NICE/AHA recommend same-day or within-24-hour brain and carotid imaging to detect operable stenosis and start prevention.",
       "ar": "نوبة الدورة الأمامية مع ضعف أو اضطراب كلام تحمل أعلى خطر جلطة مبكرة؛ ويوصي NICE/AHA بتصوير الدماغ والسباتي في اليوم نفسه أو خلال 24 ساعة لكشف التضيّق القابل للجراحة وبدء الوقاية."
@@ -781,23 +781,23 @@
      },
      "options": [
       {
-       "en": "Dual antiplatelet therapy for 21 days then single antiplatelet",
-       "ar": "مضادّا صفيحات لمدة 21 يوماً ثم مضاد صفيحات واحد"
-      },
-      {
        "en": "Warfarin lifelong",
        "ar": "وارفارين مدى الحياة"
       },
       {
-       "en": "No antiplatelet therapy",
-       "ar": "بلا مضاد صفيحات"
-      },
-      {
        "en": "Thrombolysis",
        "ar": "إذابة خثرة"
+      },
+      {
+       "en": "Dual antiplatelet therapy for 21 days then single antiplatelet",
+       "ar": "مضادّا صفيحات لمدة 21 يوماً ثم مضاد صفيحات واحد"
+      },
+      {
+       "en": "No antiplatelet therapy",
+       "ar": "بلا مضاد صفيحات"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "In high-risk TIA (ABCD2 at least 4), the POINT and CHANCE trials support short-term dual antiplatelet therapy (aspirin plus clopidogrel) for 21 days followed by single antiplatelet, with less bleeding than longer dual therapy.",
       "ar": "في النوبة عالية الخطورة (ABCD2 4 فأكثر)، تدعم تجربتا POINT وCHANCE مضادّي الصفيحات قصيري الأمد (أسبرين مع كلوبيدوغرل) 21 يوماً ثم واحداً، مع نزف أقل من العلاج المزدوج الأطول."
@@ -814,19 +814,19 @@
        "ar": "عجز مفاجئ بأقصى شدّة عند البداية"
       },
       {
+       "en": "Amaurosis fugax",
+       "ar": "عمى عابر أحادي"
+      },
+      {
        "en": "Gradual spread of positive visual symptoms over 20 minutes followed by headache",
        "ar": "انتشار تدريجي لأعراض بصرية إيجابية خلال 20 دقيقة ثم صداع"
       },
       {
        "en": "Unilateral weakness lasting 15 minutes",
        "ar": "ضعف شقي يدوم 15 دقيقة"
-      },
-      {
-       "en": "Amaurosis fugax",
-       "ar": "عمى عابر أحادي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Migraine aura evolves slowly (5–20 minutes) with positive phenomena and is often followed by headache, while TIA is sudden and maximal at onset with negative symptoms.",
       "ar": "تتطوّر هالة الصداع ببطء (5–20 دقيقة) بظواهر إيجابية ويتبعها صداع غالباً، بينما النوبة الإقفارية مفاجئة بأقصى شدّتها عند البداية وبأعراض سلبية."
@@ -839,23 +839,23 @@
      },
      "options": [
       {
-       "en": "Carotid endarterectomy ideally within 2 weeks plus medical therapy",
-       "ar": "استئصال باطنة السباتي خلال أسبوعين مثاليّاً مع العلاج الدوائي"
-      },
-      {
-       "en": "Carotid endarterectomy after 1 year",
-       "ar": "استئصال بعد سنة"
-      },
-      {
        "en": "Aspirin only",
        "ar": "أسبرين فقط"
       },
       {
        "en": "Carotid ligation",
        "ar": "ربط السباتي"
+      },
+      {
+       "en": "Carotid endarterectomy after 1 year",
+       "ar": "استئصال بعد سنة"
+      },
+      {
+       "en": "Carotid endarterectomy ideally within 2 weeks plus medical therapy",
+       "ar": "استئصال باطنة السباتي خلال أسبوعين مثاليّاً مع العلاج الدوائي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Symptomatic 50–99% stenosis benefits from endarterectomy, with greatest benefit and lowest recurrence when performed early, ideally within 14 days of the index event, alongside optimal medical therapy.",
       "ar": "التضيّق العرَضي 50–99% يستفيد من الاستئصال، والفائدة أعلى والتكرار أقل عند إجرائه مبكراً خلال 14 يوماً من الحدث، مع العلاج الدوائي الأمثل."
@@ -1186,16 +1186,16 @@
        "ar": "اخفض الضغط الانقباضي إلى نحو 140 (130–150) بحذر"
       },
       {
-       "en": "Lower to 100 mmHg rapidly",
-       "ar": "اخفضه إلى 100 بسرعة"
-      },
-      {
        "en": "Leave uncontrolled",
        "ar": "اتركه بلا ضبط"
       },
       {
        "en": "Raise blood pressure to improve perfusion",
        "ar": "ارفع الضغط لتحسين التروية"
+      },
+      {
+       "en": "Lower to 100 mmHg rapidly",
+       "ar": "اخفضه إلى 100 بسرعة"
       }
      ],
      "answer": 0,
@@ -1211,23 +1211,23 @@
      },
      "options": [
       {
-       "en": "Cerebellar haematoma larger than 3 cm with brainstem compression",
-       "ar": "ورم دموي مخيخي أكبر من 3 سم مع ضغط جذع الدماغ"
-      },
-      {
-       "en": "Small basal ganglia haemorrhage 5 mL",
-       "ar": "نزف صغير في العقد القاعدية 5 مل"
+       "en": "Mild white matter hyperintensities",
+       "ar": "فرط إشارات بيضاء خفيفة"
       },
       {
        "en": "Old lacunar infarcts",
        "ar": "احتشاءات جوبية قديمة"
       },
       {
-       "en": "Mild white matter hyperintensities",
-       "ar": "فرط إشارات بيضاء خفيفة"
+       "en": "Cerebellar haematoma larger than 3 cm with brainstem compression",
+       "ar": "ورم دموي مخيخي أكبر من 3 سم مع ضغط جذع الدماغ"
+      },
+      {
+       "en": "Small basal ganglia haemorrhage 5 mL",
+       "ar": "نزف صغير في العقد القاعدية 5 مل"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Cerebellar haemorrhage larger than 3 cm, or with brainstem compression or hydrocephalus, requires urgent surgical evacuation because of the high risk of fatal herniation.",
       "ar": "النزف المخيخي فوق 3 سم أو مع ضغط جذع الدماغ أو استسقاء يستدعي إجلاءً جراحياً عاجلاً لخطر الانفتاق القاتل."
@@ -1240,6 +1240,10 @@
      },
      "options": [
       {
+       "en": "Protamine sulfate",
+       "ar": "كبريتات البروتامين"
+      },
+      {
        "en": "Vitamin K 10 mg IV plus prothrombin complex concentrate",
        "ar": "فيتامين K وريدياً 10 ملغ مع مركّز البروثرومبين"
       },
@@ -1248,15 +1252,11 @@
        "ar": "بلازما طازجة مجمّدة فقط"
       },
       {
-       "en": "Protamine sulfate",
-       "ar": "كبريتات البروتامين"
-      },
-      {
        "en": "Platelet transfusion",
        "ar": "نقل صفيحات"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Vitamin K plus prothrombin complex concentrate reverses warfarin coagulopathy fastest and is guideline-recommended; FFP is slower, protamine reverses heparin, and platelets do not correct warfarin.",
       "ar": "فيتامين K مع مركّز البروثرومبين يعكس اعتلال التخثّر بالوارفارين بأسرع وقت وهو الموصى به؛ والبلازما أبطأ، والبروتامين يعكس الهيبارين، والصفيحات لا تصحّح الوارفارين."
@@ -1269,23 +1269,23 @@
      },
      "options": [
       {
-       "en": "Multiple strictly lobar cortical and subcortical microbleeds with superficial siderosis",
-       "ar": "نزوف دقيقة قشرية وتحت قشرية فصّية متعدّدة مع تصبّغ دموي سطحي"
+       "en": "Cortical wedge-shaped infarcts",
+       "ar": "احتشاءات قشرية إسفينية"
       },
       {
        "en": "A single basal ganglia microbleed",
        "ar": "نزف دقيق واحد في العقد القاعدية"
       },
       {
-       "en": "Cortical wedge-shaped infarcts",
-       "ar": "احتشاءات قشرية إسفينية"
+       "en": "Multiple strictly lobar cortical and subcortical microbleeds with superficial siderosis",
+       "ar": "نزوف دقيقة قشرية وتحت قشرية فصّية متعدّدة مع تصبّغ دموي سطحي"
       },
       {
        "en": "Symmetrical thalamic calcification",
        "ar": "تكلّس مهادي متماثل"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Strictly lobar microbleeds with superficial siderosis meet the Boston criteria for probable cerebral amyloid angiopathy; deep haemorrhage or deep microbleeds point to hypertensive arteriopathy.",
       "ar": "النزوف الدقيقة الفصّية الصرفة مع التصبّغ الدموي السطحي تحقق معايير بوسطن للاعتلال الأميلوئيدي المحتمل؛ أما النزف العميق أو النزوف الدقيقة العميقة فتشير إلى اعتلال الشرايين بارتفاع الضغط."
@@ -1641,23 +1641,23 @@
      },
      "options": [
       {
-       "en": "Nimodipine 60 mg every 4 hours for 21 days",
-       "ar": "نيموديبين 60 ملغ كل 4 ساعات لمدة 21 يوماً"
-      },
-      {
-       "en": "Aspirin",
-       "ar": "أسبرين"
-      },
-      {
        "en": "Heparin infusion",
        "ar": "تسريب هيبارين"
       },
       {
+       "en": "Nimodipine 60 mg every 4 hours for 21 days",
+       "ar": "نيموديبين 60 ملغ كل 4 ساعات لمدة 21 يوماً"
+      },
+      {
        "en": "Mannitol daily",
        "ar": "مانيتول يومياً"
+      },
+      {
+       "en": "Aspirin",
+       "ar": "أسبرين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Oral nimodipine 60 mg every 4 hours for 21 days is the only proven pharmacological treatment to improve neurological outcome after aneurysmal SAH, probably by mechanisms beyond vasodilatation.",
       "ar": "نيموديبين الفموي 60 ملغ كل 4 ساعات لمدة 21 يوماً هو العلاج الدوائي الوحيد المُثبت لتحسين النتيجة العصبية بعد النزف الأم دمي، ربما بآليات تتجاوز توسيع الأوعية."
@@ -1670,23 +1670,23 @@
      },
      "options": [
       {
-       "en": "To prevent rebleeding, which is most likely in the first 24 hours",
-       "ar": "لمنع إعادة النزف، وهي الأكثر احتمالاً في أول 24 ساعة"
+       "en": "To avoid lumbar puncture",
+       "ar": "لتجنّب البزل القطني"
       },
       {
        "en": "To cure hypertension",
        "ar": "لعلاج ارتفاع الضغط نهائياً"
       },
       {
-       "en": "To avoid lumbar puncture",
-       "ar": "لتجنّب البزل القطني"
+       "en": "To prevent rebleeding, which is most likely in the first 24 hours",
+       "ar": "لمنع إعادة النزف، وهي الأكثر احتمالاً في أول 24 ساعة"
       },
       {
        "en": "To reduce hospital cost",
        "ar": "لتقليل تكلفة المستشفى"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Rebleeding carries up to 50% mortality and occurs most often within the first day; early coiling or clipping after diagnosis reduces this risk.",
       "ar": "إعادة النزف وفاتها تصل إلى 50% وتحدث أكثر في اليوم الأول؛ واللفّ أو الحجز المبكر بعد التشخيص يقلّل هذا الخطر."
@@ -1703,16 +1703,16 @@
        "ar": "هدر الملح الدماغي"
       },
       {
-       "en": "SIADH",
-       "ar": "SIADH"
-      },
-      {
        "en": "Diabetes insipidus",
        "ar": "البوالة التفهة"
       },
       {
        "en": "Hyperaldosteronism",
        "ar": "فرط الألدوستيرون"
+      },
+      {
+       "en": "SIADH",
+       "ar": "SIADH"
       }
      ],
      "answer": 0,
@@ -2042,10 +2042,6 @@
      },
      "options": [
       {
-       "en": "Ethosuximide",
-       "ar": "إيثوسكسيميد"
-      },
-      {
        "en": "Carbamazepine",
        "ar": "كاربامازيبين"
       },
@@ -2056,9 +2052,13 @@
       {
        "en": "Gabapentin",
        "ar": "غابابنتين"
+      },
+      {
+       "en": "Ethosuximide",
+       "ar": "إيثوسكسيميد"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Ethosuximide is the drug of choice for typical absence epilepsy and has fewer cognitive side effects than valproate; carbamazepine and phenytoin may worsen absence seizures.",
       "ar": "الإيثوسكسيميد دواء الاختيار لصرع الغياب النمطي وأقل أثراً إدراكياً من الفالبروات؛ والكاربامازيبين والفينيتوين قد يزيدان نوبات الغياب."
@@ -2071,23 +2071,23 @@
      },
      "options": [
       {
-       "en": "Valproate",
-       "ar": "فالبروات"
-      },
-      {
-       "en": "Lamotrigine",
-       "ar": "لاموتريجين"
-      },
-      {
        "en": "Levetiracetam",
        "ar": "ليفيتيراسيتام"
       },
       {
        "en": "None, all are equally safe",
        "ar": "لا شيء، كلها آمنة بالتساوي"
+      },
+      {
+       "en": "Valproate",
+       "ar": "فالبروات"
+      },
+      {
+       "en": "Lamotrigine",
+       "ar": "لاموتريجين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Valproate carries the highest risk of neural tube defects and neurodevelopmental problems in the offspring and is avoided in women of childbearing age when alternatives exist; lamotrigine and levetiracetam are preferred.",
       "ar": "يحمل الفالبروات أعلى خطر لعيوب الأنبوب العصبي واضطراب النطق عند الأجنة ويُتجنّب عند النساء في سن الإنجاب عند وجود بدائل؛ ويُفضّل اللاموتريجين والليفيتيراسيتام."
@@ -2100,6 +2100,10 @@
      },
      "options": [
       {
+       "en": "No follow-up needed",
+       "ar": "لا حاجة لمتابعة"
+      },
+      {
        "en": "Counselling, safety advice and observation; start drugs if a second seizure occurs",
        "ar": "توجيه ونصائح سلامة ومراقبة؛ وبدء الأدوية إن حدث اختلاج ثانٍ"
       },
@@ -2110,13 +2114,9 @@
       {
        "en": "Immediate epilepsy surgery",
        "ar": "جراحة صرع فورية"
-      },
-      {
-       "en": "No follow-up needed",
-       "ar": "لا حاجة لمتابعة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "After a single unprovoked seizure with normal investigations the recurrence risk is lower (about 40%), so treatment is not always needed; discuss driving, sleep and safety, and start therapy if seizures recur.",
       "ar": "بعد اختلاج واحد غير محرّض بفحوص طبيعية يكون خطر التكرار أقل (نحو 40%)، لذا العلاج ليس دائماً ضرورياً؛ ناقش القيادة والنوم والسلامة وابدأ العلاج عند التكرار."
@@ -2133,16 +2133,16 @@
        "ar": "أعطِ ميدازولام خدّياً أو لورازيبام وريدياً واستدعِ المساعدة"
       },
       {
-       "en": "Insert an object in the mouth",
-       "ar": "أدخل جسماً في الفم"
-      },
-      {
        "en": "Restrain the limbs firmly",
        "ar": "قيّد الأطراف بقوة"
       },
       {
        "en": "Wait until 15 minutes then call an ambulance",
        "ar": "انتظر 15 دقيقة ثم اتصل بالإسعاف"
+      },
+      {
+       "en": "Insert an object in the mouth",
+       "ar": "أدخل جسماً في الفم"
       }
      ],
      "answer": 0,
@@ -2472,23 +2472,23 @@
      },
      "options": [
       {
-       "en": "IV lorazepam 4 mg (or 0.1 mg/kg)",
-       "ar": "لورازيبام وريدي 4 ملغ (أو 0.1 ملغ/كغ)"
-      },
-      {
-       "en": "IV phenytoin 20 mg/kg",
-       "ar": "فينيتوين وريدي 20 ملغ/كغ"
-      },
-      {
        "en": "Oral carbamazepine",
        "ar": "كاربامازيبين فموي"
       },
       {
        "en": "Propofol infusion",
        "ar": "تسريب بروبوفول"
+      },
+      {
+       "en": "IV phenytoin 20 mg/kg",
+       "ar": "فينيتوين وريدي 20 ملغ/كغ"
+      },
+      {
+       "en": "IV lorazepam 4 mg (or 0.1 mg/kg)",
+       "ar": "لورازيبام وريدي 4 ملغ (أو 0.1 ملغ/كغ)"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Within 5–20 minutes of convulsive status the first-line treatment is a benzodiazepine (IV lorazepam up to 4 mg, or IM/buccal midazolam if no access), followed by a second-line anticonvulsant if it continues.",
       "ar": "في 5–20 دقيقة من الحالة الاختلاجية العلاج الأول بنزوديازيبين (لورازيبام وريدي حتى 4 ملغ، أو ميدازولام عضلي/خدّي عند غياب الوريد)، ثم مضاد اختلاج ثانٍ إن استمر."
@@ -2501,23 +2501,23 @@
      },
      "options": [
       {
-       "en": "Levetiracetam 60 mg/kg",
-       "ar": "ليفيتيراسيتام 60 ملغ/كغ"
-      },
-      {
-       "en": "Sodium valproate 40 mg/kg",
-       "ar": "فالبروات الصوديوم 40 ملغ/كغ"
-      },
-      {
        "en": "Phenytoin 20 mg/kg",
        "ar": "فينيتوين 20 ملغ/كغ"
       },
       {
        "en": "Oral gabapentin",
        "ar": "غابابنتين فموي"
+      },
+      {
+       "en": "Levetiracetam 60 mg/kg",
+       "ar": "ليفيتيراسيتام 60 ملغ/كغ"
+      },
+      {
+       "en": "Sodium valproate 40 mg/kg",
+       "ar": "فالبروات الصوديوم 40 ملغ/كغ"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "ESETT and guideline recommendations support IV levetiracetam, valproate or phenytoin (or lacosamide) as second-line therapy; oral gabapentin has no role in acute status.",
       "ar": "تدعم تجربة ESETT والتوصيات الليفيتيراسيتام أو الفالبروات أو الفينيتوين (أو اللاكوساميد) وريدياً كخط ثانٍ؛ والغابابنتين الفموي لا دور له في الحالة الحادة."
@@ -2530,8 +2530,8 @@
      },
      "options": [
       {
-       "en": "Urgent EEG and treat as non-convulsive status",
-       "ar": "EEG عاجل والعلاج كحالة غير اختلاجية"
+       "en": "Repeat CT only in 24 hours",
+       "ar": "أعد المقطعي بعد 24 ساعة فقط"
       },
       {
        "en": "Discharge as postictal",
@@ -2542,11 +2542,11 @@
        "ar": "أعطِ فينوباربيتال أكثر وتجاهل EEG"
       },
       {
-       "en": "Repeat CT only in 24 hours",
-       "ar": "أعد المقطعي بعد 24 ساعة فقط"
+       "en": "Urgent EEG and treat as non-convulsive status",
+       "ar": "EEG عاجل والعلاج كحالة غير اختلاجية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Persistent unresponsiveness or subtle movements after convulsions suggest non-convulsive status; urgent EEG is required and treatment with benzodiazepine or second-line drugs should continue until the EEG is clear.",
       "ar": "استمرار عدم الاستجابة أو حركات خفيفة بعد الاختلاج يوحي بحالة غير اختلاجية؛ ويلزم EEG عاجل مع استمرار العلاج ببنزوديازيبين أو خط ثانٍ حتى نظافة الرسم."
@@ -2559,10 +2559,6 @@
      },
      "options": [
       {
-       "en": "Capillary glucose",
-       "ar": "السكر الشعري"
-      },
-      {
        "en": "Serum amylase",
        "ar": "أميليز المصل"
       },
@@ -2573,9 +2569,13 @@
       {
        "en": "Vitamin D",
        "ar": "فيتامين د"
+      },
+      {
+       "en": "Capillary glucose",
+       "ar": "السكر الشعري"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Hypoglycaemia is a rapidly reversible cause of status and seizures; capillary glucose is checked at triage and dextrose given if low before or alongside anticonvulsants.",
       "ar": "نقص السكر سبب سريع القابلية للتصحيح للاختلاج والحالة الصرعية؛ يُفحص السكر الشعري عند الفرز ويُعطى الدكستروز إن كان منخفضاً قبل أو مع مضادات الاختلاج."
@@ -2902,23 +2902,23 @@
      },
      "options": [
       {
-       "en": "Sumatriptan 50–100 mg at attack onset",
-       "ar": "سوماتريبتان 50–100 ملغ عند بداية النوبة"
+       "en": "Propranolol as acute treatment",
+       "ar": "بروبرانولول للهجوم"
       },
       {
-       "en": "Oral morphine",
-       "ar": "مورفين فموي"
+       "en": "Sumatriptan 50–100 mg at attack onset",
+       "ar": "سوماتريبتان 50–100 ملغ عند بداية النوبة"
       },
       {
        "en": "Erythromycin",
        "ar": "إريثروميسين"
       },
       {
-       "en": "Propranolol as acute treatment",
-       "ar": "بروبرانولول للهجوم"
+       "en": "Oral morphine",
+       "ar": "مورفين فموي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Triptans are specific acute migraine drugs, effective when taken early; opioids are avoided (no proven efficacy in migraine and cause medication-overuse headache), and propranolol is preventive, not acute.",
       "ar": "التريبتانات أدوية نوعية للنوبة الحادة وتعمل عند أخذها مبكراً؛ والأفيونيات تُتجنّب (لا فعالية مثبتة في الصداع النصفي وتسبّب صداع الإفراط)، والبروبرانولول وقائي لا هجومي."
@@ -2931,6 +2931,10 @@
      },
      "options": [
       {
+       "en": "Tension headache",
+       "ar": "صداع توتر"
+      },
+      {
        "en": "Hemiplegic migraine (diagnosis of exclusion)",
        "ar": "صداع نصفي شقي (تشخيص بالاستبعاد)"
       },
@@ -2939,15 +2943,11 @@
        "ar": "صداع عنقودي"
       },
       {
-       "en": "Tension headache",
-       "ar": "صداع توتر"
-      },
-      {
        "en": "Sinus headache",
        "ar": "صداع جيوب"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Motor weakness in aura defines hemiplegic migraine, which requires neuroimaging and exclusion of TIA, stroke and structural lesion; focal deficit outside aura needs imaging.",
       "ar": "الضعف الحركي في الهالة يعرّف الصداع النصفي الشقي، الذي يحتاج تصويراً واستبعاد النوبة الإقفارية والجلطة والآفة البنيوية؛ والعيب البؤري خارج الهالة يستوجب التصوير."
@@ -2960,23 +2960,23 @@
      },
      "options": [
       {
-       "en": "Topiramate",
-       "ar": "توبيراميت"
-      },
-      {
-       "en": "Propranolol",
-       "ar": "بروبرانولول"
-      },
-      {
        "en": "Amitriptyline",
        "ar": "أميتريبتيلين"
       },
       {
        "en": "Candesartan",
        "ar": "كانديسارتان"
+      },
+      {
+       "en": "Propranolol",
+       "ar": "بروبرانولول"
+      },
+      {
+       "en": "Topiramate",
+       "ar": "توبيراميت"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Topiramate is teratogenic (oral clefts, low birth weight) and also causes kidney stones and glaucoma; stop before conception and choose propranolol or amitriptyline instead.",
       "ar": "التوبيراميت مشوّه للأجنة (شقوق فموية ونقص وزن الولادة) ويسبّب حصوات وزرق؛ أوقفه قبل الحمل واختر بروبرانولول أو أميتريبتيلين بدلاً منه."
@@ -2993,16 +2993,16 @@
        "ar": "سحب المسكّن المُفرط وبدء العلاج الوقائي"
       },
       {
+       "en": "No change needed",
+       "ar": "لا حاجة لتغيير"
+      },
+      {
        "en": "Increase the analgesic dose",
        "ar": "زيادة جرعة المسكّن"
       },
       {
        "en": "Add regular opioids",
        "ar": "إضافة أفيونيات منتظمة"
-      },
-      {
-       "en": "No change needed",
-       "ar": "لا حاجة لتغيير"
       }
      ],
      "answer": 0,
@@ -3332,23 +3332,23 @@
      },
      "options": [
       {
-       "en": "Bilateral pressing pain not aggravated by routine activity",
-       "ar": "ألم ضاغط ثنائي الجانب لا يزيد بالنشاط الروتيني"
-      },
-      {
-       "en": "Associated vomiting",
-       "ar": "قيء مصاحب"
+       "en": "Pulsating unilateral pain",
+       "ar": "ألم نابض أحادي الجانب"
       },
       {
        "en": "Visual aura",
        "ar": "هالة بصرية"
       },
       {
-       "en": "Pulsating unilateral pain",
-       "ar": "ألم نابض أحادي الجانب"
+       "en": "Bilateral pressing pain not aggravated by routine activity",
+       "ar": "ألم ضاغط ثنائي الجانب لا يزيد بالنشاط الروتيني"
+      },
+      {
+       "en": "Associated vomiting",
+       "ar": "قيء مصاحب"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Tension headache is bilateral, pressing, non-pulsating and not worsened by walking, without vomiting; migraine is unilateral, pulsating, worse with activity and often with nausea or aura.",
       "ar": "صداع التوتر ثنائي ضاغط غير نابض ولا يزيد بالمشي وبلا قيء؛ والصداع النصفي أحادي نابض يزيد بالنشاط وغالباً مع غثيان أو هالة."
@@ -3361,6 +3361,10 @@
      },
      "options": [
       {
+       "en": "Carbamazepine",
+       "ar": "كاربامازيبين"
+      },
+      {
        "en": "Amitriptyline at night",
        "ar": "أميتريبتيلين ليلاً"
       },
@@ -3369,15 +3373,11 @@
        "ar": "سوماتريبتان يومياً"
       },
       {
-       "en": "Carbamazepine",
-       "ar": "كاربامازيبين"
-      },
-      {
        "en": "Oral morphine",
        "ar": "مورفين فموي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Amitriptyline (10–50 mg at night) has the best evidence in chronic tension-type headache; triptans are for acute migraine, and opioids are not indicated for primary headache prevention.",
       "ar": "الأميتريبتيلين (10–50 ملغ ليلاً) أفضل دليل في صداع التوتر المزمن؛ والتريبتانات للصداع النصفي الحاد، والأفيونيات غير مستطبّة في الوقاية من الصداع الأولي."
@@ -3394,16 +3394,16 @@
        "ar": "أكثر من 15 يوماً شهرياً"
       },
       {
+       "en": "More than 30 days a year",
+       "ar": "أكثر من 30 يوماً سنوياً"
+      },
+      {
        "en": "More than 2 days a month",
        "ar": "أكثر من يومين شهرياً"
       },
       {
        "en": "Any single dose",
        "ar": "أي جرعة واحدة"
-      },
-      {
-       "en": "More than 30 days a year",
-       "ar": "أكثر من 30 يوماً سنوياً"
       }
      ],
      "answer": 0,
@@ -3419,23 +3419,23 @@
      },
      "options": [
       {
-       "en": "Urgent ESR/CRP and start glucocorticoids for suspected giant cell arteritis",
-       "ar": "ESR/CRP عاجل وبدء الستيرويدات لالتهاب الشريان الصدغي المشتبه"
+       "en": "Start sumatriptan",
+       "ar": "ابدأ سوماتريبتان"
       },
       {
        "en": "Reassure and start amitriptyline",
        "ar": "طمأنة وبدء أميتريبتيلين"
       },
       {
-       "en": "Start sumatriptan",
-       "ar": "ابدأ سوماتريبتان"
-      },
-      {
        "en": "Reassure and review in 3 months",
        "ar": "طمأنة ومراجعة بعد 3 أشهر"
+      },
+      {
+       "en": "Urgent ESR/CRP and start glucocorticoids for suspected giant cell arteritis",
+       "ar": "ESR/CRP عاجل وبدء الستيرويدات لالتهاب الشريان الصدغي المشتبه"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "New headache after age 50 with scalp tenderness and jaw claudication suggests giant cell arteritis; raise ESR/CRP urgently and start steroids immediately to prevent visual loss, with temporal artery ultrasound or biopsy.",
       "ar": "صداع جديد بعد 50 مع ألم فروة ومضغ متقطع يوحي بالتهاب الشريان الصدغي؛ افحص ESR/CRP عاجلاً وابدأ الستيرويدات فوراً لمنع فقد البصر، مع دوبلر أو خزعة الشريان الصدغي."
@@ -3762,23 +3762,23 @@
      },
      "options": [
       {
-       "en": "High-flow oxygen 100% at 12–15 L/min and subcutaneous sumatriptan",
-       "ar": "أكسجين 100% 12–15 لتر/دقيقة مع سوماتريبتان تحت الجلد"
-      },
-      {
-       "en": "Oral paracetamol",
-       "ar": "باراسيتامول فموي"
-      },
-      {
        "en": "Oral ibuprofen",
        "ar": "إيبوبروفين فموي"
       },
       {
+       "en": "High-flow oxygen 100% at 12–15 L/min and subcutaneous sumatriptan",
+       "ar": "أكسجين 100% 12–15 لتر/دقيقة مع سوماتريبتان تحت الجلد"
+      },
+      {
        "en": "Rest in a dark room",
        "ar": "الراحة في غرفة مظلمة"
+      },
+      {
+       "en": "Oral paracetamol",
+       "ar": "باراسيتامول فموي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Cluster attacks peak within minutes, so oral analgesics are too slow; high-flow 100% oxygen and subcutaneous sumatriptan are first-line acute treatments.",
       "ar": "نوبات العنقود تبلغ ذروتها خلال دقائق فالمسكّنات الفموية بطيئة جداً؛ والأكسجين 100% عالي التدفق وسوماتريبتان تحت الجلد علاجا الهجوم الأوليان."
@@ -3795,16 +3795,16 @@
        "ar": "فيراباميل"
       },
       {
-       "en": "Amitriptyline",
-       "ar": "أميتريبتيلين"
-      },
-      {
        "en": "Propranolol",
        "ar": "بروبرانولول"
       },
       {
        "en": "Topiramate",
        "ar": "توبيراميت"
+      },
+      {
+       "en": "Amitriptyline",
+       "ar": "أميتريبتيلين"
       }
      ],
      "answer": 0,
@@ -3820,23 +3820,23 @@
      },
      "options": [
       {
-       "en": "Shorter attacks (2–30 minutes) that respond completely to indomethacin",
-       "ar": "نوبات أقصر (2–30 دقيقة) تستجيب كلياً للإندوميثاسين"
-      },
-      {
-       "en": "Nocturnal attacks",
-       "ar": "نوبات ليلية"
+       "en": "Alcohol trigger",
+       "ar": "تحريض بالكحول"
       },
       {
        "en": "Unilateral tearing",
        "ar": "دمع أحادي"
       },
       {
-       "en": "Alcohol trigger",
-       "ar": "تحريض بالكحول"
+       "en": "Shorter attacks (2–30 minutes) that respond completely to indomethacin",
+       "ar": "نوبات أقصر (2–30 دقيقة) تستجيب كلياً للإندوميثاسين"
+      },
+      {
+       "en": "Nocturnal attacks",
+       "ar": "نوبات ليلية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Paroxysmal hemicrania has shorter, more frequent attacks and is absolutely responsive to indomethacin, while cluster headache is longer (15–180 min) and does not respond to indomethacin.",
       "ar": "الصداع الشقي الانتيابي نوباته أقصر وأكثر تكراراً ويستجيب كلياً للإندوميثاسين، بينما العنقودي أطول (15–180 دقيقة) ولا يستجيب للإندوميثاسين."
@@ -4192,23 +4192,23 @@
      },
      "options": [
       {
-       "en": "Oligoclonal bands",
-       "ar": "أشرطة قليلة الخلايا"
-      },
-      {
        "en": "Raised protein only",
        "ar": "ارتفاع البروتين فقط"
       },
       {
-       "en": "Normal glucose",
-       "ar": "سكر طبيعي"
+       "en": "Oligoclonal bands",
+       "ar": "أشرطة قليلة الخلايا"
       },
       {
        "en": "Low chloride",
        "ar": "كلور منخفض"
+      },
+      {
+       "en": "Normal glucose",
+       "ar": "سكر طبيعي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "CSF-specific oligoclonal bands (not matched in serum) indicate intrathecal antibody synthesis and can replace the requirement for a second attack or a new enhancing lesion.",
       "ar": "أشرطة قليلة الخلايا النوعية في السائل (غير موجودة في المصل) تدل على تصنيع أجسام مضادة داخل النخاع ويمكن أن تحلّ محل اشتراط انتكاسة ثانية أو آفة معزّزة جديدة."
@@ -4225,16 +4225,16 @@
        "ar": "ميثيل بردنيزولون وريدي 1 غ يومياً 3–5 أيام"
       },
       {
-       "en": "Oral antibiotics",
-       "ar": "مضادات حيوية فموية"
+       "en": "Observation only",
+       "ar": "إمكانية الملاحظة فقط"
       },
       {
        "en": "Interferon beta alone",
        "ar": "إنترفيرون بيتا وحده"
       },
       {
-       "en": "Observation only",
-       "ar": "إمكانية الملاحظة فقط"
+       "en": "Oral antibiotics",
+       "ar": "مضادات حيوية فموية"
       }
      ],
      "answer": 0,
@@ -4250,23 +4250,23 @@
      },
      "options": [
       {
-       "en": "JC virus antibody",
-       "ar": "أجسام مضادة لفيروس JC"
+       "en": "Anti-TPO",
+       "ar": "Anti-TPO"
       },
       {
        "en": "Anti-CCP",
        "ar": "Anti-CCP"
       },
       {
-       "en": "Anti-TPO",
-       "ar": "Anti-TPO"
-      },
-      {
        "en": "ASO titre",
        "ar": "عيار ASO"
+      },
+      {
+       "en": "JC virus antibody",
+       "ar": "أجسام مضادة لفيروس JC"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Natalizumab blocks VLA-4 and carries a risk of progressive multifocal leukoencephalopathy (PML) from JC virus reactivation; JC virus antibody status stratifies risk and guides monitoring.",
       "ar": "ناتاليزوماب يحجب VLA-4 ويحمل خطر اعتلال الدماغ الأبيض المتعدد التدريجي (PML) من تنشيط فيروس JC؛ وحالة الأجسام المضادة تصنّف الخطر وتوجّه المراقبة."
@@ -4279,23 +4279,23 @@
      },
      "options": [
       {
-       "en": "Stop the drug and perform cholestyramine washout due to teratogenicity",
-       "ar": "أوقف الدواء وأجرِ غسل الكوليسترامين لسمّيته للأجنة"
-      },
-      {
-       "en": "Continue teriflunomide throughout pregnancy",
-       "ar": "استمر في التيريفلونومايد طوال الحمل"
+       "en": "Switch to methotrexate",
+       "ar": "حوّل إلى ميثوتريكسات"
       },
       {
        "en": "Increase the dose",
        "ar": "زد الجرعة"
       },
       {
-       "en": "Switch to methotrexate",
-       "ar": "حوّل إلى ميثوتريكسات"
+       "en": "Stop the drug and perform cholestyramine washout due to teratogenicity",
+       "ar": "أوقف الدواء وأجرِ غسل الكوليسترامين لسمّيته للأجنة"
+      },
+      {
+       "en": "Continue teriflunomide throughout pregnancy",
+       "ar": "استمر في التيريفلونومايد طوال الحمل"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Teriflunomide is teratogenic and has a long half-life; stop it and accelerate elimination with cholestyramine (oractivated charcoal), confirm undetectable plasma levels before conception; glatiramer acetate or interferon are safer pregnancy options.",
       "ar": "تيريفلونومايد مسبّب للتشوّهات وله عمر نصفي طويل؛ أوقفه وسرّع إخراجه بالكوليسترامين (أو الفحم المنشّط) وتأكد من غيابه في البلازما قبل الحمل؛ والغلاتيرامير أو الإنترفيرون خياران أكثر أماناً في الحمل."
@@ -4622,23 +4622,23 @@
      },
      "options": [
       {
-       "en": "Bradykinesia plus rest tremor or rigidity",
-       "ar": "بطء الحركة مع رجفان راحة أو تصلّب"
-      },
-      {
        "en": "Tremor alone",
        "ar": "رجفان وحده"
       },
       {
-       "en": "Rigidity alone",
-       "ar": "تصلّب وحده"
+       "en": "Bradykinesia plus rest tremor or rigidity",
+       "ar": "بطء الحركة مع رجفان راحة أو تصلّب"
       },
       {
        "en": "Postural instability alone",
        "ar": "عدم استقرار الوضع وحده"
+      },
+      {
+       "en": "Rigidity alone",
+       "ar": "تصلّب وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "MDS criteria require bradykinesia plus at least one of rest tremor or rigidity (postural instability is not part of the core definition and occurs later).",
       "ar": "تشترط معايير MDS بطء الحركة مع رجفان راحة أو تصلّب (وعدم استقرار الوضع ليس جزءاً من التعريف الأساسي ويظهر متأخراً)."
@@ -4655,16 +4655,16 @@
        "ar": "قلّل الأدوية الدوبامينية وأضف كيتيابين عند الحاجة"
       },
       {
+       "en": "Stop all drugs abruptly",
+       "ar": "أوقف كل الأدوية فجأة"
+      },
+      {
        "en": "Add haloperidol",
        "ar": "أضف هالوبيريدول"
       },
       {
        "en": "Increase levodopa dose",
        "ar": "زد جرعة الليفودوبا"
-      },
-      {
-       "en": "Stop all drugs abruptly",
-       "ar": "أوقف كل الأدوية فجأة"
       }
      ],
      "answer": 0,
@@ -4684,16 +4684,16 @@
        "ar": "سقوط مبكر متكرر وشلل نظرة رأسي"
       },
       {
-       "en": "Unilateral rest tremor",
-       "ar": "رجفان راحة أحادي"
-      },
-      {
        "en": "Good response to levodopa",
        "ar": "استجابة جيدة للليفودوبا"
       },
       {
        "en": "Constipation",
        "ar": "إمساك"
+      },
+      {
+       "en": "Unilateral rest tremor",
+       "ar": "رجفان راحة أحادي"
       }
      ],
      "answer": 0,
@@ -4709,23 +4709,23 @@
      },
      "options": [
       {
-       "en": "Dopamine agonists (pramipexole, ropinirole)",
-       "ar": "ناهضات الدوبامين (براميبيكسول، روبينيرول)"
-      },
-      {
-       "en": "Levodopa",
-       "ar": "ليفودوبا"
-      },
-      {
        "en": "Amantadine",
        "ar": "أمانتادين"
       },
       {
+       "en": "Dopamine agonists (pramipexole, ropinirole)",
+       "ar": "ناهضات الدوبامين (براميبيكسول، روبينيرول)"
+      },
+      {
        "en": "Trihexyphenidyl",
        "ar": "تريهيكسيفينيديل"
+      },
+      {
+       "en": "Levodopa",
+       "ar": "ليفودوبا"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Dopamine agonists cause impulse control disorders (gambling, hypersexuality, shopping), excessive sleepiness and hallucinations, particularly in older patients and those with cognitive impairment; levodopa is preferred.",
       "ar": "ناهضات الدوبامين تسبّب اضطراب ضبط الاندفاع (مقامرة، فرط جنسي، شراء)، ونعاساً مفرطاً وهلوسات، خصوصاً عند المسنّين وذوي الضعف الإدراكي؛ والليفودوبا مفضّل."
@@ -5052,23 +5052,23 @@
      },
      "options": [
       {
-       "en": "Alzheimer disease",
-       "ar": "مرض ألزهايمر"
+       "en": "Frontotemporal dementia",
+       "ar": "الخرف الجبهي الصدغي"
       },
       {
        "en": "Vascular dementia",
        "ar": "الخرف الوعائي"
       },
       {
-       "en": "Lewy body dementia",
-       "ar": "خرف أجسام ليوي"
+       "en": "Alzheimer disease",
+       "ar": "مرض ألزهايمر"
       },
       {
-       "en": "Frontotemporal dementia",
-       "ar": "الخرف الجبهي الصدغي"
+       "en": "Lewy body dementia",
+       "ar": "خرف أجسام ليوي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Alzheimer disease accounts for 60–70% of dementia cases; vascular dementia is second and frequent mixed pathology occurs.",
       "ar": "مرض ألزهايمر يمثّل 60–70% من حالات الخرف؛ والخرف الوعائي ثانٍ وتشيع الأمراض المختلطة."
@@ -5081,23 +5081,23 @@
      },
      "options": [
       {
-       "en": "Donepezil",
-       "ar": "دونيبيزيل"
-      },
-      {
        "en": "Risperidone",
        "ar": "ريسبيريدون"
       },
       {
-       "en": "Diazepam",
-       "ar": "ديازيبام"
-      },
-      {
        "en": "Trihexyphenidyl",
        "ar": "تريهيكسيفينيديل"
+      },
+      {
+       "en": "Donepezil",
+       "ar": "دونيبيزيل"
+      },
+      {
+       "en": "Diazepam",
+       "ar": "ديازيبام"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Donepezil (cholinesterase inhibitor) provides modest cognition and function benefit in mild-moderate Alzheimer; antipsychotics are only for dangerous agitation, and anticholinergics worsen cognition.",
       "ar": "الدونيبيزيل (مثبط كولينستراز) يعطي فائدة إدراكية ووظيفية متواضعة في ألزهايمر الخفيف-المتوسط؛ ومضادات الذهان للإثارة الخطرة فقط، ومضادات الكولين تسيء الإدراك."
@@ -5110,6 +5110,10 @@
      },
      "options": [
       {
+       "en": "Depression",
+       "ar": "اكتئاب"
+      },
+      {
        "en": "Delirium",
        "ar": "الهذيان"
       },
@@ -5118,15 +5122,11 @@
        "ar": "تقدّم طبيعي للخرف"
       },
       {
-       "en": "Depression",
-       "ar": "اكتئاب"
-      },
-      {
        "en": "Stroke",
        "ar": "جلطة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Acute onset with fluctuating attention in a patient with dementia after a new drug or infection is delirium, a medical emergency requiring search for the precipitant; it is reversible and should not be attributed to dementia progression.",
       "ar": "البداية الحادة مع تقلّب الانتباه عند مريض خرف بعد دواء جديد أو عدوى هي هذيان، وهي طارئة طبية تستدعي البحث عن السبب؛ وهي قابلة للعكس ولا تُنسب لتقدّم الخرف."
@@ -5143,16 +5143,16 @@
        "ar": "تقلّب الإدراك وهلوسات بصرية وباركنسونية"
       },
       {
-       "en": "Stepwise decline with focal deficits",
-       "ar": "تراجع متدرّج مع عيوب بؤرية"
-      },
-      {
        "en": "Early personality change",
        "ar": "تغيّر شخصية مبكر"
       },
       {
        "en": "Urinary incontinence with magnetic gait",
        "ar": "سلس بولي مع مشية مغناطيسية"
+      },
+      {
+       "en": "Stepwise decline with focal deficits",
+       "ar": "تراجع متدرّج مع عيوب بؤرية"
       }
      ],
      "answer": 0,
@@ -5482,23 +5482,23 @@
      },
      "options": [
       {
-       "en": "Anti-acetylcholine receptor (AChR) antibody",
-       "ar": "الجسم المضاد لمستقبل الأسيتيل كولين (AChR)"
-      },
-      {
        "en": "Anti-VGCC antibody",
        "ar": "الجسم المضاد لقنوات الكالسيوم VGCC"
       },
       {
-       "en": "Anti-MuSK only",
-       "ar": "MuSK وحده"
+       "en": "Anti-acetylcholine receptor (AChR) antibody",
+       "ar": "الجسم المضاد لمستقبل الأسيتيل كولين (AChR)"
       },
       {
        "en": "Anti-aquaporin-4",
        "ar": "مضاد أكوابورين-4"
+      },
+      {
+       "en": "Anti-MuSK only",
+       "ar": "MuSK وحده"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Anti-AChR antibodies are positive in about 85% of generalised MG and 50% of ocular MG; anti-MuSK is present in a minority (4–10%) of generalised seronegative cases; anti-VGCC suggests Lambert-Eaton.",
       "ar": "الأجسام المضادة لـAChR إيجابية في نحو 85% من المعمّم و50% من العيني؛ وMuSK في أقلية (4–10%) من المعمّم سلبي المصل؛ وVGCC توحي بلامبرت-إيتون."
@@ -5511,23 +5511,23 @@
      },
      "options": [
       {
-       "en": "Chest CT to detect thymoma",
-       "ar": "مقطعي الصدر للكشف عن ورم التيموس"
-      },
-      {
        "en": "Brain MRI",
        "ar": "رنين الدماغ"
       },
       {
-       "en": "Colonoscopy",
-       "ar": "تنظير القولون"
+       "en": "Chest CT to detect thymoma",
+       "ar": "مقطعي الصدر للكشف عن ورم التيموس"
       },
       {
        "en": "Bone scan",
        "ar": "تصوير العظام النووي"
+      },
+      {
+       "en": "Colonoscopy",
+       "ar": "تنظير القولون"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "About 10–15% of MG patients have a thymoma, so chest CT is mandatory at diagnosis; thymoma carries malignant potential and requires thymectomy.",
       "ar": "نحو 10–15% من مرضى الوهن لديهم ورم تيموس، لذا مقطعي الصدر إلزامي عند التشخيص؛ والورم ذو خطورة خباثة ويستوجب استئصال التيموس."
@@ -5540,23 +5540,23 @@
      },
      "options": [
       {
-       "en": "Transfer to ICU for respiratory monitoring and prepare for intubation",
-       "ar": "انقله للعناية المركزة لمراقبة التنفس والتحضير للتنبيب"
+       "en": "Start azathioprine and review in 3 months",
+       "ar": "ابدأ أزاثيوبرين وراجع بعد 3 أشهر"
       },
       {
-       "en": "Increase pyridostigmine and discharge",
-       "ar": "زد البيريدوستيغمين وخرّجه"
+       "en": "Transfer to ICU for respiratory monitoring and prepare for intubation",
+       "ar": "انقله للعناية المركزة لمراقبة التنفس والتحضير للتنبيب"
       },
       {
        "en": "Oral antibiotics at home",
        "ar": "مضادات حيوية فموية في المنزل"
       },
       {
-       "en": "Start azathioprine and review in 3 months",
-       "ar": "ابدأ أزاثيوبرين وراجع بعد 3 أشهر"
+       "en": "Increase pyridostigmine and discharge",
+       "ar": "زد البيريدوستيغمين وخرّجه"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Single breath count under 20 and weak cough indicate impending respiratory failure (myasthenic crisis); ICU monitoring with vital capacity and preparation for intubation and fast-acting therapy is required.",
       "ar": "عدّ الأنفاس أقل من 20 مع سعال ضعيف يدل على فشل تنفسي وشيك (أزمة وهن)؛ ويلزم مراقبة العناية بالسعة الحيوية والتحضير للتنبيب والعلاج سريع المفعول."
@@ -5569,23 +5569,23 @@
      },
      "options": [
       {
-       "en": "Gentamicin",
-       "ar": "جنتاميسين"
-      },
-      {
        "en": "Paracetamol",
        "ar": "باراسيتامول"
       },
       {
-       "en": "Amlodipine",
-       "ar": "أملوديبين"
+       "en": "Gentamicin",
+       "ar": "جنتاميسين"
       },
       {
        "en": "Inhaled salbutamol",
        "ar": "سالبوتامول مستنشق"
+      },
+      {
+       "en": "Amlodipine",
+       "ar": "أملوديبين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Aminoglycosides (gentamicin), fluoroquinolones, macrolides, magnesium and beta-blockers can impair neuromuscular transmission and precipitate weakness or crisis; paracetamol, amlodipine and inhaled salbutamol are safe.",
       "ar": "الأمينوغليكوزيدات (جنتاميسين) والكينولونات والماكروليدات والمغنيسيوم وحاصرات بيتا تعيق النقل العصبي العضلي وقد تحرّض ضعفاً أو أزمة؛ والباراسيتامول والأملوديبين والسالبوتامول المستنشق آمنة."
@@ -5916,16 +5916,16 @@
        "ar": "بروتين مرتفع مع تعداد خلايا طبيعي (انفصال ألبوميني-خلوي)"
       },
       {
+       "en": "Raised protein with 500 lymphocytes",
+       "ar": "بروتين مرتفع مع 500 لمفاوية"
+      },
+      {
        "en": "High neutrophil count with low glucose",
        "ar": "كثيرة عدلات عالية مع سكر منخفض"
       },
       {
        "en": "Normal protein and cells",
        "ar": "بروتين وخلايا طبيعيان"
-      },
-      {
-       "en": "Raised protein with 500 lymphocytes",
-       "ar": "بروتين مرتفع مع 500 لمفاوية"
       }
      ],
      "answer": 0,
@@ -5941,10 +5941,6 @@
      },
      "options": [
       {
-       "en": "IVIG 0.4 g/kg daily for 5 days or plasma exchange",
-       "ar": "غلوبيولين وريدي 0.4 غ/كغ يومياً 5 أيام أو تبادل البلازما"
-      },
-      {
        "en": "High-dose oral prednisolone",
        "ar": "بردنيزولون فموي عالي الجرعة"
       },
@@ -5953,11 +5949,15 @@
        "ar": "مضادات حيوية فقط"
       },
       {
+       "en": "IVIG 0.4 g/kg daily for 5 days or plasma exchange",
+       "ar": "غلوبيولين وريدي 0.4 غ/كغ يومياً 5 أيام أو تبادل البلازما"
+      },
+      {
        "en": "No treatment, observation only",
        "ar": "لا علاج، مراقبة فقط"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "IVIG or plasma exchange started within 4 weeks improves recovery in patients with significant weakness (unable to walk); corticosteroids are ineffective in GBS and antibiotics alone do not treat the immune neuropathy.",
       "ar": "الغلوبيولين الوريدي أو تبادل البلازما خلال 4 أسابيع يحسّن التعافي في الضعف المهم (العجز عن المشي)؛ والستيرويدات غير فعّالة في غيلان-باريه والمضادات الحيوية وحدها لا تعالج الاعتلال المناعي."
@@ -5970,23 +5970,23 @@
      },
      "options": [
       {
-       "en": "Serial forced vital capacity falling below 20 mL/kg",
-       "ar": "السعة الحيوية القسرية المتسلسلة الهابطة تحت 20 مل/كغ"
-      },
-      {
-       "en": "Temperature",
-       "ar": "الحرارة"
+       "en": "Body weight",
+       "ar": "وزن الجسم"
       },
       {
        "en": "Serum sodium",
        "ar": "صوديوم المصل"
       },
       {
-       "en": "Body weight",
-       "ar": "وزن الجسم"
+       "en": "Temperature",
+       "ar": "الحرارة"
+      },
+      {
+       "en": "Serial forced vital capacity falling below 20 mL/kg",
+       "ar": "السعة الحيوية القسرية المتسلسلة الهابطة تحت 20 مل/كغ"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Serial vital capacity (and negative inspiratory force) monitoring detects impending respiratory failure; values under 20 mL/kg or a decline over 20% indicate ICU admission and possible intubation.",
       "ar": "مراقبة السعة الحيوية المتسلسلة (وقوة الشهيق السلبية) تكشف الفشل التنفسي الوشيك؛ والقيم تحت 20 مل/كغ أو الهبوط فوق 20% تستدعي العناية والتنبيب المحتمل."
@@ -6007,12 +6007,12 @@
        "ar": "التهاب الحلق العقدي"
       },
       {
-       "en": "Urinary tract infection",
-       "ar": "عدوى المسالك البولية"
-      },
-      {
        "en": "Dental caries",
        "ar": "تسوّس الأسنان"
+      },
+      {
+       "en": "Urinary tract infection",
+       "ar": "عدوى المسالك البولية"
       }
      ],
      "answer": 0,
@@ -6342,23 +6342,23 @@
      },
      "options": [
       {
-       "en": "Involvement of the forehead muscles",
-       "ar": "إصابة عضلات الجبهة"
-      },
-      {
-       "en": "Spared forehead",
-       "ar": "جبهة محفوظة"
+       "en": "Dysarthria",
+       "ar": "عسر تلفّظ"
       },
       {
        "en": "Associated arm weakness",
        "ar": "ضعف ذراع مصاحب"
       },
       {
-       "en": "Dysarthria",
-       "ar": "عسر تلفّظ"
+       "en": "Spared forehead",
+       "ar": "جبهة محفوظة"
+      },
+      {
+       "en": "Involvement of the forehead muscles",
+       "ar": "إصابة عضلات الجبهة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Peripheral facial palsy (Bell's) affects both upper and lower face including the forehead, whereas central lesions spare the forehead because of bilateral cortical innervation; limb weakness suggests stroke.",
       "ar": "الشلل الوجهي المحيطي (بيل) يصيب الوجه العلوي والسفلي بما فيه الجبهة، بينما الآفات المركزية تحفظ الجبهة بسبب التعصيب القشري الثنائي؛ وضعف الأطراف يوحي بالجلطة."
@@ -6371,8 +6371,8 @@
      },
      "options": [
       {
-       "en": "Within 72 hours of symptom onset",
-       "ar": "خلال 72 ساعة من بداية الأعراض"
+       "en": "Not used at all",
+       "ar": "لا تُستخدم إطلاقاً"
       },
       {
        "en": "Within 3 months",
@@ -6383,11 +6383,11 @@
        "ar": "فقط بعد أسبوع"
       },
       {
-       "en": "Not used at all",
-       "ar": "لا تُستخدم إطلاقاً"
+       "en": "Within 72 hours of symptom onset",
+       "ar": "خلال 72 ساعة من بداية الأعراض"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Oral corticosteroids started within 72 hours of onset improve recovery; the benefit is greatest early and they are not effective when delayed.",
       "ar": "الستيرويدات الفموية التي تبدأ خلال 72 ساعة من البداية تحسّن التعافي؛ والفائدة أعظم مبكراً وتنعدم عند التأخير."
@@ -6400,23 +6400,23 @@
      },
      "options": [
       {
-       "en": "Eye lubricants during the day and ointment with eye taping at night",
-       "ar": "مرطّبات العين نهاراً ومرهم مع لصق العين ليلاً"
-      },
-      {
        "en": "No eye care is needed",
        "ar": "لا حاجة لرعاية العين"
+      },
+      {
+       "en": "Sunglasses only",
+       "ar": "نظارات شمسية فقط"
       },
       {
        "en": "Steroid eye drops four times daily",
        "ar": "قطرات ستيرويد للعين أربع مرات يومياً"
       },
       {
-       "en": "Sunglasses only",
-       "ar": "نظارات شمسية فقط"
+       "en": "Eye lubricants during the day and ointment with eye taping at night",
+       "ar": "مرطّبات العين نهاراً ومرهم مع لصق العين ليلاً"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Lagophthalmos exposes the cornea and can cause keratitis and ulceration; lubrication by day and ointment with taping at night protect the eye, with urgent ophthalmology review if symptoms occur.",
       "ar": "عدم إغلاق الجفن يعرّض القرنية لالتهاب القرنية والتقرّح؛ وترطيب نهاراً ومرهم مع لصق ليلاً يحمي العين مع مراجعة عينية عاجلة عند ظهور أعراض."
@@ -6429,23 +6429,23 @@
      },
      "options": [
       {
-       "en": "Ramsay Hunt syndrome — aciclovir or valaciclovir plus corticosteroids",
-       "ar": "متلازمة رامزي هنت — أسيكلوفير أو فالاسيكلوفير مع ستيرويدات"
+       "en": "Stroke — aspirin and statin",
+       "ar": "جلطة — أسبرين وستاتين"
       },
       {
        "en": "Bell's palsy — steroids alone",
        "ar": "شلل بيل — ستيرويدات فقط"
       },
       {
-       "en": "Stroke — aspirin and statin",
-       "ar": "جلطة — أسبرين وستاتين"
+       "en": "Ramsay Hunt syndrome — aciclovir or valaciclovir plus corticosteroids",
+       "ar": "متلازمة رامزي هنت — أسيكلوفير أو فالاسيكلوفير مع ستيرويدات"
       },
       {
        "en": "Otitis externa — topical antibiotics only",
        "ar": "التهاب أذن خارجي — مضادات حيوية موضعية فقط"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Vesicles in the ear canal with facial palsy indicate herpes zoster oticus (Ramsay Hunt syndrome), treated with antiviral plus corticosteroids; it has worse recovery and often vestibulocochlear involvement.",
       "ar": "الحويصلات في صماخ الأذن مع شلل وجهي تدل على الهربس النطاقي الأذني (رامزي هنت)، ويُعالج بمضاد فيروسي مع ستيرويد؛ وتعافيه أسوأ وغالباً يمتد للجهاز الدهليزي القوقعي."
@@ -6772,23 +6772,23 @@
      },
      "options": [
       {
-       "en": "Diabetes mellitus",
-       "ar": "داء السكري"
+       "en": "Amyloidosis",
+       "ar": "الداء النشواني"
       },
       {
-       "en": "Vitamin B12 deficiency",
-       "ar": "عوز فيتامين B12"
+       "en": "Diabetes mellitus",
+       "ar": "داء السكري"
       },
       {
        "en": "Leprosy",
        "ar": "الجذام"
       },
       {
-       "en": "Amyloidosis",
-       "ar": "الداء النشواني"
+       "en": "Vitamin B12 deficiency",
+       "ar": "عوز فيتامين B12"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Diabetes is the commonest cause of peripheral neuropathy globally, affecting more than half of patients with long-standing disease; B12 deficiency, alcohol and other toxic causes follow.",
       "ar": "السكري أشيع سبب للاعتلال العصبي المحيطي عالمياً ويصيب أكثر من نصف المرضى المزمنين؛ ويليه عوز B12 والكحول والأسباب السمية الأخرى."
@@ -6801,6 +6801,10 @@
      },
      "options": [
       {
+       "en": "CIDP",
+       "ar": "CIDP"
+      },
+      {
        "en": "Small-fibre neuropathy",
        "ar": "اعتلال الأعصاب الليفي الصغير"
       },
@@ -6809,15 +6813,11 @@
        "ar": "متلازمة غيلان-باريه"
       },
       {
-       "en": "CIDP",
-       "ar": "CIDP"
-      },
-      {
        "en": "Spinal cord compression",
        "ar": "انضغاط النخاع"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Small-fibre neuropathy causes neuropathic pain and autonomic symptoms with normal nerve conduction because C and A-delta fibres are not assessed by standard studies; skin biopsy shows reduced intraepidermal fibre density, and vitamin B6 excess should be excluded.",
       "ar": "اعتلال الألياف الصغيرة يسبّب ألماً عصبياً وأعراضاً لاإرادية مع توصيل طبيعي لأن الألياف C وA-delta لا تُقاس بالدراسات القياسية؛ وخزعة الجلد تُظهر نقص كثافة الألياف داخل البشرة، ويجب استبعاد زيادة B6."
@@ -6863,12 +6863,12 @@
        "ar": "افحص القدمين يومياً والبس حذاءً مناسباً ولا تمشِ حافياً"
       },
       {
-       "en": "Soak feet in hot water daily",
-       "ar": "انقع القدمين في ماء ساخن يومياً"
-      },
-      {
        "en": "Cut calluses at home with a knife",
        "ar": "اقطع الجسأة في المنزل بسكين"
+      },
+      {
+       "en": "Soak feet in hot water daily",
+       "ar": "انقع القدمين في ماء ساخن يومياً"
       },
       {
        "en": "Walk barefoot to improve circulation",
@@ -7202,10 +7202,6 @@
      },
      "options": [
       {
-       "en": "MRI of the whole spine within 24 hours",
-       "ar": "رنين لكل العمود الفقري خلال 24 ساعة"
-      },
-      {
        "en": "Plain radiograph only",
        "ar": "صورة شعاعية فقط"
       },
@@ -7216,9 +7212,13 @@
       {
        "en": "Lumbar puncture",
        "ar": "بزل قطني"
+      },
+      {
+       "en": "MRI of the whole spine within 24 hours",
+       "ar": "رنين لكل العمود الفقري خلال 24 ساعة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "MRI of the whole spine is the gold standard, showing the level and extent of compression and other vertebral lesions, and should be performed within 24 hours; plain films miss up to 50% of lesions, and LP is contraindicated in acute cord compression.",
       "ar": "رنين العمود كاملاً هو الذهب ويُظهر المستوى ومدى الانضغاط وآفات فقرية أخرى، ويُجرى خلال 24 ساعة؛ والصورة الشعاعية تفوت حتى 50% من الآفات، والبزل القطني ممنوع في الانضغاط النخاعي الحاد."
@@ -7231,23 +7231,23 @@
      },
      "options": [
       {
-       "en": "Dexamethasone",
-       "ar": "ديكساميثازون"
-      },
-      {
-       "en": "Ibuprofen",
-       "ar": "إيبوبروفين"
-      },
-      {
        "en": "Gabapentin",
        "ar": "غابابنتين"
       },
       {
        "en": "Baclofen",
        "ar": "باكلوفين"
+      },
+      {
+       "en": "Dexamethasone",
+       "ar": "ديكساميثازون"
+      },
+      {
+       "en": "Ibuprofen",
+       "ar": "إيبوبروفين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Dexamethasone 16 mg daily reduces oedema around the compressed cord and should be started immediately while arranging imaging and definitive treatment, unless lymphoma is suspected (steroids may obscure biopsy).",
       "ar": "ديكساميثازون 16 ملغ يومياً يقلّل الوذمة حول النخاع المضغوط ويبدأ فوراً أثناء ترتيب التصوير والعلاج النهائي، إلا إن اشتُبِهت اللمفوما (الستيرويدات قد تخفي الخزعة)."
@@ -7260,23 +7260,23 @@
      },
      "options": [
       {
-       "en": "Urinary retention with saddle anaesthesia and bilateral leg weakness",
-       "ar": "احتباس بولي مع تخدّر السرج وضعف ساقين ثنائي"
+       "en": "Unilateral sciatica improving with rest",
+       "ar": "عرق النسا أحادي يتحسّن بالراحة"
       },
       {
        "en": "Isolated lower back pain",
        "ar": "ألم أسفل ظهر معزول"
       },
       {
-       "en": "Unilateral sciatica improving with rest",
-       "ar": "عرق النسا أحادي يتحسّن بالراحة"
+       "en": "Urinary retention with saddle anaesthesia and bilateral leg weakness",
+       "ar": "احتباس بولي مع تخدّر السرج وضعف ساقين ثنائي"
       },
       {
        "en": "Morning stiffness",
        "ar": "تصلّب صباحي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Cauda equina syndrome (urinary retention/incontinence, saddle anaesthesia, bowel or sexual dysfunction, bilateral leg weakness) is a surgical emergency needing urgent MRI and decompression within 24–48 hours to prevent permanent deficit.",
       "ar": "متلازمة ذيل الفرس (احتباس/سلس بولي، تخدّر سرج، خلل أمعاء أو جنسي، ضعف ساقين ثنائي) طارئة جراحية تحتاج رنيناً عاجلاً وتخفيف ضغط خلال 24–48 ساعة لمنع عجز دائم."
@@ -7289,23 +7289,23 @@
      },
      "options": [
       {
-       "en": "Start dexamethasone and request urgent MRI of the whole spine",
-       "ar": "ابدأ ديكساميثازون واطلب رنيناً عاجلاً لكل العمود الفقري"
-      },
-      {
        "en": "Start physiotherapy for weak legs",
        "ar": "ابدأ علاجاً طبيعياً للساقين"
+      },
+      {
+       "en": "Order a hip X-ray",
+       "ar": "اطلب صورة شعاعية للورك"
       },
       {
        "en": "Prescribe analgesia and review in 2 weeks",
        "ar": "اكتب مسكّناً وراجع بعد أسبوعين"
       },
       {
-       "en": "Order a hip X-ray",
-       "ar": "اطلب صورة شعاعية للورك"
+       "en": "Start dexamethasone and request urgent MRI of the whole spine",
+       "ar": "ابدأ ديكساميثازون واطلب رنيناً عاجلاً لكل العمود الفقري"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "New myelopathic signs in a cancer patient mean metastatic spinal cord compression until proven otherwise: immediate dexamethasone and urgent whole-spine MRI to arrange decompression or radiotherapy within 24 hours.",
       "ar": "العلامات النخاعية الجديدة عند مريض سرطان تعني انضغاطاً ورمياً حتى يُثبت العكس: ديكساميثازون فوري ورنين عاجل لكل العمود لترتيب تخفيف أو أشعة خلال 24 ساعة."
@@ -7632,23 +7632,23 @@
      },
      "options": [
       {
-       "en": "Epley canalith repositioning manoeuvre",
-       "ar": "مناورة إيبلي لتعديل موضع الحصيات"
-      },
-      {
-       "en": "Long-term prochlorperazine",
-       "ar": "بروكلوربيرازين طويل الأمد"
+       "en": "Bed rest for 2 weeks",
+       "ar": "راحة بالسرير أسبوعين"
       },
       {
        "en": "Betahistine for 6 months",
        "ar": "بيتاهيستين 6 أشهر"
       },
       {
-       "en": "Bed rest for 2 weeks",
-       "ar": "راحة بالسرير أسبوعين"
+       "en": "Epley canalith repositioning manoeuvre",
+       "ar": "مناورة إيبلي لتعديل موضع الحصيات"
+      },
+      {
+       "en": "Long-term prochlorperazine",
+       "ar": "بروكلوربيرازين طويل الأمد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "The Epley manoeuvre moves otoconia out of the posterior canal and cures over 80% within 1–3 sessions; vestibular suppressants only mask symptoms short-term and bed rest delays compensation.",
       "ar": "مناورة إيبلي تُخرج الحصيات من القناة الخلفية وتشفي فوق 80% خلال 1–3 جلسات؛ ومثبطات الدهليزية تخفي الأعراض قصيراً فقط والراحة بالسرير تؤخّر التعويض."
@@ -7661,23 +7661,23 @@
      },
      "options": [
       {
-       "en": "Central lesion such as posterior circulation stroke",
-       "ar": "آفة مركزية مثل جلطة الدورة الخلفية"
+       "en": "Meniere disease",
+       "ar": "داء مينيير"
       },
       {
        "en": "BPPV",
        "ar": "BPPV"
       },
       {
-       "en": "Vestibular neuritis",
-       "ar": "التهاب العصب الدهليزي"
+       "en": "Central lesion such as posterior circulation stroke",
+       "ar": "آفة مركزية مثل جلطة الدورة الخلفية"
       },
       {
-       "en": "Meniere disease",
-       "ar": "داء مينيير"
+       "en": "Vestibular neuritis",
+       "ar": "التهاب العصب الدهليزي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Normal head impulse, direction-changing nystagmus and skew deviation are central HINTS signs indicating brainstem or cerebellar stroke; urgent MRI with diffusion is needed.",
       "ar": "دفعة الرأس الطبيعية والرأرأة المتغيّرة الاتجاه والانحراف المُنحرف علامات HINTS مركزية تدل على جلطة جذع الدماغ أو المخيخ؛ ويلزم رنين عاجل بالانتشار."
@@ -7690,23 +7690,23 @@
      },
      "options": [
       {
-       "en": "Upbeat-torsional nystagmus with latency under 30 seconds and duration under 60 seconds, fatigable",
-       "ar": "رأرأة تصاعدية-التوائية بكمون أقل من 30 ثانية ومدة أقل من 60 ثانية وتتعب بالتكرار"
-      },
-      {
-       "en": "Downbeat nystagmus lasting 2 minutes",
-       "ar": "رأرأة هابطة تدوم دقيقتين"
-      },
-      {
        "en": "Pure vertical nystagmus without latency",
        "ar": "رأرأة رأسية صرفة بلا كمون"
       },
       {
        "en": "No nystagmus at all",
        "ar": "بلا رأرأة إطلاقاً"
+      },
+      {
+       "en": "Downbeat nystagmus lasting 2 minutes",
+       "ar": "رأرأة هابطة تدوم دقيقتين"
+      },
+      {
+       "en": "Upbeat-torsional nystagmus with latency under 30 seconds and duration under 60 seconds, fatigable",
+       "ar": "رأرأة تصاعدية-التوائية بكمون أقل من 30 ثانية ومدة أقل من 60 ثانية وتتعب بالتكرار"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Posterior canal BPPV produces a brief (under 60 seconds) upbeat-torsional nystagmus toward the affected ear after a latency of a few seconds, which fatigues on repeat; persistent or downbeat nystagmus suggests a central lesion.",
       "ar": "BPPV القناة الخلفية ينتج رأرأة قصيرة (أقل من 60 ثانية) تصاعدية-التوائية نحو الأذن المصابة بعد كمون بضع ثوانٍ وتتعب بالتكرار؛ والرأرأة المستمرة أو الهابطة توحي بآفة مركزية."
@@ -7723,16 +7723,16 @@
        "ar": "دورة قصيرة من بروكلوربيرازين أو ديمينهيدرينات"
       },
       {
+       "en": "Antibiotics",
+       "ar": "مضادات حيوية"
+      },
+      {
        "en": "Long-term betahistine",
        "ar": "بيتاهيستين طويل الأمد"
       },
       {
        "en": "Oral steroids",
        "ar": "ستيرويدات فموية"
-      },
-      {
-       "en": "Antibiotics",
-       "ar": "مضادات حيوية"
       }
      ],
      "answer": 0,
@@ -8062,23 +8062,23 @@
      },
      "options": [
       {
-       "en": "Brain metastasis",
-       "ar": "النقيلة الدماغية"
-      },
-      {
-       "en": "Glioblastoma",
-       "ar": "الورم الأرومي الدبقي"
-      },
-      {
        "en": "Meningioma in all ages",
        "ar": "الورم السحائي في كل الأعمار"
       },
       {
+       "en": "Brain metastasis",
+       "ar": "النقيلة الدماغية"
+      },
+      {
        "en": "Pituitary adenoma",
        "ar": "الورم النخامي"
+      },
+      {
+       "en": "Glioblastoma",
+       "ar": "الورم الأرومي الدبقي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Brain metastases are the commonest intracranial tumours in adults, mainly from lung, breast, melanoma, kidney and colon; glioblastoma is the commonest malignant primary.",
       "ar": "النقائل الدماغية أشيع الأورام داخل القحف عند البالغين، وأكثرها من الرئة والثدي والميلانوما والكلى والقولون؛ والورم الأرومي الدبقي أشيع الأولية الخبيثة."
@@ -8091,23 +8091,23 @@
      },
      "options": [
       {
-       "en": "MGMT promoter methylation",
-       "ar": "مثلية محفّز MGMT"
+       "en": "KRAS mutation",
+       "ar": "طفرة KRAS"
       },
       {
-       "en": "HER2 amplification",
-       "ar": "تضاعف HER2"
+       "en": "MGMT promoter methylation",
+       "ar": "مثلية محفّز MGMT"
       },
       {
        "en": "BCR-ABL",
        "ar": "BCR-ABL"
       },
       {
-       "en": "KRAS mutation",
-       "ar": "طفرة KRAS"
+       "en": "HER2 amplification",
+       "ar": "تضاعف HER2"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "MGMT promoter methylation silences the DNA repair enzyme and predicts benefit from temozolomide; unmethylated tumours have less benefit.",
       "ar": "مثلية محفّز MGMT تُسكت إنزيم إصلاح DNA وتتنبأ بالفائدة من التيموزولوميد؛ والأورام غير الممثيلة فائدتها أقل."
@@ -8120,23 +8120,23 @@
      },
      "options": [
       {
-       "en": "Dexamethasone and measures to lower raised intracranial pressure with urgent neurosurgical review",
-       "ar": "ديكساميثازون وتدابير خفض الضغط داخل القحف مع مراجعة جراحية عصبية عاجلة"
+       "en": "Discharge with analgesia",
+       "ar": "خرّجه بمسكّنات"
       },
       {
        "en": "Start antibiotics",
        "ar": "ابدأ مضادات حيوية"
       },
       {
-       "en": "Lumbar puncture",
-       "ar": "بزل قطني"
+       "en": "Dexamethasone and measures to lower raised intracranial pressure with urgent neurosurgical review",
+       "ar": "ديكساميثازون وتدابير خفض الضغط داخل القحف مع مراجعة جراحية عصبية عاجلة"
       },
       {
-       "en": "Discharge with analgesia",
-       "ar": "خرّجه بمسكّنات"
+       "en": "Lumbar puncture",
+       "ar": "بزل قطني"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Worsening headache, vomiting and drowsiness indicate raised intracranial pressure and impending herniation; give dexamethasone, elevate the head, consider mannitol or hypertonic saline, and obtain urgent neurosurgical evaluation; lumbar puncture is contraindicated.",
       "ar": "تدهور الصداع والقيء والنعاس يدل على ارتفاع الضغط داخل القحف وانفتاق وشيك؛ أعطِ ديكساميثازون وارفع الرأس وفكّر في المانيتول أو الملح المركّز واحصل على تقييم جراحي عصبي عاجل؛ والبزل القطني ممنوع."
@@ -8149,23 +8149,23 @@
      },
      "options": [
       {
-       "en": "Stereotactic radiosurgery",
-       "ar": "الجراحة الإشعاعية التجسيمية"
-      },
-      {
-       "en": "Whole-brain radiotherapy 30 Gy",
-       "ar": "أشعة الدماغ الكامل 30 غراي"
+       "en": "Chemotherapy alone",
+       "ar": "كيماوي وحده"
       },
       {
        "en": "Craniotomy for all lesions",
        "ar": "حجّ قحف لكل الآفات"
       },
       {
-       "en": "Chemotherapy alone",
-       "ar": "كيماوي وحده"
+       "en": "Whole-brain radiotherapy 30 Gy",
+       "ar": "أشعة الدماغ الكامل 30 غراي"
+      },
+      {
+       "en": "Stereotactic radiosurgery",
+       "ar": "الجراحة الإشعاعية التجسيمية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Stereotactic radiosurgery is preferred for limited (1–4) brain metastases because it improves local control while sparing cognitive function compared with whole-brain radiotherapy.",
       "ar": "تُفضّل الجراحة الإشعاعية التجسيمية للنقائل المحدودة (1–4) لأنها تحسّن الضبط الموضعي وتحمي الإدراك مقارنة بأشعة الدماغ الكامل."
@@ -8492,23 +8492,23 @@
      },
      "options": [
       {
-       "en": "Acute onset with fluctuating attention and consciousness",
-       "ar": "بداية حادة مع تقلّب الانتباه والوعي"
-      },
-      {
-       "en": "Insidious memory loss over years",
-       "ar": "فقد ذاكرة خفي على مدى سنوات"
-      },
-      {
        "en": "Normal attention",
        "ar": "انتباه طبيعي"
       },
       {
        "en": "Family history",
        "ar": "قصة عائلية"
+      },
+      {
+       "en": "Insidious memory loss over years",
+       "ar": "فقد ذاكرة خفي على مدى سنوات"
+      },
+      {
+       "en": "Acute onset with fluctuating attention and consciousness",
+       "ar": "بداية حادة مع تقلّب الانتباه والوعي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Delirium is acute (hours to days), fluctuating and defined by impaired attention and awareness; dementia is chronic progressive with preserved attention early and consciousness not impaired until late.",
       "ar": "الهذيان حاد (ساعات إلى أيام) ومتقلّب ويُعرَّف بضعف الانتباه والوعي؛ والخرف مزمن متقدّم مع انتباه محفوظ مبكراً ووعي غير مختلّ حتى متأخر."
@@ -8521,23 +8521,23 @@
      },
      "options": [
       {
-       "en": "Non-pharmacological measures (reorientation, environment, family)",
-       "ar": "تدابير غير دوائية (إعادة توجيه، بيئة، أسرة)"
-      },
-      {
        "en": "Physical restraints",
        "ar": "القيود الجسدية"
       },
       {
-       "en": "IV haloperidol routinely",
-       "ar": "هالوبيريدون وريدي روتينياً"
-      },
-      {
        "en": "Benzodiazepines in all cases",
        "ar": "البنزوديازيبينات في كل الحالات"
+      },
+      {
+       "en": "Non-pharmacological measures (reorientation, environment, family)",
+       "ar": "تدابير غير دوائية (إعادة توجيه، بيئة، أسرة)"
+      },
+      {
+       "en": "IV haloperidol routinely",
+       "ar": "هالوبيريدون وريدي روتينياً"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Non-drug measures are first-line; antipsychotics at the lowest dose are reserved for severe agitation that threatens safety or treatment, and physical restraints and benzodiazepines worsen delirium (except in withdrawal).",
       "ar": "التدابير غير الدوائية خط أول؛ ومضادات الذهان بأقل جرعة للتحريض الشديد المهدّد للسلامة أو العلاج، والقيود الجسدية والبنزوديازيبينات تزيد الهذيان (إلا في الانسحاب)."
@@ -8550,23 +8550,23 @@
      },
      "options": [
       {
-       "en": "Alcohol or benzodiazepine withdrawal",
-       "ar": "انسحاب الكحول أو البنزوديازيبين"
-      },
-      {
-       "en": "Urinary tract infection",
-       "ar": "عدوى المسالك البولية"
-      },
-      {
        "en": "Postoperative delirium",
        "ar": "هذيان بعد الجراحة"
       },
       {
        "en": "Dementia with agitation",
        "ar": "خرف مع إثارة"
+      },
+      {
+       "en": "Urinary tract infection",
+       "ar": "عدوى المسالك البولية"
+      },
+      {
+       "en": "Alcohol or benzodiazepine withdrawal",
+       "ar": "انسحاب الكحول أو البنزوديازيبين"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Benzodiazepines are indicated for delirium due to alcohol or sedative withdrawal, where they prevent seizures and withdrawal complications; in other causes they prolong delirium.",
       "ar": "تُستطب البنزوديازيبينات في الهذيان الناتج عن انسحاب الكحول أو المهدئات حيث تمنع الاختلاجات ومضاعفات الانسحاب؛ وفي الأسباب الأخرى تطيل الهذيان."
@@ -8579,8 +8579,8 @@
      },
      "options": [
       {
-       "en": "Capillary blood glucose",
-       "ar": "السكر الشعري"
+       "en": "Lipid profile",
+       "ar": "صورة الدهون"
       },
       {
        "en": "Serum ferritin",
@@ -8591,11 +8591,11 @@
        "ar": "فيتامين د"
       },
       {
-       "en": "Lipid profile",
-       "ar": "صورة الدهون"
+       "en": "Capillary blood glucose",
+       "ar": "السكر الشعري"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Hypoglycaemia is a rapidly reversible cause of confusion and coma and is checked at triage in every patient with altered mental status.",
       "ar": "نقص السكر سبب سريع القابلية للتصحيح للارتباك والغيبوبة ويُفحص عند الفرز في كل مريض بتغيّر الحالة العقلية."
@@ -8906,6 +8906,10 @@
      },
      "options": [
       {
+       "en": "Start donepezil for early dementia",
+       "ar": "ابدأ الدونيبيزيل لخرف مبكر"
+      },
+      {
        "en": "Arrange MRI with diffusion-weighted imaging and reassure",
        "ar": "رتّب رنيناً مغناطيسياً بتصوير الانتشار واطمئن"
       },
@@ -8916,13 +8920,9 @@
       {
        "en": "Start warfarin and admit to stroke unit",
        "ar": "ابدأ الوارفارين وأدخل وحدة الجلطات"
-      },
-      {
-       "en": "Start donepezil for early dementia",
-       "ar": "ابدأ الدونيبيزيل لخرف مبكر"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "The picture is typical TGA: DWI MRI at 24 to 72 hours supports the diagnosis by showing punctate CA1 hippocampal lesions and excludes stroke; thrombolysis and anticoagulation are not indicated because the mechanism is not arterial occlusion.",
       "ar": "الصورة نمطية لـTGA: الرنين بالانتشار بعد 24 إلى 72 ساعة يدعم التشخيص بآفات CA1 النقطية ويستبعد الجلطة؛ إذابة الجلطة ومضادات التخثّر غير مستطبّة لأن الآلية ليست انسداداً شريانياً."
@@ -8997,19 +8997,19 @@
        "ar": "ألزهايمر؛ ابدأ دونيبيزيل"
       },
       {
+       "en": "Psychogenic amnesia; refer for psychotherapy",
+       "ar": "فقدان ذاكرة نفسي؛ حوّل للعلاج النفسي"
+      },
+      {
        "en": "Transient epileptic amnesia; start lamotrigine",
        "ar": "فقدان الذاكرة الصرعي العابر؛ ابدأ لاموتريجين"
       },
       {
        "en": "TIA; start clopidogrel",
        "ar": "نوبة إقفارية عابرة؛ ابدأ كلوبيدوغريل"
-      },
-      {
-       "en": "Psychogenic amnesia; refer for psychotherapy",
-       "ar": "فقدان ذاكرة نفسي؛ حوّل للعلاج النفسي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Recurrent brief amnestic episodes on waking with epileptiform temporal EEG characterise transient epileptic amnesia, which responds to antiepileptic drugs such as lamotrigine.",
       "ar": "تكرار نوبات فقدان الذاكرة القصيرة عند الاستيقاظ مع تخطيط صدغي صرعي يميّز فقدان الذاكرة الصرعي العابر، ويستجيب لمضادات الصرع مثل اللاموتريجين."
@@ -9320,20 +9320,20 @@
      },
      "options": [
       {
-       "en": "Memory loss, then urinary incontinence, then gait",
-       "ar": "فقدان الذاكرة ثم سلس البول ثم المشية"
+       "en": "Early falls, vertical gaze palsy, then dementia",
+       "ar": "سقوط مبكر ثم شلل النظرة الرأسية ثم الخرف"
       },
       {
        "en": "Gait disturbance, then urinary incontinence, then cognitive decline",
        "ar": "اضطراب المشية ثم سلس البول ثم التدهور الإدراكي"
       },
       {
-       "en": "Headache, vomiting, then papilloedema",
-       "ar": "الصداع ثم الإقياء ثم الوذمة الحليمة"
+       "en": "Memory loss, then urinary incontinence, then gait",
+       "ar": "فقدان الذاكرة ثم سلس البول ثم المشية"
       },
       {
-       "en": "Early falls, vertical gaze palsy, then dementia",
-       "ar": "سقوط مبكر ثم شلل النظرة الرأسية ثم الخرف"
+       "en": "Headache, vomiting, then papilloedema",
+       "ar": "الصداع ثم الإقياء ثم الوذمة الحليمة"
       }
      ],
      "answer": 1,
@@ -9349,8 +9349,8 @@
      },
      "options": [
       {
-       "en": "Evans index above 0.3 with tight high-convexity sulci",
-       "ar": "مؤشر إيفانز أكبر من 0.3 مع تلامي ضيّقة في القمة العليا"
+       "en": "Aqueduct stenosis with normal ventricles",
+       "ar": "تضيّق المصبّ الدماغي مع بطينتين طبيعيتين"
       },
       {
        "en": "Bilateral hippocampal atrophy",
@@ -9361,11 +9361,11 @@
        "ar": "فجوات متعدّدة في العقد القاعدية"
       },
       {
-       "en": "Aqueduct stenosis with normal ventricles",
-       "ar": "تضيّق المصبّ الدماغي مع بطينتين طبيعيتين"
+       "en": "Evans index above 0.3 with tight high-convexity sulci",
+       "ar": "مؤشر إيفانز أكبر من 0.3 مع تلامي ضيّقة في القمة العليا"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Ventriculomegaly with Evans index over 0.3 and DESH pattern (tight high-convexity sulci, enlarged sylvian fissures) is typical; hippocampal atrophy suggests Alzheimer disease and aqueduct stenosis causes obstructive hydrocephalus.",
       "ar": "توسّع البطينات بمؤشر إيفانز فوق 0.3 ونمط DESH (تلامي ضيّقة في القمة وتوسّع الشقوق السلفية) نمطي؛ وضمور الحُصين يوحي بألزهايمر وتضيّق المصبّ يسبّب استسقاء انسدادياً."
@@ -9378,6 +9378,10 @@
      },
      "options": [
       {
+       "en": "Repeat lumbar puncture monthly",
+       "ar": "بزل قطني شهري متكرر"
+      },
+      {
        "en": "Long-term acetazolamide",
        "ar": "أسيتازولاميد طويل الأمد"
       },
@@ -9386,15 +9390,11 @@
        "ar": "تحويلة بطينية صفاقية بصمام قابل للبرمجة"
       },
       {
-       "en": "Repeat lumbar puncture monthly",
-       "ar": "بزل قطني شهري متكرر"
-      },
-      {
        "en": "Cholinesterase inhibitor",
        "ar": "مثبّط كولينستراز"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A positive tap test predicts response to CSF diversion; VP shunt with a programmable valve is the definitive treatment, improving gait in most selected patients. Repeated lumbar punctures are only a temporising measure.",
       "ar": "اختبار النبض الموجب يتنبأ بالاستجابة لتحويل السائل؛ والتحويلة البطينية الصفاقية بصمام قابل للبرمجة هي العلاج الجذري وتحسّن المشية عند معظم المرضى المختارين. أما البزل المتكرر فإجراء مؤقّت فقط."
@@ -9407,23 +9407,23 @@
      },
      "options": [
       {
-       "en": "Gait-predominant symptoms for six months",
-       "ar": "أعراض بغلبة المشية منذ ستة أشهر"
-      },
-      {
-       "en": "Positive tap test",
-       "ar": "اختبار نبض موجب"
+       "en": "Urinary urgency",
+       "ar": "إلحاح تبولي"
       },
       {
        "en": "Severe dementia with extensive small-vessel disease",
        "ar": "خرف شديد مع مرض وعائي صغير واسع"
       },
       {
-       "en": "Urinary urgency",
-       "ar": "إلحاح تبولي"
+       "en": "Positive tap test",
+       "ar": "اختبار نبض موجب"
+      },
+      {
+       "en": "Gait-predominant symptoms for six months",
+       "ar": "أعراض بغلبة المشية منذ ستة أشهر"
       }
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": {
       "en": "Severe dementia and extensive vascular white matter disease are strong negative predictors; short duration, gait predominance and a positive tap test predict a good response.",
       "ar": "الخرف الشديد ومرض المادة البيضاء الوعائي الواسع تنبؤان سلبيان قويان؛ بينما قصر المدة وغلبة المشية واختبار النبض الموجب تتنبأ باستجابة جيدة."
@@ -9738,19 +9738,19 @@
        "ar": "فقدان ذاكرة متقدّم"
       },
       {
-       "en": "Recurrent well-formed visual hallucinations and REM sleep behaviour disorder",
-       "ar": "هلوسات بصرية مفصّلة متكررة واضطراب سلوك النوم الرايم"
-      },
-      {
        "en": "Family history of dementia",
        "ar": "تاريخ عائلي للخرف"
       },
       {
        "en": "Temporal lobe atrophy on MRI",
        "ar": "ضمور الفص الصدغي في الرنين"
+      },
+      {
+       "en": "Recurrent well-formed visual hallucinations and REM sleep behaviour disorder",
+       "ar": "هلوسات بصرية مفصّلة متكررة واضطراب سلوك النوم الرايم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Visual hallucinations, REM sleep behaviour disorder, fluctuation and spontaneous parkinsonism are core DLB features, whereas early amnestic decline and medial temporal atrophy favour Alzheimer disease.",
       "ar": "الهلوسات البصرية واضطراب النوم الرايم والتقلّب والباركنسونية التلقائية سمات جوهرية لـDLB، بينما التدهور الذاكري المبكر وضمور الفص الصدغي الإنسي يرجّحان ألزهايمر."
@@ -9763,23 +9763,23 @@
      },
      "options": [
       {
-       "en": "Cholinesterase inhibitors",
-       "ar": "مثبطات الكولينستراز"
-      },
-      {
-       "en": "Typical antipsychotics such as haloperidol",
-       "ar": "مضادات الذهان النمطية مثل الهالوبيريدول"
+       "en": "Low-dose levodopa",
+       "ar": "الليفودوبا بجرعة منخفضة"
       },
       {
        "en": "Melatonin",
        "ar": "الميلاتونين"
       },
       {
-       "en": "Low-dose levodopa",
-       "ar": "الليفودوبا بجرعة منخفضة"
+       "en": "Cholinesterase inhibitors",
+       "ar": "مثبطات الكولينستراز"
+      },
+      {
+       "en": "Typical antipsychotics such as haloperidol",
+       "ar": "مضادات الذهان النمطية مثل الهالوبيريدول"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Typical antipsychotics can trigger severe irreversible parkinsonism and neuroleptic malignant syndrome in DLB; cholinesterase inhibitors are first-line for cognitive and hallucinatory symptoms.",
       "ar": "مضادات الذهان النمطية قد تحرّض باركنسونية شديدة غير عكوسة ومتلازمة خبيثة في DLB؛ ومثبطات الكولينستراز خط أول للأعراض الإدراكية والهلوسية."
@@ -9792,20 +9792,20 @@
      },
      "options": [
       {
-       "en": "Haloperidol",
-       "ar": "هالوبيريدول"
+       "en": "Pramipexole",
+       "ar": "براميبيكسول"
       },
       {
        "en": "Donepezil",
        "ar": "دونيبيزيل"
       },
       {
-       "en": "Pramipexole",
-       "ar": "براميبيكسول"
-      },
-      {
        "en": "Amitriptyline",
        "ar": "أميتريبتيلين"
+      },
+      {
+       "en": "Haloperidol",
+       "ar": "هالوبيريدول"
       }
      ],
      "answer": 1,
@@ -9821,23 +9821,23 @@
      },
      "options": [
       {
-       "en": "Reduced dopamine transporter uptake on DaT-SPECT",
-       "ar": "نقص التقاط ناقلة الدوبامين في DaT-SPECT"
+       "en": "Periventricular white matter hyperintensities",
+       "ar": "فرط إشارة حول البطينات"
       },
       {
-       "en": "Severe hippocampal atrophy",
-       "ar": "ضمور شديد في الحُصين"
+       "en": "Reduced dopamine transporter uptake on DaT-SPECT",
+       "ar": "نقص التقاط ناقلة الدوبامين في DaT-SPECT"
       },
       {
        "en": "Large artery territorial infarct",
        "ar": "احتشاء شرياني كبير"
       },
       {
-       "en": "Periventricular white matter hyperintensities",
-       "ar": "فرط إشارة حول البطينات"
+       "en": "Severe hippocampal atrophy",
+       "ar": "ضمور شديد في الحُصين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Reduced striatal dopamine transporter uptake and low cardiac MIBG uptake are indicative biomarkers for DLB; hippocampal atrophy favours Alzheimer disease.",
       "ar": "نقص التقاط ناقلة الدوبامين في الجسم المخطّط ونقص التقاط MIBG القلبي واسمات دالّة لـDLB؛ وضمور الحُصين يرجّح ألزهايمر."
@@ -10152,19 +10152,19 @@
        "ar": "فقد شهية وأرق مع اليأس"
       },
       {
+       "en": "Response to an SSRI within four weeks",
+       "ar": "استجابة لمثبط استرداد السيروتونين خلال أربعة أسابيع"
+      },
+      {
        "en": "Early disinhibition, loss of empathy and hyperorality with preserved memory",
        "ar": "اندفاع مبكر وفقد تعاطف وفرط فموي مع حفظ الذاكرة"
       },
       {
        "en": "Fluctuating mood with tearfulness",
        "ar": "مزاج متقلّب مع بكاء"
-      },
-      {
-       "en": "Response to an SSRI within four weeks",
-       "ar": "استجابة لمثبط استرداد السيروتونين خلال أربعة أسابيع"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "bvFTD presents with disinhibition, apathy, loss of empathy, compulsions and dietary change with intact episodic memory; depression causes low mood and anhedonia without disinhibition.",
       "ar": "bvFTD يظهر باندفاع ولامبالاة وفقد تعاطف وسلوك قهري وتغيّر غذائي مع حفظ الذاكرة الحادثية؛ والاكتئاب يسبّب مزاجاً منخفضاً وفقد متعة بلا اندفاع."
@@ -10177,23 +10177,23 @@
      },
      "options": [
       {
-       "en": "Alzheimer disease",
-       "ar": "داء ألزهايمر"
+       "en": "Wernicke aphasia from stroke",
+       "ar": "حبسة فيرنيكة من جلطة"
       },
       {
-       "en": "Semantic variant primary progressive aphasia",
-       "ar": "حبسة تقدمية أولية صامتة دلالية"
+       "en": "Alzheimer disease",
+       "ar": "داء ألزهايمر"
       },
       {
        "en": "Nonfluent variant primary progressive aphasia",
        "ar": "حبسة تقدمية أولية صامتة غير طليقة"
       },
       {
-       "en": "Wernicke aphasia from stroke",
-       "ar": "حبسة فيرنيكة من جلطة"
+       "en": "Semantic variant primary progressive aphasia",
+       "ar": "حبسة تقدمية أولية صامتة دلالية"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Severe single-word comprehension loss with anomia, fluent speech, semantic errors and left anterior temporal atrophy defines svPPA; nfPPA is effortful and agrammatic and stroke has an acute onset.",
       "ar": "فقد فهم الكلمة المفردة الشديد مع عسر التسمية وكلام طليق وأخطاء دلالية وضمور الصدغي الأمامي الأيسر يُعرّف svPPA؛ وnfPPA مجهد ولاإعرابي، والجلطة بدايتها حادة."
@@ -10206,23 +10206,23 @@
      },
      "options": [
       {
-       "en": "Sertraline",
-       "ar": "سيرترالين"
-      },
-      {
-       "en": "Donepezil",
-       "ar": "دونيبيزيل"
-      },
-      {
        "en": "Trazodone",
        "ar": "ترازودون"
       },
       {
        "en": "Behavioural family education",
        "ar": "تثقيف الأسرة السلوكي"
+      },
+      {
+       "en": "Donepezil",
+       "ar": "دونيبيزيل"
+      },
+      {
+       "en": "Sertraline",
+       "ar": "سيرترالين"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Cholinesterase inhibitors lack benefit in FTD and may worsen disinhibition and compulsions; SSRIs, trazodone and behavioural strategies are preferred.",
       "ar": "مثبطات الكولينستراز لا فائدة لها في FTD وقد تزيد الاندفاع والسلوك القهري؛ والمفضّل مثبطات السيروتونين وترازودون والاستراتيجيات السلوكية."
@@ -10235,6 +10235,10 @@
      },
      "options": [
       {
+       "en": "Alpha-synuclein duplication",
+       "ar": "تضاعف ألفا-سينوكلين"
+      },
+      {
        "en": "C9orf72 repeat expansion",
        "ar": "توسّع تكرار C9orf72"
       },
@@ -10245,13 +10249,9 @@
       {
        "en": "Huntingtin CAG expansion",
        "ar": "توسّع CAG في الهنتنغتين"
-      },
-      {
-       "en": "Alpha-synuclein duplication",
-       "ar": "تضاعف ألفا-سينوكلين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "C9orf72 hexanucleotide repeat expansion is the commonest genetic cause of FTD-ALS; presenilin causes familial Alzheimer and huntingtin causes Huntington disease.",
       "ar": "توسّع التكرار السداسي في C9orf72 أشيع سبب وراثي لـFTD-ALS؛ وبريسنيلين يسبّب ألزهايمر العائلي والهنتنغتين يسبّب داء هنتنغتون."
@@ -10562,6 +10562,10 @@
      },
      "options": [
       {
+       "en": "Gait apraxia with urinary incontinence and ventriculomegaly",
+       "ar": "حَرَف مشية مع سلس بولي وتوسّع بطينات"
+      },
+      {
        "en": "Asymmetric rest tremor with good levodopa response",
        "ar": "رجفان راحة غير متناظر مع استجابة جيدة للليفودوبا"
       },
@@ -10572,13 +10576,9 @@
       {
        "en": "Fluctuating cognition with visual hallucinations",
        "ar": "تقلّب إدراكي مع هلوسات بصرية"
-      },
-      {
-       "en": "Gait apraxia with urinary incontinence and ventriculomegaly",
-       "ar": "حَرَف مشية مع سلس بولي وتوسّع بطينات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Richardson syndrome is defined by early postural instability and falls, vertical supranuclear gaze palsy (downgaze first) and axial rigidity with poor levodopa response; the other options describe Parkinson disease, DLB and NPH.",
       "ar": "متلازمة ريتشاردسون تُعرَّف بعدم استقرار وضعي وسقوط مبكر وشلل نظرة رأسي فوق نوي (يبدأ بالنظرة السفلية) وتصلّب محوري باستجابة ضعيفة للليفودوبا؛ والخيارات الأخرى تصف باركنسون وDLB وNPH."
@@ -10591,23 +10591,23 @@
      },
      "options": [
       {
-       "en": "Oculocephalic reflex preserved in supranuclear palsy",
-       "ar": "منعكس الرأس والعين محفوظ في الشلل فوق النوي"
-      },
-      {
-       "en": "Pupils always dilated in supranuclear palsy",
-       "ar": "الحدقتان متسعتان دائماً في الشلل فوق النوي"
-      },
-      {
        "en": "Ptosis is the main feature of supranuclear palsy",
        "ar": "إطراق الجفن هو السمة الرئيسية في الشلل فوق النوي"
       },
       {
+       "en": "Oculocephalic reflex preserved in supranuclear palsy",
+       "ar": "منعكس الرأس والعين محفوظ في الشلل فوق النوي"
+      },
+      {
        "en": "Diplopia is absent in supranuclear palsy",
        "ar": "الشفع غائب في الشلل فوق النوي"
+      },
+      {
+       "en": "Pupils always dilated in supranuclear palsy",
+       "ar": "الحدقتان متسعتان دائماً في الشلل فوق النوي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "In supranuclear palsy the brainstem vestibulo-ocular pathways are intact, so the doll's eyes reflex moves the eyes whereas voluntary gaze fails; infranuclear lesions abolish the reflex.",
       "ar": "في الشلل فوق النوي تكون مسارات منعكس الدهليزي-العيني في جذع الدماغ سليمة فيحرّك المنعكس العينين بينما تفشل النظرة الإرادية؛ والآفات تحت النوى تُلغي المنعكس."
@@ -10620,23 +10620,23 @@
      },
      "options": [
       {
-       "en": "Hummingbird sign with midbrain atrophy",
-       "ar": "علامة الطائر الطنّان مع ضمور الدماغ المتوسط"
-      },
-      {
        "en": "Evans index above 0.4 with enlarged temporal horns",
        "ar": "مؤشر إيفانز فوق 0.4 مع توسّع القرون الصدغية"
       },
       {
-       "en": "Bilateral hippocampal atrophy",
-       "ar": "ضمور الحُصينين"
+       "en": "Hummingbird sign with midbrain atrophy",
+       "ar": "علامة الطائر الطنّان مع ضمور الدماغ المتوسط"
       },
       {
        "en": "Putaminal rim hyperintensity",
        "ar": "فرط إشارة حافة البطامة"
+      },
+      {
+       "en": "Bilateral hippocampal atrophy",
+       "ar": "ضمور الحُصينين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Midbrain atrophy with the hummingbird or penguin sign and reduced midbrain-to-pons ratio is characteristic of PSP; the other findings suggest NPH, Alzheimer disease and MSA respectively.",
       "ar": "ضمور الدماغ المتوسط بعلامة الطائر الطنّان أو البطريق ونقص نسبة الدماغ المتوسط إلى الجسر مميّز لـPSP؛ والبقية توحي بـNPH وألزهايمر وMSA على الترتيب."
@@ -10649,23 +10649,23 @@
      },
      "options": [
       {
-       "en": "Aspiration pneumonia",
-       "ar": "الالتهاب الرئوي بالاستنشاق"
-      },
-      {
-       "en": "Subdural haematoma",
-       "ar": "الورم الدموي تحت الجافية"
-      },
-      {
        "en": "Pulmonary embolism",
        "ar": "الانسداد الرئوي"
       },
       {
+       "en": "Aspiration pneumonia",
+       "ar": "الالتهاب الرئوي بالاستنشاق"
+      },
+      {
        "en": "Status epilepticus",
        "ar": "الحالة الصرعية"
+      },
+      {
+       "en": "Subdural haematoma",
+       "ar": "الورم الدموي تحت الجافية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Progressive dysphagia and immobility lead to aspiration pneumonia, the leading cause of death; falls can cause subdural haematoma but are not the commonest terminal event.",
       "ar": "عسر البلع المتقدّم وقلّة الحركة يؤدّيان إلى الالتهاب الرئوي بالاستنشاق وهو السبب الأول للوفاة؛ والسقوط قد يسبّب ورماً دموياً تحت الجافية لكنه ليس أشيع الحدث الأخير."
@@ -10976,10 +10976,6 @@
      },
      "options": [
       {
-       "en": "Asymmetric rest tremor that resolves during action",
-       "ar": "رجفان راحة غير متناظر يزول بالحركة"
-      },
-      {
        "en": "Bilateral postural and kinetic tremor without other neurological signs",
        "ar": "رجفان وضعي وحركي ثنائي بلا علامات عصبية أخرى"
       },
@@ -10988,11 +10984,15 @@
        "ar": "رجفان قصدي مع رنح ورأرأة"
       },
       {
+       "en": "Asymmetric rest tremor that resolves during action",
+       "ar": "رجفان راحة غير متناظر يزول بالحركة"
+      },
+      {
        "en": "Tremor with bradykinesia and rigidity",
        "ar": "رجفان مع بطء حركة وتصلّب"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Essential tremor is bilateral postural-kinetic tremor of hands and forearms without parkinsonism, ataxia or dystonia; the other options describe Parkinson disease and cerebellar disease.",
       "ar": "الرجفان الأساسي رجفان وضعي-حركي ثنائي في اليدين والساعدين بلا باركنسونية أو رنح أو تلوي؛ والخيارات الأخرى تصف باركنسون والمرض المخيخي."
@@ -11009,19 +11009,19 @@
        "ar": "ليفودوبا"
       },
       {
-       "en": "Propranolol or primidone",
-       "ar": "البروبرانولول أو البريميدون"
-      },
-      {
        "en": "Carbamazepine",
        "ar": "كاربامازيبين"
+      },
+      {
+       "en": "Propranolol or primidone",
+       "ar": "البروبرانولول أو البريميدون"
       },
       {
        "en": "Haloperidol",
        "ar": "هالوبيريدول"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Propranolol and primidone are the evidence-based first-line drugs for essential tremor, each reducing tremor by about half; levodopa is for Parkinson disease and antipsychotics worsen tremor.",
       "ar": "البروبرانولول والبريميدون هما دواءا الخط الأول القائمان على الدليل في الرجفان الأساسي، وكلاهما يقلّل الرجفان نحو النصف؛ والليفودوبا لباركنسون ومضادات الذهان تزيد الرجفان."
@@ -11038,12 +11038,12 @@
        "ar": "داء ويلسون"
       },
       {
-       "en": "Essential tremor",
-       "ar": "الرجفان الأساسي"
-      },
-      {
        "en": "Thyrotoxicosis",
        "ar": "الدرق السام"
+      },
+      {
+       "en": "Essential tremor",
+       "ar": "الرجفان الأساسي"
       },
       {
        "en": "Functional tremor",
@@ -11063,23 +11063,23 @@
      },
      "options": [
       {
-       "en": "Thalamic deep brain stimulation (VIM)",
-       "ar": "التحفيز الدماغي العميق في المهاد (VIM)"
+       "en": "Cervical cord stimulation",
+       "ar": "تحفيز النخاع الرقبي"
       },
       {
-       "en": "Pallidotomy",
-       "ar": "قطع الكرة الشاحبة"
+       "en": "Thalamic deep brain stimulation (VIM)",
+       "ar": "التحفيز الدماغي العميق في المهاد (VIM)"
       },
       {
        "en": "Cortical resection",
        "ar": "استئصال قشري"
       },
       {
-       "en": "Cervical cord stimulation",
-       "ar": "تحفيز النخاع الرقبي"
+       "en": "Pallidotomy",
+       "ar": "قطع الكرة الشاحبة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Deep brain stimulation of the ventral intermediate nucleus of the thalamus is the most effective option for medication-refractory essential tremor; focused ultrasound or thalamotomy are alternatives.",
       "ar": "التحفيز الدماغي العميق في النواة المتوسطة البطنية للمهاد هو الأمثل للرجفان الأساسي المقاوم للأدوية؛ والموجات المركّزة أو قطع المهاد بديلان."
@@ -11390,23 +11390,23 @@
      },
      "options": [
       {
-       "en": "HTT CAG repeat expansion testing with genetic counselling",
-       "ar": "فحص توسّع تكرار CAG في HTT مع استشارة وراثية"
-      },
-      {
        "en": "Serum ceruloplasmin",
        "ar": "سيرولوبلازمين المصل"
       },
       {
-       "en": "Dopamine transporter SPECT",
-       "ar": "SPECT ناقلة الدوبامين"
-      },
-      {
        "en": "EEG",
        "ar": "تخطيط الدماغ"
+      },
+      {
+       "en": "HTT CAG repeat expansion testing with genetic counselling",
+       "ar": "فحص توسّع تكرار CAG في HTT مع استشارة وراثية"
+      },
+      {
+       "en": "Dopamine transporter SPECT",
+       "ar": "SPECT ناقلة الدوبامين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Huntington disease is confirmed by the CAG repeat length in HTT with pre- and post-test counselling; ceruloplasmin excludes Wilson disease and imaging is supportive only.",
       "ar": "داء هنتنغتون يُؤكَّد بطول تكرار CAG في HTT مع استشارة قبل وبعد؛ والسيرولوبلازمين يستبعد داء ويلسون والتصوير داعم فقط."
@@ -11419,16 +11419,16 @@
      },
      "options": [
       {
-       "en": "20",
-       "ar": "20"
-      },
-      {
        "en": "30",
        "ar": "30"
       },
       {
        "en": "38",
        "ar": "38"
+      },
+      {
+       "en": "20",
+       "ar": "20"
       },
       {
        "en": "42",
@@ -11448,10 +11448,6 @@
      },
      "options": [
       {
-       "en": "Levodopa",
-       "ar": "ليفودوبا"
-      },
-      {
        "en": "Deutetrabenazine",
        "ar": "ديوتيترابينازين"
       },
@@ -11462,9 +11458,13 @@
       {
        "en": "Carbamazepine",
        "ar": "كاربامازيبين"
+      },
+      {
+       "en": "Levodopa",
+       "ar": "ليفودوبا"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Vesicular monoamine transporter 2 inhibitors such as deutetrabenazine and tetrabenazine reduce chorea; they need monitoring for depression, parkinsonism and QT prolongation.",
       "ar": "مثبطات الناقل الحويصلي 2 مثل ديوتيترابينازين وتيترابينازين تقلّل الرقص؛ وتحتاج مراقبة للاكتئاب والباركنسونية وإطالة QT."
@@ -11477,23 +11477,23 @@
      },
      "options": [
       {
-       "en": "Suicide",
-       "ar": "الانتحار"
+       "en": "Status epilepticus",
+       "ar": "الحالة الصرعية"
       },
       {
-       "en": "Subdural haematoma",
-       "ar": "الورم الدموي تحت الجافية"
+       "en": "Suicide",
+       "ar": "الانتحار"
       },
       {
        "en": "Pulmonary embolism",
        "ar": "الانسداد الرئوي"
       },
       {
-       "en": "Status epilepticus",
-       "ar": "الحالة الصرعية"
+       "en": "Subdural haematoma",
+       "ar": "الورم الدموي تحت الجافية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Suicide risk is high in Huntington disease, with about 10% attempting and a significant excess of completed suicide; direct assessment and treatment of depression are priorities alongside aspiration risk later.",
       "ar": "خطر الانتحار مرتفع في داء هنتنغتون، إذ يحاول نحو 10% وتزيد الوفيات بالانتحار زيادة كبيرة؛ والتقييم المباشر وعلاج الاكتئاب أولوية إلى جانب خطر الاستنشاق لاحقاً."
@@ -11808,16 +11808,16 @@
        "ar": "تخطيط العضلات وتوصيل الأعصاب"
       },
       {
+       "en": "Carotid Doppler",
+       "ar": "دوبلر سباتي"
+      },
+      {
        "en": "Muscle biopsy",
        "ar": "خزعة عضلية"
       },
       {
        "en": "Serum vitamin B12",
        "ar": "فيتامين B12 في الدم"
-      },
-      {
-       "en": "Carotid Doppler",
-       "ar": "دوبلر سباتي"
       }
      ],
      "answer": 0,
@@ -11833,23 +11833,23 @@
      },
      "options": [
       {
-       "en": "Peak expiratory flow",
-       "ar": "ذروة التدفق الزفيري"
-      },
-      {
        "en": "Forced vital capacity and supine FVC",
        "ar": "السعة الحيوية القسرية والسعة عند الاستلقاء"
       },
       {
-       "en": "Arterial pH",
-       "ar": "درجة حموضة الدم الشرياني"
+       "en": "Peak expiratory flow",
+       "ar": "ذروة التدفق الزفيري"
       },
       {
        "en": "Chest radiograph",
        "ar": "صورة الصدر"
+      },
+      {
+       "en": "Arterial pH",
+       "ar": "درجة حموضة الدم الشرياني"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "FVC below 50% predicted, supine FVC drop or nocturnal desaturation with orthopnoea and morning headache indicate respiratory muscle weakness and the need for NIV.",
       "ar": "السعة الحيوية القسرية تحت 50% من المتوقّع أو هبوطها عند الاستلقاء أو نقص تأكسج ليلي مع ضيق نفس عند الاستلقاء وصداع صباحي تدلّ على ضعف عضلات التنفّس والحاجة للتهوية غير الباضعة."
@@ -11862,23 +11862,23 @@
      },
      "options": [
       {
-       "en": "Riluzole",
-       "ar": "الريلوزول"
-      },
-      {
        "en": "Levodopa",
        "ar": "ليفودوبا"
       },
       {
-       "en": "Prednisolone",
-       "ar": "بريدنيزولون"
+       "en": "Riluzole",
+       "ar": "الريلوزول"
       },
       {
        "en": "Pyridostigmine",
        "ar": "بيريدوستيغمين"
+      },
+      {
+       "en": "Prednisolone",
+       "ar": "بريدنيزولون"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Riluzole extends tracheostomy-free survival by about 2 to 3 months; steroids and pyridostigmine are for myasthenia gravis, and levodopa for Parkinson disease.",
       "ar": "الريلوزول يطيل البقاء بلا فغر الرغامى نحو 2 إلى 3 أشهر؛ والستيرويدات والبيريدوستيغمين للوهن العضلي، والليفودوبا لباركنسون."
@@ -11895,19 +11895,19 @@
        "ar": "ارتعاشات اللسان الليفية"
       },
       {
-       "en": "Sensory level with sphincter disturbance",
-       "ar": "مستوى حسي مع اضطراب مصرة"
-      },
-      {
        "en": "Brisk reflexes in a wasted limb",
        "ar": "فرط منعكسات في طرف ضامر"
       },
       {
        "en": "Pseudobulbar affect",
        "ar": "تأثير بصلي كاذب"
+      },
+      {
+       "en": "Sensory level with sphincter disturbance",
+       "ar": "مستوى حسي مع اضطراب مصرة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Sensory loss, sphincter disturbance, eye movement palsy or marked pleocytosis suggest another diagnosis such as myelopathy, multiple sclerosis or multifocal motor neuropathy.",
       "ar": "فقد الحس أو اضطراب المصرة أو شلل حركة العين أو كثرة الخلايا في السائل توحي بتشخيص آخر كاعتلال النخاع أو التصلّب اللويحي أو الاعتلال الحركي متعدّد البؤر."
@@ -12218,23 +12218,23 @@
      },
      "options": [
       {
-       "en": "SMN1",
-       "ar": "SMN1"
+       "en": "HTT",
+       "ar": "HTT"
       },
       {
        "en": "DMD",
        "ar": "DMD"
       },
       {
-       "en": "HTT",
-       "ar": "HTT"
+       "en": "SMN1",
+       "ar": "SMN1"
       },
       {
        "en": "SOD1",
        "ar": "SOD1"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "SMA is caused by homozygous deletion or mutation of SMN1; SMN2 copy number modifies severity and guides treatment. DMD causes Duchenne dystrophy, HTT causes Huntington disease and SOD1 causes a familial form of ALS.",
       "ar": "يُسبّب SMA حذف أو طفرة متماثلة في SMN1؛ وعدد نسخ SMN2 يعدّل الشدة ويوجّه العلاج. وDMD يسبّب الحثل الدوشيني، وHTT يسبّب هنتنغتون، وSOD1 يسبّب شكلاً عائلياً من ALS."
@@ -12247,23 +12247,23 @@
      },
      "options": [
       {
-       "en": "Independent walking until adulthood",
-       "ar": "مشي مستقل حتى البلوغ"
-      },
-      {
-       "en": "Floppy infant with frog-leg posture, absent reflexes and tongue fasciculations",
-       "ar": "رضيع رخو بوضعية الضفدع وانعدام منعكسات وارتعاشات لسان"
+       "en": "Ptosis and diplopia worse at night",
+       "ar": "إطراق وشفع يزيدان ليلاً"
       },
       {
        "en": "Calf hypertrophy with Gowers sign",
        "ar": "تضخّم ربلة مع علامة غاورز"
       },
       {
-       "en": "Ptosis and diplopia worse at night",
-       "ar": "إطراق وشفع يزيدان ليلاً"
+       "en": "Independent walking until adulthood",
+       "ar": "مشي مستقل حتى البلوغ"
+      },
+      {
+       "en": "Floppy infant with frog-leg posture, absent reflexes and tongue fasciculations",
+       "ar": "رضيع رخو بوضعية الضفدع وانعدام منعكسات وارتعاشات لسان"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Type 1 presents before 6 months as a floppy infant with frog-leg posture, absent reflexes and tongue fasciculations; walking children are type 3, Gowers sign also occurs in dystrophies and ptosis suggests myasthenia.",
       "ar": "النمط 1 يظهر قبل 6 أشهر برضيع رخو بوضعية الضفدع وانعدام منعكسات وارتعاشات لسان؛ والأطفال المشائون هم النمط 3، وعلامة غاورز تحدث أيضاً في الحثل العضلي والإطراق يوحي بالوهن العضلي."
@@ -12280,16 +12280,16 @@
        "ar": "الوظيفة التنفسية والقفوس"
       },
       {
-       "en": "Serum creatine kinase",
-       "ar": "كيناز الكرياتين"
+       "en": "Cognitive testing",
+       "ar": "الاختبار الإدراكي"
       },
       {
        "en": "Sensory nerve conduction",
        "ar": "التوصيل العصبي الحسي"
       },
       {
-       "en": "Cognitive testing",
-       "ar": "الاختبار الإدراكي"
+       "en": "Serum creatine kinase",
+       "ar": "كيناز الكرياتين"
       }
      ],
      "answer": 0,
@@ -12305,8 +12305,8 @@
      },
      "options": [
       {
-       "en": "Treatment works best when started before symptoms appear",
-       "ar": "العلاج أكثر فعالية عند البدء قبل ظهور الأعراض"
+       "en": "Treatment replaces respiratory support",
+       "ar": "العلاج يغني عن الدعم التنفسي"
       },
       {
        "en": "Only nusinersen is available",
@@ -12317,11 +12317,11 @@
        "ar": "العلاج ممنوع في الرضع"
       },
       {
-       "en": "Treatment replaces respiratory support",
-       "ar": "العلاج يغني عن الدعم التنفسي"
+       "en": "Treatment works best when started before symptoms appear",
+       "ar": "العلاج أكثر فعالية عند البدء قبل ظهور الأعراض"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Early presymptomatic treatment, as in newborn screening programmes, gives the best motor outcomes; nusinersen, risdiplam and gene therapy are available, and respiratory and nutritional support remain essential.",
       "ar": "العلاج المبكر قبل الأعراض، كما في برامج المسح الوليدي، يعطي أفضل النتائج الحركية؛ والنوسينيرسن والريسديبلان والعلاج الجيني متاحة، ويظل الدعم التنفسي والتغذوي ضرورياً."
@@ -12632,10 +12632,6 @@
      },
      "options": [
       {
-       "en": "A progressive degenerative motor disorder",
-       "ar": "اضطراب حركي تنكّسي متقدّم"
-      },
-      {
        "en": "A permanent non-progressive disorder of movement and posture from early brain injury",
        "ar": "اضطراب دائم غير متقدّم في الحركة والوضع من إصابة دماغية مبكرة"
       },
@@ -12646,9 +12642,13 @@
       {
        "en": "A peripheral neuropathy of infancy",
        "ar": "اعتلال عصبي محيطي عند الرضع"
+      },
+      {
+       "en": "A progressive degenerative motor disorder",
+       "ar": "اضطراب حركي تنكّسي متقدّم"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "CP is a permanent but non-progressive disorder of posture and movement from a developing brain insult; progressive and primary muscle or nerve disorders are not CP.",
       "ar": "الشلل الدماغي اضطراب دائم غير متقدّم في الوضع والحركة من إصابة دماغ نامٍ؛ والاضطرابات المتقدّمة وأمراض العضلات والأعصاب الأولية ليست شلل دماغي."
@@ -12665,16 +12665,16 @@
        "ar": "تلين المادة البيضاء حول البطينات"
       },
       {
+       "en": "Normal MRI",
+       "ar": "رنين طبيعي"
+      },
+      {
        "en": "Kernicterus (basal ganglia)",
        "ar": "اليرقان النووي (العقد القاعدية)"
       },
       {
        "en": "Cortical malformation",
        "ar": "تشوّه قشري"
-      },
-      {
-       "en": "Normal MRI",
-       "ar": "رنين طبيعي"
       }
      ],
      "answer": 0,
@@ -12690,6 +12690,10 @@
      },
      "options": [
       {
+       "en": "Selective dorsal rhizotomy",
+       "ar": "قطع الجذور الظهرية الانتقائي"
+      },
+      {
        "en": "Intrathecal baclofen",
        "ar": "الباكوفين داخل القراب"
       },
@@ -12698,15 +12702,11 @@
        "ar": "حقن ذيفان البوتولينوم مع علاج طبيعي ودعامات"
       },
       {
-       "en": "Selective dorsal rhizotomy",
-       "ar": "قطع الجذور الظهرية الانتقائي"
-      },
-      {
        "en": "Long-term oral steroids",
        "ar": "ستيرويدات فموية طويلة الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Focal spasticity such as equinus responds to botulinum toxin combined with physiotherapy and ankle-foot orthoses; intrathecal baclofen and rhizotomy are reserved for severe generalised spasticity.",
       "ar": "التشنّج البؤري مثل الحنفاء يستجيب لذيفان البوتولينوم مع العلاج الطبيعي ودعامات الكاحل؛ والباكوفين داخل القراب وقطع الجذور يُحفظان للتشنّج المعمّم الشديد."
@@ -12723,16 +12723,16 @@
        "ar": "خلع الورك والقفوس"
       },
       {
-       "en": "Diabetic retinopathy",
-       "ar": "اعتلال شبكية السكري"
-      },
-      {
        "en": "Thyroid nodule",
        "ar": "عقيدة درقية"
       },
       {
        "en": "Renal artery stenosis",
        "ar": "تضيّق شريان الكلى"
+      },
+      {
+       "en": "Diabetic retinopathy",
+       "ar": "اعتلال شبكية السكري"
       }
      ],
      "answer": 0,
@@ -13083,12 +13083,12 @@
        "ar": "ثقب البطين الثالث بالتنظير"
       },
       {
-       "en": "Carbonic anhydrase inhibitor alone",
-       "ar": "مثبّط أنهيدراز الكاربونيك وحده"
-      },
-      {
        "en": "Repeated CT scans only",
        "ar": "تكرار CT فقط"
+      },
+      {
+       "en": "Carbonic anhydrase inhibitor alone",
+       "ar": "مثبّط أنهيدراز الكاربونيك وحده"
       }
      ],
      "answer": 1,
@@ -13104,10 +13104,6 @@
      },
      "options": [
       {
-       "en": "Headache worse on standing and subdural collection",
-       "ar": "صداع أسوأ في الوقوف وتجمّع تحت الجافية"
-      },
-      {
        "en": "Bulging fontanelle and dilated scalp veins",
        "ar": "انتفاخ اليافوخ وأوردة فروة بارزة"
       },
@@ -13118,9 +13114,13 @@
       {
        "en": "Fever and abdominal pain",
        "ar": "حرارة وألم بطن"
+      },
+      {
+       "en": "Headache worse on standing and subdural collection",
+       "ar": "صداع أسوأ في الوقوف وتجمّع تحت الجافية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Over-drainage causes low-pressure headache worse upright and slit ventricles with subdural collections; bulging fontanelle and papilloedema indicate under-drainage and fever with abdominal pain suggests shunt infection.",
       "ar": "التصريف المفرط يسبّب صداع ضغط منخفض أسوأ في الوقوف وبطينات شقّية وتجمّعات تحت الجافية؛ وانتفاخ اليافوخ والوذمة الحليمة يدلّان على نقص التصريف والحرارة مع ألم البطن توحي بعدوى التحويلة."
@@ -13133,6 +13133,10 @@
      },
      "options": [
       {
+       "en": "It raises intracranial pressure directly",
+       "ar": "يرفع الضغط داخل القحف مباشرة"
+      },
+      {
        "en": "It causes meningitis",
        "ar": "يسبّب التهاب سحايا"
       },
@@ -13143,13 +13147,9 @@
       {
        "en": "It always fails to obtain fluid",
        "ar": "يفشل دائماً في الحصول على السائل"
-      },
-      {
-       "en": "It raises intracranial pressure directly",
-       "ar": "يرفع الضغط داخل القحف مباشرة"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Removing CSF below an obstruction creates a pressure gradient that can precipitate tonsillar or transtentorial herniation; imaging first identifies obstruction and mass effect.",
       "ar": "سحب السائل تحت الانسداد يخلق تدرّجاً في الضغط قد يحرّض فَتْق اللوزتين أو تحت الخيمة؛ والتصوير أولاً يكشف الانسداد والتأثير الكتلي."
@@ -13474,16 +13474,16 @@
        "ar": "حمض الفوليك قبل الحمل وفي بداية الحمل"
       },
       {
-       "en": "Maternal calcium supplementation",
-       "ar": "مكمّلات الكالسيوم للأم"
+       "en": "Vitamin C in the third trimester",
+       "ar": "فيتامين C في الثلث الثالث"
       },
       {
        "en": "Cesarean section in all pregnancies",
        "ar": "الولادة القيصرية في كل الحمل"
       },
       {
-       "en": "Vitamin C in the third trimester",
-       "ar": "فيتامين C في الثلث الثالث"
+       "en": "Maternal calcium supplementation",
+       "ar": "مكمّلات الكالسيوم للأم"
       }
      ],
      "answer": 0,
@@ -13499,23 +13499,23 @@
      },
      "options": [
       {
-       "en": "Chiari II malformation with brainstem compression",
-       "ar": "تشوّه كياري II مع انضغاط جذع الدماغ"
-      },
-      {
-       "en": "Laryngomalacia",
-       "ar": "تلين الحنجرة"
-      },
-      {
        "en": "Bronchiolitis",
        "ar": "التهاب القصيبات"
       },
       {
        "en": "Inhaled foreign body",
        "ar": "جسم غريب مستنشق"
+      },
+      {
+       "en": "Laryngomalacia",
+       "ar": "تلين الحنجرة"
+      },
+      {
+       "en": "Chiari II malformation with brainstem compression",
+       "ar": "تشوّه كياري II مع انضغاط جذع الدماغ"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Chiari II hindbrain herniation can compress the brainstem and lower cranial nerves, causing stridor, apnoea and swallowing difficulty in infants, often exacerbated by shunt malfunction.",
       "ar": "فتْق الدماغ الخلفي في كياري II قد يضغط جذع الدماغ والأعصاب القحفية السفلية فيسبّب صوتاً شهيقياً وانقطاع نفس وصعوبة بلع عند الرضع، وغالباً يتفاقم بخلل التحويلة."
@@ -13528,23 +13528,23 @@
      },
      "options": [
       {
-       "en": "Indwelling catheter for life",
-       "ar": "قسطرة دائمة مدى الحياة"
-      },
-      {
-       "en": "Clean intermittent catheterisation and renal monitoring",
-       "ar": "قثطرة متقطّعة نظيفة ومتابعة الكلى"
-      },
-      {
        "en": "Observation only until adulthood",
        "ar": "مراقبة فقط حتى البلوغ"
       },
       {
        "en": "Immediate bladder augmentation",
        "ar": "تكبير المثانة فوراً"
+      },
+      {
+       "en": "Indwelling catheter for life",
+       "ar": "قسطرة دائمة مدى الحياة"
+      },
+      {
+       "en": "Clean intermittent catheterisation and renal monitoring",
+       "ar": "قثطرة متقطّعة نظيفة ومتابعة الكلى"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Clean intermittent catheterisation started early protects the upper urinary tract and improves continence; urodynamics and renal ultrasound guide further treatment, with surgery reserved for failure.",
       "ar": "القثطرة المتقطّعة النظيفة المبكرة تحمي الجهاز البولي العلوي وتحسّن التحكّم؛ وتوجّه دراسة الديناميكا وصدى الكلى العلاج اللاحق، مع حفظ الجراحة للفشل."
@@ -13561,16 +13561,16 @@
        "ar": "ألم ظهر جديد وضعف متقدّم وتشوّه قدم"
       },
       {
+       "en": "Sudden headache with vomiting and drowsiness",
+       "ar": "صداع مفاجئ مع إقياء ونعاس"
+      },
+      {
        "en": "Acute fever with abdominal pain",
        "ar": "حرارة حادة مع ألم بطن"
       },
       {
        "en": "Bulging fontanelle",
        "ar": "انتفاخ اليافوخ"
-      },
-      {
-       "en": "Sudden headache with vomiting and drowsiness",
-       "ar": "صداع مفاجئ مع إقياء ونعاس"
       }
      ],
      "answer": 0,
@@ -13884,20 +13884,20 @@
      },
      "options": [
       {
-       "en": "Loss of vibration and joint position sense with preserved pain",
-       "ar": "فقد الاهتزاز والإحساس بالوضع مع حفظ الألم"
+       "en": "Symmetric glove-and-stocking sensory loss",
+       "ar": "فقد حس متناظر في القفاز والجورب"
       },
       {
        "en": "Dissociated loss of pain and temperature with preserved touch",
        "ar": "فقد منفصل للألم والحرارة مع حفظ اللمس"
       },
       {
-       "en": "Symmetric glove-and-stocking sensory loss",
-       "ar": "فقد حس متناظر في القفاز والجورب"
-      },
-      {
        "en": "Hemianesthesia with face and leg involvement",
        "ar": "فقد حس نصف الجسم مع إصابة وجه وساق"
+      },
+      {
+       "en": "Loss of vibration and joint position sense with preserved pain",
+       "ar": "فقد الاهتزاز والإحساس بالوضع مع حفظ الألم"
       }
      ],
      "answer": 1,
@@ -13913,23 +13913,23 @@
      },
      "options": [
       {
-       "en": "Chiari I malformation",
-       "ar": "تشوّه كياري I"
-      },
-      {
        "en": "Multiple sclerosis",
        "ar": "التصلّب اللويحي"
+      },
+      {
+       "en": "Peripheral neuropathy",
+       "ar": "اعتلال عصبي محيطي"
       },
       {
        "en": "Alzheimer disease",
        "ar": "داء ألزهايمر"
       },
       {
-       "en": "Peripheral neuropathy",
-       "ar": "اعتلال عصبي محيطي"
+       "en": "Chiari I malformation",
+       "ar": "تشوّه كياري I"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Chiari I with tonsillar herniation causes cough-induced occipital headache and CSF flow obstruction leading to cervical syrinx; decompression is the definitive treatment.",
       "ar": "كياري I مع نزول اللوزتين يسبّب صداعاً قذالياً بالسعال وانسداد جريان السائل المؤدي لتكيّس رقبي؛ والتفريغ هو العلاج الجذري."
@@ -13942,23 +13942,23 @@
      },
      "options": [
       {
-       "en": "Immediate syrinx shunting",
-       "ar": "تصريف التكيّس فوراً"
-      },
-      {
        "en": "Clinical and MRI surveillance",
        "ar": "المراقبة السريرية والرنين"
       },
       {
-       "en": "Radiotherapy to the spine",
-       "ar": "علاج إشعاعي للعمود"
+       "en": "Immediate syrinx shunting",
+       "ar": "تصريف التكيّس فوراً"
       },
       {
        "en": "High-dose steroids",
        "ar": "ستيرويدات بجرعات عالية"
+      },
+      {
+       "en": "Radiotherapy to the spine",
+       "ar": "علاج إشعاعي للعمود"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Asymptomatic non-expanding cavities are managed with periodic clinical and imaging follow-up; surgery is reserved for progressive deficits, expanding syrinx or a treatable cause such as Chiari I.",
       "ar": "التجاويف غير المعرضة غير المتوسّعة تُدار بمتابعة سريرية وتصويرية دورية؛ وتُحفظ الجراحة للعجز المتقدّم أو التكيّس المتوسّع أو سبب قابل للعلاج مثل كياري I."
@@ -13971,23 +13971,23 @@
      },
      "options": [
       {
-       "en": "Posterior fossa decompression",
-       "ar": "تفريغ الحفرة الخلفية"
-      },
-      {
-       "en": "Lumbar puncture",
-       "ar": "البزل القطني"
+       "en": "Carbamazepine alone",
+       "ar": "كاربامازيبين وحده"
       },
       {
        "en": "Antituberculous therapy",
        "ar": "العلاج المضاد للسل"
       },
       {
-       "en": "Carbamazepine alone",
-       "ar": "كاربامازيبين وحده"
+       "en": "Lumbar puncture",
+       "ar": "البزل القطني"
+      },
+      {
+       "en": "Posterior fossa decompression",
+       "ar": "تفريغ الحفرة الخلفية"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Posterior fossa decompression restores CSF flow at the foramen magnum and collapses the syrinx in most Chiari I patients; analgesics alone do not treat the mechanism.",
       "ar": "تفريغ الحفرة الخلفية يعيد جريان السائل عند الثقبة العظمى ويُقلّص التكيّس عند معظم مرضى كياري I؛ والمسكّنات وحدها لا تعالج الآلية."
@@ -14298,23 +14298,23 @@
      },
      "options": [
       {
-       "en": "CSF protein",
-       "ar": "بروتين السائل"
-      },
-      {
-       "en": "CSF VDRL",
-       "ar": "VDRL في السائل"
+       "en": "CSF white cell count",
+       "ar": "تعداد الكريات البيض في السائل"
       },
       {
        "en": "CSF glucose",
        "ar": "غلوكوز السائل"
       },
       {
-       "en": "CSF white cell count",
-       "ar": "تعداد الكريات البيض في السائل"
+       "en": "CSF VDRL",
+       "ar": "VDRL في السائل"
+      },
+      {
+       "en": "CSF protein",
+       "ar": "بروتين السائل"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "A reactive CSF VDRL confirms neurosyphilis but is insensitive; pleocytosis and raised protein are sensitive but non-specific and are used to monitor response.",
       "ar": "إيجابية VDRL في السائل تؤكّد الزهري العصبي لكنها قليلة الحساسية؛ وكثرة الخلايا وارتفاع البروتين حسّاسان لكنهما غير نوعيين ويُستخدمان لمتابعة الاستجابة."
@@ -14327,10 +14327,6 @@
      },
      "options": [
       {
-       "en": "Benzathine penicillin G single intramuscular dose",
-       "ar": "بنسلين بنزاثين G جرعة عضلية واحدة"
-      },
-      {
        "en": "Intravenous aqueous crystalline penicillin G for 10 to 14 days",
        "ar": "بنسلين G البلوري المائي وريدياً لمدة 10 إلى 14 يوماً"
       },
@@ -14341,9 +14337,13 @@
       {
        "en": "Topical penicillin eye drops",
        "ar": "قطرات بنسلين موضعية للعين"
+      },
+      {
+       "en": "Benzathine penicillin G single intramuscular dose",
+       "ar": "بنسلين بنزاثين G جرعة عضلية واحدة"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Neurosyphilis requires high-dose intravenous aqueous crystalline penicillin G for 10 to 14 days to achieve treponemicidal CSF levels; single-dose benzathine penicillin does not treat the CNS.",
       "ar": "الزهري العصبي يحتاج بنسلين G البلوري المائي الوريدي بجرعة عالية لمدة 10 إلى 14 يوماً للوصول إلى تركيز قاتل للمَلَوِيَّة في السائل؛ وجرعة بنزاثين الوحيدة لا تعالج الجهاز العصبي."
@@ -14356,23 +14356,23 @@
      },
      "options": [
       {
-       "en": "Argyll Robertson pupils",
-       "ar": "حدقات أرجيل روبرتسون"
-      },
-      {
-       "en": "Bilateral ptosis with diplopia worse at night",
-       "ar": "إطراق ثنائي مع شفع أسوأ ليلاً"
-      },
-      {
        "en": "Upgoing plantars only",
        "ar": "بابنسكي فقط"
       },
       {
+       "en": "Argyll Robertson pupils",
+       "ar": "حدقات أرجيل روبرتسون"
+      },
+      {
        "en": "Papilloedema with normal pupils",
        "ar": "وذمة حليمة مع حدقتين طبيعتين"
+      },
+      {
+       "en": "Bilateral ptosis with diplopia worse at night",
+       "ar": "إطراق ثنائي مع شفع أسوأ ليلاً"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Small pupils that accommodate but do not react to light are classic for neurosyphilis and reflect dorsal midbrain involvement; the other findings are non-specific or suggest myasthenia or raised pressure.",
       "ar": "الحدقتان الصغيرتان اللتان تتكيّفان ولا تتفاعلان للضوء كلاسيكيتان للزهري العصبي وتعكسان إصابة الدماغ المتوسط الظهرية؛ والبقية غير نوعية أو توحي بالوهن العضلي أو ارتفاع الضغط."
@@ -14385,23 +14385,23 @@
      },
      "options": [
       {
-       "en": "In all patients with positive RPR",
-       "ar": "عند كل مريض بـRPR موجب"
-      },
-      {
        "en": "In neurological, ocular or otological symptoms or treatment failure",
        "ar": "عند أعراض عصبية أو عينية أو أذنية أو فشل العلاج"
+      },
+      {
+       "en": "Never if HIV is negative",
+       "ar": "أبداً إذا كان HIV سلبياً"
       },
       {
        "en": "Only after 10 years of infection",
        "ar": "فقط بعد 10 سنوات من العدوى"
       },
       {
-       "en": "Never if HIV is negative",
-       "ar": "أبداً إذا كان HIV سلبياً"
+       "en": "In all patients with positive RPR",
+       "ar": "عند كل مريض بـRPR موجب"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "CSF examination is indicated with any neurological, ocular or otological symptoms, late latent syphilis with high RPR, advanced HIV, or suspected treatment failure; asymptomatic early syphilis with low RPR does not require it.",
       "ar": "فحص السائل مستطبّ عند أي أعراض عصبية أو عينية أو أذنية، أو الزهري الكامن المتأخر مع RPR مرتفع، أو HIV المتقدّم، أو الشك بفشل العلاج؛ والزهري المبكر اللاعرضي بعيار منخفض لا يحتاجه."
@@ -14712,23 +14712,23 @@
      },
      "options": [
       {
-       "en": "Prominent amnesia with impaired storage and preserved processing speed",
-       "ar": "نسيان بارز مع خلل تخزين وحفظ سرعة المعالجة"
-      },
-      {
-       "en": "Slowed processing speed and executive dysfunction with relative memory preservation",
-       "ar": "بطء سرعة المعالجة وخلل تنفيذي مع حفظ نسبي للذاكرة"
-      },
-      {
        "en": "Isolated aphasia with fluent speech",
        "ar": "حبسة معزولة مع كلام طليق"
       },
       {
+       "en": "Prominent amnesia with impaired storage and preserved processing speed",
+       "ar": "نسيان بارز مع خلل تخزين وحفظ سرعة المعالجة"
+      },
+      {
        "en": "Unilateral neglect",
        "ar": "إهمال نصف الجسم"
+      },
+      {
+       "en": "Slowed processing speed and executive dysfunction with relative memory preservation",
+       "ar": "بطء سرعة المعالجة وخلل تنفيذي مع حفظ نسبي للذاكرة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "HAND is a subcortical pattern with psychomotor slowing, executive dysfunction and retrieval deficits; amnestic storage-type memory loss suggests Alzheimer disease and isolated aphasia or neglect suggests focal cortical lesions.",
       "ar": "HAND نمط تحت قشري ببطء نفس حركي وخلل تنفيذي وعجز في الاسترجاع؛ وفقد الذاكرة التخزيني يوحي بألزهايمر والحبسة المعزولة أو الإهمال يوحيان بآفات قشرية بؤرية."
@@ -14770,10 +14770,6 @@
      },
      "options": [
       {
-       "en": "Effective antiretroviral therapy with CNS penetration and suppression of viral load",
-       "ar": "علاج مضاد للفيروسات فعّال بنفاذ عصبي وكبت الحمولة الفيروسية"
-      },
-      {
        "en": "Long-term corticosteroids",
        "ar": "ستيرويدات طويلة الأمد"
       },
@@ -14782,11 +14778,15 @@
        "ar": "مثبطات الكولينستراز"
       },
       {
+       "en": "Effective antiretroviral therapy with CNS penetration and suppression of viral load",
+       "ar": "علاج مضاد للفيروسات فعّال بنفاذ عصبي وكبت الحمولة الفيروسية"
+      },
+      {
        "en": "Repeated lumbar puncture",
        "ar": "بزل قطني متكرر"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Suppressing HIV replication, particularly in the CNS, treats the underlying mechanism; cholinesterase inhibitors are not established and steroids have no role outside specific infections.",
       "ar": "كبت تضاعف HIV خصوصاً في الجهاز العصبي يعالج الآلية الأساسية؛ ومثبطات الكولينستراز غير مثبتة والستيرويدات لا دور لها إلا في عدوى محددة."
@@ -14799,23 +14799,23 @@
      },
      "options": [
       {
-       "en": "HIV-associated dementia",
-       "ar": "الخرف المرتبط بـHIV"
-      },
-      {
-       "en": "Cerebral toxoplasmosis",
-       "ar": "داء المقوسات الدماغي"
-      },
-      {
        "en": "Essential tremor",
        "ar": "الرجفان الأساسي"
       },
       {
        "en": "Normal pressure hydrocephalus",
        "ar": "استسقاء الرأس ضغط الدماغ الطبيعي"
+      },
+      {
+       "en": "Cerebral toxoplasmosis",
+       "ar": "داء المقوسات الدماغي"
+      },
+      {
+       "en": "HIV-associated dementia",
+       "ar": "الخرف المرتبط بـHIV"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Focal subacute deficits with ring-enhancing lesions and severe immunosuppression suggest cerebral toxoplasmosis or lymphoma; HAD is diffuse and non-focal and needs exclusion of opportunistic infection first.",
       "ar": "العجز البؤري تحت الحاد مع آفات حلقيّة التعزّز وكبت مناعي شديد توحي بداء المقوسات الدماغي أو اللمفومة؛ وHAD منتشر غير بؤري ويتطلّب استبعاد العدوى الانتهازية أولاً."
@@ -15126,20 +15126,20 @@
      },
      "options": [
       {
-       "en": "Give intravenous glucose first, then thiamine if confusion persists",
-       "ar": "أعطِ الغلوكوز الوريدي أولاً ثم الثيامين إذا استمر التخليط"
+       "en": "Wait for serum thiamine levels before treatment",
+       "ar": "انتظر مستوى الثيامين في الدم قبل العلاج"
       },
       {
        "en": "Give parenteral thiamine immediately, before any glucose",
        "ar": "أعطِ الثيامين الوريدي فوراً قبل أي غلوكوز"
       },
       {
-       "en": "Wait for serum thiamine levels before treatment",
-       "ar": "انتظر مستوى الثيامين في الدم قبل العلاج"
-      },
-      {
        "en": "Start oral multivitamins only",
        "ar": "ابدأ فيتامينات متعدّدة فموية فقط"
+      },
+      {
+       "en": "Give intravenous glucose first, then thiamine if confusion persists",
+       "ar": "أعطِ الغلوكوز الوريدي أولاً ثم الثيامين إذا استمر التخليط"
       }
      ],
      "answer": 1,
@@ -15155,23 +15155,23 @@
      },
      "options": [
       {
-       "en": "Horizontal nystagmus and lateral rectus palsy",
-       "ar": "رأرأة أفقية وشلل المستقيمتين الوحشيتين"
-      },
-      {
-       "en": "Argyll Robertson pupils",
-       "ar": "حدقات أرجيل روبرتسون"
+       "en": "Convergence spasm",
+       "ar": "تشنّج التقارب"
       },
       {
        "en": "Unilateral ptosis with normal pupils",
        "ar": "إطراق أحادي مع حدقتين طبيعتين"
       },
       {
-       "en": "Convergence spasm",
-       "ar": "تشنّج التقارب"
+       "en": "Horizontal nystagmus and lateral rectus palsy",
+       "ar": "رأرأة أفقية وشلل المستقيمتين الوحشيتين"
+      },
+      {
+       "en": "Argyll Robertson pupils",
+       "ar": "حدقات أرجيل روبرتسون"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Nystagmus and bilateral sixth nerve (lateral rectus) weakness are classical and respond quickly to thiamine; Argyll Robertson pupils suggest neurosyphilis and isolated ptosis suggests a third nerve lesion or myasthenia.",
       "ar": "الرأرأة وضعف العصب السادس الثنائي (المستقيمة الوحشية) كلاسيكيان ويستجيبان سريعاً للثيامين؛ وأرجيل روبرتسون توحي بالزهري العصبي والإطراق المعزول يوحي بآفة العصب الثالث أو الوهن العضلي."
@@ -15184,8 +15184,8 @@
      },
      "options": [
       {
-       "en": "It precipitates or worsens Wernicke encephalopathy",
-       "ar": "يحرّض أو يزيد اعتلال الدماغ الفيرنيكي"
+       "en": "It causes peripheral neuropathy only",
+       "ar": "يسبّب اعتلالاً عصبياً محيطياً فقط"
       },
       {
        "en": "It causes hypocalcaemia",
@@ -15196,11 +15196,11 @@
        "ar": "يحرّض انحلال الدم"
       },
       {
-       "en": "It causes peripheral neuropathy only",
-       "ar": "يسبّب اعتلالاً عصبياً محيطياً فقط"
+       "en": "It precipitates or worsens Wernicke encephalopathy",
+       "ar": "يحرّض أو يزيد اعتلال الدماغ الفيرنيكي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Glucose metabolism consumes thiamine; a glucose load in a thiamine-deficient patient can precipitate acute Wernicke encephalopathy, so thiamine is given first or concurrently.",
       "ar": "استقلاب الغلوكوز يستهلك الثيامين؛ وحمل الغلوكوز عند مريض ناقص الثيامين قد يحرّض اعتلال الدماغ الفيرنيكي الحاد، لذا يُعطى الثيامين أولاً أو معه."
@@ -15217,16 +15217,16 @@
        "ar": "متلازمة كورساكوف مع فقد ذاكرة دائم"
       },
       {
-       "en": "Parkinson disease",
-       "ar": "مرض باركنسون"
+       "en": "Epilepsy",
+       "ar": "الصرع"
       },
       {
        "en": "Multiple sclerosis",
        "ar": "التصلّب اللويحي"
       },
       {
-       "en": "Epilepsy",
-       "ar": "الصرع"
+       "en": "Parkinson disease",
+       "ar": "مرض باركنسون"
       }
      ],
      "answer": 0,
@@ -15540,23 +15540,23 @@
      },
      "options": [
       {
-       "en": "2 to 4 mmol/L",
-       "ar": "2 إلى 4 mmol/L"
-      },
-      {
-       "en": "8 to 10 mmol/L",
-       "ar": "8 إلى 10 mmol/L"
-      },
-      {
        "en": "15 to 20 mmol/L",
        "ar": "15 إلى 20 mmol/L"
       },
       {
        "en": "No limit if symptoms improve",
        "ar": "بلا حد إن تحسّنت الأعراض"
+      },
+      {
+       "en": "8 to 10 mmol/L",
+       "ar": "8 إلى 10 mmol/L"
+      },
+      {
+       "en": "2 to 4 mmol/L",
+       "ar": "2 إلى 4 mmol/L"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Limiting correction to 8 to 10 mmol/L in 24 hours (18 in 48 hours) prevents osmotic demyelination; faster correction risks central pontine myelinolysis.",
       "ar": "تحديد التصحيح بـ8 إلى 10 mmol/L في 24 ساعة (و18 في 48 ساعة) يمنع إزالة الميالين الأسموزي؛ والتصحيح الأسرع يخاطر بتحلّل الميالين الجسري المركزي."
@@ -15569,23 +15569,23 @@
      },
      "options": [
       {
-       "en": "Central pontine myelinolysis",
-       "ar": "تحلّل الميالين الجسري المركزي"
+       "en": "Basilar artery stroke",
+       "ar": "جلطة الشريان القاعدي"
       },
       {
        "en": "Wernicke encephalopathy",
        "ar": "اعتلال الدماغ الفيرنيكي"
       },
       {
-       "en": "Basilar artery stroke",
-       "ar": "جلطة الشريان القاعدي"
+       "en": "Central pontine myelinolysis",
+       "ar": "تحلّل الميالين الجسري المركزي"
       },
       {
        "en": "Generalized seizure",
        "ar": "اختلاج معمّم"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "The biphasic course after rapid sodium correction with bulbar and motor deficits is classic for osmotic demyelination; MRI changes may lag 3 to 7 days but confirm the diagnosis.",
       "ar": "المسيرة ثنائية الطور بعد تصحيح الصوديوم السريع مع عجز بصلي وحركي نمطية لإزالة الميالين الأسموزي؛ وتغيّرات الرنين قد تتأخّر 3 إلى 7 أيام لكنها تؤكّد التشخيص."
@@ -15606,12 +15606,12 @@
        "ar": "غيبوبة مع حدقتين متسعتين ثابتتين"
       },
       {
-       "en": "Unilateral weakness and neglect",
-       "ar": "ضعف أحادي وإهمال"
-      },
-      {
        "en": "Isolated aphasia",
        "ar": "حبسة معزولة"
+      },
+      {
+       "en": "Unilateral weakness and neglect",
+       "ar": "ضعف أحادي وإهمال"
       }
      ],
      "answer": 0,
@@ -15627,12 +15627,12 @@
      },
      "options": [
       {
-       "en": "Give more hypertonic saline to stabilise sodium",
-       "ar": "أعطِ المزيد من الملحي مفرط التوتر لتثبيت الصوديوم"
-      },
-      {
        "en": "Re-lower sodium with hypotonic fluid and desmopressin",
        "ar": "أعد خفض الصوديوم بسائل منخفض التوتر وديزموبريسين"
+      },
+      {
+       "en": "Give more hypertonic saline to stabilise sodium",
+       "ar": "أعطِ المزيد من الملحي مفرط التوتر لتثبيت الصوديوم"
       },
       {
        "en": "Start high-dose steroids",
@@ -15643,7 +15643,7 @@
        "ar": "أجرِ غسيلاً كلوياً عاجلاً"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Overcorrection is treated by re-lowering sodium using 5% dextrose with desmopressin to prevent further water diuresis; steroids are not established and dialysis is not indicated.",
       "ar": "يُعالَج التصحيح المفرط بإعادة خفض الصوديوم بالدكستروز 5% مع الديزموبريسين لمنع مزيد من إدرار الماء؛ والستيرويدات غير مثبتة والغسيل الكلوي غير مستطب."
@@ -15958,19 +15958,19 @@
        "ar": "ألم يزداد بالمشي"
       },
       {
-       "en": "Urge to move relieved by movement and worse at rest in the evening",
-       "ar": "حاجة للتحريك تخفّ بالحركة وتزداد في الراحة مساءً"
+       "en": "Raised creatine kinase",
+       "ar": "ارتفاع كيناز الكرياتين"
       },
       {
        "en": "Absent ankle reflexes",
        "ar": "انعدام منعكس الكاحل"
       },
       {
-       "en": "Raised creatine kinase",
-       "ar": "ارتفاع كيناز الكرياتين"
+       "en": "Urge to move relieved by movement and worse at rest in the evening",
+       "ar": "حاجة للتحريك تخفّ بالحركة وتزداد في الراحة مساءً"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "The IRLSSG criteria require an urge to move, worsening at rest, relief by movement, evening/night predominance and exclusion of mimics; neuropathy and myopathy do not define it.",
       "ar": "تشترط معايير IRLSSG حاجة للتحريك تزداد في الراحة وتخفّ بالحركة وتغلب مساءً وليلاً واستبعاد المحاكيات؛ والاعتلال العصبي والاعتلال العضلي لا يُعرّفانها."
@@ -15983,8 +15983,8 @@
      },
      "options": [
       {
-       "en": "Serum ferritin",
-       "ar": "فيريتين المصل"
+       "en": "Serum ammonia",
+       "ar": "أمونيا الدم"
       },
       {
        "en": "Serum ceruloplasmin",
@@ -15995,11 +15995,11 @@
        "ar": "أضداد النوى"
       },
       {
-       "en": "Serum ammonia",
-       "ar": "أمونيا الدم"
+       "en": "Serum ferritin",
+       "ar": "فيريتين المصل"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Iron deficiency is common and treatable; ferritin below 75 micrograms/L supports replacement, and symptoms may improve after iron is restored.",
       "ar": "عوز الحديد شائع وقابل للعلاج؛ والفيريتين أقل من 75 ميكروغرام/ل يدعم التعويض، وقد تتحسّن الأعراض بعد استعادة الحديد."
@@ -16012,20 +16012,20 @@
      },
      "options": [
       {
-       "en": "Dopamine agonists at high dose",
-       "ar": "ناهضات الدوبامين بجرعة عالية"
+       "en": "Anticholinergics",
+       "ar": "مضادات الكولين"
       },
       {
        "en": "Alpha-2-delta ligands (gabapentin or pregabalin)",
        "ar": "ليغاندات ألفا-2-دلتا (غابابنتين أو بريغابالين)"
       },
       {
-       "en": "Anticholinergics",
-       "ar": "مضادات الكولين"
-      },
-      {
        "en": "Typical antipsychotics",
        "ar": "مضادات الذهان النمطية"
+      },
+      {
+       "en": "Dopamine agonists at high dose",
+       "ar": "ناهضات الدوبامين بجرعة عالية"
       }
      ],
      "answer": 1,
@@ -16045,16 +16045,16 @@
        "ar": "أعراض أبكر وأشدّ تنتشر للذراعين مع راحة قصيرة بالحركة"
       },
       {
+       "en": "Fever with neck stiffness",
+       "ar": "حرارة مع تيبّس رقبة"
+      },
+      {
        "en": "Symptoms disappear completely for months",
        "ar": "اختفاء الأعراض تماماً لأشهر"
       },
       {
        "en": "New unilateral weakness and hyperreflexia",
        "ar": "ضعف أحادي جديد وفرط منعكسات"
-      },
-      {
-       "en": "Fever with neck stiffness",
-       "ar": "حرارة مع تيبّس رقبة"
       }
      ],
      "answer": 0,
@@ -16368,23 +16368,23 @@
      },
      "options": [
       {
-       "en": "Mean sleep latency 12 minutes with no SOREMPs",
-       "ar": "متوسط كمون 12 دقيقة بلا SOREMP"
-      },
-      {
        "en": "Mean sleep latency 8 minutes or less with two or more SOREMPs",
        "ar": "متوسط كمون 8 دقائق أو أقل مع فترتين أو أكثر من SOREMP"
       },
       {
-       "en": "Normal sleep latency with frequent awakenings",
-       "ar": "كمون نوم طبيعي مع استيقاظ متكرر"
+       "en": "Mean sleep latency 12 minutes with no SOREMPs",
+       "ar": "متوسط كمون 12 دقيقة بلا SOREMP"
       },
       {
        "en": "Sleep latency of 20 minutes with sleep-onset insomnia",
        "ar": "كمون 20 دقيقة مع أرق بدء النوم"
+      },
+      {
+       "en": "Normal sleep latency with frequent awakenings",
+       "ar": "كمون نوم طبيعي مع استيقاظ متكرر"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Narcolepsy requires objective evidence of short sleep latency (8 minutes or less) and at least two sleep-onset REM periods on MSLT after adequate nocturnal sleep.",
       "ar": "الخُدار يتطلّب دليلاً موضوعياً على قصر كمون النوم (8 دقائق أو أقل) وفترتين على الأقل من بدء النوم بالرايم في اختبار كمون النوم بعد نوم ليلي كافٍ."
@@ -16397,23 +16397,23 @@
      },
      "options": [
       {
-       "en": "Exercise",
-       "ar": "الجهد الرياضي"
+       "en": "Fasting",
+       "ar": "الصيام"
       },
       {
-       "en": "Laughter and strong emotion",
-       "ar": "الضحك والانفعال القوي"
+       "en": "Exercise",
+       "ar": "الجهد الرياضي"
       },
       {
        "en": "Fever",
        "ar": "الحرارة"
       },
       {
-       "en": "Fasting",
-       "ar": "الصيام"
+       "en": "Laughter and strong emotion",
+       "ar": "الضحك والانفعال القوي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Cataplexy is episodes of bilateral muscle weakness triggered by laughter, joking, surprise or anger, with preserved consciousness; exercise, fever and fasting suggest other diagnoses.",
       "ar": "الجمدة نوبات ضعف عضلي ثنائي يحرّضها الضحك أو النكات أو المفاجأة أو الغضب مع حفظ الوعي؛ والرياضة والحرارة والصيام توحي بتشخيصات أخرى."
@@ -16426,23 +16426,23 @@
      },
      "options": [
       {
-       "en": "CSF hypocretin-1 of 110 pg/mL or below",
-       "ar": "هيبوكريتين-1 في السائل 110 pg/mL أو أقل"
+       "en": "Serum ferritin",
+       "ar": "فيريتين المصل"
       },
       {
        "en": "HLA DQB1*06:02 positivity",
        "ar": "إيجابية HLA DQB1*06:02"
       },
       {
-       "en": "Serum ferritin",
-       "ar": "فيريتين المصل"
+       "en": "CSF hypocretin-1 of 110 pg/mL or below",
+       "ar": "هيبوكريتين-1 في السائل 110 pg/mL أو أقل"
       },
       {
        "en": "EEG",
        "ar": "تخطيط الدماغ"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Very low CSF hypocretin-1 confirms type 1 narcolepsy; HLA DQB1*06:02 is sensitive but common in the population and not diagnostic alone.",
       "ar": "انخفاض هيبوكريتين-1 في السائل بشدة يؤكّد خُدار النمط 1؛ وHLA DQB1*06:02 حسّاس لكنه شائع في السكان وليس تشخيصياً وحده."
@@ -16459,16 +16459,16 @@
        "ar": "أوكسيبايت الصوديوم ومضادات الاكتئاب النورأدرينالية"
       },
       {
-       "en": "Beta blockers",
-       "ar": "حاصرات بيتا"
+       "en": "Levodopa",
+       "ar": "ليفودوبا"
       },
       {
        "en": "Anticholinergics",
        "ar": "مضادات الكولين"
       },
       {
-       "en": "Levodopa",
-       "ar": "ليفودوبا"
+       "en": "Beta blockers",
+       "ar": "حاصرات بيتا"
       }
      ],
      "answer": 0,
@@ -16782,20 +16782,20 @@
      },
      "options": [
       {
-       "en": "Elderly man with atrial fibrillation",
-       "ar": "مسنّ مع رجفان أذيني"
+       "en": "Child with fever and neck stiffness",
+       "ar": "طفل بحرارة وتيبّس رقبة"
       },
       {
        "en": "Young woman with obesity",
        "ar": "شابة بدينة"
       },
       {
-       "en": "Child with fever and neck stiffness",
-       "ar": "طفل بحرارة وتيبّس رقبة"
-      },
-      {
        "en": "Older woman with hypertension and diabetes",
        "ar": "مسنّة بضغط وسكري"
+      },
+      {
+       "en": "Elderly man with atrial fibrillation",
+       "ar": "مسنّ مع رجفان أذيني"
       }
      ],
      "answer": 1,
@@ -16819,12 +16819,12 @@
        "ar": "نزف مهادي كبير"
       },
       {
-       "en": "Hydrocephalus with dilated fourth ventricle",
-       "ar": "استسقاء رأس مع توسّع البطين الرابع"
-      },
-      {
        "en": "Wedge-shaped cortical infarct",
        "ar": "احتشاء قشري إسفيني"
+      },
+      {
+       "en": "Hydrocephalus with dilated fourth ventricle",
+       "ar": "استسقاء رأس مع توسّع البطين الرابع"
       }
      ],
      "answer": 0,
@@ -16840,23 +16840,23 @@
      },
      "options": [
       {
-       "en": "Above 10 cm H2O",
-       "ar": "فوق 10 سم ماء"
-      },
-      {
-       "en": "Above 25 cm H2O",
-       "ar": "فوق 25 سم ماء"
-      },
-      {
        "en": "Above 40 cm H2O always required",
        "ar": "فوق 40 سم ماء دائماً"
       },
       {
        "en": "Normal pressure is typical",
        "ar": "الضغط الطبيعي نمطي"
+      },
+      {
+       "en": "Above 10 cm H2O",
+       "ar": "فوق 10 سم ماء"
+      },
+      {
+       "en": "Above 25 cm H2O",
+       "ar": "فوق 25 سم ماء"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Opening pressure above 25 cm H2O in adults (above 28 in children) with normal CSF composition supports the diagnosis, measured in the lateral decubitus position without straining.",
       "ar": "ضغط الفتح فوق 25 سم ماء عند البالغين (وفوق 28 عند الأطفال) مع تركيب سائل طبيعي يدعم التشخيص، ويُقاس في الوضع الجانبي المستلقي بلا دفع."

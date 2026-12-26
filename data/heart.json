@@ -299,23 +299,23 @@
      },
      "options": [
       {
-       "en": "Give fibrinolysis now and transfer for routine angiography",
-       "ar": "أعطِ حال الخثرة الآن وانقل للقسطرة التشخيصية الروتينية"
-      },
-      {
-       "en": "Transfer for primary PCI without fibrinolysis",
-       "ar": "انقل للقسطرة الأولية بدون حال"
+       "en": "Start warfarin and schedule stress testing",
+       "ar": "ابدأ الوارفارين وحدّد اختبار إجهاد"
       },
       {
        "en": "Give aspirin only and observe for 24 hours",
        "ar": "أعطِ أسبرين فقط وراقب 24 ساعة"
       },
       {
-       "en": "Start warfarin and schedule stress testing",
-       "ar": "ابدأ الوارفارين وحدّد اختبار إجهاد"
+       "en": "Give fibrinolysis now and transfer for routine angiography",
+       "ar": "أعطِ حال الخثرة الآن وانقل للقسطرة التشخيصية الروتينية"
+      },
+      {
+       "en": "Transfer for primary PCI without fibrinolysis",
+       "ar": "انقل للقسطرة الأولية بدون حال"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "When predicted time to primary PCI exceeds 120 minutes, guidelines recommend immediate fibrinolysis within 30 minutes of STEMI diagnosis followed by early transfer for angiography (pharmaco-invasive strategy, ideally 2–24 hours).",
       "ar": "عندما يتجاوز الوقت المتوقع للقسطرة الأولية 120 دقيقة توصي الإرشادات بحال الخثرة فوراً خلال 30 دقيقة من تشخيص STEMI ثم النقل المبكر للقسطرة (استراتيجية دوائية-باضعة، والمثالي خلال 2–24 ساعة)."
@@ -332,19 +332,19 @@
        "ar": "تروبونين طبيعي في 6 ساعات"
       },
       {
+       "en": "A single elevated troponin that is falling in chronic kidney disease",
+       "ar": "تروبونين مرتفع واحد هابط في فشل كلوي مزمن"
+      },
+      {
        "en": "Dynamic ST depression with a rising high-sensitivity troponin",
        "ar": "هبوط ST ديناميكي مع تروبونين حسّاس صاعد"
       },
       {
        "en": "Isolated sinus tachycardia with clear lungs",
        "ar": "تسرّع قلب جيبي معزول مع رئتين صافيتين"
-      },
-      {
-       "en": "A single elevated troponin that is falling in chronic kidney disease",
-       "ar": "تروبونين مرتفع واحد هابط في فشل كلوي مزمن"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Dynamic ECG change plus a confirmed rise and/or fall of troponin, with haemodynamic instability, heart failure or sustained arrhythmia, places the patient in a high-risk group for an invasive strategy within 2–24 hours.",
       "ar": "التغيّر الديناميكي في التخطيط مع ارتفاع و/أو هبوط مؤكد للتروبونين، مع عدم الاستقرار الديناميكي أو قصور القلب أو اضطراب نظم مستمر، يضع المريض في مجموعة الخطر العالي لاستراتيجية باضعة خلال 2–24 ساعة."
@@ -357,6 +357,10 @@
      },
      "options": [
       {
+       "en": "IV beta-blocker",
+       "ar": "حاصر بيتا وريدي"
+      },
+      {
        "en": "IV nitrate infusion",
        "ar": "تسريب نترات وريدي"
       },
@@ -367,13 +371,9 @@
       {
        "en": "Cautious IV fluid bolus",
        "ar": "بلعة سوائل وريدية بحرص"
-      },
-      {
-       "en": "IV beta-blocker",
-       "ar": "حاصر بيتا وريدي"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Clear lungs with hypotension and raised JVP after inferior infarction point to right ventricular involvement, which is preload dependent; fluid is the initial treatment and nitrates, diuretics and beta-blockers can worsen the hypotension.",
       "ar": "الرئتان الصافيتان مع هبوط الضغط وارتفاع الضغط الوداجي بعد الاحتشاء السفلي تشيران إلى إصابة البطين الأيمن المعتمد على الحمل المسبق؛ فالسوائل هي العلاج الأول والنترات والمدرّات وحاصر بيتا قد تفاقم هبوط الضغط."
@@ -386,6 +386,10 @@
      },
      "options": [
       {
+       "en": "Indefinitely",
+       "ar": "إلى ما لا نهاية"
+      },
+      {
        "en": "1 month",
        "ar": "شهر واحد"
       },
@@ -396,13 +400,9 @@
       {
        "en": "12 months",
        "ar": "12 شهراً"
-      },
-      {
-       "en": "Indefinitely",
-       "ar": "إلى ما لا نهاية"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Twelve months of aspirin plus a P2Y12 inhibitor is standard after ACS; it may be shortened to 1–3 months with high bleeding risk and extended beyond 12 months in selected high ischaemic risk patients.",
       "ar": "اثنا عشر شهراً من الأسبرين مع مثبط P2Y12 هي المعيار بعد المتلازمة؛ وقد تُقصَّر إلى 1–3 أشهر عند خطر النزف العالي وتُمَدّ فوق 12 شهراً في مرضى مختارين عاليي خطر الإقفار."
@@ -716,6 +716,10 @@
      },
      "options": [
       {
+       "en": "Amiodarone, diuretic, warfarin and ivabradine",
+       "ar": "أميودارون، مدرّ، وارفارين وإيفابرادين"
+      },
+      {
        "en": "Diuretic, digoxin, nitrate and aspirin",
        "ar": "مدرّ، ديغوكسين، نترات وأسبرين"
       },
@@ -726,13 +730,9 @@
       {
        "en": "Calcium-channel blocker, statin, aspirin and nitrate",
        "ar": "حاصر كالسيوم، ستاتين، أسبرين ونترات"
-      },
-      {
-       "en": "Amiodarone, diuretic, warfarin and ivabradine",
-       "ar": "أميودارون، مدرّ، وارفارين وإيفابرادين"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "The four pillars — renin–angiotensin system inhibition (preferably ARNI), an evidence-based beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor — each reduce mortality and hospitalisation; diuretics relieve symptoms but do not improve survival.",
       "ar": "الأركان الأربعة — تثبيط جهاز الرينين-أنجيوتنسين (يفضل ARNI)، حاصر بيتا مثبت الفعالية، مضاد مستقبلات الألدوستيرون ومثبط SGLT2 — كل منها يقلل الوفيات والإدخال؛ والمدرّات تخفف الأعراض لكنها لا تحسّن البقاء."
@@ -745,23 +745,23 @@
      },
      "options": [
       {
-       "en": "Cardiac resynchronisation therapy with defibrillator",
-       "ar": "إعادة التزامن القلبي مع مقوّم"
-      },
-      {
-       "en": "Digoxin",
-       "ar": "ديغوكسين"
+       "en": "Long-term oral nitrate",
+       "ar": "نترات فموية طويلة الأمد"
       },
       {
        "en": "Verapamil",
        "ar": "فيراباميل"
       },
       {
-       "en": "Long-term oral nitrate",
-       "ar": "نترات فموية طويلة الأمد"
+       "en": "Cardiac resynchronisation therapy with defibrillator",
+       "ar": "إعادة التزامن القلبي مع مقوّم"
+      },
+      {
+       "en": "Digoxin",
+       "ar": "ديغوكسين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "A wide left bundle branch block with QRS 150 ms or more and EF 35% or less despite optimal therapy is a class I indication for cardiac resynchronisation therapy, and the low EF also supports an implantable defibrillator.",
       "ar": "الحصار الأيسر الواسع بعرض 150 ملّي ثانية أو أكثر وكسر قذف 35% أو أقل رغم العلاج الأمثل استطباب صنف أول لإعادة التزامن القلبي، وكسر القذف المنخفض يدعم أيضاً زرع مقوّم."
@@ -778,19 +778,19 @@
        "ar": "ضغط وداجي طبيعي وإيكو وNT-proBNP طبيعيان"
       },
       {
-       "en": "Echocardiographic EF 58% with E/e' 16, left atrial enlargement and raised NT-proBNP",
-       "ar": "كسر قذف 58% مع E/e' 16 وتوسع أذيني أيسر وارتفاع NT-proBNP"
-      },
-      {
        "en": "Severe aortic stenosis with EF 35%",
        "ar": "ضيق أبهٍ شديد مع كسر قذف 35%"
+      },
+      {
+       "en": "Echocardiographic EF 58% with E/e' 16, left atrial enlargement and raised NT-proBNP",
+       "ar": "كسر قذف 58% مع E/e' 16 وتوسع أذيني أيسر وارتفاع NT-proBNP"
       },
       {
        "en": "Pericardial effusion with tamponade physiology",
        "ar": "انصباب تاموري مع فيزيولوجيا الكَتْم"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "HFpEF requires symptoms and signs of heart failure with a normal or near-normal EF plus objective evidence of raised filling pressures or structural change — raised natriuretic peptide, left atrial enlargement, LV hypertrophy or raised E/e'.",
       "ar": "HFpEF يتطلب أعراضاً وعلامات قصور قلب مع كسر قذف طبيعي أو قريب منه ودليلاً موضوعياً على ضغوط امتلاء مرتفعة أو تغيّر بنيوي — ببتيد ناتريوري مرتفع، توسع أذيني أيسر، تضخم بطيني أو ارتفاع E/e'."
@@ -803,23 +803,23 @@
      },
      "options": [
       {
-       "en": "IV loop diuretic with monitoring of urine output and renal function",
-       "ar": "مدرّ عروة وريدي مع متابعة إدرار البول ووظيفة الكلى"
-      },
-      {
        "en": "Routine saline bolus of 1 litre",
        "ar": "بلعة سلين روتينية لتر واحد"
       },
       {
-       "en": "High-dose beta-blocker",
-       "ar": "حاصر بيتا بجرعة عالية"
-      },
-      {
        "en": "Dopamine infusion to increase urine output",
        "ar": "تسريب دوبامين لزيادة إدرار البول"
+      },
+      {
+       "en": "IV loop diuretic with monitoring of urine output and renal function",
+       "ar": "مدرّ عروة وريدي مع متابعة إدرار البول ووظيفة الكلى"
+      },
+      {
+       "en": "High-dose beta-blocker",
+       "ar": "حاصر بيتا بجرعة عالية"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Congestion is treated with IV loop diuretics titrated to urine output, weight and renal function; routine fluid is harmful in congested patients and inotropes are reserved for low-output states with hypoperfusion.",
       "ar": "يُعالج الاحتقان بمدرّات العروة الوريدية المعايَرة على إدرار البول والوزن ووظيفة الكلى؛ والسوائل الروتينية ضارة عند المحتقنين ومقوّيات الانقباض تُحفظ لحالات نقص النتاج مع نقص التروية."
@@ -1133,23 +1133,23 @@
      },
      "options": [
       {
-       "en": "HAS-BLED",
-       "ar": "HAS-BLED"
-      },
-      {
        "en": "CHA2DS2-VA",
        "ar": "CHA2DS2-VA"
       },
       {
-       "en": "GRACE",
-       "ar": "GRACE"
-      },
-      {
        "en": "Wells",
        "ar": "Wells"
+      },
+      {
+       "en": "HAS-BLED",
+       "ar": "HAS-BLED"
+      },
+      {
+       "en": "GRACE",
+       "ar": "GRACE"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "The 2024 ESC guidelines use CHA2DS2-VA (age, hypertension, diabetes, vascular disease, stroke/TIA, heart failure) and dropped the sex category; anticoagulate at score 2 or more, consider at 1.",
       "ar": "تستخدم إرشادات ESC 2024 درجة CHA2DS2-VA (السن، الضغط، السكري، مرض الأوعية، الجلطة/النوبة الإقفارية العابرة، قصور القلب) وحذفت فئة الجنس؛ مانع التخثّر عند 2 أو أكثر وفكّر عند 1."
@@ -1162,23 +1162,23 @@
      },
      "options": [
       {
-       "en": "Cardiovert immediately without anticoagulation",
-       "ar": "قوّم فوراً بلا مضاد تخثّر"
-      },
-      {
-       "en": "Anticoagulate for 3 weeks or exclude left atrial thrombus by transoesophageal echo before cardioversion",
-       "ar": "مانع التخثّر 3 أسابيع أو استبعد الخثرة بالإيكو عبر المريء قبل التقويم"
-      },
-      {
        "en": "Give aspirin alone for 5 days",
        "ar": "أعطِ أسبرين وحده 5 أيام"
       },
       {
        "en": "Start warfarin after cardioversion only if AF recurs",
        "ar": "ابدأ الوارفارين بعد التقويم فقط إذا عاد الرجفان"
+      },
+      {
+       "en": "Cardiovert immediately without anticoagulation",
+       "ar": "قوّم فوراً بلا مضاد تخثّر"
+      },
+      {
+       "en": "Anticoagulate for 3 weeks or exclude left atrial thrombus by transoesophageal echo before cardioversion",
+       "ar": "مانع التخثّر 3 أسابيع أو استبعد الخثرة بالإيكو عبر المريء قبل التقويم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "When AF duration is unknown or over 48 hours, the left atrial appendage may already hold thrombus; 3 weeks of therapeutic anticoagulation or a negative transoesophageal echo is needed before cardioversion, followed by 4 weeks of anticoagulation.",
       "ar": "عندما تكون مدة الرجفان مجهولة أو تتجاوز 48 ساعة قد تحمل الزائدة الأذينية خثرة؛ يلزم 3 أسابيع من مضاد التخثّر العلاجي أو إيكو عبر المريء سلبي قبل التقويم، ثم 4 أسابيع بعده."
@@ -1191,6 +1191,10 @@
      },
      "options": [
       {
+       "en": "Electrical cardioversion",
+       "ar": "التقويم الكهربائي"
+      },
+      {
        "en": "Verapamil",
        "ar": "فيراباميل"
       },
@@ -1201,13 +1205,9 @@
       {
        "en": "Flecainide",
        "ar": "فليكاينيد"
-      },
-      {
-       "en": "Electrical cardioversion",
-       "ar": "التقويم الكهربائي"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "AV nodal blocking drugs (adenosine, verapamil, diltiazem, digoxin, beta-blockers) can facilitate conduction over the accessory pathway and precipitate ventricular fibrillation in pre-excited AF; use procainamide, flecainide or electrical cardioversion.",
       "ar": "أدوية حجب العقدة الأذينية البطينية (الأدينوزين، فيراباميل، ديلتيازيم، ديغوكسين، حاصرات بيتا) قد تسهّل التوصيل عبر المسار الإضافي وتحرّض الرجفان البطيني في الرجفان بالإثارة المسبقة؛ استخدم بروكاييناميد أو فليكاينيد أو التقويم الكهربائي."
@@ -1220,10 +1220,6 @@
      },
      "options": [
       {
-       "en": "Catheter ablation with pulmonary vein isolation",
-       "ar": "قسطرة استئصال مع عزل الأوردة الرئوية"
-      },
-      {
        "en": "Long-term digoxin monotherapy",
        "ar": "ديغوكسين وحده طويل الأمد"
       },
@@ -1232,11 +1228,15 @@
        "ar": "إضافة فيراباميل"
       },
       {
+       "en": "Catheter ablation with pulmonary vein isolation",
+       "ar": "قسطرة استئصال مع عزل الأوردة الرئوية"
+      },
+      {
        "en": "Surgical left ventriculectomy",
        "ar": "استئصال بطيني جراحي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "In AF with HFrEF, catheter ablation maintains sinus rhythm more effectively than drugs and has been shown to improve left ventricular function and quality of life; amiodarone is used when ablation is unsuitable.",
       "ar": "في الرجفان مع HFrEF تحافظ القسطرة على النظم الجيبي بفعالية أكبر من الأدوية وقد ثبت أنها تحسّن وظيفة البطين الأيسر وجودة الحياة؛ ويُستعمل الأميودارون إذا لم تكن القسطرة مناسبة."
@@ -1540,10 +1540,6 @@
      },
      "options": [
       {
-       "en": "Peak velocity 2.5 m/s with valve area 1.5 cm²",
-       "ar": "ذروة سرعة 2.5 م/ث بمساحة 1.5 سم²"
-      },
-      {
        "en": "Peak velocity 4.0 m/s or more, mean gradient 40 mmHg or more, or valve area 1.0 cm² or less",
        "ar": "ذروة سرعة 4.0 م/ث أو أكثر أو تدرّج متوسط 40 مم زئبق أو أكثر أو مساحة 1.0 سم² أو أقل"
       },
@@ -1552,11 +1548,15 @@
        "ar": "أي نقرة قذف مع لغط انقباضي"
       },
       {
+       "en": "Peak velocity 2.5 m/s with valve area 1.5 cm²",
+       "ar": "ذروة سرعة 2.5 م/ث بمساحة 1.5 سم²"
+      },
+      {
        "en": "Left ventricular hypertrophy alone",
        "ar": "تضخم البطين الأيسر وحده"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Severe AS is defined by peak aortic jet velocity of at least 4 m/s, mean gradient of at least 40 mmHg, or valve area of 1.0 cm² or less (indexed 0.6 cm²/m²); low-flow states require dobutamine stress echo or calcium scoring.",
       "ar": "يُعرَّف الضيق الشديد بذروة سرعة نفاث 4 م/ث أو أكثر أو تدرّج متوسط 40 مم زئبق أو أكثر أو مساحة 1.0 سم² أو أقل (مفهرسة 0.6 سم²/م²)؛ وحالات التدفق المنخفض تحتاج إيكو جهد بالدوبوتامين أو درجة الكالسيوم."
@@ -1569,23 +1569,23 @@
      },
      "options": [
       {
-       "en": "Reassure and repeat echo in 2 years",
-       "ar": "طمئنه وأعد الإيكو بعد سنتين"
-      },
-      {
        "en": "Start a high-dose ACE inhibitor and observe",
        "ar": "ابدأ مثبط ACE بجرعة عالية وراقب"
       },
       {
-       "en": "Refer for valve replacement (SAVR or TAVI)",
-       "ar": "أحِل لتبديل الصمام (SAVR أو TAVI)"
-      },
-      {
        "en": "Start a nitrate before exercise",
        "ar": "ابدأ نترات قبل الجهد"
+      },
+      {
+       "en": "Reassure and repeat echo in 2 years",
+       "ar": "طمئنه وأعد الإيكو بعد سنتين"
+      },
+      {
+       "en": "Refer for valve replacement (SAVR or TAVI)",
+       "ar": "أحِل لتبديل الصمام (SAVR أو TAVI)"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Syncope in severe AS reflects an inability to increase cardiac output through the fixed orifice and is an ominous symptom with a high mortality without intervention; it is a class I indication for valve replacement, and vasodilators such as nitrates may cause dangerous hypotension.",
       "ar": "الإغماء في الضيق الشديد يعكس عجز النتاج عن الارتفاع عبر الفتحة الثابتة وهو عرض مَنُوذ به بوفيات عالية بلا تدخل؛ وهو استطباب صنف أول لتبديل الصمام، وموسّعات الأوعية كالنترات قد تسبب هبوط ضغط خطيراً."
@@ -1598,6 +1598,10 @@
      },
      "options": [
       {
+       "en": "Active infective endocarditis with root abscess",
+       "ar": "التهاب شغاف نشط مع خراج جذر"
+      },
+      {
        "en": "Age 55 with no comorbidities and suitable anatomy for surgery",
        "ar": "عمر 55 بلا أمراض مصاحبة وتشريح مناسب للجراحة"
       },
@@ -1608,13 +1612,9 @@
       {
        "en": "Severe mitral stenosis requiring double valve surgery",
        "ar": "ضيق تاجي شديد يحتاج جراحة صمامين"
-      },
-      {
-       "en": "Active infective endocarditis with root abscess",
-       "ar": "التهاب شغاف نشط مع خراج جذر"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "TAVI is preferred in older or high-risk patients with suitable iliofemoral access and anatomy; surgical replacement is preferred in younger low-risk patients, in endocarditis with root involvement and when concomitant complex cardiac surgery is needed.",
       "ar": "يُفضّل TAVI عند المسنين أو عاليي الخطر بمدخل فخذي وتشريح مناسب؛ ويُفضّل الجراحي في الأصغر سناً منخفضي الخطر وفي التهاب الشغاف مع إصابة الجذر وعند الحاجة لجراحة قلبية معقّدة مصاحبة."
@@ -1627,6 +1627,10 @@
      },
      "options": [
       {
+       "en": "Beta-blocker for rate control",
+       "ar": "حاصر بيتا لضبط المعدل"
+      },
+      {
        "en": "Intravenous nitrate for angina",
        "ar": "نترات وريدية للذبحة"
       },
@@ -1635,15 +1639,11 @@
        "ar": "مدرّ عروة للاحتقان"
       },
       {
-       "en": "Beta-blocker for rate control",
-       "ar": "حاصر بيتا لضبط المعدل"
-      },
-      {
        "en": "Statin for vascular risk",
        "ar": "ستاتين لخطر الأوعية"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Nitrates and other vasodilators reduce preload and afterload and can precipitate severe hypotension and syncope in severe AS because output cannot rise across the fixed obstruction; diuretics are used cautiously for congestion, and beta-blockers only after careful assessment.",
       "ar": "النترات وموسّعات الأوعية تقلل الحمل المسبق واللاحق وقد تحرّض هبوط ضغط وإغماء شديدين في الضيق الشديد لأن النتاج لا يرتفع عبر الانسداد الثابت؛ والمدرّات تُستعمل بحذر للاحتقان وحاصرات بيتا بعد تقييم دقيق فقط."
@@ -1947,10 +1947,6 @@
      },
      "options": [
       {
-       "en": "Left ventricular hypertrophy",
-       "ar": "تضخم البطين الأيسر"
-      },
-      {
        "en": "Oscillating vegetation attached to a valve leaflet",
        "ar": "نباتة متأرجحة ملتصقة بوريقة صمامية"
       },
@@ -1961,9 +1957,13 @@
       {
        "en": "Pericardial effusion",
        "ar": "انصباب تاموري"
+      },
+      {
+       "en": "Left ventricular hypertrophy",
+       "ar": "تضخم البطين الأيسر"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Echocardiographic major criteria include a vegetation, abscess, pseudoaneurysm, valve perforation, fistula or new valve dehiscence/severe regurgitation; a mobile vegetation on the valve is a classic major criterion.",
       "ar": "المعايير الإيكوية الرئيسية تشمل النباتات والخراج وأم الدم الكاذبة وثقب الصمام والناسور وانفصال الصمام الجديد أو القلس الشديد؛ والنباتة المتحركة على الصمام معيار رئيسي كلاسيكي."
@@ -1976,16 +1976,16 @@
      },
      "options": [
       {
-       "en": "Continue antibiotics and add a beta-blocker",
-       "ar": "استمر في المضادات وأضف حاصر بيتا"
+       "en": "Finish 6 weeks of antibiotics before considering surgery",
+       "ar": "أكمل 6 أسابيع من المضادات قبل التفكير في الجراحة"
       },
       {
        "en": "Urgent surgery for mitral valve repair or replacement",
        "ar": "جراحة عاجلة لإصلاح أو استبدال الصمام التاجي"
       },
       {
-       "en": "Finish 6 weeks of antibiotics before considering surgery",
-       "ar": "أكمل 6 أسابيع من المضادات قبل التفكير في الجراحة"
+       "en": "Continue antibiotics and add a beta-blocker",
+       "ar": "استمر في المضادات وأضف حاصر بيتا"
       },
       {
        "en": "Start thrombolysis for valve thrombosis",
@@ -2013,12 +2013,12 @@
        "ar": "المكورة العنقودية الذهبية"
       },
       {
-       "en": "Rickettsia",
-       "ar": "الريكتسيا"
-      },
-      {
        "en": "Candida albicans",
        "ar": "المبيضة البيضاء"
+      },
+      {
+       "en": "Rickettsia",
+       "ar": "الريكتسيا"
       }
      ],
      "answer": 1,
@@ -2034,12 +2034,12 @@
      },
      "options": [
       {
-       "en": "All patients with a systolic murmur",
-       "ar": "كل مريض بلغط انقباضي"
-      },
-      {
        "en": "Patients with a prosthetic valve or previous infective endocarditis",
        "ar": "مرضى الصمام الصناعي أو التهاب الشغاف السابق"
+      },
+      {
+       "en": "All patients with a systolic murmur",
+       "ar": "كل مريض بلغط انقباضي"
       },
       {
        "en": "All healthy adults over 50",
@@ -2050,7 +2050,7 @@
        "ar": "مرضى القلس التاجي البسيط فقط"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Prophylaxis is reserved for the highest-risk groups — prosthetic valve, prior IE, certain cyanotic congenital heart disease or repaired defects with residual lesions — before dental and invasive respiratory procedures; it is not recommended for mild valve lesions or routine care.",
       "ar": "الوقاية محصورة بأعلى مجموعات الخطر — الصمام الصناعي، التهاب الشغاف السابق، عيوب خلقية مزرقّة معيّنة أو مصحّحة بآفات متبقية — قبل إجراءات الأسنان والجهاز التنفسي الغازية؛ ولا توصى لآفات الصمام البسيطة أو الرعاية الروتينية."
@@ -2354,12 +2354,12 @@
      },
      "options": [
       {
-       "en": "Reciprocal ST depression in inferior leads",
-       "ar": "هبوط ST انعكاسي في القنوات السفلية"
-      },
-      {
        "en": "Concave ST elevation without reciprocal depression, with PR depression",
        "ar": "ارتفاع ST مقعّر بلا هبوط انعكاسي مع هبوط PR"
+      },
+      {
+       "en": "Reciprocal ST depression in inferior leads",
+       "ar": "هبوط ST انعكاسي في القنوات السفلية"
       },
       {
        "en": "Pathological Q waves in V1–V3",
@@ -2370,7 +2370,7 @@
        "ar": "حصار فرع أيسر جديد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Pericarditis produces diffuse concave ST elevation with PR depression and PR elevation in aVR and no reciprocal ST depression, whereas STEMI shows territorial ST elevation with reciprocal depression and evolves with Q waves.",
       "ar": "التهاب التامور يعطي ارتفاع ST مقعّراً منتشراً مع هبوط PR وارتفاعه في aVR وبلا هبوط انعكاسي، بينما STEMI يُظهر ارتفاعاً في مساحة شريانية مع هبوط انعكاسي ويتطور بموجات Q."
@@ -2383,23 +2383,23 @@
      },
      "options": [
       {
-       "en": "Colchicine added to NSAID therapy",
-       "ar": "الكولشيسين المضاف لمضادات الالتهاب"
+       "en": "Diuretics alone",
+       "ar": "مدرّات وحدها"
       },
       {
        "en": "Prophylactic antibiotics",
        "ar": "مضادات حيوية وقائية"
       },
       {
-       "en": "Long-term beta-blocker",
-       "ar": "حاصر بيتا طويل الأمد"
+       "en": "Colchicine added to NSAID therapy",
+       "ar": "الكولشيسين المضاف لمضادات الالتهاب"
       },
       {
-       "en": "Diuretics alone",
-       "ar": "مدرّات وحدها"
+       "en": "Long-term beta-blocker",
+       "ar": "حاصر بيتا طويل الأمد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Colchicine 0.5 mg twice daily (once daily if low weight or renal impairment) for 3 months, added to an NSAID, reduces recurrence and symptom persistence; antibiotics have no role in idiopathic or viral pericarditis.",
       "ar": "الكولشيسين 0.5 ملغ مرتين يومياً (مرة إذا الوزن منخفض أو يوجد خلل كلوي) لمدة 3 أشهر مع مضاد الالتهاب يقلل النكوس واستمرار الأعراض؛ ولا دور للمضادات الحيوية في التهاب التامور المجهول أو الفيروسي."
@@ -2412,10 +2412,6 @@
      },
      "options": [
       {
-       "en": "Bibasal crackles and orthopnoea",
-       "ar": "خراخر قاعدية وضيق بالاستلقاء"
-      },
-      {
        "en": "Pulsus paradoxus over 10 mmHg with raised JVP and hypotension",
        "ar": "نبض متناوب فوق 10 مم زئبق مع ارتفاع الضغط الوداجي وهبوط الضغط"
       },
@@ -2424,11 +2420,15 @@
        "ar": "صوت ثالث عالٍ وانزياح دكة القمة"
       },
       {
+       "en": "Bibasal crackles and orthopnoea",
+       "ar": "خراخر قاعدية وضيق بالاستلقاء"
+      },
+      {
        "en": "Fever and pericardial rub",
        "ar": "حمى وخرخرة تامورية"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Tamponade is a clinical diagnosis: hypotension, raised JVP, muffled sounds, pulsus paradoxus, tachycardia and echo signs of diastolic chamber collapse. Crackles suggest left heart failure rather than tamponade.",
       "ar": "الكَتْم تشخيص سريري: هبوط ضغط وارتفاع الضغط الوداجي وأصوات خافتة ونبض متناوب وتسرّع قلب وعلامات إيكوية لانهيار الحجرات الانبساطي. الخراخر توحي بقصور القلب الأيسر لا بالكَتْم."
@@ -2441,23 +2441,23 @@
      },
      "options": [
       {
-       "en": "High-dose NSAID plus colchicine, with aspirin if early post-MI",
-       "ar": "مضاد التهاب بجرعة عالية مع كولشيسين، وأسبرين إذا كان مبكراً بعد الاحتشاء"
+       "en": "Antibiotics for bacterial endocarditis",
+       "ar": "مضادات حيوية لالتهاب الشغاف الجرثومي"
       },
       {
-       "en": "Thrombolysis",
-       "ar": "حال الخثرة"
+       "en": "High-dose NSAID plus colchicine, with aspirin if early post-MI",
+       "ar": "مضاد التهاب بجرعة عالية مع كولشيسين، وأسبرين إذا كان مبكراً بعد الاحتشاء"
       },
       {
        "en": "Immediate pericardiectomy",
        "ar": "استئصال التامور فوراً"
       },
       {
-       "en": "Antibiotics for bacterial endocarditis",
-       "ar": "مضادات حيوية لالتهاب الشغاف الجرثومي"
+       "en": "Thrombolysis",
+       "ar": "حال الخثرة"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Dressler syndrome (post-cardiac injury pericarditis) is treated with NSAIDs or aspirin plus colchicine; steroids are reserved for refractory cases, and pericardiectomy is for chronic constriction.",
       "ar": "متلازمة دريسلر (التهاب التامور بعد إصابة القلب) تُعالج بمضادات الالتهاب أو الأسبرين مع الكولشيسين؛ وتُحفظ الستيرويدات للحالات المعنّدة، واستئصال التامور للانضغاط المزمن."
@@ -2761,23 +2761,23 @@
      },
      "options": [
       {
-       "en": "Fever and arthralgia with normal ASO",
-       "ar": "حمى وألم مفاصل مع ASO طبيعي"
-      },
-      {
-       "en": "Carditis and polyarthritis with a raised ASO titre",
-       "ar": "التهاب قلب والتهاب مفاصل متعدد مع عيار ASO مرتفع"
+       "en": "Chorea and anaemia with normal CR",
+       "ar": "رقص وفقر دم مع CRP طبيعي"
       },
       {
        "en": "Erythema marginatum and fever with negative cultures",
        "ar": "نمش هامشي وحمى بلا دليل عدوى عقدية"
       },
       {
-       "en": "Chorea and anaemia with normal CR",
-       "ar": "رقص وفقر دم مع CRP طبيعي"
+       "en": "Carditis and polyarthritis with a raised ASO titre",
+       "ar": "التهاب قلب والتهاب مفاصل متعدد مع عيار ASO مرتفع"
+      },
+      {
+       "en": "Fever and arthralgia with normal ASO",
+       "ar": "حمى وألم مفاصل مع ASO طبيعي"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "The diagnosis needs evidence of preceding streptococcal infection plus two major criteria, or one major and two minor; carditis plus polyarthritis with raised ASO fulfils it, whereas major manifestations alone without streptococcal evidence do not.",
       "ar": "التشخيص يحتاج دليلاً على عدوى عقدية سابقة مع علامتين رئيسيتين أو واحدة رئيسية وثانويتين؛ فالتهاب القلب مع التهاب المفاصل وعيار ASO مرتفع يستوفيه، بينما المظاهر الرئيسية وحدها بلا دليل عقدي لا تستوفيه."
@@ -2798,12 +2798,12 @@
        "ar": "الفالبروات أو الكاربامازيبين للرقص المعطّل"
       },
       {
-       "en": "Intramuscular penicillin alone",
-       "ar": "البنسلين العضلي وحده"
-      },
-      {
        "en": "Colchicine",
        "ar": "الكولشيسين"
+      },
+      {
+       "en": "Intramuscular penicillin alone",
+       "ar": "البنسلين العضلي وحده"
       }
      ],
      "answer": 1,
@@ -2823,19 +2823,19 @@
        "ar": "3 أسابيع"
       },
       {
+       "en": "At least 10 years or until age 40, sometimes lifelong",
+       "ar": "10 سنوات على الأقل أو حتى سن 40، وأحياناً مدى الحياة"
+      },
+      {
        "en": "1 year",
        "ar": "سنة واحدة"
       },
       {
        "en": "Only during school holidays",
        "ar": "خلال العطل المدرسية فقط"
-      },
-      {
-       "en": "At least 10 years or until age 40, sometimes lifelong",
-       "ar": "10 سنوات على الأقل أو حتى سن 40، وأحياناً مدى الحياة"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "With carditis and residual valve disease, prophylaxis continues for at least 10 years or into adulthood (often until age 40 or lifelong), whereas without carditis it is given for 5 years or until age 21, whichever is longer.",
       "ar": "مع التهاب القلب ومرض صمامي متبقٍ تستمر الوقاية 10 سنوات على الأقل أو حتى الرشد (غالباً حتى 40 أو مدى الحياة)، بينما بدون التهاب قلب تُعطى 5 سنوات أو حتى 21 سنة أيهما أطول."
@@ -2848,23 +2848,23 @@
      },
      "options": [
       {
-       "en": "Mild tricuspid regurgitation with normal leaflets",
-       "ar": "قلس ثلاثي الشرفات خفيف بوريقات طبيعية"
-      },
-      {
-       "en": "Mitral regurgitation with leaflet thickening and restricted motion",
-       "ar": "قلس تاجي مع تثخّن الوريقات ومحدودية الحركة"
+       "en": "Normal echo always excludes carditis",
+       "ar": "الإيكو الطبيعي ينفي التهاب القلب دائماً"
       },
       {
        "en": "Small pericardial effusion alone",
        "ar": "انصباب تاموري صغير وحده"
       },
       {
-       "en": "Normal echo always excludes carditis",
-       "ar": "الإيكو الطبيعي ينفي التهاب القلب دائماً"
+       "en": "Mild tricuspid regurgitation with normal leaflets",
+       "ar": "قلس ثلاثي الشرفات خفيف بوريقات طبيعية"
+      },
+      {
+       "en": "Mitral regurgitation with leaflet thickening and restricted motion",
+       "ar": "قلس تاجي مع تثخّن الوريقات ومحدودية الحركة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Subclinical carditis detected by echo (pathological mitral or aortic regurgitation with valve thickening or restricted motion) is a major criterion in moderate/high-risk populations and may be the only cardiac sign; physiological trivial regurgitation and isolated effusion are not sufficient.",
       "ar": "التهاب القلب تحت السريري المكتشف بالإيكو (قلس تاجي أو أبهري مرضي مع تثخّن أو محدودية حركة) معيار رئيسي في المجموعات متوسطة/عالية الخطر وقد يكون العلامة القلبية الوحيدة؛ والقلس الفسيولوجي التافه والانصباب المعزول غير كافيين."
@@ -3172,19 +3172,19 @@
        "ar": "أموكسيسيلين فموي وخروج"
       },
       {
-       "en": "IVIG 2 g/kg plus aspirin",
-       "ar": "غلوبولين مناعي وريدي 2 غ/كغ مع أسبرين"
-      },
-      {
        "en": "High-dose corticosteroids alone",
        "ar": "ستيرويدات بجرعة عالية وحدها"
+      },
+      {
+       "en": "IVIG 2 g/kg plus aspirin",
+       "ar": "غلوبولين مناعي وريدي 2 غ/كغ مع أسبرين"
       },
       {
        "en": "NSAIDs alone",
        "ar": "مضادات الالتهاب وحدها"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "IVIG 2 g/kg as a single infusion plus aspirin within the first 10 days of fever is standard and reduces coronary artery aneurysm formation from about 25% to under 5%; antibiotics have no role once bacterial sepsis is excluded.",
       "ar": "الغلوبولين المناعي 2 غ/كغ دفعة واحدة مع الأسبرين خلال أول 10 أيام من الحمى هو المعيار ويقلل تكوّن أم الدم التاجية من نحو 25% إلى أقل من 5%؛ ولا دور للمضادات الحيوية بعد استبعاد الإنتان الجرثومي."
@@ -3197,6 +3197,10 @@
      },
      "options": [
       {
+       "en": "Normal coronary dimensions with a Z-score of 1.5",
+       "ar": "أبعاد تاجية طبيعية بدرجة Z 1.5"
+      },
+      {
        "en": "Mild mitral regurgitation",
        "ar": "قلس تاجي خفيف"
       },
@@ -3207,13 +3211,9 @@
       {
        "en": "A small pericardial effusion",
        "ar": "انصباب تاموري صغير"
-      },
-      {
-       "en": "Normal coronary dimensions with a Z-score of 1.5",
-       "ar": "أبعاد تاجية طبيعية بدرجة Z 1.5"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Giant aneurysms (8 mm or more, Z-score 10 or more) have the highest risk of thrombosis, stenosis and myocardial infarction; they need anticoagulation plus antiplatelet therapy and long-term cardiology follow-up.",
       "ar": "أم الدم العملاقة (8 مم أو أكثر، درجة Z 10 أو أكثر) أعلى خطر للتخثّر والتضيّق والاحتشاء؛ وتحتاج مضاد تخثّر مع مضاد صفيح ومتابعة قلبية طويلة."
@@ -3230,19 +3230,19 @@
        "ar": "صفيح فوق 500,000/مكل وCRP تحت 5 ملغ/دل"
       },
       {
+       "en": "Rash starting on day 5",
+       "ar": "طفح يبدأ في اليوم الخامس"
+      },
+      {
        "en": "Age under 1 year, platelets below 300,000/µL and CRP above 10 mg/dL",
        "ar": "العمر تحت سنة والصفيح تحت 300,000/مكل وCRP فوق 10 ملغ/دل"
       },
       {
        "en": "Normal albumin and sodium",
        "ar": "ألبومين وصوديوم طبيعيان"
-      },
-      {
-       "en": "Rash starting on day 5",
-       "ar": "طفح يبدأ في اليوم الخامس"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "IVIG resistance is predicted by age under 1 year, low platelets, high CRP, hyponatraemia, hypoalbuminaemia and early rash; persistent fever after IVIG warrants a second dose or corticosteroids.",
       "ar": "تُتوقّع مقاومة الغلوبولين بالعمر تحت سنة وانخفاض الصفيح وارتفاع CRP ونقص الصوديوم ونقص الألبومين والطفح المبكر؛ واستمرار الحمى بعد الغلوبولين يستدعي جرعة ثانية أو ستيرويدات."
@@ -3259,12 +3259,12 @@
        "ar": "مرض كاواساكي غير الكامل"
       },
       {
-       "en": "Acute rheumatic fever",
-       "ar": "الحمى الروماتزمية الحادة"
-      },
-      {
        "en": "Acute pericarditis",
        "ar": "التهاب التامور الحاد"
+      },
+      {
+       "en": "Acute rheumatic fever",
+       "ar": "الحمى الروماتزمية الحادة"
       },
       {
        "en": "Viral gastroenteritis",
@@ -3575,12 +3575,12 @@
      },
      "options": [
       {
-       "en": "Reassure and review in 2 years",
-       "ar": "طمئن وراجع بعد سنتين"
-      },
-      {
        "en": "Surgical or device closure of the defect",
        "ar": "إغلاق العيب جراحياً أو بالجهاز"
+      },
+      {
+       "en": "Reassure and review in 2 years",
+       "ar": "طمئن وراجع بعد سنتين"
       },
       {
        "en": "Start oxygen and discharge",
@@ -3591,7 +3591,7 @@
        "ar": "حاصر بيتا وحده طويل الأمد"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Failure to thrive and congestive heart failure from a significant shunt are indications for closure (surgical patch or device) before irreversible pulmonary vascular disease develops; medical therapy is supportive and bridges to closure.",
       "ar": "فشل النمو وقصور القلب الاحتقاني من تحويل كبير استطبابان للإغلاق (رقع جراحي أو جهاز) قبل تطور مرض وعائي رئوي غير قابل للعكس؛ والعلاج الدوائي مساند وجسر إلى الإغلاق."
@@ -3604,23 +3604,23 @@
      },
      "options": [
       {
-       "en": "Inlet VSD",
-       "ar": "عيب المدخل"
-      },
-      {
        "en": "Outlet (supracristal) VSD",
        "ar": "عيب المخرج (فوق الصليبي)"
+      },
+      {
+       "en": "Perimembranous VSD",
+       "ar": "العيب حول الغشاء"
       },
       {
        "en": "Muscular VSD",
        "ar": "العيب العضلي"
       },
       {
-       "en": "Perimembranous VSD",
-       "ar": "العيب حول الغشاء"
+       "en": "Inlet VSD",
+       "ar": "عيب المدخل"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Outlet (supracristal or doubly committed) defects lie immediately beneath the aortic valve, and the Venturi effect can draw the right coronary cusp into the defect, causing prolapse and aortic regurgitation; early closure is often advised.",
       "ar": "عيوب المخرج (فوق الصليبي أو مزدوج الالتصاق) تقع مباشرة تحت الصمام الأبهري، وأثر فنتوري قد يجذب الشرفة التاجية اليمنى إلى العيب فيسبب التدلّي والقلس الأبهري؛ لذلك يُنصح غالباً بالإغلاق المبكر."
@@ -3662,23 +3662,23 @@
      },
      "options": [
       {
-       "en": "A softer murmur with a loud P2 and signs of heart failure",
-       "ar": "لغط أخفض مع P2 عالٍ وعلامات قصور قلب"
-      },
-      {
-       "en": "A harsh holosystolic murmur with a thrill and normal growth",
-       "ar": "لغط خشن شامل الانقباض مع رفّة ونمو طبيعي"
-      },
-      {
        "en": "A continuous murmur",
        "ar": "لغط مستمر"
       },
       {
        "en": "A diastolic murmur only",
        "ar": "لغط انبساطي فقط"
+      },
+      {
+       "en": "A harsh holosystolic murmur with a thrill and normal growth",
+       "ar": "لغط خشن شامل الانقباض مع رفّة ونمو طبيعي"
+      },
+      {
+       "en": "A softer murmur with a loud P2 and signs of heart failure",
+       "ar": "لغط أخفض مع P2 عالٍ وعلامات قصور قلب"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Small defects have a high pressure gradient and high-velocity jet producing a harsh murmur with a thrill, while large defects have a lower-velocity shunt, softer murmur, loud P2 and volume overload signs.",
       "ar": "العيوب الصغيرة لها فرق ضغط عالٍ ونفاث عالي السرعة ينتج لغطاً خشناً مع رفّة، بينما العيوب الكبيرة لها تحويل أخفض سرعة ولغط أخفض وP2 عالٍ وعلامات حِمل حجم."
@@ -3986,19 +3986,19 @@
        "ar": "عيب الحاجز الأذيني"
       },
       {
-       "en": "Right ventricular outflow tract obstruction",
-       "ar": "انسداد مخرج البطين الأيمن"
-      },
-      {
        "en": "Patent ductus arteriosus",
        "ar": "القناة الشريانية السالكة"
+      },
+      {
+       "en": "Right ventricular outflow tract obstruction",
+       "ar": "انسداد مخرج البطين الأيمن"
       },
       {
        "en": "Left ventricular hypertrophy",
        "ar": "تضخم البطين الأيسر"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "TOF comprises a large VSD, right ventricular outflow tract obstruction (pulmonary stenosis), an overriding aorta and right ventricular hypertrophy; the ASD is part of the pentalogy of Fallot, not the tetralogy.",
       "ar": "الرباعية تشمل عيب حاجز بطيني كبيراً وانسداد مخرج البطين الأيمن (ضيق رئوي) وأبهراً متراكباً وتضخماً للبطين الأيمن؛ وعيب الحاجز الأذيني جزء من خماسية فالو لا الرباعية."
@@ -4015,16 +4015,16 @@
        "ar": "وضعية الصدر-الركبة والأكسجين والمورفين والسوائل الوريدية"
       },
       {
-       "en": "High-dose furosemide",
-       "ar": "فوروسيميد بجرعة عالية"
-      },
-      {
        "en": "Oral ACE inhibitor",
        "ar": "مثبط ACE فموي"
       },
       {
        "en": "Digoxin loading",
        "ar": "تحميل الديجوكسين"
+      },
+      {
+       "en": "High-dose furosemide",
+       "ar": "فوروسيميد بجرعة عالية"
       }
      ],
      "answer": 0,
@@ -4069,10 +4069,6 @@
      },
      "options": [
       {
-       "en": "Prostaglandin E1 infusion to maintain ductal patency",
-       "ar": "تسريب بروستاغلاندين E1 للحفاظ على انفتاح القناة"
-      },
-      {
        "en": "Beta-blocker overdose",
        "ar": "جرعة مفرطة من حاصر بيتا"
       },
@@ -4083,9 +4079,13 @@
       {
        "en": "High-dose nitrate",
        "ar": "نترات بجرعة عالية"
+      },
+      {
+       "en": "Prostaglandin E1 infusion to maintain ductal patency",
+       "ar": "تسريب بروستاغلاندين E1 للحفاظ على انفتاح القناة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "In neonates with severe outflow obstruction, pulmonary blood flow may depend on the ductus arteriosus; prostaglandin E1 keeps it open and stabilises the infant for repair or palliation, while vasodilators and diuretics can worsen the shunt.",
       "ar": "عند الولدان ذوي الانسداد الشديد قد يعتمد التدفق الرئوي على القناة الشريانية؛ فالبروستاغلاندين E1 يبقيها مفتوحة ويثبّت الرضيع للإصلاح أو التلطيف، بينما موسّعات الأوعية والمدرّات قد تفاقم التحويل."
@@ -4403,19 +4403,19 @@
        "ar": "حاصر ACE وحده"
       },
       {
-       "en": "Calcium-channel blocker or thiazide-like diuretic",
-       "ar": "حاصر كالسيوم أو مدرّ شبه ثيازيدي"
+       "en": "Alpha-blocker alone",
+       "ar": "حاصر ألفا وحده"
       },
       {
        "en": "Beta-blocker alone",
        "ar": "حاصر بيتا وحده"
       },
       {
-       "en": "Alpha-blocker alone",
-       "ar": "حاصر ألفا وحده"
+       "en": "Calcium-channel blocker or thiazide-like diuretic",
+       "ar": "حاصر كالسيوم أو مدرّ شبه ثيازيدي"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "In people of African or Caribbean origin without heart failure or proteinuric kidney disease, a calcium-channel blocker or thiazide is more effective first-line than an ACE inhibitor or ARB, which should be combined with them when used.",
       "ar": "في مرضى الأصل الإفريقي أو الكاريبي بلا قصور قلب أو مرض كلوي بروتيني يكون حاصر الكالسيوم أو الثيازيد أكثر فعالية أولاً من حاصر ACE أو ARB، الذي يُجمع معهما عند استخدامه."
@@ -4432,19 +4432,19 @@
        "ar": "أضف حاصر بيتا بلا فحوص إضافية"
       },
       {
-       "en": "Screen for primary aldosteronism and add spironolactone",
-       "ar": "حرِّ في فرط الألدوستيرون الأولي وأضف سبيرونولاكتون"
-      },
-      {
        "en": "Stop all drugs for one month",
        "ar": "أوقف كل الأدوية شهراً"
       },
       {
        "en": "Increase the diuretic to a very high dose",
        "ar": "ارفع جرعة المدرّ لجرعة عالية جداً"
+      },
+      {
+       "en": "Screen for primary aldosteronism and add spironolactone",
+       "ar": "حرِّ في فرط الألدوستيرون الأولي وأضف سبيرونولاكتون"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Resistant hypertension with hypokalaemia is a classic clue to primary aldosteronism; spironolactone is the preferred fourth drug in PATHWAY-2 and also treats the hypokalaemia, while aldosterone-to-renin ratio testing establishes the diagnosis.",
       "ar": "الضغط المقاوم مع نقص البوتاسيوم دليل كلاسيكي على فرط الألدوستيرون الأولي؛ والسبيرونولاكتون هو الدواء الرابع المفضّل في PATHWAY-2 ويعالج نقص البوتاسيوم، ونسبة الألدوستيرون للرينين تثبت التشخيص."
@@ -4457,23 +4457,23 @@
      },
      "options": [
       {
-       "en": "Reduce systolic pressure to normal within 15 minutes",
-       "ar": "اخفض الانقباضي إلى الطبيعي خلال 15 دقيقة"
-      },
-      {
        "en": "Reduce mean arterial pressure by no more than 20–25% in the first hour",
        "ar": "اخفض الضغط المتوسط بألا يزيد عن 20–25% في الساعة الأولى"
       },
       {
-       "en": "Withhold treatment until the patient is stable",
-       "ar": "أجّل العلاج حتى يستقر المريض"
+       "en": "Reduce systolic pressure to normal within 15 minutes",
+       "ar": "اخفض الانقباضي إلى الطبيعي خلال 15 دقيقة"
       },
       {
        "en": "Give oral nifedipine and observe",
        "ar": "أعطِ نيفيديبين فموياً وراقب"
+      },
+      {
+       "en": "Withhold treatment until the patient is stable",
+       "ar": "أجّل العلاج حتى يستقر المريض"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Rapid normalisation risks cerebral and coronary hypoperfusion because dysregulated vasculature cannot autoregulate; guidelines recommend a controlled 20–25% fall in mean pressure in the first hour (with specific exceptions such as aortic dissection).",
       "ar": "التطبيع السريع يخاطر بنقص تروية الدماغ والشرايين التاجية لأن الأوعية غير المنظّمة لا تستطيع التنظيم الذاتي؛ توصي الإرشادات بخفض مضبوط 20–25% في المتوسط خلال الساعة الأولى (باستثناءات كتسلّخ الأبهر)."
@@ -4490,12 +4490,12 @@
        "ar": "ضغط عيادة مرتفع مع قراءات منزلية ومتنقلة طبيعية"
       },
       {
-       "en": "Elevated office pressure with raised creatinine",
-       "ar": "ضغط عيادة مرتفع مع كرياتينين مرتفع"
-      },
-      {
        "en": "Elevated office and home pressure with left ventricular hypertrophy",
        "ar": "ضغط عيادة ومنزل مرتفع مع تضخم بطين أيسر"
+      },
+      {
+       "en": "Elevated office pressure with raised creatinine",
+       "ar": "ضغط عيادة مرتفع مع كرياتينين مرتفع"
       },
       {
        "en": "Normal office pressure with elevated home readings",
@@ -4806,12 +4806,12 @@
      },
      "options": [
       {
-       "en": "Below 3.0 mmol/L with no specific reduction",
-       "ar": "تحت 3.0 ممول/ل بلا انخفاض محدد"
-      },
-      {
        "en": "Below 1.4 mmol/L (55 mg/dL) and at least a 50% reduction from baseline",
        "ar": "تحت 1.4 ممول/ل (55 ملغ/دل) وانخفاض 50% على الأقل عن الخط الأساسي"
+      },
+      {
+       "en": "Below 3.0 mmol/L with no specific reduction",
+       "ar": "تحت 3.0 ممول/ل بلا انخفاض محدد"
       },
       {
        "en": "Below 2.6 mmol/L only",
@@ -4822,7 +4822,7 @@
        "ar": "بلا هدف إن كان بلا أعراض"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "In very high-risk ASCVD (including recent ACS or established coronary disease) guidelines recommend LDL-C below 1.4 mmol/L and a 50% or greater reduction; if the target is not reached on a maximum statin, add ezetimibe and then a PCSK9 inhibitor.",
       "ar": "في الخطر العالي جداً توصي الإرشادات بـLDL-C تحت 1.4 ممول/ل وانخفاض 50% أو أكثر؛ وإذا لم يُحقق الهدف على أقصى ستاتين تُضاف الإيزيتيميب ثم مثبط PCSK9."
@@ -4835,23 +4835,23 @@
      },
      "options": [
       {
-       "en": "Secondary hyperlipidaemia from hypothyroidism",
-       "ar": "فرط شحم ثانوي من قصور الدرق"
-      },
-      {
-       "en": "Heterozygous familial hypercholesterolaemia",
-       "ar": "فرط كوليسترول الدم العائلي متغاير الزيجوت"
-      },
-      {
        "en": "Metabolic syndrome",
        "ar": "المتلازمة الاستقلابية"
       },
       {
+       "en": "Secondary hyperlipidaemia from hypothyroidism",
+       "ar": "فرط شحم ثانوي من قصور الدرق"
+      },
+      {
        "en": "Cholestatic liver disease",
        "ar": "مرض الكبد الراكد"
+      },
+      {
+       "en": "Heterozygous familial hypercholesterolaemia",
+       "ar": "فرط كوليسترول الدم العائلي متغاير الزيجوت"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "LDL-C above 4.9 mmol/L, tendon xanthomas and premature family history fulfil Dutch Lipid Clinic criteria for probable/definite familial hypercholesterolaemia; thyroid function should still be checked, but the clinical picture is classic for FH.",
       "ar": "LDL-C فوق 4.9 ممول/ل والأورام الوترية والتاريخ العائلي المبكر تستوفي معايير العيادة الهولندية لفرط الكوليسترول العائلي المحتمل/المؤكد؛ ووظيفة الدرق تُفحص مع ذلك لكن الصورة كلاسيكية لـFH."
@@ -4864,6 +4864,10 @@
      },
      "options": [
       {
+       "en": "Warfarin",
+       "ar": "وارفارين"
+      },
+      {
        "en": "Ezetimibe",
        "ar": "إيزيتيميب"
       },
@@ -4874,13 +4878,9 @@
       {
        "en": "Fenofibrate for all patients",
        "ar": "فينوفيبرات لكل المرضى"
-      },
-      {
-       "en": "Warfarin",
-       "ar": "وارفارين"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Ezetimibe is the first add-on drug because it lowers LDL-C by about 20–25% with a good safety profile and clinical benefit; if the target is still unmet, a PCSK9 inhibitor or inclisiran is added.",
       "ar": "الإيزيتيميب أول دواء يُضاف لأنه يخفض LDL-C نحو 20–25% بأمان وفائدة سريرية؛ وإذا بقي الهدف غير محقق يُضاف مثبط PCSK9 أو الإنكليزيران."
@@ -4897,16 +4897,16 @@
        "ar": "ابدأ غذاءً منخفض الدهون جداً وأوقف الكحول وعالج فرط السكر مع الفايبرات"
       },
       {
+       "en": "Increase dietary fat to improve nutrition",
+       "ar": "ارفع الدهون الغذائية لتحسين التغذية"
+      },
+      {
        "en": "Start a high-dose statin alone",
        "ar": "ابدأ ستاتيناً بجرعة عالية وحده"
       },
       {
        "en": "Give intravenous lipid emulsion",
        "ar": "أعطِ مستحلب دهون وريدياً"
-      },
-      {
-       "en": "Increase dietary fat to improve nutrition",
-       "ar": "ارفع الدهون الغذائية لتحسين التغذية"
       }
      ],
      "answer": 0,
@@ -5213,10 +5213,6 @@
      },
      "options": [
       {
-       "en": "Left ventricular dilatation with reduced ejection fraction in the absence of abnormal loading or coronary disease",
-       "ar": "توسّع البطين الأيسر مع انخفاض كسر القذف بغياب حِمل غير طبيعي أو مرض تاجي"
-      },
-      {
        "en": "Concentric left ventricular hypertrophy with normal cavity",
        "ar": "تضخم متحد المركز للبطين الأيسر بحجرة طبيعية"
       },
@@ -5227,9 +5223,13 @@
       {
        "en": "Restrictive filling with normal wall thickness",
        "ar": "امتلاء مقيد بسماكة جدار طبيعية"
+      },
+      {
+       "en": "Left ventricular dilatation with reduced ejection fraction in the absence of abnormal loading or coronary disease",
+       "ar": "توسّع البطين الأيسر مع انخفاض كسر القذف بغياب حِمل غير طبيعي أو مرض تاجي"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "DCM is defined by left ventricular dilatation and systolic dysfunction unexplained by abnormal loading conditions or coronary artery disease; hypertrophy suggests HCM or hypertensive disease, and restrictive filling suggests RCM.",
       "ar": "المتوسّع يُعرَّف بتوسّع البطين الأيسر وخلل الانقباض بلا تفسير بأحمال غير طبيعية أو مرض تاجي؛ والتضخم يوحي بالضخامي أو الضغطي والامتلاء المقيد بالانضغاطي."
@@ -5242,23 +5242,23 @@
      },
      "options": [
       {
-       "en": "TTN truncating variant only",
-       "ar": "طفرات TTN القاطعة فقط"
-      },
-      {
-       "en": "LMNA mutation",
-       "ar": "طفرة LMNA"
-      },
-      {
        "en": "MYBPC3 mutation",
        "ar": "طفرة MYBPC3"
       },
       {
+       "en": "TTN truncating variant only",
+       "ar": "طفرات TTN القاطعة فقط"
+      },
+      {
        "en": "RYR2 mutation",
        "ar": "طفرة RYR2"
+      },
+      {
+       "en": "LMNA mutation",
+       "ar": "طفرة LMNA"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "LMNA (lamin A/C) mutations cause conduction system disease, atrial and ventricular arrhythmia and sudden death even at mild degrees of dysfunction; TTN is the commonest cause of DCM but carries a lower arrhythmic risk.",
       "ar": "طفرات LMNA (لامين A/C) تسبب مرض جهاز التوصيل واضطراب نظم أذيني وبطيني والموت المفاجئ حتى مع خلل خفيف؛ وTTN أشيع سبب للمتوسّع لكن خطرها النظمي أخفض."
@@ -5308,12 +5308,12 @@
        "ar": "كسر قذف 35% أو أقل بعد 3 أشهر على الأقل من العلاج الطبي الأمثل (أو نمط جيني عالي الخطر)"
       },
       {
-       "en": "Any symptom of palpitations",
-       "ar": "أي عرض خفقان"
-      },
-      {
        "en": "Only if ejection fraction is above 50%",
        "ar": "فقط إذا كان كسر القذف فوق 50%"
+      },
+      {
+       "en": "Any symptom of palpitations",
+       "ar": "أي عرض خفقان"
       }
      ],
      "answer": 1,
@@ -5624,19 +5624,19 @@
        "ar": "القرفصاء"
       },
       {
+       "en": "Passive leg raising",
+       "ar": "رفع الساقين سلبياً"
+      },
+      {
        "en": "Handgrip",
        "ar": "قبض اليد"
       },
       {
        "en": "Valsalva strain or standing",
        "ar": "منفسة فالسالفا أو الوقوف"
-      },
-      {
-       "en": "Passive leg raising",
-       "ar": "رفع الساقين سلبياً"
       }
      ],
-     "answer": 2,
+     "answer": 3,
      "explain": {
       "en": "Valsalva and standing reduce preload and afterload, which worsens systolic anterior motion and outflow obstruction and increases the murmur; squatting and handgrip increase preload and afterload and reduce the murmur (opposite to the behaviour of aortic stenosis).",
       "ar": "فالسالفا والوقوف يقللان الحمل المسبق واللاحق فيفاقمان الحركة الأمامية الانقباضية والانسداد ويزيدان اللغط؛ والقرفصاء وقبض اليد يزيدان الحمل ويقللان اللغط (عكس ضيق الصمام الأبهري)."
@@ -5649,20 +5649,20 @@
      },
      "options": [
       {
-       "en": "A 5-year risk of 2% or more",
-       "ar": "خطر 5 سنوات 2% أو أكثر"
+       "en": "Any non-sustained ventricular tachycardia alone",
+       "ar": "أي تسرّع بطيني غير مستمر وحده"
       },
       {
        "en": "A 5-year risk of 6% or more",
        "ar": "خطر 5 سنوات 6% أو أكثر"
       },
       {
-       "en": "Any non-sustained ventricular tachycardia alone",
-       "ar": "أي تسرّع بطيني غير مستمر وحده"
-      },
-      {
        "en": "Any family history of hypertension",
        "ar": "أي تاريخ عائلي لارتفاع الضغط"
+      },
+      {
+       "en": "A 5-year risk of 2% or more",
+       "ar": "خطر 5 سنوات 2% أو أكثر"
       }
      ],
      "answer": 1,
@@ -5678,12 +5678,12 @@
      },
      "options": [
       {
-       "en": "A beta-blocker",
-       "ar": "حاصر بيتا"
-      },
-      {
        "en": "A dihydropyridine calcium-channel blocker",
        "ar": "حاصر كالسيوم ثنائي الهيدروبيريدين"
+      },
+      {
+       "en": "A beta-blocker",
+       "ar": "حاصر بيتا"
       },
       {
        "en": "A nitrate",
@@ -5694,7 +5694,7 @@
        "ar": "مثبط ACE"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Beta-blockers reduce contractility, prolong diastole and lower the gradient; dihydropyridines, nitrates and ACE inhibitors reduce afterload and worsen obstruction and should be avoided.",
       "ar": "حاصرات بيتا تقلل الانقباضية وتطيل الانبساط وتخفض التدرّج؛ والديهيدروبيريدينات والنترات ومثبطات ACE تقلل الحمل اللاحق وتفاقم الانسداد وتُتجنب."
@@ -5707,6 +5707,10 @@
      },
      "options": [
       {
+       "en": "Dihydropyridine calcium-channel blockers",
+       "ar": "حاصرات الكالسيوم ثنائية الهيدروبيريدين"
+      },
+      {
        "en": "Cardiac myosin inhibitors such as mavacamten",
        "ar": "مثبطات الميوسين القلبي كالمافاكامتين"
       },
@@ -5715,15 +5719,11 @@
        "ar": "مدرّات بجرعة عالية"
       },
       {
-       "en": "Dihydropyridine calcium-channel blockers",
-       "ar": "حاصرات الكالسيوم ثنائية الهيدروبيريدين"
-      },
-      {
        "en": "Long-acting nitrates",
        "ar": "نترات طويلة المفعول"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Mavacamten and related cardiac myosin inhibitors reduce hypercontractility and LVOT gradient, improving symptoms and exercise capacity; they require echocardiographic monitoring of ejection fraction because of the risk of systolic dysfunction.",
       "ar": "المافاكامتين ومثبطات الميوسين القلبي المماثلة تقلل فرط الانقباض وتدرّج المخرج وتحسّن الأعراض والقدرة على الجهد؛ وتحتاج مراقبة إيكوية لكسر القذف لخطر الخلل الانقباضي."
@@ -6027,23 +6027,23 @@
      },
      "options": [
       {
-       "en": "Subendocardial enhancement in a coronary territory",
-       "ar": "تقوية تحت الشغاف في مساحة شريانية تاجية"
-      },
-      {
-       "en": "Subepicardial or mid-wall late gadolinium enhancement with T2 oedema",
-       "ar": "تقوية متأخرة تحت النخاب أو في منتصف الجدار مع وذمة T2"
-      },
-      {
        "en": "Calcified valve with severe regurgitation",
        "ar": "صمام متكلّس مع قلس شديد"
       },
       {
+       "en": "Subendocardial enhancement in a coronary territory",
+       "ar": "تقوية تحت الشغاف في مساحة شريانية تاجية"
+      },
+      {
        "en": "Concentric left ventricular hypertrophy",
        "ar": "تضخم متحد المركز للبطين الأيسر"
+      },
+      {
+       "en": "Subepicardial or mid-wall late gadolinium enhancement with T2 oedema",
+       "ar": "تقوية متأخرة تحت النخاب أو في منتصف الجدار مع وذمة T2"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Lake Louise criteria require myocardial oedema (T2) plus non-ischaemic injury (subepicardial or mid-wall late gadolinium enhancement, raised T1/T2 mapping or extracellular volume); subendocardial enhancement in a vascular territory suggests ischaemia.",
       "ar": "معايير ليك لويز تتطلب وذمة عضلية (T2) مع إصابة غير إقفارية (تقوية تحت النخاب أو منتصف الجدار أو ارتفاع خرائط T1/T2 أو الحجم خارج الخلية)؛ والتقوية تحت الشغاف في مساحة وعائية توحي بالإقفار."
@@ -6056,23 +6056,23 @@
      },
      "options": [
       {
-       "en": "Discharge with outpatient follow-up",
-       "ar": "خرّجه بمتابعة عيادية"
-      },
-      {
-       "en": "Continuous monitoring and temporary pacing if symptomatic or unstable",
-       "ar": "مراقبة مستمرة وناظم مؤقت عند الأعراض أو عدم الاستقرار"
+       "en": "Give thrombolysis",
+       "ar": "أعطِ حال الخثرة"
       },
       {
        "en": "Start high-dose beta-blocker",
        "ar": "ابدأ حاصر بيتا بجرعة عالية"
       },
       {
-       "en": "Give thrombolysis",
-       "ar": "أعطِ حال الخثرة"
+       "en": "Discharge with outpatient follow-up",
+       "ar": "خرّجه بمتابعة عيادية"
+      },
+      {
+       "en": "Continuous monitoring and temporary pacing if symptomatic or unstable",
+       "ar": "مراقبة مستمرة وناظم مؤقت عند الأعراض أو عدم الاستقرار"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Conduction disease in acute myocarditis can progress rapidly to complete block and asystole; continuous ECG monitoring with readiness for temporary pacing is essential, and permanent pacing is considered if block persists after recovery.",
       "ar": "مرض التوصيل في التهاب العضلة الحاد قد يتطور بسرعة إلى حصار كامل وتوقف انقباضي؛ المراقبة المستمرة والجهوزية للناظم المؤقت ضروريتان، ويُنظر في الناظم الدائم إذا بقي الحصار بعد التعافي."
@@ -6085,23 +6085,23 @@
      },
      "options": [
       {
-       "en": "Viral lymphocytic myocarditis with mild symptoms",
-       "ar": "التهاب عضلة لمفاوي فيروسي بأعراض خفيفة"
-      },
-      {
-       "en": "Giant cell myocarditis",
-       "ar": "التهاب العضلة القلبية بالخلايا العملاقة"
+       "en": "Takotsubo cardiomyopathy",
+       "ar": "اعتلال تاكوتسوبو"
       },
       {
        "en": "Pericarditis with small effusion",
        "ar": "التهاب تامور مع انصباب صغير"
       },
       {
-       "en": "Takotsubo cardiomyopathy",
-       "ar": "اعتلال تاكوتسوبو"
+       "en": "Viral lymphocytic myocarditis with mild symptoms",
+       "ar": "التهاب عضلة لمفاوي فيروسي بأعراض خفيفة"
+      },
+      {
+       "en": "Giant cell myocarditis",
+       "ar": "التهاب العضلة القلبية بالخلايا العملاقة"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Giant cell myocarditis is a fulminant form with severe heart failure, refractory arrhythmia and poor prognosis without immunosuppression (steroids plus calcineurin inhibitor or antimetabolite) and early transplant evaluation; routine immunosuppression is not recommended for lymphocytic viral myocarditis.",
       "ar": "التهاب العضلة بالخلايا العملاقة شكل خاطف بفشل قلبي شديد واضطراب نظم معنّد وإنذار سيئ بلا كبت مناعة (ستيرويدات مع مثبط كالسينيورين أو مضاد استقلابي) وتقييم مبكر للزرع؛ وكبت المناعة الروتيني غير موصى به للالتهاب اللمفاوي الفيروسي."
@@ -6114,20 +6114,20 @@
      },
      "options": [
       {
-       "en": "Return to competitive sport immediately",
-       "ar": "العودة للرياضة التنافسية فوراً"
+       "en": "Start high-dose NSAIDs and resume training",
+       "ar": "ابدأ مضادات التهاب بجرعة عالية واستأنف التدريب"
       },
       {
        "en": "Restrict strenuous exercise for 3–6 months with reassessment of function and rhythm",
        "ar": "تقييد الجهد الشاق 3–6 أشهر مع إعادة تقييم الوظيفة والنظم"
       },
       {
-       "en": "No follow-up is needed if the ECG normalises",
-       "ar": "لا حاجة لمتابعة إذا تطبيع التخطيط"
+       "en": "Return to competitive sport immediately",
+       "ar": "العودة للرياضة التنافسية فوراً"
       },
       {
-       "en": "Start high-dose NSAIDs and resume training",
-       "ar": "ابدأ مضادات التهاب بجرعة عالية واستأنف التدريب"
+       "en": "No follow-up is needed if the ECG normalises",
+       "ar": "لا حاجة لمتابعة إذا تطبيع التخطيط"
       }
      ],
      "answer": 1,
@@ -6434,8 +6434,8 @@
      },
      "options": [
       {
-       "en": "Percutaneous balloon mitral commissurotomy",
-       "ar": "رأب الصمام التاجي بالبالون عبر القسطرة"
+       "en": "Digoxin monotherapy",
+       "ar": "الديغوكسين وحده"
       },
       {
        "en": "Mitral valve replacement",
@@ -6446,11 +6446,11 @@
        "ar": "مدرّات وحدها طويلة الأمد"
       },
       {
-       "en": "Digoxin monotherapy",
-       "ar": "الديغوكسين وحده"
+       "en": "Percutaneous balloon mitral commissurotomy",
+       "ar": "رأب الصمام التاجي بالبالون عبر القسطرة"
       }
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": {
       "en": "Balloon commissurotomy is the treatment of choice for symptomatic severe MS with favourable morphology (Wilkins score 8 or less), no left atrial thrombus and no significant mitral regurgitation; surgery is reserved for unsuitable anatomy or failed balloon.",
       "ar": "رأب الوصلات بالبالون هو العلاج المفضل للضيق الشديد العرضي بشكل ملائم (درجة ويلكنز 8 أو أقل) بلا خثرة أذينية وبلا قلس مهم؛ والجراحة محجوزة للتشريح غير الملائم أو فشل البالون."
@@ -6467,19 +6467,19 @@
        "ar": "أسبرين وحده"
       },
       {
-       "en": "Warfarin with INR 2–3",
-       "ar": "وارفارين بـINR 2–3"
-      },
-      {
        "en": "A direct oral anticoagulant regardless of severity",
        "ar": "مضاد تخثّر فموي مباشر بغض النظر عن الشدة"
       },
       {
        "en": "Low-molecular-weight heparin indefinitely",
        "ar": "هيبارين منخفض الوزن الجزيئي إلى ما لا نهاية"
+      },
+      {
+       "en": "Warfarin with INR 2–3",
+       "ar": "وارفارين بـINR 2–3"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "In moderate-to-severe rheumatic mitral stenosis, warfarin with INR 2–3 is preferred because DOACs have not been shown reliable in this setting; anticoagulation is mandatory with AF, prior embolism or thrombus.",
       "ar": "في الضيق التاجي الروماتزمي المتوسط-الشديد يُفضّل الوارفارين بـINR 2–3 لأن DOAC لم يثبت موثوقيته في هذا السياق؛ ومضاد التخثّر إلزامي مع الرجفان أو صمة سابقة أو خثرة."
@@ -6492,23 +6492,23 @@
      },
      "options": [
       {
-       "en": "Wait until after delivery for any intervention",
-       "ar": "انتظر بعد الولادة لأي تدخل"
-      },
-      {
-       "en": "Balloon mitral commissurotomy during pregnancy",
-       "ar": "رأب الصمام التاجي بالبالون أثناء الحمل"
-      },
-      {
        "en": "Mitral valve replacement immediately",
        "ar": "تبديل الصمام التاجي فوراً"
       },
       {
+       "en": "Wait until after delivery for any intervention",
+       "ar": "انتظر بعد الولادة لأي تدخل"
+      },
+      {
        "en": "Increase diuretics to maximum",
        "ar": "ارفع المدرّات لأقصى جرعة"
+      },
+      {
+       "en": "Balloon mitral commissurotomy during pregnancy",
+       "ar": "رأب الصمام التاجي بالبالون أثناء الحمل"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Balloon commissurotomy is preferred in pregnancy for severe symptomatic MS in the second trimester when anatomy is favourable, because it avoids cardiopulmonary bypass and improves maternal and fetal outcomes; surgery is reserved for refractory cases.",
       "ar": "رأب البالون مفضّل في الحمل للضيق الشديد العرضي في الثلث الثاني عند ملاءمة التشريح، لأنه يتجنب المجازة القلبية الرئوية ويحسّن نتائج الأم والجنين؛ والجراحة محجوزة للحالات المعنّدة."
@@ -6521,10 +6521,6 @@
      },
      "options": [
       {
-       "en": "Harsh crescendo-decrescendo systolic murmur at the right upper sternal edge",
-       "ar": "لغط انقباضي خشن متزايد-متناقص على الحافة القصية اليمنى العلوية"
-      },
-      {
        "en": "Loud S1, opening snap and low-pitched mid-diastolic rumble at the apex",
        "ar": "صوت أول عالٍ ونقرة فتح ولغط هادر متوسط الانبساط منخفض النغمة على القمة"
       },
@@ -6533,11 +6529,15 @@
        "ar": "لغط شامل الانقباض يشع إلى الإبط"
       },
       {
+       "en": "Harsh crescendo-decrescendo systolic murmur at the right upper sternal edge",
+       "ar": "لغط انقباضي خشن متزايد-متناقص على الحافة القصية اليمنى العلوية"
+      },
+      {
        "en": "Early diastolic decrescendo murmur at the left sternal edge",
        "ar": "لغط انبساطي مبكر متناقص على الحافة القصية اليسرى"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "An opening snap followed by a low-pitched mid-diastolic rumble (with presystolic accentuation in sinus rhythm) is the hallmark of MS; a pansystolic apical murmur suggests mitral regurgitation and an early diastolic murmur suggests aortic regurgitation.",
       "ar": "نقرة الفتح متبوعة بلغط هادر متوسط الانبساط منخفض النغمة (بتأكيد قبل الانقباض في النظم الجيبي) سمة الضيق التاجي؛ واللغط الشامل الانقباضي على القمة يوحي بالقلس التاجي والانبساطي المبكر بالقلس الأبهري."
@@ -6841,10 +6841,6 @@
      },
      "options": [
       {
-       "en": "Vena contracta 3 mm and EROA 0.1 cm²",
-       "ar": "وريد متقلّص 3 مم ومساحة فتحة 0.1 سم²"
-      },
-      {
        "en": "Vena contracta 7 mm or more, EROA 0.4 cm² or more, regurgitant volume 60 mL or more",
        "ar": "وريد متقلّص 7 مم أو أكثر ومساحة فتحة 0.4 سم² أو أكثر وحجم قلس 60 مل أو أكثر"
       },
@@ -6853,11 +6849,15 @@
        "ar": "تثخّن وريقة خفيف بجريان طبيعي"
       },
       {
+       "en": "Vena contracta 3 mm and EROA 0.1 cm²",
+       "ar": "وريد متقلّص 3 مم ومساحة فتحة 0.1 سم²"
+      },
+      {
        "en": "Left atrial size 40 mm alone",
        "ar": "حجم أذين أيسر 40 مم وحده"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "Severe MR is defined by a vena contracta of 7 mm or more, an effective regurgitant orifice area of 0.4 cm² or more and a regurgitant volume of 60 mL or more, supported by systolic pulmonary vein flow reversal and left atrial/ventricular enlargement.",
       "ar": "القلس الشديد يُعرَّف بوريد متقلّص 7 مم أو أكثر ومساحة فتحة قلس فعّالة 0.4 سم² أو أكثر وحجم قلس 60 مل أو أكثر، تدعمه انعكاس الجريان الانقباضي في الوريد الرئوي وتوسّع الأذين والبطين."
@@ -6878,12 +6878,12 @@
        "ar": "طمئنه وراجعه بعد 5 سنوات"
       },
       {
-       "en": "Start long-term digoxin and follow up",
-       "ar": "ابدأ ديغوكسين طويل الأمد وتابع"
-      },
-      {
        "en": "Avoid surgery until symptoms appear",
        "ar": "تجنب الجراحة حتى تظهر الأعراض"
+      },
+      {
+       "en": "Start long-term digoxin and follow up",
+       "ar": "ابدأ ديغوكسين طويل الأمد وتابع"
       }
      ],
      "answer": 0,
@@ -6903,19 +6903,19 @@
        "ar": "سببه مرض وريقي أولي ويحتاج تبديل الصمام دائماً"
       },
       {
-       "en": "It results from left ventricular remodelling with structurally normal leaflets and is treated first with heart failure therapy",
-       "ar": "ينتج عن إعادة تشكيل بطين مع وريقات طبيعية بنيوياً ويُعالج أولاً بعلاج قصور القلب"
-      },
-      {
        "en": "It never causes symptoms",
        "ar": "لا يسبب أعراضاً أبداً"
+      },
+      {
+       "en": "It results from left ventricular remodelling with structurally normal leaflets and is treated first with heart failure therapy",
+       "ar": "ينتج عن إعادة تشكيل بطين مع وريقات طبيعية بنيوياً ويُعالج أولاً بعلاج قصور القلب"
       },
       {
        "en": "Transcatheter edge-to-edge repair is contraindicated in all cases",
        "ar": "الإصلاح الحافي عبر القسطرة ممنوع في كل الحالات"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Secondary MR is a ventricular disease: annular dilatation, papillary muscle displacement and tethering cause regurgitation despite normal leaflets; guideline-directed medical therapy is first-line, and TEER is an option in selected patients (COAPT criteria) with persistent symptoms.",
       "ar": "القلس الثانوي مرض بطيني: تمدد الحلقة وانزياح الحلمات والشد يسببون القلس رغم وريقات طبيعية؛ والعلاج الموجّه لقصور القلب خط أول والإصلاح الحافي خيار لمختارين (معايير COAPT) بأعراض مستمرة."
@@ -6928,20 +6928,20 @@
      },
      "options": [
       {
-       "en": "A large left atrium and LV dilatation with gradual dyspnoea",
-       "ar": "أذين أيسر كبير وتوسع بطين أيسر مع ضيق نفس متدرّج"
+       "en": "Atrial fibrillation known for years",
+       "ar": "رجفان أذيني معروف منذ سنوات"
       },
       {
        "en": "Sudden pulmonary oedema with a normal-sized left atrium and a soft murmur in a patient with chordal rupture",
        "ar": "وذمة رئوية مفاجئة بأذين أيسر طبيعي الحجم ولغط خافت عند مريض بتمزّق وتر"
       },
       {
-       "en": "Chronic exertional dyspnoea with a loud holosystolic murmur",
-       "ar": "ضيق نفس جهدي مزمن مع لغط شامل الانقباض عالٍ"
+       "en": "A large left atrium and LV dilatation with gradual dyspnoea",
+       "ar": "أذين أيسر كبير وتوسع بطين أيسر مع ضيق نفس متدرّج"
       },
       {
-       "en": "Atrial fibrillation known for years",
-       "ar": "رجفان أذيني معروف منذ سنوات"
+       "en": "Chronic exertional dyspnoea with a loud holosystolic murmur",
+       "ar": "ضيق نفس جهدي مزمن مع لغط شامل الانقباض عالٍ"
       }
      ],
      "answer": 1,
@@ -7277,23 +7277,23 @@
      },
      "options": [
       {
-       "en": "Normal LV function with end-systolic diameter 32 mm",
-       "ar": "وظيفة بطين طبيعية بقطر انقباضي 32 مم"
-      },
-      {
-       "en": "Ejection fraction below 50% or end-systolic diameter above 50 mm",
-       "ar": "كسر قذف تحت 50% أو قطر انقباضي فوق 50 مم"
+       "en": "A normal exercise test",
+       "ar": "اختبار جهد طبيعي"
       },
       {
        "en": "Mild aortic root 38 mm",
        "ar": "جذر أبهر خفيف 38 مم"
       },
       {
-       "en": "A normal exercise test",
-       "ar": "اختبار جهد طبيعي"
+       "en": "Normal LV function with end-systolic diameter 32 mm",
+       "ar": "وظيفة بطين طبيعية بقطر انقباضي 32 مم"
+      },
+      {
+       "en": "Ejection fraction below 50% or end-systolic diameter above 50 mm",
+       "ar": "كسر قذف تحت 50% أو قطر انقباضي فوق 50 مم"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "In asymptomatic severe AR, surgery is indicated when ejection fraction falls below 50% or end-systolic diameter exceeds 50 mm (or 25 mm/m²), or when the aorta reaches the surgical threshold; waiting risks irreversible left ventricular dysfunction.",
       "ar": "في القلس الشديد غير العرضي تُستطب الجراحة عندما يهبط كسر القذف تحت 50% أو يتجاوز القطر الانقباضي 50 مم (أو 25 مم/م²) أو يبلغ الأبهر عتبة الجراحة؛ والتأخير يخاطر بخلل بطين غير قابل للعكس."
@@ -7306,10 +7306,6 @@
      },
      "options": [
       {
-       "en": "A beta-blocker (or ARB)",
-       "ar": "حاصر بيتا (أو ARB)"
-      },
-      {
        "en": "A dihydropyridine calcium-channel blocker alone",
        "ar": "حاصر كالسيوم ثنائي الهيدروبيريدين وحده"
       },
@@ -7318,11 +7314,15 @@
        "ar": "نترات"
       },
       {
+       "en": "A beta-blocker (or ARB)",
+       "ar": "حاصر بيتا (أو ARB)"
+      },
+      {
        "en": "Digoxin",
        "ar": "ديغوكسين"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Beta-blockers reduce heart rate, contractility and shear stress and are used with ARBs to slow aortic root growth in Marfan syndrome; dihydropyridines may increase wall stress and are not first-line.",
       "ar": "حاصرات بيتا تقلل معدل القلب والانقباضية وإجهاد القص وتُستخدم مع ARB لإبطاء نمو جذر الأبهر في مارفان؛ والديهيدروبيريدينات قد تزيد إجهاد الجدار وليست أول خط."
@@ -7339,19 +7339,19 @@
        "ar": "تبديل صمام اختياري بعد 6 أسابيع"
       },
       {
-       "en": "Emergency heart-team surgery with blood pressure and heart rate control",
-       "ar": "جراحة فريق قلب عاجلة مع ضبط الضغط والنبض"
-      },
-      {
        "en": "Long-term vasodilator therapy alone",
        "ar": "علاج موسّع أوعية وحده طويل الأمد"
       },
       {
        "en": "Observe with serial echocardiography",
        "ar": "المراقبة بإيكو متسلسل"
+      },
+      {
+       "en": "Emergency heart-team surgery with blood pressure and heart rate control",
+       "ar": "جراحة فريق قلب عاجلة مع ضبط الضغط والنبض"
       }
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": {
       "en": "Acute severe AR with shock or pulmonary oedema is a surgical emergency; in dissection, heart rate and blood pressure are controlled with a beta-blocker and vasodilator to limit propagation while the patient is transferred to theatre.",
       "ar": "القلس الحاد الشديد مع صدمة أو وذمة رئوية طارئ جراحي؛ وفي التسلّخ يُضبط النبض والضغط بحاصر بيتا وموسّع أوعية للحد من الامتداد أثناء نقل المريض إلى غرفة العمليات."
@@ -7655,23 +7655,23 @@
      },
      "options": [
       {
-       "en": "Below 2 m/s",
-       "ar": "تحت 2 م/ث"
-      },
-      {
        "en": "2–2.9 m/s",
        "ar": "2–2.9 م/ث"
+      },
+      {
+       "en": "Above 4 m/s",
+       "ar": "فوق 4 م/ث"
       },
       {
        "en": "3–3.9 m/s",
        "ar": "3–3.9 م/ث"
       },
       {
-       "en": "Above 4 m/s",
-       "ar": "فوق 4 م/ث"
+       "en": "Below 2 m/s",
+       "ar": "تحت 2 م/ث"
       }
      ],
-     "answer": 3,
+     "answer": 1,
      "explain": {
       "en": "Severe pulmonary stenosis corresponds to a peak jet velocity above 4 m/s (peak gradient above 64 mmHg by the simplified Bernoulli equation); 3–4 m/s is moderate and below 3 m/s is mild.",
       "ar": "الضيق الرئوي الشديد يقابل ذروة سرعة نفاث فوق 4 م/ث (تدرّج ذروة فوق 64 مم زئبق بمعادلة بيرنولي المبسطة)؛ و3–4 م/ث متوسط وتحت 3 م/ث خفيف."
@@ -7684,10 +7684,6 @@
      },
      "options": [
       {
-       "en": "Percutaneous balloon pulmonary valvuloplasty",
-       "ar": "رأب الصمام الرئوي بالبالون عبر القسطرة"
-      },
-      {
        "en": "Long-term beta-blocker therapy",
        "ar": "حاصر بيتا طويل الأمد"
       },
@@ -7696,11 +7692,15 @@
        "ar": "تبديل الصمام الرئوي كخط أول"
       },
       {
+       "en": "Percutaneous balloon pulmonary valvuloplasty",
+       "ar": "رأب الصمام الرئوي بالبالون عبر القسطرة"
+      },
+      {
        "en": "Observation until adulthood",
        "ar": "المراقبة حتى الرشد"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Balloon valvuloplasty is the first-line treatment for severe valvular PS with favourable (doming) morphology; surgery is reserved for dysplastic valves, subvalvular or supravalvular stenosis, or associated lesions.",
       "ar": "رأب البالون هو العلاج الأول للضيق الصمامي الشديد بشكل ملائم (قبي)؛ والجراحة محجوزة للصمامات الخلانية أو الضيق تحت/فوق الصمامي أو الآفات المصاحبة."
@@ -7713,23 +7713,23 @@
      },
      "options": [
       {
-       "en": "Prostaglandin E1 infusion",
-       "ar": "تسريب بروستاغلاندين E1"
+       "en": "Nitrate infusion",
+       "ar": "تسريب نترات"
       },
       {
        "en": "High-dose furosemide",
        "ar": "فوروسيميد بجرعة عالية"
       },
       {
-       "en": "Oral ACE inhibitor",
-       "ar": "مثبط ACE فموي"
+       "en": "Prostaglandin E1 infusion",
+       "ar": "تسريب بروستاغلاندين E1"
       },
       {
-       "en": "Nitrate infusion",
-       "ar": "تسريب نترات"
+       "en": "Oral ACE inhibitor",
+       "ar": "مثبط ACE فموي"
       }
      ],
-     "answer": 0,
+     "answer": 2,
      "explain": {
       "en": "Pulmonary blood flow in critical neonatal PS is ductus-dependent; prostaglandin E1 keeps the ductus arteriosus open until balloon valvuloplasty or surgical valvotomy can be performed.",
       "ar": "التدفق الرئوي في الضيق الوليدي الحرج يعتمد على القناة؛ والبروستاغلاندين E1 يبقي القناة الشريانية مفتوحة حتى يمكن إجراء رأب البالون أو القطع الجراحي."
@@ -7742,6 +7742,10 @@
      },
      "options": [
       {
+       "en": "DiGeorge syndrome",
+       "ar": "متلازمة دي جورج"
+      },
+      {
        "en": "Down syndrome",
        "ar": "متلازمة داون"
       },
@@ -7752,13 +7756,9 @@
       {
        "en": "Turner syndrome",
        "ar": "متلازمة تيرنر"
-      },
-      {
-       "en": "DiGeorge syndrome",
-       "ar": "متلازمة دي جورج"
       }
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": {
       "en": "Noonan syndrome is associated with dysplastic pulmonary valve stenosis, hypertrophic cardiomyopathy and characteristic dysmorphic features; Turner syndrome is linked to coarctation and bicuspid aortic valve, and DiGeorge to conotruncal defects.",
       "ar": "متلازمة نونان ترتبط بضيق الصمام الرئوي الخلاني واعتلال العضلة الضخامي وملامح تشوّهية مميزة؛ وتيرنر مرتبطة بالتضيّق النازل والصمام الأبهري ثنائي الشرفات ودي جورج بعيوب المخروط."
@@ -8062,23 +8062,23 @@
      },
      "options": [
       {
-       "en": "Slow-rising small carotid pulse",
-       "ar": "نبض سباتي بطيء صغير"
-      },
-      {
        "en": "Upper-limb hypertension with weak, delayed femoral pulses and an arm–leg gradient",
        "ar": "ارتفاع ضغط في الأطراف العلوية مع ضعف وتأخّر النبض الفخذي وتدرّج بين الذراعين والساقين"
       },
       {
-       "en": "Wide fixed splitting of the second sound",
-       "ar": "انشقاق ثانٍ عريض ثابت"
+       "en": "Slow-rising small carotid pulse",
+       "ar": "نبض سباتي بطيء صغير"
       },
       {
        "en": "Pulsus paradoxus",
        "ar": "النبض المتناوب"
+      },
+      {
+       "en": "Wide fixed splitting of the second sound",
+       "ar": "انشقاق ثانٍ عريض ثابت"
       }
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": {
       "en": "A pressure gradient between arms and legs (above 20 mmHg), weak or delayed femoral pulses and a posterior systolic murmur are classic for coarctation; slow-rising pulse indicates aortic stenosis and fixed splitting indicates ASD.",
       "ar": "فرق الضغط بين الذراعين والساقين (فوق 20 مم زئبق) وضعف أو تأخّر النبض الفخذي ولغط انقباضي خلفي كلاسيكية للتضيّق؛ والنبض البطيء الصعود يدل على ضيق الأبهر والانشقاق الثابت على عيب الحاجز الأذيني."
@@ -8095,16 +8095,16 @@
        "ar": "تسريب بروستاغلاندين E1 لإعادة فتح القناة"
       },
       {
+       "en": "High-dose diuretic alone",
+       "ar": "مدرّ بجرعة عالية وحده"
+      },
+      {
        "en": "Oral beta-blocker",
        "ar": "حاصر بيتا فموي"
       },
       {
        "en": "Immediate stenting of the coarctation",
        "ar": "دعامة فورية للتضيّق"
-      },
-      {
-       "en": "High-dose diuretic alone",
-       "ar": "مدرّ بجرعة عالية وحده"
       }
      ],
      "answer": 0,
@@ -8120,6 +8120,10 @@
      },
      "options": [
       {
+       "en": "Truncus arteriosus",
+       "ar": "الجذع الشرياني"
+      },
+      {
        "en": "Bicuspid aortic valve",
        "ar": "الصمام الأبهري ثنائي الشرفات"
       },
@@ -8128,15 +8132,11 @@
        "ar": "شذوذ إبشتاين"
       },
       {
-       "en": "Truncus arteriosus",
-       "ar": "الجذع الشرياني"
-      },
-      {
        "en": "Total anomalous pulmonary venous return",
        "ar": "العائد الوريدي الرئوي الشاذ الكامل"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "A bicuspid aortic valve is present in 50–85% of coarctation cases and may stenose or regurgitate; it also predicts ascending aortopathy requiring surveillance. Turner syndrome is the classic chromosomal association.",
       "ar": "الصمام الأبهري ثنائي الشرفات موجود في 50–85% من حالات التضيّق وقد يضيق أو يقلس؛ ويتنبأ أيضاً باعتلال الأبهر الصاعد المحتاج مراقبة. ومتلازمة تيرنر الارتباط الصبغي الكلاسيكي."
@@ -8149,23 +8149,23 @@
      },
      "options": [
       {
-       "en": "Persistent or recurrent hypertension and recoarctation",
-       "ar": "استمرار أو عودة ارتفاع الضغط وإعادة التضيّق"
+       "en": "Hypertrophic cardiomyopathy",
+       "ar": "اعتلال عضلة قلبية ضخامي"
       },
       {
-       "en": "Complete heart block",
-       "ar": "حصار قلبي كامل"
+       "en": "Persistent or recurrent hypertension and recoarctation",
+       "ar": "استمرار أو عودة ارتفاع الضغط وإعادة التضيّق"
       },
       {
        "en": "Pulmonary regurgitation",
        "ar": "قلس رئوي"
       },
       {
-       "en": "Hypertrophic cardiomyopathy",
-       "ar": "اعتلال عضلة قلبية ضخامي"
+       "en": "Complete heart block",
+       "ar": "حصار قلبي كامل"
       }
      ],
-     "answer": 0,
+     "answer": 1,
      "explain": {
       "en": "Even after repair, patients need lifelong blood pressure monitoring, imaging for recoarctation and aneurysm, and aortic valve/root surveillance; exercise-induced hypertension and late hypertension are common.",
       "ar": "حتى بعد الإصلاح يحتاج المرضى مراقبة ضغط مدى الحياة وتصويراً لإعادة التضيّق وأم الدم ومراقبة الصمام والجذر الأبهري؛ وارتفاع الضغط الجهدي والمتأخر شائعان."
