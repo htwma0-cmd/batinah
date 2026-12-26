@@ -64,6 +64,7 @@ if (uShell > 0.5 && uMode < 0.5 && !gl_FrontFacing) discard; // half-clear dense
 #endif`;
 const FRAG_OUT = `
 vec3 outc = outgoingLight; float outa = uAlpha;
+//TISSUE_OUT
 if (capped) { outc = diffuseColor.rgb * 0.62 + vec3(0.10, 0.03, 0.03); outa = max(uAlpha, min(1.0, uAlpha * 3.0)); }
 outc += vec3(0.10, 0.32, 0.42) * uSel;
 if (uMode > 1.5) { float L = (distance(vWP, cameraPosition) - uD0) * (uDens + spotD * 0.05); outc = vec3(gl_FrontFacing ? -L : L); outa = 1.0; }
@@ -72,6 +73,53 @@ else if (uMode > 0.5) { // signed face count: each closed part adds its density 
   for (int i = 0; i < ${MAXS}; i++) { if (uSpot[i].w > 0.0) { float d = distance(P, uSpot[i].xyz) / uSpot[i].w; v += (1.0 - smoothstep(0.55, 1.0, d)) * uFx[i].y * 0.35; if (d < uFx[i].z) v = 0.0; } }
   outc = vec3(gl_FrontFacing ? -v : v); outa = 1.0; }
 gl_FragColor = vec4(outc, outa);`;
+
+/* Illustrative tissue surface, only for parts with a "tissue" field (1 ventricle, 2 atrium, 3 vessel, 4 valve, 5 papillary muscle).
+   Colour, fibre grain, fat tint and gloss are drawn by this code. They are not data from the source meshes and move no vertex. */
+const TISSUE_HEAD = `
+#ifdef TISSUE
+varying vec3 vON; varying vec2 vT; uniform vec3 uAxis; vec3 tG = vec3(0.0); float tR = 0.4; const mat3 TQ = mat3(0.36, 0.48, -0.80, -0.80, 0.60, 0.0, 0.48, 0.64, 0.60); // turns the noise grid away from the fibre directions
+float th(ivec3 p) { uvec3 q = uvec3(p) * uvec3(1597334673u, 3812015801u, 2798796415u); uint n = (q.x ^ q.y ^ q.z) * 1597334673u; n ^= n >> 15; return float(n & 0xffffu) / 32767.5 - 1.0; }
+vec4 nd(vec3 x) { // value noise -1..1 and its gradient
+  vec3 f = floor(x), w = x - f; ivec3 i = ivec3(f); vec3 u = w * w * (3.0 - 2.0 * w), du = 6.0 * w * (1.0 - w); ivec2 e = ivec2(0, 1);
+  float a = th(i), b = th(i + e.yxx), c = th(i + e.xyx), d = th(i + e.xxy), k1 = b - a, k2 = c - a, k3 = d - a, k4 = a - b - c + th(i + e.yyx), k5 = a - c - d + th(i + e.xyy), k6 = a - b - d + th(i + e.yxy), k7 = -a + b + c + d - th(i + e.yyx) - th(i + e.xyy) - th(i + e.yxy) + th(i + e.yyy);
+  return vec4(a + k1 * u.x + k2 * u.y + k3 * u.z + k4 * u.x * u.y + k5 * u.y * u.z + k6 * u.z * u.x + k7 * u.x * u.y * u.z, du * vec3(k1 + k4 * u.y + k6 * u.z + k7 * u.y * u.z, k2 + k5 * u.z + k4 * u.x + k7 * u.z * u.x, k3 + k6 * u.x + k5 * u.y + k7 * u.x * u.y)); }
+#endif`;
+const TISSUE_COLOR = `
+#ifdef TISSUE
+if (uMode < 0.5) {
+  vec3 P = vOP, N = normalize(vON); bool face = false;
+  #ifdef CUT
+  if (!gl_FrontFacing && uCap > 0.5) { vec3 ry = vWP - cameraPosition; float t = (uCut.w - dot(cameraPosition, uCut.xyz)) / dot(ry, uCut.xyz); if (t > 0.0 && t < 1.0 && dot(cameraPosition, uCut.xyz) > uCut.w) { face = true; P = uCtr + (cameraPosition + ry * t - uCtr) / uScale; } }
+  #endif
+  float px = length(fwidth(P)), low = nd(TQ * P * 0.8 + 7.0).x, mid = nd(TQ * P * 2.3 + 3.0).x * 0.7 + nd(P * TQ * 4.9).x * 0.3;
+  if (TISSUE == 1 || TISSUE == 2 || TISSUE == 5) {
+    float outer = face ? 0.0 : smoothstep(0.35, 0.65, vT.y); vec3 c = normalize(cross(uAxis, N) + 1e-4), l = cross(N, c);
+    vec3 D = TISSUE == 5 ? uAxis : TISSUE == 2 ? normalize(c + l * low * 0.8) : face ? c : normalize(c * 0.5 + l * mix(0.87, -0.87, outer)); // outer layer of the ventricles: oblique; inner layer: the other way
+    vec4 s = vec4(0.0); for (int i = -3; i <= 3; i++) s += nd(TQ * (P + D * float(i) * 0.115) * 8.0); s /= 7.0; s.yzw = s.yzw * TQ; s.yzw -= D * dot(D, s.yzw); float vis = 1.0 - smoothstep(0.035, 0.10, px); s *= vis;
+    vec3 base = diffuseColor.rgb * (TISSUE == 2 ? vec3(0.86, 0.62, 0.60) : vec3(0.72, 0.52, 0.50));
+    base *= 1.0 + 0.16 * low + 0.10 * mid; base *= 1.0 + s.x * (face ? 0.95 : 0.65);
+    if (!face) base = mix(base * vec3(1.25, 1.25, 1.2), base, max(outer, TISSUE == 5 ? 1.0 : 0.0));
+    vec4 lob = nd(TQ * P * 5.0); lob.yzw = lob.yzw * TQ; float fat = face ? 0.0 : smoothstep(0.38, 0.95, vT.x + 0.13 * mid + 0.07 * lob.x + 0.10 * s.x) * outer;
+    vec3 fc = vec3(0.80, 0.52, 0.20) * (1.0 + 0.14 * lob.x + 0.12 * low);
+    diffuseColor.rgb = mix(base, fc, fat * 0.92); tG = mix(s.yzw * 0.34, lob.yzw * 0.17, fat); tR = mix(0.40, 0.33, fat) + 0.07 * mid;
+  } else if (TISSUE == 3) { vec4 g = nd(P * 6.0); diffuseColor.rgb *= vec3(0.86, 0.80, 0.80) * (1.0 + 0.10 * mid + 0.07 * low); tG = g.yzw * 0.05; tR = 0.36; }
+  else { vec4 g = nd(P * 5.0); diffuseColor.rgb *= vec3(0.98, 0.93, 0.86) * (1.0 + 0.07 * mid + 0.05 * g.x); tG = g.yzw * 0.06; tR = 0.32; }
+}
+#endif`;
+const TISSUE_ROUGH = `
+#ifdef TISSUE
+roughnessFactor = tR;
+#endif`;
+const TISSUE_NORMAL = `
+#ifdef TISSUE
+{ vec3 gn = normalize(vON); vec3 g = tG - gn * dot(gn, tG); normal = normalize(normal - mat3(viewMatrix) * g * 0.55 * (gl_FrontFacing ? 1.0 : -1.0)); }
+#endif`;
+const TISSUE_OUT = `
+#ifdef TISSUE
+if (uMode < 0.5 && !capped) { vec3 V = normalize(vViewPosition), R = reflect(-V, normal); float F = 0.035 + 0.5 * pow(1.0 - clamp(dot(normal, V), 0.0, 1.0), 5.0); // wet surface: two soft lamps mirrored in it
+  outc += F * (5.0 * smoothstep(0.80, 0.985, dot(R, normalize(vec3(-0.45, 0.65, 0.62)))) + 1.6 * smoothstep(0.55, 0.95, dot(R, normalize(vec3(0.8, 0.15, 0.5)))) + 0.35 * (0.5 + 0.5 * R.y)) * vec3(1.0, 0.97, 0.94); }
+#endif`;
 
 const FLOW_V = `
 uniform vec3 uPath[${PATH}]; uniform float uT; uniform float uSpeed; uniform float uSpread; uniform float uSize;
@@ -112,7 +160,7 @@ export class Engine {
     this.key = new THREE.DirectionalLight(0xffffff, 2.1); this.rim = new THREE.DirectionalLight(0xbfd4ff, .8);
     this.scene.add(this.key, this.rim, this.key.target, this.rim.target);
     this.root = new THREE.Group(); this.ctx = new THREE.Group(); this.bodyG = new THREE.Group(); this.ctx.visible = this.bodyG.visible = false; this.scene.add(this.root, this.ctx, this.bodyG);
-    this.shared = { uBeat: { value: new THREE.Vector4(0, 0, 0, 0) }, uPulse: { value: 0 }, uCut: { value: new THREE.Vector4(1, 0, 0, 0) }, uMode: { value: 0 }, uD0: { value: 0 }, uMoveC: { value: new V3() } };
+    this.shared = { uBeat: { value: new THREE.Vector4(0, 0, 0, 0) }, uPulse: { value: 0 }, uCut: { value: new THREE.Vector4(1, 0, 0, 0) }, uMode: { value: 0 }, uD0: { value: 0 }, uMoveC: { value: new V3() }, uAxis: { value: new V3(0, 1, 0) } };
     this.parts = new Map(); this.bodyPart = null; this.cut = { on: false, axis: 'x', pos: 50, flip: false }; this.explode = 0;
     this.t = 0; this.tGoal = 0; this.clock = 0; this.playing = false; this.coast = 0; this.rhythm = null; this.view = 'organ';
     this.cam = { target: new V3(), yaw: 0, pitch: 0, dist: 40, fit: 40 }; this.goal = null; this.selected = null;
@@ -128,14 +176,14 @@ export class Engine {
     const u = { uSpot: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uFx: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uSpotCol: { value: Array.from({ length: MAXS }, () => new THREE.Color()) },
       uInflate: { value: 0 }, uCtr: { value: new V3() }, uScale: { value: new V3(1, 1, 1) }, uMove: { value: new THREE.Vector4(0, 0, 0, 0) }, uBand: { value: new THREE.Vector4(0, 0, 0, 0) }, uAlpha: { value: 1 }, uSel: { value: 0 }, uDens: { value: p.dens || .05 }, uCap: { value: cap ? 1 : 0 }, uShell: { value: 0 } };
     Object.assign(u, this.shared);
-    const m = new THREE.MeshStandardMaterial({ color: p.color, roughness: p.rough || .52, metalness: 0, side: THREE.DoubleSide }); m.forceSinglePass = true;
+    const m = new THREE.MeshStandardMaterial({ color: p.color, roughness: p.rough || .52, metalness: 0, side: THREE.DoubleSide }); m.forceSinglePass = true; if (p.tissue) m.defines.TISSUE = p.tissue;
     m.onBeforeCompile = s => {
       Object.assign(s.uniforms, u);
-      s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VERT_HEAD).replace('#include <beginnormal_vertex>', '#include <beginnormal_vertex>' + VERT_NORMAL).replace('#include <begin_vertex>', '#include <begin_vertex>' + VERT_BODY);
-      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>' + FRAG_HEAD).replace('#include <color_fragment>', '#include <color_fragment>' + FRAG_COLOR).replace('#include <opaque_fragment>', FRAG_OUT)
+      s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VERT_HEAD + '\n#ifdef TISSUE\nattribute vec2 aT; varying vec2 vT; varying vec3 vON;\n#endif').replace('#include <beginnormal_vertex>', '#include <beginnormal_vertex>' + VERT_NORMAL).replace('#include <begin_vertex>', '#include <begin_vertex>' + VERT_BODY + '\n#ifdef TISSUE\nvT = aT; vON = objectNormal;\n#endif');
+      s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>' + FRAG_HEAD + TISSUE_HEAD).replace('#include <color_fragment>', '#include <color_fragment>' + TISSUE_COLOR + FRAG_COLOR).replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>' + TISSUE_ROUGH).replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>' + TISSUE_NORMAL).replace('#include <opaque_fragment>', FRAG_OUT.replace('//TISSUE_OUT', TISSUE_OUT))
         .replace('#include <tonemapping_fragment>', '').replace('#include <colorspace_fragment>', 'if (uMode < 0.5) { gl_FragColor = linearToOutputTexel(gl_FragColor); }');
     };
-    m.customProgramCacheKey = () => 'batinah' + (m.defines && m.defines.CUT !== undefined ? 'C' : '');
+    m.customProgramCacheKey = () => 'batinah' + (m.defines && m.defines.CUT !== undefined ? 'C' : '') + (p.tissue || '');
     return { m, u };
   }
   _mesh(o, p) {
@@ -153,11 +201,22 @@ export class Engine {
     const box = new THREE.Box3();
     for (const d of o.parts) { const p = this._mesh(o, d); this.parts.set(d.id, p); this.root.add(p.mesh); if (p.base.opacity > .05) box.union(p.bb); }
     this.groups = new Map(); for (const p of this.parts.values()) { const k = p.def.of; if (!k) continue; let g = this.groups.get(k); if (!g) { g = { bb: new THREE.Box3(), c: new V3(), L: [] }; const own = this.parts.get(k); if (own) { g.L.push(own); g.bb.union(own.bb); own.group = g; } this.groups.set(k, g); } g.L.push(p); g.bb.union(p.bb); p.group = g; } for (const g of this.groups.values()) g.bb.getCenter(g.c); // split structures: members of one group
-    this.box = box; box.getCenter(this.center = new V3()); this.size = box.getSize(new V3()); this.shared.uMoveC.value.copy(this.center);
+    this._tissue(o); this.box = box; box.getCenter(this.center = new V3()); this.size = box.getSize(new V3()); this.shared.uMoveC.value.copy(this.center);
     if (o.motionCenter) this.shared.uMoveC.value.fromArray(o.motionCenter);
     for (const p of this.parts.values()) { p.dir.copy(p.c).sub(this.center); const l = p.dir.length() || 1; p.dir.multiplyScalar((.35 + .65 * l / this.size.length()) / l * this.size.length() * .55); const mv = p.def.move; if (mv) p.u.uMove.value.fromArray(mv); }
     if (context) for (const d of context.parts) { const p = this._mesh(context, d); this.ctx.add(p.mesh); }
     this._routesOff(); this.setCut({ on: false }); this.fitView(false); this._apply(0); this.invalidate();
+  }
+  // per point: closeness to a surface vessel (tints the fat of the grooves) and outer or inner side of the wall
+  _tissue(o) {
+    const L = [...this.parts.values()].filter(p => p.def.tissue); if (!L.length) return; const M = o.marks || {}; if (M.apex && M.mv && M.tv) this.shared.uAxis.value.set((M.mv[0] + M.tv[0]) / 2 - M.apex[0], (M.mv[1] + M.tv[1]) / 2 - M.apex[1], (M.mv[2] + M.tv[2]) / 2 - M.apex[2]).normalize();
+    const G = new Map(), key = (x, y, z) => (x + 512) * 1048576 + (y + 512) * 1024 + z + 512, fl = Math.floor;
+    for (const p of this.parts.values()) if (p.def.fat) { const a = p.mesh.geometry.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const k = key(fl(a[i]), fl(a[i + 1]), fl(a[i + 2])); let c = G.get(k); if (!c) G.set(k, c = []); c.push(a[i], a[i + 1], a[i + 2], p.def.fat); } }
+    for (const p of L) { const g = p.mesh.geometry, a = g.attributes.position.array, n = g.attributes.normal.array, T = new Float32Array(a.length / 3 * 2);
+      for (let i = 0, j = 0; i < a.length; i += 3, j += 2) { const x = a[i], y = a[i + 1], z = a[i + 2]; T[j + 1] = n[i] * (x - p.c.x) + n[i + 1] * (y - p.c.y) + n[i + 2] * (z - p.c.z) > 0 ? 1 : 0; if (p.def.tissue > 2) continue; let f = 0;
+        for (let X = fl(x) - 1; X <= fl(x) + 1; X++) for (let Y = fl(y) - 1; Y <= fl(y) + 1; Y++) for (let Z = fl(z) - 1; Z <= fl(z) + 1; Z++) { const c = G.get(key(X, Y, Z)); if (c) for (let q = 0; q < c.length; q += 4) { const dx = c[q] - x, dy = c[q + 1] - y, dz = c[q + 2] - z, v = 1 - Math.sqrt(dx * dx + dy * dy + dz * dz) / c[q + 3]; if (v > f && dx * n[i] + dy * n[i + 1] + dz * n[i + 2] > -.12) f = v; } }
+        T[j] = f; }
+      g.setAttribute('aT', new THREE.BufferAttribute(T, 2)); }
   }
   loadBody(b) { this._clear(this.bodyG); const p = this.bodyPart = this._mesh(b, b.parts[0]); this.bodySites = b.sites; if (b.shorts) p.u.uBand.value.set(b.shorts[0], b.shorts[1], b.shorts[2], 1); this.bodyG.add(p.mesh); this.bodyBox = p.bb; p.u.uAlpha.value = 1; }
 
