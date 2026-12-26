@@ -1,5 +1,5 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.4.16';
+var VER = 'batinah-shell-v1.4.17';
 var SHELL = [
   './',
   './index.html',
