@@ -4,481 +4,590 @@
  "workers": 5,
  "diseases": {
   "ckd": {
-   "n": 17,
-   "candidates": 17,
+   "n": 10,
    "samples": [
     "End-stage chronic kidney disease with increased echogenicity, homogenous archite",
     "A graphic representation of a chronically affected kidney.",
     "Chronic_kidney_disease treatment",
     "The CKD Flor De Caña is abbreviated for Chronic Kidney Disease caused from the e"
-   ]
+   ],
+   "removed": 7,
+   "added": 0,
+   "before": 17
   },
   "aki": {
-   "n": 10,
-   "candidates": 10,
+   "n": 9,
    "samples": [
-    "Peritoneal dialysis fluid made at bedside using 250ml of 5% dextrose solution, 7",
-    "Suprapubic aspiration catheter modified into a peritoneal dialysis catheter by c",
     "Спектр кровотока почечной артерии при импульсно-волновой допплерографии у грудно",
-    "Diagram showing haemofiltration circuit with pre and post filter dilution"
-   ]
+    "Diagram showing haemofiltration circuit with pre and post filter dilution",
+    "Diagram showing a haemofiltration circuit with post dilution and dialafiltration",
+    "Kidney showing marked pallor of the cortex, contrasting to the darker areas of s"
+   ],
+   "removed": 3,
+   "added": 2,
+   "before": 10
   },
   "nephrotic": {
-   "n": 13,
-   "candidates": 13,
+   "n": 12,
    "samples": [
     "Nephrotic syndrome. Hyperechoic kidney without demarcation of cortex and medulla",
     "Nephrotic_syndrome mechanism",
     "Periorbital edema",
     "Histopathological image of diabetic glomerulosclerosis with nephrotic syndrome. "
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 13
   },
   "nephritic": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "iga-nephropathy": {
-   "n": 2,
-   "candidates": 2,
+   "n": 1,
    "samples": [
-    "Simplified four-hit model of IgA nephropathy and major current or investigationa",
-    "FDA approval timeline IgA nephropathy medications in 2021-2016."
-   ]
+    "Simplified four-hit model of IgA nephropathy and major current or investigationa"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 2
   },
   "fsgs": {
    "n": 12,
-   "candidates": 12,
    "samples": [
     "High magnification micrograph of focal segmental glomerulosclerosis , hilar vari",
     "Intermediate magnification micrograph of focal segmental glomerulosclerosis , hi",
     "Very high magnification micrograph of focal segmental glomerulosclerosis , hilar",
     "Fig 1. Morphological evaluation of podocytes in renal biopsies of patients with "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 12
   },
   "mcd": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "A schematic of the changes seen under the electron microscope of minimal change "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "membranous": {
    "n": 9,
-   "candidates": 9,
    "samples": [
     "A diagram of the pathological changes in a glomerulus visible via electron micro",
     "High magnification micrograph of membranous nephropathy , abbreviated MN . MN ma",
     "High magnification micrograph of membranous nephropathy , abbreviated MN . MN ma",
     "Intermediate magnification micrograph of membranous nephropathy , abbreviated MN"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 9
   },
   "adpkd": {
    "n": 9,
-   "candidates": 9,
    "samples": [
     "Abdominal CT scan of an adult with autosomal dominant polycystic kidney disease.",
     "autosomal dominant polyzystic kidney disease, native CT scan",
     "Autosomal dominant polycystic kidney disease with normal kidney inset to right o",
     ""
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 9
   },
   "diabetic-nephropathy": {
-   "n": 6,
-   "candidates": 13,
+   "n": 5,
    "samples": [
     "edit Abdominal ultrasonography of the liver and left kidney of a 76 year old wom",
     "edit Abdominal ultrasonography of the liver and left kidney of a 76 year old wom",
     "Light micrograph of a kidney showing nodular glomerulosclerosis in a case of dia",
     "ACE inhibitors and Diabetic Nephropathy"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 6
   },
   "hypertensive-nephrosclerosis": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Histopathology of moderate arcuate artery nephrosclerosis , H&E stain, seen as a",
     "Histopathology of moderate arcuate artery nephrosclerosis , H&E stain, seen as a"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "uti": {
-   "n": 8,
-   "candidates": 8,
+   "n": 10,
    "samples": [
-    "Urinary_tract_infection prevalence",
     "Depiction of a lady who has a Urinary Tract Infection (UTI). The typical symptom",
     "This patient had a suspected urinary tract infection with urinary retention. Whe",
-    "Infographic describing main causes of Urinary Tract Infections in adulta"
-   ]
+    "Oliguria, concentrated with pus in UTI",
+    "This is microscopic view of urine sample. To diagnosis for Urinary Tract Infecti"
+   ],
+   "removed": 2,
+   "added": 4,
+   "before": 8
   },
   "pyelonephritis": {
    "n": 11,
-   "candidates": 11,
    "samples": [
     "Acute pyelonephritis with increased cortical echogenicity and blurred delineatio",
     "High magnification micrograph of acute pyelonephritis . H&E stain . Kidney biops",
     "High magnification micrograph of acute pyelonephritis . H&E stain . Kidney biops",
     "Very high magnification micrograph of acute pyelonephritis . H&E stain . Kidney "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 11
   },
   "nephrolithiasis": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
    "samples": [
     "Nephrolithiasis-related polycystic kidney: Microscopic (histologic) observation ",
-    "Summary table and risk stratification for the L.E.N.S.O. Radiological Complexity",
     "Nephrolithiasis-related polycystic kidney: Most glomeruli were hyalinized and co"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 3
   },
   "rhabdomyolysis": {
-   "n": 5,
-   "candidates": 5,
+   "n": 4,
    "samples": [
     "Renal tubules of exertional rhabdomyolysis",
-    "Motor end plate of a person with rhabdomyolysis.",
     "Crush syndrome of right extermity, with rhabdomyolysis and fascetomy.",
-    "Fluid replacement following kidney damage from an infection, which is similar to"
-   ]
+    "Fluid replacement following kidney damage from an infection, which is similar to",
+    "Renal tubules of exertional rhabdomyolsis"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 5
   },
   "hyperkalemia": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "A 58 year old man on haemodialysis presents with profound weakness after a weeke"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "hyponatremia": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Causes of hyponatraemia: Hyponatraemia Dehydration Urinary Na+ Oedematous Renal ",
     "Osmotic demyelination syndrome mechanism"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "renal-artery-stenosis": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
    "samples": [
     "Böbrek arter stenozunun renkli Power Doppler sonografisi ile görüntüsü. kaynak: ",
-    "Renal Artery Stenosis",
-    "Стеноз ниркової артерії"
-   ]
+    "Renal Artery Stenosis"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 3
   },
   "alport": {
    "n": 5,
-   "candidates": 5,
    "samples": [
     "Fig 1. Identification of podocyte nuclei and cells in Alport Syndrome Complex (A",
     "Signs and Symptoms of Alport syndrome",
     "Lenticonus diagnosis-using Scheimpflug imagery to calculate anterior capsule api",
     "Clinical symptoms of Alport syndrome in individuals"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 5
   },
   "lupus-nephritis": {
    "n": 12,
-   "candidates": 12,
    "samples": [
     "Aspect d'une néphropathie lupique au microscope électronique",
     "High magnification micrograph of diffuse proliferative lupus nephritis , class I",
     "Aspect microscopique d'une néphropathie lupique de classe II",
     "Very high magnification micrograph of diffuse proliferative lupus nephritis , cl"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 12
   },
   "acute-interstitial-nephritis": {
-   "n": 1,
-   "candidates": 2,
-   "samples": [
-    "Watercolour drawing of a kidney in a condition of acute interstitial nephritis. "
-   ]
+   "n": 0,
+   "samples": [],
+   "removed": 1,
+   "added": 0,
+   "before": 1
   },
   "chronic-pyelonephritis-reflux": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "renal-tuberculosis": {
-   "n": 5,
-   "candidates": 5,
+   "n": 4,
    "samples": [
     "Renal Tuberculosis",
     "Gross pathology of miliary tuberculosis having caused the death of a 82-year-old",
     "Kidney - Miliary tuberculosis",
     "Multiple tiny nodular lesions in the renal cortex."
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 5
   },
   "renal-amyloidosis": {
    "n": 7,
-   "candidates": 7,
    "samples": [
     "High magnification micrograph of renal amyloidosis , also known as kidney amyloi",
     "High magnification micrograph of renal amyloidosis , also known as kidney amyloi",
     "Very high magnification micrograph of renal amyloidosis , also known as kidney a",
     "Very high magnification micrograph of renal amyloidosis , also known as kidney a"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 7
   },
   "myeloma-cast-nephropathy": {
    "n": 5,
-   "candidates": 5,
    "samples": [
     "Histopathology of myeloma cast nephropathy : distal tubular casts and interstiti",
     "Very high magnification micrograph of cast nephropathy , also myeloma cast nephr",
     "High magnification micrograph of cast nephropathy , also myeloma cast nephropath",
     "Very high magnification micrograph of cast nephropathy , also myeloma cast nephr"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 5
   },
   "contrast-associated-aki": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "hepatorenal-syndrome": {
-   "n": 10,
-   "candidates": 10,
+   "n": 9,
    "samples": [
     "Figure demonstrating the correlation between hemodynamics and clinical consequen",
     "Pathology images demonstrating alcoholic cirrhosis as manifested as Mallory's hy",
     "مُخطط يُظهر فرط ضغط الدم البابي الذي يؤدي إلى تضيق الأوعية الحشويَّة، مما يقلل م",
     "Summary of the pathophysiologic mechanisms in ascites and hepatorenal syndrome"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 10
   },
   "cardiorenal-syndrome": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "nephrogenic-diabetes-insipidus": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "renal-tubular-acidosis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "bartter-gitelman-syndromes": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "medullary-sponge-kidney": {
-   "n": 6,
-   "candidates": 6,
+   "n": 3,
    "samples": [
     "Medullary sponge kidney case; \"Left kidney ultrasound showing nephrocalcinosis a",
     "Title: Drawing of medullary sponge kidney as seen in an intravenous pyelogram Al",
-    "Case courtesy of Dr Fazel Rahman Faizi, Radiopaedia.org, rID: 69363",
-    "Awareness ribbon for Medullary Sponge Kidney Awareness"
-   ]
+    "Case courtesy of Dr Fazel Rahman Faizi, Radiopaedia.org, rID: 69363"
+   ],
+   "removed": 3,
+   "added": 0,
+   "before": 6
   },
   "renal-vein-thrombosis": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Thrombosis in the left renal vein associated with dilation."
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "bk-polyomavirus-nephropathy": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "Figure 3. A hypothetical model for BKV pathogenesis that include infection of GV"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "thin-basement-membrane-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "anti-gbm-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "anca-associated-vasculitis-renal": {
    "n": 6,
-   "candidates": 6,
    "samples": [
     "Case series detailing the misdiagnosis of ANCA-associated vasculitis in patients",
     "Intermediate magnification micrograph of Granulomatosis with polyangiitis and AN",
     "Very high magnification micrograph of Granulomatosis with polyangiitis and ANCA-",
     "High magnification micrograph of Granulomatosis with polyangiitis and ANCA-assoc"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 6
   },
   "pregnancy-related-aki-preeclampsia": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "dialysis-complications": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "This educational infographic from GoodNurse ( https://www.GoodNurse.com ) provid"
-   ]
+   "n": 0,
+   "samples": [],
+   "removed": 1,
+   "added": 0,
+   "before": 1
   },
   "kidney-transplant-rejection": {
    "n": 7,
-   "candidates": 7,
    "samples": [
     "Verkalkte, alte, abgestoßene Transplantatniere rechts. Zusätzlich multiple verka",
     "Presence of lymphocytes within tubular epithelium-Tubulitis. It is one of the pa",
     "Positive C4d staining in the peritubular capillaries (PTC) is a feature of acute",
     "Neutrophilic infiltrate of interstitium is one of the pathological feature of ac"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 7
   },
   "autosomal-recessive-polycystic-kidney-disease": {
    "n": 9,
-   "candidates": 9,
    "samples": [
     "Autosomal recessive polycystic kidney disease with normal kidney inset to right ",
     "Fig. 28. CD34 expression in a case of autosomal recessive polycystic kidney dise",
     "Fig. 27. CRBP-1 expression in a case of autosomal recessive polycystic kidney di",
     "Fig. 29. Cytokeratin 19 expression in a case of autosomal recessive polycystic k"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 9
   },
   "medullary-cystic-kidney-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "renal-angiomyolipoma": {
    "n": 20,
-   "candidates": 38,
    "samples": [
     "Histopathologic image of renal angiomyolipoma. Nephrectomy specimen. H & E stain",
     "Histopathologic image of renal angiomyolipoma. Nephrectomy specimen. The same ca",
     "CT scan of a renal angiomyolipoma , before (left) and after (right) the administ",
     "Renal angiomyolipoma: Hypointens (fat isodens) lesion of right kidney in CT."
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "renal-abscess": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "emphysematous-pyelonephritis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "renal-papillary-necrosis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "acute-pyelonephritis-pregnancy": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "post-obstructive-diuresis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "obstructive-uropathy-hydronephrosis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "vesicoureteric-reflux": {
-   "n": 2,
-   "candidates": 2,
+   "n": 1,
    "samples": [
-    "Bilateral dilatation of the ureters due to vesicoureteric reflux in a pediatric ",
-    "Grading of Vesicoureteric reflux"
-   ]
+    "Bilateral dilatation of the ureters due to vesicoureteric reflux in a pediatric "
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 2
   },
   "nocturia": {
    "n": 1,
-   "candidates": 1,
    "samples": [
     "HALAKRAM HALAKRAM es una banda de Speed/Thrash Metal fue creada en agosto del 20"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 1
   },
   "enuresis": {
    "n": 4,
-   "candidates": 4,
    "samples": [
     "Funk-Weckgerät für die Apparative Verhaltenstherapie (ATV) bei Enuresis",
     "Identifier: textbookofoperat01koch Title: Text-book of operative surgery Year: 1",
     "Vaska from the documentary \"Bulgaria's Abandoned Children\"",
     "Seen on the Pieterpad hiking route in Windraak, Limberg, the Netherlands. This w"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 4
   },
   "urinary-incontinence": {
-   "n": 4,
-   "candidates": 4,
+   "n": 2,
    "samples": [
     "3D medical animation still showing normal urinary bladder(L) and overactive urin",
-    "Burch suspension for urinary incontinence",
-    "A medical illustration depicting a uterine prolapse.",
-    "Hautkleber für Kondomurinale bei de:Harninkontinenz"
-   ]
+    "A medical illustration depicting a uterine prolapse."
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 4
   },
   "overactive-bladder": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
    "samples": [
-    "Comparison of extended release formulations of oxybutynin and tolterodine in tre",
     "Bladder is innervated peripherally and centrally; lesion of which causes underac",
     "Fig. 1: Mechanism of neural control on contraction and relaxation of smooth musc"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 3
   },
   "neurogenic-bladder": {
    "n": 3,
-   "candidates": 3,
    "samples": [
     "Neurogenic bladder with trabeculations and sediments of a paraplegic patient on ",
     "Ultrasound of pine cone shape of a neurogenic bladder with thickened wall and tr",
     "Ultrasound coronal scan through urinary bladder showing trabeculation in neuroge"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 3
   },
   "benign-prostatic-hyperplasia": {
    "n": 20,
-   "candidates": 28,
    "samples": [
     "Title Benign Prostatic Hyperplasia Description Two-panel drawing shows normal ma",
     "Title Benign Prostatic Hyperplasia - Spanish Description Un dibujo en dos panele",
     "فارسی: هیپرپلازی خوش خیم پروستات",
     "Benign Prostatic Hyperplasia (BPH). See a full animation of this medical topic."
-   ]
+   ],
+   "removed": 2,
+   "added": 2,
+   "before": 20
   },
   "chronic-prostatitis-cpps": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "epididymo-orchitis": {
    "n": 19,
-   "candidates": 19,
    "samples": [
     "Scrotal ultrasonography of epididymo-orchitis",
     "Scrotal ultrasonography of a tuberculous epididymo-orchitis",
     "Doppler ultrasound of the scrotum, in the axial plane , of a 70 year old man wit",
     "General pathology: Acute inflammation: Left :Low inguinal orchidectomy specimen "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 19
   },
   "acute-urinary-retention": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "testicular-torsion": {
    "n": 3,
-   "candidates": 3,
    "samples": [
     "Scrotal ultrasonography of a testicular torsion .",
     "Testicular torsion",
     "Scrotal ultrasonography of a testicular appendiceal torsion ."
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 3
   }
  },
- "total": 269,
- "with_images": 41,
+ "total": 246,
+ "with_images": 39,
  "zero": [
   "nephritic",
+  "acute-interstitial-nephritis",
   "chronic-pyelonephritis-reflux",
   "contrast-associated-aki",
   "cardiorenal-syndrome",
@@ -488,6 +597,7 @@
   "thin-basement-membrane-disease",
   "anti-gbm-disease",
   "pregnancy-related-aki-preeclampsia",
+  "dialysis-complications",
   "medullary-cystic-kidney-disease",
   "renal-abscess",
   "emphysematous-pyelonephritis",
@@ -499,17 +609,28 @@
   "acute-urinary-retention"
  ],
  "licenses": {
-  "CC BY 4.0": 48,
-  "CC BY-SA 4.0": 64,
-  "CC0": 14,
-  "CC BY-SA 3.0": 85,
-  "CC BY 2.5": 2,
-  "Public domain": 23,
+  "CC BY 4.0": 37,
+  "CC BY-SA 4.0": 65,
+  "CC0": 12,
+  "CC BY-SA 3.0": 82,
+  "Public domain": 19,
   "CC BY 2.0": 9,
-  "CC BY 3.0": 16,
-  "CC BY-SA 2.5": 2,
+  "CC BY 3.0": 15,
+  "CC BY-SA 2.5": 1,
   "CC BY-SA 2.0": 6
  },
- "elapsed_s": 504.0,
- "generated": "2026-12-26T05:20:41Z"
+ "elapsed_s": 1964.7,
+ "generated": "2026-12-26T10:58:27Z",
+ "audit": {
+  "before": 269,
+  "removed": 31,
+  "added": 8,
+  "after": 246,
+  "reasons": {
+   "epi": 16,
+   "nonmedical": 8,
+   "art_history": 4,
+   "awareness": 3
+  }
+ }
 }
