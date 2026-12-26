@@ -107,8 +107,8 @@
    "name_en": "Emergency & ICU",
    "icon": "🚨",
    "desc": "الصدمات، الإنعاش، التسمم، الفشل التنفسي، الحالات الحرجة",
-   "count": 20,
-   "complete_count": 20
+   "count": 40,
+   "complete_count": 40
   },
   {
    "id": "cases",
