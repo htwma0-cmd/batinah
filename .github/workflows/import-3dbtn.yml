@@ -1,0 +1,77 @@
+name: import-3dbtn
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply 3D button, styles, sw bump
+        run: |
+          python3 - <<'PY'
+          import sys
+          def rep(path, pairs):
+              s = open(path, encoding='utf-8').read()
+              for old, new in pairs:
+                  if old not in s:
+                      print('MISSING in ' + path + ': ' + old[:80]); sys.exit(1)
+                  s = s.replace(old, new, 1)
+              open(path, 'w', encoding='utf-8').write(s)
+              print('patched ' + path)
+
+          app_js = [
+            ("var APP_VER = '1.0.1';", "var APP_VER = '1.0.2';"),
+            ("      imgAlt: 'Medical image: '\n    },",
+             "      imgAlt: 'Medical image: ',\n      view3d: '3D anatomy',\n      view3dNote: 'Interactive model: rotate, split and scrub the disease stages'\n    },"),
+            ("      imgAlt: 'صورة طبية: '\n    }\n  };",
+             "      imgAlt: 'صورة طبية: ',\n      view3d: 'المجسّم التشريحي 3D',\n      view3dNote: 'عارض تفاعلي: دوّر، فكّك الأجزاء وتابع مراحل المرض'\n    }\n  };"),
+            ("    imagesPending: {},   // sid -> promise while loading\n",
+             "    imagesPending: {},   // sid -> promise while loading\n    anim3d: {},          // sid -> { disease id: 1 } from batinah3d/animations/<sid>.json\n    anim3dPending: {},\n"),
+            ("  function imagesFor(sid, did) {\n    var m = S.images[sid] || {};\n    return m[did] || [];\n  }\n",
+             "  function imagesFor(sid, did) {\n    var m = S.images[sid] || {};\n    return m[did] || [];\n  }\n  // Which diseases have a 3D animation file (batinah3d/animations/<sid>.json)\n  function loadAnim3d(sid) {\n    if (S.anim3d[sid]) return Promise.resolve(S.anim3d[sid]);\n    if (S.anim3dPending[sid]) return S.anim3dPending[sid];\n    S.anim3dPending[sid] = fetchJson('./batinah3d/animations/' + sid + '.json').then(function (a) {\n      var ids = {};\n      if (a && a.diseases) Object.keys(a.diseases).forEach(function (k) { ids[k] = 1; });\n      S.anim3d[sid] = ids;\n      return ids;\n    }).catch(function () { S.anim3d[sid] = {}; return S.anim3d[sid]; });\n    return S.anim3dPending[sid];\n  }\n  function has3d(sid, did) {\n    return !!(S.anim3d[sid] && S.anim3d[sid][did]);\n  }\n"),
+            ("    html += langCard();\n    if (d.source)",
+             "    if (d.model3d && has3d(sid, d.id)) html += '<a class=\"btn-3d\" href=\"' + esc(d.model3d) + '\"><span class=\"ic\">🧬</span><span class=\"t\"><b>' + esc(t.view3d) + '</b><small>' + esc(t.view3dNote) + '</small></span><span class=\"arr\">' + rowArrow() + '</span></a>';\n    html += langCard();\n    if (d.source)"),
+            ("      if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });\n",
+             "      if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });\n      var d3 = findDisease(r.sid, r.did);\n      if (d3 && d3.model3d && S.anim3d[r.sid] === undefined) loadAnim3d(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });\n"),
+          ]
+          rep('app.js', app_js)
+
+          css = open('style.css', encoding='utf-8').read().rstrip('\n')
+          add = """
+          /* 3D anatomy button on the disease page */
+          .btn-3d { display: flex; align-items: center; gap: 12px; width: 100%; text-decoration: none; background: linear-gradient(135deg, var(--brand), #0b5f59); color: #fff; border-radius: var(--radius); padding: 12px 14px; margin: 10px 0; box-shadow: var(--shadow); }
+          html[data-theme="dark"] .btn-3d { background: linear-gradient(135deg, #115e59, #0b3f3b); }
+          .btn-3d:active { transform: scale(.99); }
+          .btn-3d .ic { font-size: 26px; line-height: 1; }
+          .btn-3d .t { flex: 1; min-width: 0; }
+          .btn-3d .t b { display: block; font-size: 17px; font-weight: 800; }
+          .btn-3d .t small { display: block; opacity: .88; font-size: 12.5px; line-height: 1.45; }
+          .btn-3d .arr { font-size: 20px; opacity: .9; }
+          """
+          if '.btn-3d' not in css:
+              open('style.css', 'w', encoding='utf-8').write(css + '\n' + add.lstrip('\n'))
+          print('patched style.css')
+
+          sw_pairs = [
+            ("var VER = 'batinah-shell-v1.3.13';", "var VER = 'batinah-shell-v1.4.0';"),
+            ("  if (req.mode === 'navigate') {\n    e.respondWith(\n      fetch(req).then(function (res) {\n        var copy = res.clone();\n        caches.open(VER).then(function (c) { c.put('./index.html', copy); });\n        return res;\n      }).catch(function () {\n        return caches.match('./index.html').then(function (r) { return r || caches.match('./'); });\n      })\n    );\n    return;\n  }",
+             "  if (req.mode === 'navigate') {\n    var shell = new URL('./index.html', self.location.href).href, root = new URL('./', self.location.href).href;\n    e.respondWith(\n      fetch(req).then(function (res) {\n        var p = req.url.split('?')[0];\n        if (res && res.ok && (p === shell || p === root)) { var copy = res.clone(); caches.open(VER).then(function (c) { c.put('./index.html', copy); }); }\n        return res;\n      }).catch(function () {\n        return caches.match(req, { ignoreSearch: true }).then(function (r) { return r || caches.match('./index.html').then(function (x) { return x || caches.match('./'); }); });\n      })\n    );\n    return;\n  }"),
+          ]
+          rep('sw.js', sw_pairs)
+          PY
+          node --check app.js
+      - name: Commit and push
+        run: |
+          git config user.name "hatoomi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js style.css sw.js
+          git commit -m "feat: 3D anatomy button on disease page (heart/chest) + app 1.0.2 + sw v1.4.0"
+          git push
+      - name: Remove this workflow
+        run: |
+          git rm .github/workflows/import-3dbtn.yml
+          git commit -m "chore: remove import-3dbtn workflow"
+          git push
