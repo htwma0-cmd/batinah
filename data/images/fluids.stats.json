@@ -431,7 +431,7 @@
   "CC0": 15
  },
  "elapsed_s": 1820.8,
- "generated": "2026-12-26T10:56:12Z",
+ "generated": "2026-12-26T15:24:22Z",
  "audit": {
   "before": 339,
   "removed": 136,
@@ -446,6 +446,378 @@
    "art_history": 8,
    "icon_symbol": 2,
    "people_event": 1
+  }
+ },
+ "direct": {
+  "target": 10,
+  "diseases_total": 40,
+  "diseases_below_target_before": 38,
+  "diseases_improved_to_target": 0,
+  "diseases_still_below_target": 38,
+  "images_direct_before": 37,
+  "images_direct_after": 37,
+  "images_total": 222,
+  "per_disease": {
+   "hyponatraemia": {
+    "n_before": 2,
+    "direct_before": 0,
+    "n_after": 2,
+    "direct_after": 0,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypernatraemia": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hyperkalaemia": {
+    "n_before": 1,
+    "direct_before": 1,
+    "n_after": 1,
+    "direct_after": 1,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypokalaemia": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypocalcaemia": {
+    "n_before": 4,
+    "direct_before": 0,
+    "n_after": 4,
+    "direct_after": 0,
+    "related_after": 4,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypercalcaemia": {
+    "n_before": 20,
+    "direct_before": 13,
+    "n_after": 20,
+    "direct_after": 13,
+    "related_after": 7,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypomagnesaemia": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hypophosphataemia": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "metabolic-acidosis-hagma": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "normal-ag-acidosis-rta": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "metabolic-alkalosis": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "respiratory-acidosis": {
+    "n_before": 3,
+    "direct_before": 0,
+    "n_after": 3,
+    "direct_after": 0,
+    "related_after": 3,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "respiratory-alkalosis": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "fluid-therapy": {
+    "n_before": 20,
+    "direct_before": 0,
+    "n_after": 20,
+    "direct_after": 0,
+    "related_after": 20,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "refeeding-syndrome": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "paracetamol-overdose": {
+    "n_before": 18,
+    "direct_before": 1,
+    "n_after": 18,
+    "direct_after": 1,
+    "related_after": 17,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "acetylcysteine": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "opioid-overdose": {
+    "n_before": 6,
+    "direct_before": 0,
+    "n_after": 6,
+    "direct_after": 0,
+    "related_after": 6,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "organophosphate-poisoning": {
+    "n_before": 4,
+    "direct_before": 0,
+    "n_after": 4,
+    "direct_after": 0,
+    "related_after": 4,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "carbon-monoxide-poisoning": {
+    "n_before": 3,
+    "direct_before": 0,
+    "n_after": 3,
+    "direct_after": 0,
+    "related_after": 3,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "salicylate-poisoning": {
+    "n_before": 12,
+    "direct_before": 0,
+    "n_after": 12,
+    "direct_after": 0,
+    "related_after": 12,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "tricyclic-antidepressant-overdose": {
+    "n_before": 7,
+    "direct_before": 1,
+    "n_after": 7,
+    "direct_after": 1,
+    "related_after": 6,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "beta-blocker-ccb-overdose": {
+    "n_before": 11,
+    "direct_before": 0,
+    "n_after": 11,
+    "direct_after": 0,
+    "related_after": 11,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "iron-poisoning": {
+    "n_before": 1,
+    "direct_before": 1,
+    "n_after": 1,
+    "direct_after": 1,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "methanol-ethylene-glycol-poisoning": {
+    "n_before": 8,
+    "direct_before": 0,
+    "n_after": 8,
+    "direct_after": 0,
+    "related_after": 8,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "lithium-toxicity": {
+    "n_before": 6,
+    "direct_before": 0,
+    "n_after": 6,
+    "direct_after": 0,
+    "related_after": 6,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "digoxin-toxicity": {
+    "n_before": 3,
+    "direct_before": 2,
+    "n_after": 3,
+    "direct_after": 2,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "cyanide-poisoning": {
+    "n_before": 3,
+    "direct_before": 0,
+    "n_after": 3,
+    "direct_after": 0,
+    "related_after": 3,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "lead-poisoning": {
+    "n_before": 15,
+    "direct_before": 2,
+    "n_after": 15,
+    "direct_after": 2,
+    "related_after": 13,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "alcohol-withdrawal-delirium-tremens": {
+    "n_before": 2,
+    "direct_before": 0,
+    "n_after": 2,
+    "direct_after": 0,
+    "related_after": 2,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "snake-bite-envenomation": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "scorpion-sting": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "diuretic-pharmacology": {
+    "n_before": 8,
+    "direct_before": 1,
+    "n_after": 8,
+    "direct_after": 1,
+    "related_after": 7,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "potassium-sparing-diuretics": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "hf-ckd-fluid-management": {
+    "n_before": 20,
+    "direct_before": 10,
+    "n_after": 20,
+    "direct_after": 10,
+    "related_after": 10,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "parenteral-nutrition": {
+    "n_before": 0,
+    "direct_before": 0,
+    "n_after": 0,
+    "direct_after": 0,
+    "related_after": 0,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "acid-base-interpretation": {
+    "n_before": 15,
+    "direct_before": 0,
+    "n_after": 15,
+    "direct_after": 0,
+    "related_after": 15,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "anion-osmolal-gap-guide": {
+    "n_before": 2,
+    "direct_before": 1,
+    "n_after": 2,
+    "direct_after": 1,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "sodium-bicarbonate": {
+    "n_before": 1,
+    "direct_before": 0,
+    "n_after": 1,
+    "direct_after": 0,
+    "related_after": 1,
+    "added_direct": 0,
+    "removed_related": 0
+   },
+   "dialysis-indications": {
+    "n_before": 20,
+    "direct_before": 2,
+    "n_after": 20,
+    "direct_after": 2,
+    "related_after": 18,
+    "added_direct": 0,
+    "removed_related": 0
+   }
   }
  }
 }
