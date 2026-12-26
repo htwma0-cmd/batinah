@@ -16,7 +16,9 @@ button{cursor:pointer}
 :focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 .app{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100dvh}
 header{display:flex;gap:8px;align-items:center;padding:8px 12px;background:var(--surface);border-bottom:1px solid var(--border)}
-header a{display:grid;place-items:center;min-width:44px;height:44px;border-radius:12px;color:var(--text);text-decoration:none;font-size:1.3rem;background:var(--surface-2)}
+header a,header button{display:grid;place-items:center;min-width:44px;height:44px;border:0;border-radius:12px;color:var(--text);text-decoration:none;font-size:1.3rem;background:var(--surface-2)}
+header button{font-size:.85rem;font-weight:600}
+a.chip{display:inline-grid;place-items:center;text-decoration:none;color:var(--text)}
 header select{flex:1;min-width:0;height:44px;border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:0 10px;font-weight:600;text-overflow:ellipsis}
 header select#section{flex:0 1 150px}
 main{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) 390px}
@@ -26,9 +28,10 @@ main{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) 390px}
 .tools button{min-width:44px;height:44px;padding:0 10px;border-radius:12px;border:1px solid var(--border);background:var(--surface);font-size:.85rem;font-weight:600}
 .tools button[aria-pressed=true]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .tag{position:absolute;left:0;top:0;pointer-events:none;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:3px 10px;font-size:.85rem;font-weight:600;white-space:nowrap;will-change:transform}
-.tag small{display:block;font-weight:400;color:var(--muted);direction:ltr}
+.tag small{display:block;font-weight:400;color:var(--muted)}
 .now{position:absolute;inset-inline:64px 10px;bottom:10px;text-align:center;pointer-events:none}
 .now b{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:4px 14px;max-width:100%}
+.now b:empty{display:none}
 .panel{display:flex;flex-direction:column;min-height:0;background:var(--surface);border-inline-start:1px solid var(--border)}
 .tabs{display:flex;border-bottom:1px solid var(--border)}
 .tabs button{flex:1;height:48px;border:0;background:none;font-weight:600;color:var(--muted);border-bottom:3px solid transparent}
@@ -37,11 +40,12 @@ main{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) 390px}
 h2{font-size:1.02rem;margin:18px 0 6px}
 h2:first-child{margin-top:0}
 p{margin:0 0 8px}
-.en{direction:ltr;text-align:left;color:var(--muted);font-size:.92rem}
+.alt{color:var(--muted);font-size:.92rem;text-align:start}
+span.alt{display:block}
 .muted{color:var(--muted);font-size:.86rem}
 .row{display:flex;align-items:center;gap:10px;min-height:44px}
 .row label{flex:0 0 92px;font-size:.9rem}
-.row output{flex:0 0 46px;text-align:left;direction:ltr;font-variant-numeric:tabular-nums;font-size:.86rem;color:var(--muted)}
+.row output{flex:0 0 46px;text-align:end;direction:ltr;font-variant-numeric:tabular-nums;font-size:.86rem;color:var(--muted)}
 input[type=range]{flex:1;min-width:0;height:44px;margin:0;background:none;accent-color:var(--brand);direction:ltr;cursor:pointer;-webkit-appearance:none;appearance:none}
 input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--border)}
 input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--border)}
@@ -53,7 +57,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .part{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--border)}
 .part .nm{flex:1;min-width:0;border:0;background:none;text-align:start;min-height:52px;padding:4px 0;display:flex;gap:10px;align-items:center}
 .part i{width:16px;height:16px;border-radius:5px;flex:none;border:1px solid var(--border)}
-.part small{display:block;color:var(--muted);direction:ltr;text-align:right}
+.part small{display:block;color:var(--muted);text-align:start}
 .part[data-on=true] .nm b{color:var(--brand)}
 .part .eye{min-width:52px;height:44px;border:1px solid var(--border);background:var(--surface);border-radius:12px;font-size:.82rem}
 .sel{border:1px solid var(--border);border-radius:14px;padding:12px;margin-bottom:12px;background:var(--surface-2)}
@@ -73,18 +77,19 @@ li i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline
 <body>
 <div class="app">
 <header>
-  <a href="../index.html" aria-label="رجوع لتطبيق الباطنة">→</a>
-  <select id="section" aria-label="القسم"></select>
-  <select id="disease" aria-label="المرض"></select>
+  <a id="back" href="../index.html" data-l="back">→</a>
+  <select id="section" data-l="section"></select>
+  <select id="disease" data-l="disease"></select>
+  <button id="bLang" type="button"></button>
 </header>
 <main>
-  <section class="stage" aria-label="الموديل ثلاثي الأبعاد">
-    <canvas id="gl" tabindex="0" role="img" aria-label="موديل ثلاثي الأبعاد. الأسهم للتدوير، + و - للتقريب، N و P للتنقل بين الأجزاء"></canvas>
+  <section class="stage" data-l="stage3d">
+    <canvas id="gl" tabindex="0" role="img" data-l="canvas"></canvas>
     <div class="tools" id="tools">
-      <button id="bPlay" aria-pressed="false">حركة</button>
-      <button id="bView" aria-pressed="false">المريض</button>
-      <button id="bShot">حفظ صورة</button>
-      <button id="bReset">إعادة ضبط</button>
+      <button id="bPlay" aria-pressed="false" data-t="play"></button>
+      <button id="bView" aria-pressed="false" data-t="patient"></button>
+      <button id="bShot" data-t="shot"></button>
+      <button id="bReset" data-t="reset"></button>
     </div>
     <div class="tag" id="tag" hidden></div>
     <div class="now" aria-live="polite"><b id="now"></b></div>
@@ -92,33 +97,33 @@ li i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline
   </section>
   <aside class="panel">
     <div class="tabs" role="tablist">
-      <button role="tab" id="t0" aria-controls="p0" aria-selected="true">المرض</button>
-      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">الأجزاء</button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">القطع</button>
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true" data-t="disease"></button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" data-t="parts"></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-t="cut"></button>
     </div>
     <div class="body" id="p0" role="tabpanel" aria-labelledby="t0">
-      <div class="row"><label for="rStage">المرحلة</label><input type="range" id="rStage" min="0" max="100" value="0"><output id="oStage">0%</output></div>
+      <div class="row" id="stageRow"><label for="rStage" data-t="stage"></label><input type="range" id="rStage" min="0" max="100" value="0"><output id="oStage">0%</output></div>
       <div class="steps" id="steps"></div>
       <div id="info"></div>
     </div>
     <div class="body" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
       <div class="sel" id="sel"></div>
       <div id="parts"></div>
-      <h2>مصدر الموديل</h2><div id="credit" class="muted"></div>
+      <h2 data-t="source"></h2><div id="credit" class="muted"></div>
     </div>
     <div class="body" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
-      <div class="row"><label for="rExp">تفكيك الأجزاء</label><input type="range" id="rExp" min="0" max="100" value="0"><output id="oExp">0%</output></div>
-      <h2>مستوى القطع</h2>
+      <div class="row"><label for="rExp" data-t="explode"></label><input type="range" id="rExp" min="0" max="100" value="0"><output id="oExp">0%</output></div>
+      <h2 data-t="plane"></h2>
       <div class="steps" id="axes">
-        <button class="chip" data-ax="" aria-pressed="true">بدون قطع</button>
-        <button class="chip" data-ax="z" aria-pressed="false">أمامي (Coronal)</button>
-        <button class="chip" data-ax="x" aria-pressed="false">جانبي (Sagittal)</button>
-        <button class="chip" data-ax="y" aria-pressed="false">عرضي (Axial)</button>
+        <button class="chip" data-ax="" aria-pressed="true" data-t="noCut"></button>
+        <button class="chip" data-ax="z" aria-pressed="false" data-t="coronal"></button>
+        <button class="chip" data-ax="x" aria-pressed="false" data-t="sagittal"></button>
+        <button class="chip" data-ax="y" aria-pressed="false" data-t="axial"></button>
       </div>
-      <div class="row"><label for="rCut">مكان القطع</label><input type="range" id="rCut" min="0" max="100" value="50" disabled><output id="oCut">50%</output></div>
-      <button class="chip" id="bFlip" aria-pressed="false" disabled>عكس الجهة</button>
-      <h2>التحكم</h2>
-      <p class="muted">التدوير بإصبع واحد أو بالماوس، والتقريب بإصبعين أو بالعجلة، والتحريك بإصبعين أو بالسحب مع Shift. من لوحة المفاتيح: الأسهم للتدوير، + و − للتقريب، N و P للتنقل بين الأجزاء، Esc لإلغاء التحديد.</p>
+      <div class="row"><label for="rCut" data-t="cutPos"></label><input type="range" id="rCut" min="0" max="100" value="50" disabled><output id="oCut">50%</output></div>
+      <button class="chip" id="bFlip" aria-pressed="false" disabled data-t="flip"></button>
+      <h2 data-t="controls"></h2>
+      <p class="muted" data-t="help"></p>
     </div>
   </aside>
 </main>
@@ -128,90 +133,159 @@ const $ = id => document.getElementById(id), Q = new URLSearchParams(location.se
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 let theme = null; try { theme = JSON.parse(localStorage.getItem('batinah.theme')); } catch (e) {}
 document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-const SECTIONS = { heart: 'القلب', chest: 'الصدر', renal: 'الكلى', git: 'الهضمي والكبد', endocrine: 'الغدد', infectious: 'المعدية', blood: 'الدم', neuro: 'الأعصاب', oncology: 'الأورام', fluids: 'السوائل', emergency: 'الطوارئ', rheum: 'الروماتيزم', cases: 'الحالات' };
-let man, anim, dis, eng = null, cur = -2, section = Q.get('section') || 'heart', cut = { axis: '', pos: 50, flip: false }, rowOf = new Map();
+const SECTIONS = { heart: ['القلب', 'Heart'], chest: ['الصدر', 'Chest'], renal: ['الكلى', 'Renal'], git: ['الهضمي والكبد', 'GI and liver'], endocrine: ['الغدد', 'Endocrine'], infectious: ['المعدية', 'Infectious'], blood: ['الدم', 'Blood'], neuro: ['الأعصاب', 'Neurology'], oncology: ['الأورام', 'Oncology'], fluids: ['السوائل', 'Fluids'], emergency: ['الطوارئ', 'Emergency'], rheum: ['الروماتيزم', 'Rheumatology'], cases: ['الحالات', 'Cases'] };
+// the language is the app's own setting (localStorage batinah_lang, English by default); ?lang= is only used where storage is blocked
+let lang = Q.get('lang'); try { lang = localStorage.getItem('batinah_lang') || lang; } catch (e) {} lang = lang === 'ar' ? 'ar' : 'en';
+const W = {
+  title: ['الباطنة ٣D', 'Batinah 3D'], back: ['رجوع لصفحة المرض في تطبيق الباطنة', 'Back to the disease page in Batinah'], section: ['القسم', 'Section'], disease: ['المرض', 'Disease'], stage3d: ['الموديل ثلاثي الأبعاد', '3D model'],
+  canvas: ['موديل ثلاثي الأبعاد. الأسهم للتدوير، + و - للتقريب، N و P للتنقل بين الأجزاء', '3D model. Arrows rotate, + and - zoom, N and P move between parts'], play: ['حركة', 'Motion'], patient: ['المريض', 'Patient'], shot: ['حفظ صورة', 'Save image'], reset: ['إعادة ضبط', 'Reset'], parts: ['الأجزاء', 'Parts'], cut: ['القطع', 'Section cut'], stage: ['المرحلة', 'Stage'],
+  source: ['مصدر الموديل', 'Model source'], explode: ['تفكيك الأجزاء', 'Explode'], plane: ['مستوى القطع', 'Cutting plane'], noCut: ['بدون قطع', 'No cut'], coronal: ['أمامي (Coronal)', 'Coronal'], sagittal: ['جانبي (Sagittal)', 'Sagittal'], axial: ['عرضي (Axial)', 'Axial'], cutPos: ['مكان القطع', 'Cut position'], flip: ['عكس الجهة', 'Flip side'], controls: ['التحكم', 'Controls'],
+  help: ['التدوير بإصبع واحد أو بالماوس، والتقريب بإصبعين أو بالعجلة، والتحريك بإصبعين أو بالسحب مع Shift. من لوحة المفاتيح: الأسهم للتدوير، + و − للتقريب، N و P للتنقل بين الأجزاء، Esc لإلغاء التحديد.', 'Rotate with one finger or the mouse, zoom with two fingers or the wheel, pan with two fingers or Shift and drag. Keyboard: arrows rotate, + and − zoom, N and P move between parts, Esc clears the selection.'],
+  XRAY: ['أشعة سينية', 'X-ray'], CT: ['أشعة مقطعية CT', 'CT'], MRI: ['رنين مغناطيسي', 'MRI'], US: ['سونار / إيكو', 'Ultrasound / echo'], ECG: ['رسم قلب ECG', 'ECG'], normal: ['الطبيعي', 'Normal'], stillAlt: ['صورة ثابتة: ', 'Still image: '], panelStill: ['الشرح والمراحل متاحة من اللوحة.', 'The explanation and the stages are in the panel.'],
+  signs: ['العلامات على المريض', 'Signs on the patient'], showSigns: ['عرضها على الجسم', 'Show on the body'], imaging: ['الأشعة والفحوص', 'Imaging and tests'], simulated: ['هذه محاكاة مرسومة من الموديل للتوضيح، وليست صور مرضى.', 'These are simulations drawn from the model to explain, not patient images.'], cls: ['التصنيف المستخدم', 'Classification used'],
+  hide: ['إخفاء', 'Hide'], show: ['إظهار', 'Show'], toggle: ['إظهار أو إخفاء ', 'Show or hide '], pickPart: ['اضغط على أي جزء في الموديل أو من القائمة.', 'Select a part on the model or in the list.'], derived: ['هذا الجزء غير متوفر في أي مصدر مفتوح، فحُدّد على سطح الموديل الحقيقي في موضعه التشريحي. المقاس تقريبي.', 'No open source has this part, so it is marked on the surface of the real model at its anatomical position. The size is approximate.'], alpha: ['الشفافية', 'Transparency'], focus: ['تقريب', 'Focus'], isolate: ['عزل', 'Isolate'], showAll: ['إظهار الكل', 'Show all'],
+  choose: ['اختر مرضًا', 'Choose a disease'], chooseLong: ['اختر مرضًا من القائمة بالأعلى لعرض مراحله. المعروض الآن هو العضو الطبيعي.', 'Choose a disease from the list above to see its stages. The model shown now is the normal organ.'],
+  naTitle: ['لا يوجد عرض ثلاثي الأبعاد لهذا المرض بعد', 'No 3D view for this disease yet'], naSection: ['لا يوجد عرض ثلاثي الأبعاد لهذا القسم بعد', 'No 3D view for this section yet'], naBody: ['لن نعرض مرضًا آخر بدلاً منه. ارجع لصفحة المرض، أو اختر مرضًا متاحًا من القائمة بالأعلى.', 'Another disease is not shown in its place. Go back to the disease page, or choose an available disease from the list above.'], goBack: ['رجوع لصفحة المرض', 'Back to the disease page'], goSection: ['رجوع للقسم', 'Back to the section'], goHome: ['رجوع لتطبيق الباطنة', 'Back to Batinah'],
+  loadFail: ['تعذّر تحميل بيانات هذا القسم. تأكد من الاتصال ثم أعد المحاولة.', 'Could not load the data of this section. Check the connection and try again.'], manFail: ['تعذّر تحميل بيانات الموديل. تأكد من الاتصال ثم أعد المحاولة.', 'Could not load the model data. Check the connection and try again.'], fileFail: ['افتح هذه الصفحة من الموقع، وليس من ملف على الجهاز.', 'Open this page from the website, not from a file on the device.'], retry: ['إعادة المحاولة', 'Try again'],
+  noGL: ['هذا المتصفح لا يدعم العرض ثلاثي الأبعاد (WebGL2). هذه صورة ثابتة بدلاً منه.', 'This browser does not support the 3D view (WebGL2). A still image is shown instead.'], glFail: ['تعذّر تشغيل العرض ثلاثي الأبعاد، وقد يكون الاتصال مقطوعاً. هذه صورة ثابتة بدلاً منه.', 'The 3D view could not start, and the connection may be down. A still image is shown instead.'], glLost: ['توقف العرض ثلاثي الأبعاد في كرت الشاشة. أعد فتح الصفحة.', 'The graphics card stopped the 3D view. Open the page again.'],
+  repr: ['ما الذي يمثله هذا العرض', 'What this view represents'], complete: ['تمثيل كامل', 'Complete'], partial: ['تمثيل جزئي', 'Partial'], real: ['تشريح حقيقي: ', 'Real anatomy: '], overlay: ['رسم توضيحي: ', 'Illustrative overlay: '], limits: ['حدود العرض: ', 'Limits: '], refs: ['المراجع', 'References'], related: ['يشرحه في التطبيق: ', 'Covered in the app under: ']
+};
+const t = k => W[k][lang === 'ar' ? 0 : 1], tx = o => (lang === 'ar' ? o.ar || o.en : o.en || o.ar) || '', secName = s => Object.hasOwn(SECTIONS, s) ? SECTIONS[s][lang === 'ar' ? 0 : 1] : s;
+const ltr = s => (/[\u0600-\u06ff]/.test(s) ? 'rtl' : 'ltr'), second = (o, tag = 'p', cls = 'alt') => { const s = lang === 'ar' ? o.en : o.ar; return s ? `<${tag} class="${cls}" lang="${lang === 'ar' ? 'en' : 'ar'}" dir="${lang === 'ar' ? 'ltr' : 'rtl'}">${esc(s)}</${tag}>` : ''; };
+let man, anim, dis = null, disId = '', eng = null, glErr = null, cur = -2, section = Q.get('section') || 'heart', wanted = Q.get('disease') || '', cut = { axis: '', pos: 50, flip: false }, rowOf = new Map();
 const pos = { x: 0, y: 0 };
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
-const TYPES = { XRAY: 'أشعة سينية', CT: 'أشعة مقطعية CT', MRI: 'رنين مغناطيسي', US: 'سونار / إيكو', ECG: 'رسم قلب ECG' };
 
-function fallback(msg) {
-  const o = man && (man.organs[dis ? dis.organ : 'heart'] || man.organs.heart); $('gl').hidden = true; $('tools').hidden = true; $('tag').hidden = true; const f = $('fallback'); f.hidden = false;
-  f.innerHTML = (o && o.still ? `<img src="${o.still}" alt="صورة ثابتة: ${esc(o.ar)}">` : '') + `<p><b>${esc(msg)}</b></p><p class="muted">الشرح والمراحل متاحة من اللوحة.</p>`;
+// ---------- where the page came from ----------
+// from=<section>/<disease>[/<tab>] is written by the app's 3D button and kept while the reader looks at other diseases
+const FROM = /^[a-z0-9-]+\/[a-z0-9-]+(\/[a-z]+)?$/.test(Q.get('from') || '') ? Q.get('from') : '';
+function backTarget() {
+  if (FROM && Object.hasOwn(SECTIONS, FROM.split('/')[0])) return ['../index.html#/d/' + FROM, 'goBack'];
+  const id = dis ? dis.record || disId : records.has(wanted) ? wanted : '';
+  if (Object.hasOwn(SECTIONS, section)) return id ? [`../index.html#/d/${section}/${id}`, 'goBack'] : [`../index.html#/s/${section}`, 'goSection'];
+  return ['../index.html', 'goHome'];
+}
+const records = new Map(); // diseases of the section, read from the app's data only when an animation is missing
+function setBack() { const [h, k] = backTarget(); $('back').href = h; $('back').setAttribute('aria-label', t(k)); $('back').title = t(k); const b = $('naBack'); if (b) { b.href = h; b.textContent = t(k); } }
+function goBack(e) { // opened by the app in this tab: step back in history, so that the app keeps its scroll position
+  if (e.ctrlKey || e.metaKey || e.shiftKey || !FROM || history.length < 2) return; let r = null; try { r = new URL(document.referrer); } catch (x) {} const app = new URL('../', location.href);
+  if (r && r.origin === app.origin && (r.pathname === app.pathname || r.pathname === app.pathname + 'index.html')) { e.preventDefault(); history.back(); }
+}
+function keepUrl() { const p = new URLSearchParams({ section, ...(disId ? { disease: disId } : {}), ...(FROM ? { from: FROM } : {}), ...(Q.has('nogl') ? { nogl: '1' } : {}) }); history.replaceState(null, '', '?' + p); }
+
+// ---------- states without a 3D disease ----------
+function stageOn(on) { $('gl').hidden = !on; $('tools').hidden = !on; if (!on) $('tag').hidden = true; $('fallback').hidden = on; }
+function panelOn(on) { $('stageRow').hidden = !on; $('steps').hidden = !on; for (const k of [1, 2]) $('t' + k).disabled = !on || !eng; if (!on) tab(0); }
+function fallback(msg) { // no WebGL: the still picture of the organ that belongs to the open disease, never another organ
+  const o = man && dis && man.organs[dis.organ]; stageOn(false); $('fallback').innerHTML = (o && o.still ? `<img src="${o.still}" alt="${esc(t('stillAlt') + tx(o))}">` : '') + `<p><b>${esc(msg)}</b></p>` + (dis ? `<p class="muted">${esc(t('panelStill'))}</p>` : '');
+}
+function clearDisease() { dis = null; disId = ''; cur = -2; clearTimeout(info.t); $('now').textContent = ''; $('steps').innerHTML = ''; $('info').innerHTML = ''; $('disease').value = ''; panelOn(false); }
+async function unavailable(kind) { // the requested id stays in the address and on the page
+  clearDisease(); stageOn(false); document.title = t(kind) + ' - ' + t('title');
+  const draw = () => { const d = records.get(wanted), n = d ? tx(d) : ''; $('fallback').innerHTML = `<p><b id="naTitle">${esc(t(kind))}</b></p>` + (wanted ? `<p>${n ? esc(n) + '<br>' : ''}<code id="naId" dir="ltr">${esc(section + '/' + wanted)}</code></p>` : `<p><code id="naId" dir="ltr">${esc(section)}</code></p>`) + `<p class="muted">${esc(t('naBody'))}</p><a class="chip" id="naBack" href="../index.html"></a>`; setBack(); };
+  draw(); if (wanted && Object.hasOwn(SECTIONS, section) && !records.size) { const s = section; try { const d = await json(`../data/${s}.json`); if (s !== section || dis) return; for (const x of d.diseases) records.set(x.id, { ar: x.name && x.name.ar || x.name, en: x.name_en && x.name_en.en || x.name_en || x.name && x.name.en }); draw(); } catch (e) {} }
+}
+function loadError(k, again) { clearDisease(); stageOn(false); $('fallback').innerHTML = `<p><b>${esc(t(k))}</b></p>` + (again ? `<button class="chip" id="naRetry">${esc(t('retry'))}</button>` : '') + '<a class="chip" id="naBack" href="../index.html"></a>'; if (again) $('naRetry').onclick = again; setBack(); }
+function choose() { // no disease was asked for: the normal organ of the section and a prompt
+  clearDisease(); document.title = secName(section) + ' - ' + t('title'); const first = Object.values(anim.diseases)[0], o = first && man.organs[first.organ];
+  if (eng && o) { stageOn(true); if (eng.view === 'patient') setView('organ'); eng.loadOrgan(o, man.context); partList(o); setCut({ axis: '' }); eng.setExplode(0); eng.fitView(false); $('t1').disabled = $('t2').disabled = false; } else fallback(glErr ? t(glErr) : t('choose'));
+  $('now').textContent = o ? tx(o) : ''; $('info').innerHTML = `<p>${esc(t('chooseLong'))}</p>`; setBack();
 }
 async function loadSection(id) {
-  anim = await json(`animations/${id}.json`); section = id; const L = Object.entries(anim.diseases);
-  $('disease').innerHTML = L.map(([k, d]) => `<option value="${esc(k)}">${esc(d.name.ar)}</option>`).join('');
+  anim = null; section = id; records.clear(); $('section').value = id; $('disease').innerHTML = `<option value="">${esc(t('choose'))}</option>`;
+  const a = await json(`animations/${id}.json`); if (id !== section) return false; anim = a; diseaseList(); return true;
 }
+function diseaseList() { $('disease').innerHTML = `<option value="">${esc(t('choose'))}</option>` + Object.entries(anim.diseases).map(([k, d]) => `<option value="${esc(k)}">${esc(tx(d.name))}</option>`).join(''); $('disease').value = disId; }
+async function openSection(id, disease, stage) { // the only way in: a known id opens, anything else is explained
+  section = id; wanted = disease || ''; if (!man.sections.includes(id)) { sectionList(); return unavailable('naSection'); }
+  try { if (!await loadSection(id)) return; } catch (e) { if (id === section) { console.warn('section data:', e.message); loadError('loadFail', () => openSection(id, disease, stage)); } return; }
+  if (!wanted) { choose(); return; } openDisease(wanted, stage);
+}
+function sectionList() { const L = man.sections.includes(section) ? man.sections : [section, ...man.sections]; $('section').innerHTML = L.map(s => `<option value="${esc(s)}"${man.sections.includes(s) ? '' : ' disabled'}>${esc(secName(s))}</option>`).join(''); $('section').value = section; }
 function openDisease(id, stage = 0) {
-  dis = anim.diseases[id] || Object.values(anim.diseases)[0]; id = Object.keys(anim.diseases).find(k => anim.diseases[k] === dis); $('disease').value = id; document.title = dis.name.ar + ' - الباطنة ٣D';
-  const n = dis.stages.length; $('steps').innerHTML = `<button class="chip" data-v="0">الطبيعي</button>` + dis.stages.map((s, i) => `<button class="chip" data-v="${(i + 1) / n * 100}">${esc(s.name.ar)}</button>`).join('');
-  if (eng) {
-    const o = man.organs[dis.organ]; if (eng.organ !== o) { eng.loadOrgan(o, man.context); partList(o); }
+  wanted = id; if (anim.aliases && Object.hasOwn(anim.aliases, id)) id = anim.aliases[id]; const d = Object.hasOwn(anim.diseases, id) ? anim.diseases[id] : null, o = d && Object.hasOwn(man.organs, d.organ) ? man.organs[d.organ] : null;
+  if (!d || !o || !Array.isArray(d.stages) || !d.stages.length) return unavailable('naTitle');
+  dis = d; disId = id; $('disease').value = id; document.title = tx(dis.name) + ' - ' + t('title'); panelOn(true);
+  steps(); if (eng) {
+    stageOn(true); if (eng.organ !== o) { eng.loadOrgan(o, man.context); partList(o); }
     setCut({ axis: '' }); eng.setExplode(0); $('rExp').value = 0; $('oExp').textContent = '0%'; eng.setDisease(dis); if (eng.view === 'patient') setView('organ');
-  }
-  cur = -2; stageTo(stage, false); history.replaceState(null, '', `?section=${section}&disease=${id}`);
+  } else fallback(t(glErr || 'glFail'));
+  cur = -2; stageTo(Math.min(100, Math.max(0, stage || 0)), false); keepUrl(); setBack();
 }
+function steps() { const n = dis.stages.length; $('steps').innerHTML = `<button class="chip" data-v="0">${esc(t('normal'))}</button>` + dis.stages.map((s, i) => `<button class="chip" data-v="${(i + 1) / n * 100}">${esc(tx(s.name))}</button>`).join(''); }
 function stageTo(v, animate = true, cam = true) {
   v = Math.round(v); $('rStage').value = v; $('oStage').textContent = v + '%'; const n = dis.stages.length, i = Math.round(v / 100 * n) - 1;
   if (eng) eng.setStage(v, animate); if (i !== cur) { cur = i; info(i); if (eng) { const c = i >= 0 && dis.stages[i].cut; if (c || cut.stage) { setCut({ axis: c && c.axis || '', pos: c && c.pos !== undefined ? c.pos : 50, flip: !!(c && c.flip) }, c); cut.stage = !!c; } if (i >= 0 && cam) eng.preset(dis.stages[i].camera); else if (i < 0 && cam) eng.fitView(animate); } }
-  $('steps').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === i + 1)); $('rStage').setAttribute('aria-valuetext', i < 0 ? 'الطبيعي' : dis.stages[i].name.ar);
+  $('steps').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === i + 1)); $('rStage').setAttribute('aria-valuetext', i < 0 ? t('normal') : tx(dis.stages[i].name));
 }
 function info(i) {
-  const s = dis.stages[i]; $('now').textContent = s ? s.name.ar : 'الطبيعي'; let h = '';
-  if (!s) h = `<p>${esc(man.organs[dis.organ].ar)} في الحالة الطبيعية. حرّك شريط المرحلة لترى ما يحدث في ${esc(dis.name.ar)}.</p><p class="en">Normal ${esc(man.organs[dis.organ].en.toLowerCase())}. Move the slider to see ${esc(dis.name.en)}.</p>`;
+  const s = dis.stages[i], o = man.organs[dis.organ]; $('now').textContent = s ? tx(s.name) : t('normal'); let h = '';
+  if (!s) { const p = { ar: `${o.ar} في الحالة الطبيعية. حرّك شريط المرحلة لترى ما يحدث في ${dis.name.ar}.`, en: `Normal ${o.en.toLowerCase()}. Move the slider to see ${dis.name.en}.` }; h = `<p>${esc(tx(p))}</p>` + second(p); }
   else {
-    h = `<h2>${esc(s.name.ar)}</h2><p class="en">${esc(s.name.en)}</p>` + s.captions.map(c => `<p>${esc(c.ar)}</p><p class="en">${esc(c.en)}</p>`).join('');
-    if (s.signs.length) h += `<h2>العلامات على المريض</h2><ul>${s.signs.map(g => `<li><i style="background:${esc(g.color)}"></i>${esc(g.ar)}</li>`).join('')}</ul>` + (eng ? `<button class="chip" id="seeSigns" style="margin-top:8px">عرضها على الجسم</button>` : '');
-    if (s.imaging.length) h += `<h2>الأشعة والفحوص</h2><div class="imgs">${s.imaging.map((m, k) => `<figure>${eng || m.type === 'ECG' ? `<canvas data-k="${k}" width="${m.type === 'ECG' ? 640 : 320}" height="${m.type === 'ECG' ? 90 + 70 * ((m.leads || [1]).length) : 300}" role="img" aria-label="${esc(TYPES[m.type] + ': ' + m.finding.ar)}"></canvas>` : ''}<figcaption><b>${TYPES[m.type]}</b>: ${esc(m.finding.ar)}<span class="en" style="display:block">${esc(m.finding.en)}</span></figcaption></figure>`).join('')}</div><p class="muted" style="margin-top:8px">هذه محاكاة مرسومة من الموديل للتوضيح، وليست صور مرضى.</p>`;
+    h = `<h2>${esc(tx(s.name))}</h2>` + second(s.name) + s.captions.map(c => `<p>${esc(tx(c))}</p>` + second(c)).join('');
+    if (s.signs.length) h += `<h2>${esc(t('signs'))}</h2><ul>${s.signs.map(g => `<li><i style="background:${esc(g.color)}"></i>${esc(tx(g))}</li>`).join('')}</ul>` + (eng ? `<button class="chip" id="seeSigns" style="margin-top:8px">${esc(t('showSigns'))}</button>` : '');
+    if (s.imaging.length) h += `<h2>${esc(t('imaging'))}</h2><div class="imgs">${s.imaging.map((m, k) => `<figure>${eng || m.type === 'ECG' ? `<canvas data-k="${k}" width="${m.type === 'ECG' ? 640 : 320}" height="${m.type === 'ECG' ? 90 + 70 * ((m.leads || [1]).length) : 300}" role="img" aria-label="${esc(t(m.type) + ': ' + tx(m.finding))}"></canvas>` : ''}<figcaption><b>${esc(t(m.type))}</b>: ${esc(tx(m.finding))}${second(m.finding, 'span')}</figcaption></figure>`).join('')}</div><p class="muted" style="margin-top:8px">${esc(t('simulated'))}</p>`;
   }
-  h += `<h2>التصنيف المستخدم</h2><p>${esc(dis.classification.name)}</p><p class="muted">${esc(dis.classification.source)}</p>`; $('info').innerHTML = h;
+  const R = dis.representation, c = dis.classification, cn = lang === 'ar' ? c.name : c.name_en || c.name;
+  if (R) h += `<h2>${esc(t('repr'))}</h2><p><b>${esc(t(R.level))}</b></p>` + ['real', 'overlay', 'limits'].filter(k => R[k]).map(k => `<p class="muted"><b>${esc(t(k))}</b>${esc(tx(R[k]))}</p>`).join('');
+  h += `<h2>${esc(t('cls'))}</h2><p dir="${ltr(cn)}">${esc(cn)}</p><p class="muted">${esc(c.source)}</p>`;
+  if (dis.refs && dis.refs.length) h += `<h2>${esc(t('refs'))}</h2><ul class="muted">${dis.refs.map(x => `<li dir="ltr">${esc(x)}</li>`).join('')}</ul>`;
+  $('info').innerHTML = h;
   const b = $('seeSigns'); if (b) b.onclick = () => setView('patient'); clearTimeout(info.t); if (s) info.t = setTimeout(() => frames(s, i), eng ? 900 : 0);
 }
 async function frames(s, i) {
   for (const c of $('info').querySelectorAll('canvas[data-k]')) { if (cur !== i) return; const m = s.imaging[+c.dataset.k]; if (eng) { if (eng.t !== eng.tGoal) eng.setStage(eng.tGoal, false); eng.imaging(m, c); } else if (m.type === 'ECG') { try { (await import('./engine.js')).drawECG(c.getContext('2d'), c.width, c.height, m); } catch (e) { c.hidden = true; } } await new Promise(r => setTimeout(r, 30)); }
 }
 function partList(o) {
-  rowOf.clear(); const box = $('parts'); box.innerHTML = o.parts.map(p => `<div class="part" data-id="${esc(p.id)}"><button class="nm"><i style="background:${esc(p.color)}"></i><span><b>${esc(p.ar)}</b><small>${esc(p.en)}</small></span></button><button class="eye" aria-pressed="true" aria-label="إظهار أو إخفاء ${esc(p.ar)}">إخفاء</button></div>`).join('');
+  rowOf.clear(); const box = $('parts'); box.innerHTML = o.parts.map(p => `<div class="part" data-id="${esc(p.id)}"><button class="nm"><i style="background:${esc(p.color)}"></i><span><b>${esc(tx(p))}</b>${second(p, 'small', '')}</span></button><button class="eye" aria-pressed="true" aria-label="${esc(t('toggle') + tx(p))}"></button></div>`).join('');
   box.querySelectorAll('.part').forEach(r => { const id = r.dataset.id; rowOf.set(id, r); r.querySelector('.nm').onclick = () => { eng.select(id); eng.focus(id); }; r.querySelector('.eye').onclick = () => { eng.setHidden(id, eng.isVisible(id)); eyes(); }; }); eyes(); selected(null);
   $('credit').innerHTML = o.credit.map(c => { const s = man.sources[c]; return `<p><span dir="ltr">${esc(s.attribution)}</span> · <a href="${esc(s.license_url)}" rel="noopener">${esc(s.license)}</a></p>`; }).join('');
 }
-function eyes() { for (const [id, r] of rowOf) { const v = eng.isVisible(id), b = r.querySelector('.eye'); b.textContent = v ? 'إخفاء' : 'إظهار'; b.setAttribute('aria-pressed', v); } }
+function eyes() { for (const [id, r] of rowOf) { const v = eng.isVisible(id), b = r.querySelector('.eye'); b.textContent = v ? t('hide') : t('show'); b.setAttribute('aria-pressed', v); } }
 function selected(p) {
-  for (const [id, r] of rowOf) r.dataset.on = !!p && id === p.id; const s = $('sel'), t = $('tag'); t.hidden = !p; if (!p) { s.innerHTML = '<p style="margin:0">اضغط على أي جزء في الموديل أو من القائمة.</p>'; return; }
-  t.innerHTML = `${esc(p.ar)}<small>${esc(p.en)}</small>`; const src = p.src.derived ? 'هذا الجزء غير متوفر في أي مصدر مفتوح، فحُدّد على سطح الموديل الحقيقي في موضعه التشريحي. المقاس تقريبي.' : `${p.src.db} · ${p.src.ref}`;
-  s.innerHTML = `<b>${esc(p.ar)}</b><p class="en">${esc(p.en)}</p><p dir="ltr" style="text-align:right">${p.dims_cm.join(' × ')} cm</p><p class="muted">${esc(src)}</p>
-  <div class="row"><label for="rAl">الشفافية</label><input type="range" id="rAl" min="0" max="100" value="${Math.round(100 - eng.parts.get(p.id).u.uAlpha.value * 100)}"><output id="oAl"></output></div>
-  <div class="steps" style="margin:6px 0 0"><button class="chip" id="bFocus">تقريب</button><button class="chip" id="bIso" aria-pressed="false">عزل</button><button class="chip" id="bAll">إظهار الكل</button></div>`;
+  for (const [id, r] of rowOf) r.dataset.on = !!p && id === p.id; const s = $('sel'), tg = $('tag'); tg.hidden = !p; if (!p) { s.innerHTML = `<p style="margin:0">${esc(t('pickPart'))}</p>`; return; }
+  tg.innerHTML = esc(tx(p)) + second(p, 'small', ''); const src = p.src.derived ? t('derived') : `${p.src.db} · ${p.src.ref}`;
+  s.innerHTML = `<b>${esc(tx(p))}</b>${second(p)}<p><bdi dir="ltr">${p.dims_cm.join(' × ')} cm</bdi></p><p class="muted">${esc(src)}</p>
+  <div class="row"><label for="rAl">${esc(t('alpha'))}</label><input type="range" id="rAl" min="0" max="100" value="${Math.round(100 - eng.parts.get(p.id).u.uAlpha.value * 100)}"><output id="oAl"></output></div>
+  <div class="steps" style="margin:6px 0 0"><button class="chip" id="bFocus">${esc(t('focus'))}</button><button class="chip" id="bIso" aria-pressed="false">${esc(t('isolate'))}</button><button class="chip" id="bAll">${esc(t('showAll'))}</button></div>`;
   const al = $('rAl'); $('oAl').textContent = al.value + '%'; al.oninput = () => { $('oAl').textContent = al.value + '%'; eng.setAlpha(p.id, 1 - al.value / 100); eyes(); }; $('bFocus').onclick = () => eng.focus(p.id); $('bIso').onclick = () => { eng.isolate(p.id); eng.focus(p.id); $('bIso').setAttribute('aria-pressed', 'true'); eyes(); }; $('bAll').onclick = () => { eng.isolate(null); eng.fitView(true); $('bIso').setAttribute('aria-pressed', 'false'); eyes(); };
 }
 function setView(v) { eng.setView(v); const p = v === 'patient'; $('bView').setAttribute('aria-pressed', p); $('tag').hidden = p || !eng.selected; if (!p && cur >= 0) eng.preset(dis.stages[cur].camera); }
 function setCut(c, st) { Object.assign(cut, c); const on = !!cut.axis || !!st; document.querySelectorAll('#axes button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ax === cut.axis && !(st && st.through))); $('rCut').disabled = $('bFlip').disabled = !cut.axis; $('rCut').value = cut.pos; $('oCut').textContent = cut.pos + '%'; $('bFlip').setAttribute('aria-pressed', cut.flip); if (eng) eng.setCut({ on, axis: cut.axis || 'x', pos: +cut.pos, flip: cut.flip, through: st && st.through || null, keep: st && st.keep || null, offset: st && st.offset || 0 }); }
 function tab(i) { for (let k = 0; k < 3; k++) { $('t' + k).setAttribute('aria-selected', k === i); $('t' + k).tabIndex = k === i ? 0 : -1; $('p' + k).hidden = k !== i; } }
 
-[0, 1, 2].forEach(k => { $('t' + k).onclick = () => tab(k); $('t' + k).onkeydown = e => { const d = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0; if (d) { const n = (k + d + 3) % 3; tab(n); $('t' + n).focus(); } }; });
-$('rStage').oninput = e => stageTo(+e.target.value); $('steps').onclick = e => { const b = e.target.closest('button'); if (b) stageTo(+b.dataset.v); };
+[0, 1, 2].forEach(k => { $('t' + k).onclick = () => tab(k); $('t' + k).onkeydown = e => { const d = (e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0) * (lang === 'ar' ? 1 : -1); if (d) { const n = (k + d + 3) % 3; if ($('t' + n).disabled) return; tab(n); $('t' + n).focus(); } }; });
+$('rStage').oninput = e => { if (dis) stageTo(+e.target.value); }; $('steps').onclick = e => { const b = e.target.closest('button'); if (b && dis) stageTo(+b.dataset.v); };
 $('rExp').oninput = e => { $('oExp').textContent = e.target.value + '%'; if (eng) eng.setExplode(+e.target.value); };
 $('axes').onclick = e => { const b = e.target.closest('button'); if (b) setCut({ axis: b.dataset.ax }); }; $('rCut').oninput = e => setCut({ pos: +e.target.value }); $('bFlip').onclick = () => setCut({ flip: !cut.flip });
 $('bPlay').onclick = () => { const on = !eng.playing; eng.play(on); $('bPlay').setAttribute('aria-pressed', on); };
 $('bView').onclick = () => setView(eng.view === 'patient' ? 'organ' : 'patient');
-$('bReset').onclick = () => { if (eng.view === 'patient') setView('organ'); eng.reset(); cur = -2; setCut({ axis: '', pos: 50, flip: false }); $('rExp').value = 0; $('oExp').textContent = '0%'; $('bPlay').setAttribute('aria-pressed', 'false'); stageTo(0, false); eyes(); };
-$('bShot').onclick = async () => { const b = await eng.screenshot(), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-${section}-${$('disease').value}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
-$('disease').onchange = e => openDisease(e.target.value);
-$('section').onchange = async e => { try { await loadSection(e.target.value); openDisease(); } catch (x) { $('now').textContent = 'هذا القسم غير متاح بعد'; $('section').value = section; } };
+$('bReset').onclick = () => { if (eng.view === 'patient') setView('organ'); eng.reset(); cur = -2; setCut({ axis: '', pos: 50, flip: false }); $('rExp').value = 0; $('oExp').textContent = '0%'; $('bPlay').setAttribute('aria-pressed', 'false'); if (dis) stageTo(0, false); eyes(); };
+$('bShot').onclick = async () => { const b = await eng.screenshot(), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-${section}-${disId || 'normal'}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+$('disease').onchange = e => { if (e.target.value) openDisease(e.target.value); else { wanted = ''; choose(); keepUrl(); } };
+$('section').onchange = async e => { await openSection(e.target.value, ''); keepUrl(); sectionList(); };
+$('back').onclick = goBack;
+$('bLang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('batinah_lang', lang); } catch (e) {} words(); redraw(); };
+function words() { // static texts of the page in the chosen language
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; $('back').textContent = lang === 'ar' ? '→' : '←'; $('bLang').textContent = lang === 'ar' ? 'EN' : 'عربي'; $('bLang').setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية'); if (!dis) document.title = t('title');
+  document.querySelectorAll('[data-t]').forEach(e => { e.textContent = t(e.dataset.t); }); document.querySelectorAll('[data-l]').forEach(e => { e.setAttribute('aria-label', t(e.dataset.l)); }); setBack();
+}
+function redraw() { // after a language change: same disease, same stage, same camera
+  if (!man) return; sectionList(); if (anim) diseaseList(); if (eng && eng.organ && (dis || !$('gl').hidden)) { const sel = eng.selected; partList(eng.organ); if (sel) eng.select(sel.id); }
+  if (dis) { document.title = tx(dis.name) + ' - ' + t('title'); steps(); const c = cur; info(c); $('steps').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === c + 1)); if (!eng) fallback(t(glErr || 'glFail')); } else openSection(section, wanted);
+}
 
-(async () => {
-  try { man = await json('assets/manifest.json'); if (!man.sections.includes(section)) section = man.sections[0] || 'heart'; } catch (e) { fallback(location.protocol === 'file:' ? 'افتح هذه الصفحة من الموقع، وليس من ملف على الجهاز.' : 'تعذّر تحميل بيانات الموديل. تأكد من الاتصال ثم أعد المحاولة.'); $('fallback').lastElementChild.hidden = true; return; }
-  $('section').innerHTML = man.sections.map(s => `<option value="${s}">${SECTIONS[s]}</option>`).join(''); $('section').value = section;
-  let err = null; const canvas = $('gl');
+async function start() {
+  words();
+  try { man = await json('assets/manifest.json'); } catch (e) { return location.protocol === 'file:' ? loadError('fileFail') : loadError('manFail', () => location.reload()); }
+  sectionList(); const canvas = $('gl');
   try {
-    const M = await import('./engine.js'); if (Q.has('nogl') || !M.webglOK()) err = 'هذا المتصفح لا يدعم العرض ثلاثي الأبعاد (WebGL2). هذه صورة ثابتة بدلاً منه.';
-    else { eng = new M.Engine(canvas, { reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, onSelect: selected, onLost: () => { eng = null; fallback('توقف العرض ثلاثي الأبعاد في كرت الشاشة. أعد فتح الصفحة.'); }, onRender: en => { if (en.selected && !$('tag').hidden) { en.project(en.selected.id, pos); $('tag').style.transform = `translate(${pos.x + 12}px,${pos.y - 20}px)`; } } }); if (man.body) eng.loadBody(man.body); window.__engine = eng; }
-  } catch (e) { eng = null; err = 'تعذّر تشغيل العرض ثلاثي الأبعاد، وقد يكون الاتصال مقطوعاً. هذه صورة ثابتة بدلاً منه.'; }
-  try { await loadSection(section); openDisease(Q.get('disease'), +Q.get('stage') || 0); } catch (e) { if (eng) { const o = man.organs.heart; eng.loadOrgan(o, man.context); partList(o); tab(1); $('now').textContent = o.ar; } else $('info').innerHTML = '<p>تعذّر تحميل بيانات القسم.</p>'; console.warn('section data:', e.message); }
-  if (err) fallback(err);
-  // The app's service worker stores every opened page under index.html. Put the real index back, so that the app still opens offline.
-  if ('caches' in window && navigator.serviceWorker && navigator.serviceWorker.controller) setTimeout(async () => { try { for (const k of await caches.keys()) if (k.startsWith('batinah-shell-')) { const r = await fetch('../index.html', { cache: 'no-cache' }); if (r.ok) await (await caches.open(k)).put(new URL('../index.html', location.href).href, r); } } catch (e) {} }, 1500);
-})();
+    const M = await import('./engine.js'); if (Q.has('nogl') || !M.webglOK()) glErr = 'noGL';
+    else { eng = new M.Engine(canvas, { reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, onSelect: selected, onLost: () => { eng = null; glErr = 'glLost'; if (dis) fallback(t(glErr)); }, onRender: en => { if (en.selected && !$('tag').hidden) { en.project(en.selected.id, pos); $('tag').style.transform = `translate(${pos.x + 12}px,${pos.y - 20}px)`; } } }); if (man.body) eng.loadBody(man.body); window.__engine = eng; }
+  } catch (e) { eng = null; glErr = 'glFail'; }
+  await openSection(section, wanted, +Q.get('stage') || 0);
+}
+start();
 </script>
 </body>
 </html>
