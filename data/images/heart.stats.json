@@ -1,35 +1,41 @@
 {
  "section": "heart",
  "max": 20,
+ "workers": 5,
  "diseases": {
   "acute-coronary-syndrome": {
-   "n": 16,
-   "queries": 26,
+   "n": 20,
+   "candidates": 54,
    "samples": [
-    "Myocardial infarction ECG",
-    "Electrocardiogram at presentation demonstrating ST elevation myocardial infarcti",
+    "Author: MoodyGroove Tools: PowerPoint and IrfanView Date: July 6, 2007",
     "Posterior Infarct shown as anterior ST depression. The ECG has been printed onto",
-    "ECG diagram showing STEMI"
+    "At the places where Coronary angiogram is not instantly accessible or feasible, ",
+    "West coast case of RBBB with subtle LAD occlusion"
    ]
   },
   "heart-failure": {
-   "n": 11,
-   "queries": 26,
+   "n": 20,
+   "candidates": 47,
    "samples": [
-    "Part A: The bi-phasic CCM signal is shown with the three signal parameters: ampl",
-    "A chronic progressive condition in which damage to the heart muscle affects the ",
-    "Depiction of a person suffering from heart failure. The typical symptoms of hear",
-    "A depiction of heart enlargement during heart failure."
+    "This 28 year old woman presented with congestive heart failure secondary to her ",
+    "edit Chest radiograph of an 83 year old man with previous coronary artery bypass",
+    "Illustration of an enlarged heart (Cardiomegaly). Two specific types of cardiome",
+    "A chronic progressive condition in which damage to the heart muscle affects the "
    ]
   },
   "atrial-fibrillation": {
-   "n": 0,
-   "queries": 16,
-   "samples": []
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "ECG of an 89-year-old female with atrial fibrillation and controlled ventricular",
+    "ECG of a 54-year-old male with atrial fibrillation and controlled ventricular re",
+    "ECG of atrial fibrillation at 132 bpm",
+    "Two leads from a 12-lead ECG showing Atrial Fibrillation"
+   ]
   },
   "aortic-stenosis": {
-   "n": 5,
-   "queries": 21,
+   "n": 20,
+   "candidates": 32,
    "samples": [
     "Aortic stenosis: Pulmonary arteria 7 mm ((Foetus 26 weeks)",
     "Aortic stenosis: Narrowed aorta 3mm ((Foetus 26 weeks)",
@@ -38,145 +44,370 @@
    ]
   },
   "infective-endocarditis": {
-   "n": 6,
-   "queries": 21,
+   "n": 20,
+   "candidates": 24,
    "samples": [
     "Vegetation on tricuspid valve by echocardiography. Arrow denotes the vegetation.",
+    "An illustration of endocarditis.",
     "Gross pathology of a small vegetation of infective endocarditis, seen as a granu",
-    "ID#: 851 Description: Gross pathology of subacute bacterial endocarditis involvi",
-    "Endocarditis"
+    "ID#: 851 Description: Gross pathology of subacute bacterial endocarditis involvi"
    ]
   },
   "acute-pericarditis": {
-   "n": 1,
-   "queries": 26,
+   "n": 20,
+   "candidates": 39,
    "samples": [
-    "Electrical alternans, tachycardia and low voltage in a person with a large peric"
+    "Epanchement pleurale et péricardique au cours d'un lupus érythémateux systémique",
+    "Electrical alternans, tachycardia and low voltage in a person with a large peric",
+    "ECG showing slight ST elevation in many leads congruent with pericarditis",
+    "A coronal CT showing a pericardial effusion identified by a white arrow."
    ]
   },
   "rheumatic-fever": {
-   "n": 0,
-   "queries": 21,
-   "samples": []
+   "n": 20,
+   "candidates": 55,
+   "samples": [
+    "Depiction of a child suffering from Rheumatic Fever. The typical symptoms of Rhe",
+    "Temperature chart also showing pulse rate and respiration for care of rheumatic ",
+    "National Center for Control of Rheumatic Fever & Heart Disease",
+    "Source says: \"Gross pathology of rheumatic heart disease. Left ventricle has bee"
+   ]
   },
   "kawasaki-disease": {
-   "n": 2,
-   "queries": 16,
+   "n": 20,
+   "candidates": 49,
    "samples": [
-    "Aneurysmatische Erweiterung der Herzkranzgefäße im Rahmen eines Kawasakisyndroms",
-    "LAD is ectatic; largest aneurysm = 6.5 mm in diameter. Not shown is a similar si"
+    "A medical illustration depicting Kawasaki disease.",
+    "réaction inflammatoire (érythème, induration) sur le site d'inoculation du vacci",
+    "Kawasaki disease : Strawberry tongue and bright red, swollen lips with vertical ",
+    "KG-ren diagnostikoaren oinarrizko irizpideak eta gaixotasun honek gorputzeko sis"
    ]
   },
   "vsd": {
-   "n": 2,
-   "queries": 16,
+   "n": 20,
+   "candidates": 30,
    "samples": [
-    "",
-    "Farzad Rahimi, a local Afghan child located in the Kabul area, is examined by Ma"
+    "The diagram shows a healthy heart and one suffering from ventricular septal defe",
+    "A medical illustration depicting",
+    "Ventricular septal defect (VSD) is a defect in the ventricular septum, the wall ",
+    "Ventricular septal defect (VSD) is a defect in the ventricular septum, the wall "
    ]
   },
   "tetralogy-of-fallot": {
-   "n": 0,
-   "queries": 16,
-   "samples": []
+   "n": 20,
+   "candidates": 27,
+   "samples": [
+    "A diagram showing a healthy heart and one suffering from the tetralogy of Fallot",
+    "A diagram showing a healthy heart and one suffering from the tetralogy of Fallot",
+    "A diagram showing a healthy heart and one suffering from the tetralogy of Fallot",
+    "A diagram showing a healthy heart and one suffering from the tetralogy of Fallot"
+   ]
   },
   "hypertension": {
-   "n": 2,
-   "queries": 21,
+   "n": 20,
+   "candidates": 42,
    "samples": [
-    "An illustration depicting pulmonary hypertension.",
-    "This patient presented with acute onset of dyspnoea. The frontal chest radiograp"
+    "Flowchart describes how increased blood pressure causes various systemic changes",
+    "Doppler laser imaging of the papilla of a patient with hypertension",
+    "Quadruple therapy indicated in essential/primary resistant hypertension, censore",
+    "​2017ACC/AHA... hypertension guideline BP thresholds and recommendations for tre"
    ]
   },
   "dyslipidaemia": {
-   "n": 8,
-   "queries": 31,
+   "n": 20,
+   "candidates": 62,
    "samples": [
+    "X-ray of atherosclerosis of the abdominal aorta. Woman of 75 years old with hype",
     "CT image of atherosclerosis of the abdominal aorta. Woman of 70 years old with h",
-    "Ultrasound image of Aorta",
-    "Ultrasound image of Aorta",
-    "CT image of common iliac artery stents. 72-year-old man with ischemic heart dise"
+    "The illustration shows a normal artery with normal blood flow (figure A) and an ",
+    "​一条血流正常的正常动脉（图 A）和一条含有斑块积聚的动脉（图 B）"
    ]
   },
   "dilated-cardiomyopathy": {
-   "n": 10,
-   "queries": 16,
+   "n": 17,
+   "candidates": 17,
    "samples": [
-    "Right lateral thoracic radiograph showing an enlarged cardiac silhouette in a do",
-    "Echocardiographic image of dilated cardiomyopathy in a dog, right parasternal, l",
     "",
-    "CXorf66 Protein Presence in Dilated Cardiomyopathy Septum Tissue."
+    "Dilated Cardiomyopathy",
+    "Title: Dilated cardiomyopathy with severe mitral valve regurgitation Case Presen",
+    "Histopathology of interstitial fibrosis in dilated cardiomyopathy. Original capt"
    ]
   },
   "hypertrophic-cardiomyopathy": {
-   "n": 3,
-   "queries": 16,
+   "n": 13,
+   "candidates": 13,
    "samples": [
     "An intraventricular pressure tracing in an individual with hypertrophic cardiomy",
-    "FIGURE 1. Schematic diagram of potential sarcomere gene mutations involved in HC",
-    "An image showing hypertrophic cardiomyopathy as the likely cause of heart failur"
+    "Illustration of asymmetric septal hypertorphy in HCM",
+    "Cardiac MRI for the assessment of left ventricular hypertrophy and fibrosis: A: ",
+    "Hypertrophic Cardiomyopathy. See a full animation of this medical topic."
    ]
   },
   "myocarditis": {
-   "n": 0,
-   "queries": 16,
-   "samples": []
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "imagen microscopica de una miocarditis/endocarditis viral y o bacteriana",
+    "Histopathology of lymphocytic myocarditis, commonly showing myocyte necrosis, se",
+    "Histopathology of giant-cell myocarditis, with multinucleated giant cells. H&E s",
+    "Myocarditis viralis"
+   ]
   },
   "mitral-stenosis": {
-   "n": 14,
-   "queries": 21,
+   "n": 20,
+   "candidates": 21,
    "samples": [
     "Source: Hammer's Pathophysiology of Disease and Kumar and Clarke's Clinical Medi",
     "ID#: 849 Description: Gross pathology of heart showing mitral stenosis. Left atr",
-    "Mitral stenosis",
-    "H.G. Soutter: Surgical treatment of mitral stenosis General Collections Keywords"
+    "H.G. Soutter: Surgical treatment of mitral stenosis General Collections Keywords",
+    "Three watercolour drawings from a case of mitral stenosis in a female, aged 34 y"
    ]
   },
   "mitral-regurgitation": {
-   "n": 8,
-   "queries": 21,
+   "n": 20,
+   "candidates": 33,
    "samples": [
+    "A medical illustration depicting a mitral valve prolapse.",
     "A medical monitor displaying an echocardiogram using Continuous Wave (CW) Dopple",
-    "Acute mitral regurgitation",
     "Chronic mitral regurgitation",
-    "echocardiogram of severe mitral regurgitation"
+    "Mitral valve prolapse subtypes"
    ]
   },
   "aortic-regurgitation": {
-   "n": 0,
-   "queries": 21,
-   "samples": []
+   "n": 18,
+   "candidates": 19,
+   "samples": [
+    "Source: Hammer's Pathophysiology of Disease and Kumar and Clarke's Clinical Medi",
+    "Aortic valve regurgitation",
+    "Aortálna regurgitácia zobrazená echokardiograficky (CFM) - vidno prúd krvi, regu",
+    "Title: Bicuspid aortic valve, severe aortic regurgitation Case Presentation: Des"
+   ]
   },
   "pulmonary-stenosis": {
    "n": 5,
-   "queries": 21,
+   "candidates": 6,
    "samples": [
-    "The diagram shows a healthy heart and one suffering from Pulmonary valve stenosi",
-    "(Converted to a PNG with gimp. The TIFF on the CDC website won't upload for some",
     "the diagram shows a healthy heart and one suffering from Pulmonary valve stenosi",
+    "Normal ECG with 12 leads, 57-year-old woman with light-moderate nonrheumatic pul",
+    "bronchial stenosis after surgery in a patient with complete disruption of the ri",
     ""
    ]
   },
   "coarctation-of-aorta": {
-   "n": 2,
-   "queries": 21,
+   "n": 16,
+   "candidates": 16,
    "samples": [
+    "Illustration demonstrating a narrowing of the large blood vessel (aorta) that le",
     "Aortic coarctation. A. 'Black-blood' oblique sagittal view showing discrete, tig",
-    "coarctation of the aorta by CMR"
+    "Congenital heart diseases - Coarctation of the aorta",
+    "Schetch showing heart with coarctation of the aorta. Image drawn by myself, insp"
+   ]
+  },
+  "chronic-coronary-syndrome": {
+   "n": 14,
+   "candidates": 16,
+   "samples": [
+    "Diagram of discomfort caused by coronary artery disease. Pressure, fullness, squ",
+    "Coronary Angiography. See a full animation of this medical topic.",
+    "Cardiac computed tomography (CT) and coronary angiography used for non-invasive ",
+    "Coronary angiography of a critical sub-occlusion of the common trunk of the left"
+   ]
+  },
+  "minoca-scad": {
+   "n": 13,
+   "candidates": 13,
+   "samples": [
+    "Matang baka Bigeye scad include purse-eyed scad, goggle-eyed scad, akule, chicha",
+    "Matang baka Bigeye scad include purse-eyed scad, goggle-eyed scad, akule, chicha",
+    "Matang baka Bigeye scad include purse-eyed scad, goggle-eyed scad, akule, chicha",
+    "Matang baka Bigeye scad include purse-eyed scad, goggle-eyed scad, akule, chicha"
+   ]
+  },
+  "takotsubo-cardiomyopathy": {
+   "n": 8,
+   "candidates": 8,
+   "samples": [
+    "(A) Echocardiograph showing dilatation of the left ventricle in the acute phase.",
+    "たこつぼ心筋症患者の心電図",
+    "ECG showing sinus tachycardia and non-specific ST and T wave changes from a pati",
+    "Schémas du ventricule gauche, l'un atteint de tako-tsubo cardiopathie (A) et cel"
+   ]
+  },
+  "post-mi-mechanical-complications": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "3D medical animation still showing normal heart(L) and heart faliure(R) weakened"
+   ]
+  },
+  "constrictive-pericarditis": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Constrictive pericarditis"
+   ]
+  },
+  "cardiac-tamponade": {
+   "n": 20,
+   "candidates": 32,
+   "samples": [
+    "Illustration of cardiac tamponade. X-ray used as background is of a neonate with",
+    "Illustration of cardiac tamponade. X-ray used as background is of a neonate with",
+    ":62 year old male presents with a history of HIV and chronic pericardial effusio",
+    "Perikarderguss im Röntgenbild (Bocksbeutelform) und in der Computertomographie c"
+   ]
+  },
+  "inherited-arrhythmia-syndromes": {
+   "n": 20,
+   "candidates": 36,
+   "samples": [
+    "Abnormal heart rhythms in a case of CPVT. The patient, a 13 year old girl, prese",
+    "ECG demonstrating typical LQT1 pattern, annotated to demonstrate measurement of ",
+    "A Type I morphology is seen in V1 and V2. Note the 1st degree AV block (PQ 220 m",
+    "A Type I morphology is seen in V1 and V2. Note the wide S waves in the lateral a"
+   ]
+  },
+  "wpw-syndrome": {
+   "n": 20,
+   "candidates": 26,
+   "samples": [
+    "A 12 lead EKG demonstrating en:Wolff-Parkinson-White syndrome with characteristi",
+    "Characteristic EKG finding in WPW syndrome . The red bar represents the PR inter",
+    "Diagram of Wolff-Parkinson-White syndrome, showing the normal His bundle conduct",
+    "This is an interesting recording that shows a supraventricular tachycardia. It i"
+   ]
+  },
+  "svt-avnrt": {
+   "n": 20,
+   "candidates": 41,
+   "samples": [
+    "ECG of a 51-year-old female with AV nodal reentrant tachycardia (AVNRT). Note sm",
+    "ECG for AV nodal re-entrant tachycardia; pulse regular but already 130 at rest. ",
+    "CardioNetworks ECGpedia.",
+    "A three second ECG strip showing supraventricular tachycardia."
+   ]
+  },
+  "ventricular-tachycardia": {
+   "n": 20,
+   "candidates": 38,
+   "samples": [
+    "12 lead en:electrocardiogram of a en:ventricular tachycardia .",
+    "Electrocardiogram showing bidirectional ventricular tachycardia in a patient wit",
+    "Ventricular Tachycardia. See a full animation of this medical topic.",
+    ""
+   ]
+  },
+  "complete-heart-block": {
+   "n": 20,
+   "candidates": 25,
+   "samples": [
+    "This is a patient with a very long intraventricular delay. He is paced in both t",
+    "The strips below are expanded to about normal speed and are from the same record",
+    "Two tracings from a patient with a history of Torsade de Pointe and complete hea",
+    "ECG of a 78-year-old female with normal sinus rhythm and right bundle branch blo"
+   ]
+  },
+  "aortic-dissection": {
+   "n": 20,
+   "candidates": 33,
+   "samples": [
+    "Axial and coronal CT of the chest with IV contrast demonstrating a descending (T",
+    "An echocardiogram of the descending aorta (in longitudinal view) displaying an a",
+    "Diagnostic Algorithm of aortic dissection",
+    "Aortic dissection of DeBakey type II."
+   ]
+  },
+  "abdominal-aortic-aneurysm": {
+   "n": 20,
+   "candidates": 70,
+   "samples": [
+    "A contrast enhanced CT scan demonstrating an abdominal aortic aneurysm of 4.8 * ",
+    "Abdominal ultrasonography of and abdominal aortic aneurysm with mural thrombus.",
+    "Abdominal ultrasonography of a 78 year old woman in the sagittal plane , showing",
+    "Abdominal ultrasonography of a 78 year old woman in the axial plane , showing an"
+   ]
+  },
+  "peripheral-arterial-disease": {
+   "n": 15,
+   "candidates": 15,
+   "samples": [
+    "The illustration shows how P.A.D. can affect arteries in the legs. Figure A show",
+    "The illustration shows how P.A.D. can affect arteries in the legs. Left figure s",
+    "Medical illustration of peripheral artery disease of the lower extremities.",
+    "Enfermedad vascular periférica"
+   ]
+  },
+  "deep-vein-thrombosis": {
+   "n": 20,
+   "candidates": 40,
+   "samples": [
+    "Doppler ultrasonography of the leg of a 75 year old woman with colon cancer , sh",
+    "Doppler ultrasonography of the right leg of a 65 year old man with a swollen rig",
+    "Doppler ultrasonography of the right leg of a 65 year old man with a swollen rig",
+    "Abdominal computed tomographic scan showing a common iliac vein thrombosis."
+   ]
+  },
+  "chronic-venous-insufficiency": {
+   "n": 10,
+   "candidates": 10,
+   "samples": [
+    "Three images of the treatment of a non healing varicose ulcer with Opal A over 3",
+    "Ultrasonography of over the great saphenous vein a couple of centimeters above t",
+    "Venous ulcers in chronic venous insufficiency .",
+    "Peripheral Vascular Disease"
+   ]
+  },
+  "varicose-veins": {
+   "n": 20,
+   "candidates": 39,
+   "samples": [
+    "The illustration shows how a varicose vein forms in a leg. Figure A shows a norm",
+    "A medical illustration depicting a venous dupplex of varicose veins.",
+    "La figura A muestra una vena normal con una válvula que funciona bien y una circ",
+    "Obrazek przedstawia zmiany w kończynie dolnej spowodowane żylakami. Po lewej str"
+   ]
+  },
+  "cardio-oncology": {
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "Karim Mikhail serves as the FDA’s Director of the Center for Biologics Evaluatio"
+   ]
+  },
+  "pregnancy-heart-disease": {
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Representative of cardiac changes in peripartum cardiomyopathy",
+    "Acardiac twin is a parasitic twin that fails to properly develop a heart, and th"
+   ]
+  },
+  "adult-congenital-heart-disease": {
+   "n": 20,
+   "candidates": 29,
+   "samples": [
+    "Atrial septal defect (ASD) is a form of congenital heart defect that enables blo",
+    "الصُورة أ تُصوِّرُ بُنية القلب السليم وتدفُّق الدماء فيه، أمَّا الصُورة ب فتُصوِ",
+    "Atrial septal defect (ASD) is a form of congenital heart defect that enables blo",
+    "Atrial septal defect (ASD) is a form of congenital heart defect that enables blo"
    ]
   }
  },
- "total": 95,
+ "total": 654,
+ "with_images": 40,
+ "zero": [],
  "licenses": {
-  "CC BY-SA 3.0": 36,
-  "CC BY 4.0": 7,
-  "CC BY-SA 4.0": 19,
-  "Public domain": 17,
-  "CC BY-SA 2.5": 2,
-  "CC0": 5,
-  "CC BY 2.0": 2,
-  "CC BY 3.0": 6,
-  "CC BY 2.5": 1
+  "CC BY-SA 3.0": 254,
+  "CC BY-SA 4.0": 156,
+  "CC BY 2.0": 30,
+  "CC BY-SA 2.0": 5,
+  "CC0": 52,
+  "Public domain": 58,
+  "CC BY 4.0": 59,
+  "CC BY-SA 2.5": 7,
+  "CC BY 3.0": 28,
+  "CC BY 2.5": 5
  },
- "generated": "2026-12-26T03:44:35Z"
+ "elapsed_s": 354.9,
+ "generated": "2026-12-26T08:28:25Z"
 }
