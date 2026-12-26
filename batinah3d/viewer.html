@@ -208,7 +208,7 @@ function openDisease(id, stage = 0) {
   dis = d; disId = id; $('disease').value = id; document.title = tx(dis.name) + ' - ' + t('title'); panelOn(true);
   steps(); if (eng) {
     stageOn(true); if (eng.organ !== o) { eng.loadOrgan(o, man.context); partList(o); }
-    setCut({ axis: '' }); eng.setExplode(0); $('rExp').value = 0; $('oExp').textContent = '0%'; eng.setDisease(dis); if (eng.view === 'patient') setView('organ');
+    setCut({ axis: '' }); eng.setExplode(0); $('rExp').value = 0; $('oExp').textContent = '0%'; eng.setDisease(dis, id); if (eng.view === 'patient') setView('organ');
   } else fallback(t(glErr || 'glFail'));
   cur = -2; stageTo(Math.min(100, Math.max(0, stage || 0)), false); keepUrl(); setBack();
 }

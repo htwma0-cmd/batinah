@@ -1,7 +1,7 @@
 /* Batinah 3D engine. WebGL2, local vendored three.js r170 (offline), on-demand rendering.
    World units are centimetres: +x patient's left, +y up, +z front. */
 import * as THREE from './vendor/three.module.min.js';
-import { field, phases, beat, drive } from './heartbeat.js';
+import { field, phases, beat, drive, still } from './heartbeat.js';
 
 export const VERSION = '1.0.0';
 const MAXS = 6;            // lesion spots per part
@@ -26,7 +26,7 @@ const VERT_HEAD = `
 uniform vec4 uSpot[${MAXS}]; uniform vec4 uFx[${MAXS}];
 uniform float uInflate; uniform vec3 uCtr; uniform vec3 uScale; uniform vec4 uBeat; uniform vec4 uMove; uniform vec3 uMoveC; uniform vec4 uBand;
 #ifdef KIN
-attribute vec3 aSys; attribute vec3 aB; uniform vec4 uKin; uniform vec3 uKB;
+attribute vec3 aSys; attribute vec3 aB; attribute vec3 aOwn; uniform vec4 uDead[${MAXS}]; uniform float uDeadK[${MAXS}]; uniform vec4 uKin; uniform vec3 uKB;
 #endif
 varying vec3 vOP; varying vec3 vWP;`;
 const VERT_NORMAL = `
@@ -41,7 +41,8 @@ for (int i = 0; i < ${MAXS}; i++) { if (uSpot[i].w > 0.0) {
 transformed += normal * uInflate;
 if (uBand.w > 0.0 && position.y > uBand.x && position.y < uBand.y && abs(position.x) < uBand.z) transformed += normal * 0.35;
 #ifdef KIN
-transformed += aSys * uKin.x + aB * dot(uKB, uKin.yzw);
+float dead = 0.0; for (int i = 0; i < ${MAXS}; i++) if (uDead[i].w > 0.0) { float k = uDeadK[i] * (1.0 - smoothstep(0.7, 1.15, distance(position, uDead[i].xyz) / uDead[i].w)); if (abs(k) > abs(dead)) dead = k; }
+transformed += (aSys - aOwn * dead) * uKin.x + aB * dot(uKB, uKin.yzw);
 #endif
 transformed = uCtr + (transformed - uCtr) * uScale;
 transformed = uMoveC + (transformed - uMoveC) * (1.0 + dot(uBeat, uMove));
@@ -168,7 +169,7 @@ export class Engine {
     this.key = new THREE.DirectionalLight(0xffffff, 2.1); this.rim = new THREE.DirectionalLight(0xbfd4ff, .8);
     this.scene.add(this.key, this.rim, this.key.target, this.rim.target);
     this.root = new THREE.Group(); this.ctx = new THREE.Group(); this.bodyG = new THREE.Group(); this.ctx.visible = this.bodyG.visible = false; this.scene.add(this.root, this.ctx, this.bodyG);
-    this.shared = { uBeat: { value: new THREE.Vector4(0, 0, 0, 0) }, uPulse: { value: 0 }, uCut: { value: new THREE.Vector4(1, 0, 0, 0) }, uMode: { value: 0 }, uD0: { value: 0 }, uMoveC: { value: new V3() }, uAxis: { value: new V3(0, 1, 0) }, uKin: { value: new THREE.Vector4(0, 0, 0, 0) } };
+    this.shared = { uBeat: { value: new THREE.Vector4(0, 0, 0, 0) }, uPulse: { value: 0 }, uCut: { value: new THREE.Vector4(1, 0, 0, 0) }, uMode: { value: 0 }, uD0: { value: 0 }, uMoveC: { value: new V3() }, uAxis: { value: new V3(0, 1, 0) }, uKin: { value: new THREE.Vector4(0, 0, 0, 0) }, uDead: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uDeadK: { value: new Array(MAXS).fill(0) } };
     this.parts = new Map(); this.bodyPart = null; this.cut = { on: false, axis: 'x', pos: 50, flip: false }; this.explode = 0;
     this.t = 0; this.tGoal = 0; this.clock = 0; this.playing = false; this.coast = 0; this.rhythm = null; this.view = 'organ';
     this.cam = { target: new V3(), yaw: 0, pitch: 0, dist: 40, fit: 40 }; this.goal = null; this.selected = null;
@@ -228,7 +229,7 @@ export class Engine {
   }
   _kin(o) {
     this.kin = null; this.shared.uKin.value.set(0, 0, 0, 0); if (!o.kin) return; const F = field([...this.parts.values()].map(p => ({ id: p.id, of: p.def.of, line: p.def.line, pos: p.mesh.geometry.attributes.position.array, nor: p.mesh.geometry.attributes.normal.array })), o.marks);
-    for (const p of this.parts.values()) { const f = F.get(p.id); if (!f) continue; const g = p.mesh.geometry; g.setAttribute('aSys', new THREE.BufferAttribute(f.sys, 3)); g.setAttribute('aB', new THREE.BufferAttribute(f.b || new Float32Array(f.sys.length), 3)); p.u.uKB.value.fromArray(f.mask); }
+    for (const p of this.parts.values()) { const f = F.get(p.id); if (!f) continue; const g = p.mesh.geometry; g.setAttribute('aSys', new THREE.BufferAttribute(f.sys, 3)); g.setAttribute('aOwn', new THREE.BufferAttribute(f.own, 3)); g.setAttribute('aB', new THREE.BufferAttribute(f.b || new Float32Array(f.sys.length), 3)); p.u.uKB.value.fromArray(f.mask); }
     this.kin = { t0: 0, n: 0, P: null };
   }
   loadBody(b) { this._clear(this.bodyG); const p = this.bodyPart = this._mesh(b, b.parts[0]); this.bodySites = b.sites; if (b.shorts) p.u.uBand.value.set(b.shorts[0], b.shorts[1], b.shorts[2], 1); this.bodyG.add(p.mesh); this.bodyBox = p.bb; p.u.uAlpha.value = 1; }
@@ -266,7 +267,7 @@ export class Engine {
     }
     const add = J.length / 3 - n0; if (!add) return; this._fine -= add; const u = Math.max(...J) + 1, g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(P.slice(0, u * 3)), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(Nn.slice(0, u * 3)), 3)); g.setIndex(new THREE.BufferAttribute(Uint16Array.from(J), 1)); g.boundingBox = base.boundingBox; g.boundingSphere = base.boundingSphere; p.geo0 = base; p.mesh.geometry = g;
   }
-  setDisease(d) { // compiles stages into flat slots, so that scrubbing allocates nothing
+  setDisease(d, id) { // compiles stages into flat slots, so that scrubbing allocates nothing
     this.disease = d; const S = d ? d.stages : []; this._fine = Math.min(MAXFINE, 7990 - this.organ.tris);
     for (const p of this.parts.values()) {
       const ids = []; const st = [{}].concat(S.map(s => (s.change && (s.change[p.id] || s.change[p.def.of])) || {}));
@@ -284,8 +285,15 @@ export class Engine {
       p.u.uCtr.value.copy(p.anchor);
       for (let i = 0; i < MAXS; i++) { const v = p.u.uSpot.value[i]; if (i < ids.length) v.set(where[i].x, where[i].y, where[i].z, 1); else v.set(0, 0, 0, 0); }
     }
+    this._deadZones(d, id);
     this.flows = S.map(s => ((s.flow && s.flow.routes) || []).map(f => ({ f, pts: this._path(f.route).map(p => f.shift ? p.add(this._tmp.fromArray(f.shift)) : p), at: f.block ? f.block.at : 0 })));
     this._flowStage = -2; this.t = this.tGoal = 0; this._apply(0); this.invalidate();
+  }
+  _deadZones(d, disease) { // per stage: zones of the left ventricle that lost their squeeze
+    this.dead = null; for (const v of this.shared.uDead.value) v.set(0, 0, 0, 0); this.shared.uDeadK.value.fill(0); if (!this.kin || !d) return;
+    const L = d.stages.map(s => ((s.change && s.change.lv && s.change.lv.spots) || []).map(q => ({ id: q.id, r: q.r, k: still(disease, q), at: q.at })).filter(q => q.k)), ids = [...new Set(L.flat().map(q => q.id))]; if (!ids.length) return; if (ids.length > MAXS) throw new Error('too many still zones');
+    const first = id => { for (const s of d.stages) for (const q of (s.change && s.change.lv && s.change.lv.spots) || []) if (q.id === id) return q; };
+    ids.forEach((id, i) => { const c = this.resolve(first(id).at, true); this.shared.uDead.value[i].set(c.x, c.y, c.z, 1); }); this.dead = [[]].concat(L).map(l => ids.map(id => { const q = l.find(x => x.id === id); return { r: q ? q.r : first(id).r, k: q ? q.k : 0 }; }));
   }
   _anchor(p, S) { for (const s of S) { const c = s.change && (s.change[p.id] || s.change[p.def.of]); if (c && c.anchor) return this.resolve(c.anchor, false); } return p.group ? p.group.c : p.c; }
   get stageCount() { return this.disease ? this.disease.stages.length : 0; }
@@ -293,6 +301,7 @@ export class Engine {
   setStage(t, animate = true) { this.tGoal = clamp(t, 0, 100); if (!animate) { this.t = this.tGoal; this._apply(this.t); } this.coast = Math.max(this.coast, 3); this.invalidate(); }
   _apply(t) {
     const n = this.stageCount, f = t / 100 * n, i = Math.min(Math.floor(f), Math.max(0, n - 1)), k0 = n ? f - i : 0, k = this.kin ? ease(k0) : k0, j = Math.min(n, i + 1);
+    if (this.dead) this.dead[i].forEach((a, z) => { const b = this.dead[j][z]; this.shared.uDead.value[z].w = Math.max(.01, lerp(a.r, b.r, k)); this.shared.uDeadK.value[z] = lerp(a.k, b.k, k); });
     for (const p of this.parts.values()) {
       const u = p.u, m = p.mesh.material; let op = p.base.opacity;
       if (p.stages && n) {

@@ -1,7 +1,7 @@
 /* Heart motion for an organ with "kin": illustrative kinematics built from published normal values. Not a physical simulation, not a patient.
    Targets: mitral ring descends 13 mm (normal mean about 12-15), tricuspid side 20 mm, apex almost still, twist 11 degrees (tagged MRI, young adults),
    wall volume kept constant, so the wall thickens inwards. The mesh is taken as end diastole; the source does not state its phase.
-   Known limit: the motion is global. Dead muscle after an infarct still moves with its neighbours. */
+   Dead or stunned muscle does not squeeze or thicken but is still carried along by its neighbours (see still()). Its extent follows the coloured zone of the stage, not a measured scar. */
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], add = (a, b, s = 1) => [a[0] + b[0] * s, a[1] + b[1] * s, a[2] + b[2] * s], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], len = a => Math.hypot(a[0], a[1], a[2]), nrm = a => { const l = len(a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
 const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, ss = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
@@ -21,13 +21,13 @@ export function field(parts, M) {
   const map = (R, h, t) => { const x = hb(h), y = tb(t) - .5 + NT, i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, i1 = Math.min(NH - 1, i + 1), a = j % NT, b = (j + 1) % NT; return mix(mix(R[i * NT + a], R[i * NT + b], v), mix(R[i1 * NT + a], R[i1 * NT + b], v), u); };
   const tq = sub(M.tv, M.mv), tp = add(tq, ax, -dot(tq, ax)), tl = len(tp), lam = 1 - K.mapse / L, rad = Math.PI / 180;
   const iv = byId.get('ivc'), root = [0, -1e9, 0]; if (iv) { let n = 0; for (let i = 1; i < iv.pos.length; i += 3) root[1] = Math.max(root[1], iv.pos[i]); for (let i = 0; i < iv.pos.length; i += 3) if (iv.pos[i + 1] > root[1] - .6) { root[0] += iv.pos[i]; root[2] += iv.pos[i + 2]; n++; } root[0] /= n; root[2] /= n; } // the inferior vena cava is tied to the diaphragm
-  const sysAt = p => {
+  const sysAt = (p, own) => { // own: only the squeeze of the wall itself, without the parts that carry it along
     const c = cyl(p), h = c.h, side = ss(.1, 1, dot(sub(p, M.mv), tp) / tl / tl), D = mix(K.mapse, K.tapse, side);
     const e = sub(p, root), lon = (h <= 0 ? 0 : h < 1 ? h : 1 - ss(1.05, 1.8, h)) * (1 - .65 * Math.exp(-dot(e, e) / 3.6)); let r1 = c.r; const w = (1 - ss(.82, 1.12, h)) * ss(-.15, .12, h);
     if (c.r > 1e-3 && w > 0) { const O = Math.max(.3, map(ro, h, c.th)), I = Math.min(map(ri, h, c.th), O * .92), O1 = O * (1 - K.epi); let I1 = Math.sqrt(Math.max(0, O1 * O1 - (O * O - I * I) / lam)); I1 = Math.max(I1, I * .45); let t;
       if (c.r >= O) t = O1 + (c.r - O) * (1 - K.rv * ss(0, 1.2, c.r - O)); else if (I < .3 * O) t = c.r * O1 / O; else if (c.r <= I) t = c.r * I1 / I; else t = Math.sqrt(I1 * I1 + (c.r * c.r - I * I) * (O1 * O1 - I1 * I1) / (O * O - I * I)); r1 = mix(c.r, t, w); }
     const a = mix(K.twistApex, K.twistBase, clamp(h)) * rad * (1 - ss(1, 1.4, h)) * Math.min(1, 3.4 / Math.max(c.r, .1)), k = c.r > 1e-3 ? r1 / c.r : 1, q = c.q, t = cross(ax, q), C = Math.cos(a), S = Math.sin(a);
-    return [0, 1, 2].map(i => (q[i] * C + t[i] * S) * k - q[i] - ax[i] * D * lon);
+    return own ? [0, 1, 2].map(i => (q[i] * C + t[i] * S) * (k - 1)) : [0, 1, 2].map(i => (q[i] * C + t[i] * S) * k - q[i] - ax[i] * D * lon);
   };
   const out = new Map(), near = []; for (const id of ['pulm_veins', 'svc', 'ivc']) { const p = byId.get(id); if (p) for (let i = 0; i < p.pos.length; i += 9) near.push([p.pos[i], p.pos[i + 1], p.pos[i + 2]]); }
   const each = (p, f) => { const o = new Float32Array(p.pos.length); for (let i = 0; i < o.length; i += 3) o.set(f([p.pos[i], p.pos[i + 1], p.pos[i + 2]]), i); return o; }, cen = P => { const c = [0, 0, 0]; let n = 0; for (const p of P) for (let i = 0; i < p.pos.length; i += 3) { c[0] += p.pos[i]; c[1] += p.pos[i + 1]; c[2] += p.pos[i + 2]; n++; } return c.map(x => x / n); };
@@ -44,9 +44,18 @@ export function field(parts, M) {
       const co = 1 - Math.cos(K.hinge * rad), si = Math.sin(K.hinge * rad); b = each(p, v => { const d = sub(v, o), t = dot(d, n), e = add(d, n, -t), r = len(e), dir = nrm(add([0, 1, 2].map(i => e[i] / Math.max(r, 1e-3) * Math.min(1, r / 1.2)), cd, .9)), a = Math.max(0, R * .94 - Math.max(0, dot(e, dir))), w = 1 - ss(.4, far * .85, t); return [0, 1, 2].map(i => (dir[i] * a * co + n[i] * a * si * .75) * w); });
     } else if (semi.has(g)) { const { c, n, wall } = semi.get(g), m = sub(cen([p]), c), cd = nrm(add(m, n, -dot(m, n))); mask = [0, 0, 1];
       b = each(p, v => { const d = sub(v, c), t = dot(d, n), e = add(d, n, -t), r = len(e), dir = nrm(add([0, 1, 2].map(i => e[i] / Math.max(r, 1e-3) * Math.min(1, r / .6)), cd, .7)), a = Math.max(0, wall(dir) * .84 - Math.max(0, dot(e, dir))); let q = add(e, dir, a); const l = len(q), m2 = Math.max(r, wall(q) * .9); if (l > m2) q = q.map(x => x * m2 / l); return [0, 1, 2].map(i => q[i] - e[i] + n[i] * a * .08); }); }
-    out.set(p.id, { sys, b, mask });
+    out.set(p.id, { sys, b, mask, own: each(p, v => sysAt(v, true)) });
   }
   out.sysAt = sysAt; out.at = (h, th) => ({ ri: map(ri, h, th), ro: map(ro, h, th) }); out.L = L; return out;
+}
+
+/* how much of its own squeeze a marked zone has lost: 0 none, 1 no squeeze, above 1 it is pushed outwards in systole, below 0 it squeezes more.
+   Grades are teaching choices, not measurements. Angina at rest and rhythm marks change nothing. */
+export function still(disease, spot) {
+  const amt = spot.amt === undefined ? 1 : spot.amt; if (!amt) return 0;
+  if (disease === 'takotsubo-cardiomyopathy') return spot.bulge > .1 ? 1 : spot.bulge < 0 ? -.2 : .1;
+  if (/^aneu/.test(spot.id)) return 1.25; if (spot.id === 'scar') return 1; if (!/^infarct/.test(spot.id)) return 0;
+  return spot.color === '#2e1512' ? 1 : .5; // dark = dead through the wall, violet = partly lost
 }
 
 /* one beat, time from the start of ventricular systole. Systole keeps about the same length and diastole takes the rest, so a fast heart loses filling time */
