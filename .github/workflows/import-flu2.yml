@@ -1,0 +1,81 @@
+name: import-flu2
+on:
+  push:
+    paths:
+      - '.github/workflows/import-flu2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify merged fluids section
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/fluids-merged.json https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/fluids-merged.json
+          echo "3ffbdc420e40d0011593249eacfef0591b0bed3cf4097b41936eecb4275afaac  /tmp/fluids-merged.json" | sha256sum -c -
+          python3 - <<'PY'
+          import json
+          d = json.load(open('/tmp/fluids-merged.json', encoding='utf-8'))
+          assert d['section']['id'] == 'fluids'
+          assert d['count'] == 40 and d['complete_count'] == 40
+          assert len(d['diseases']) == 40
+          ids = [x['id'] for x in d['diseases']]
+          assert len(set(ids)) == 40
+          assert all(x.get('complete') for x in d['diseases'])
+          assert all(x.get('section') == 'fluids' for x in d['diseases'])
+          assert all(len(x.get('cases', [])) == 2 and len(x.get('mcq', [])) == 4 for x in d['diseases'])
+          print('fluids-merged.json ok: 40 diseases, 80 cases, 160 mcq')
+          PY
+      - name: Install data/fluids.json, update sections.json and sw.js
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/fluids-merged.json data/fluids.json
+          python3 - <<'PY'
+          import json, re
+          s = json.load(open('data/sections.json', encoding='utf-8'))
+          hit = 0
+          for sec in s['sections']:
+              if sec['id'] == 'fluids':
+                  sec['count'] = 40
+                  sec['complete_count'] = 40
+                  hit += 1
+          assert hit == 1, 'fluids section not found in sections.json'
+          open('data/sections.json', 'w', encoding='utf-8').write(json.dumps(s, ensure_ascii=False, indent=1) + '\n')
+          sw = open('sw.js', encoding='utf-8').read()
+          m = re.search(r"var VER = 'batinah-shell-v([0-9.]+)';", sw)
+          assert m, 'sw VER anchor missing'
+          cur = tuple(int(x) for x in m.group(1).split('.'))
+          if cur < (1, 3, 5):
+              sw = re.sub(r"var VER = 'batinah-shell-v[0-9.]+';", "var VER = 'batinah-shell-v1.3.5';", sw, count=1)
+              open('sw.js', 'w', encoding='utf-8').write(sw)
+              print('sw bumped from', cur, 'to v1.3.5')
+          else:
+              print('sw already at', cur, '- kept')
+          print('installed fluids 40/40')
+          PY
+          git add data/fluids.json data/sections.json sw.js
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git -c user.name="batinah-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "fluids: expansion to 40 topics (EN+AR) + sections fluids 40/40 + sw v1.3.5"
+          if git push origin HEAD:main; then echo pushed; exit 0; fi
+          echo "push failed, retrying"; sleep 8
+          done
+          echo "push retries exhausted"; exit 1
+      - name: Remove this workflow
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+          git fetch origin main
+          git reset --hard origin/main
+          if [ ! -f .github/workflows/import-flu2.yml ]; then echo "workflow already gone"; exit 0; fi
+          git rm -f .github/workflows/import-flu2.yml
+          git -c user.name="batinah-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: remove import-flu2 workflow"
+          if git push origin HEAD:main; then echo removed; exit 0; fi
+          echo "push failed, retrying"; sleep 8
+          done
+          echo "remove retries exhausted"; exit 1
