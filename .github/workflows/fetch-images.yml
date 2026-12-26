@@ -26,8 +26,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Apply disease image gallery UI (idempotent)
-        run: python3 scripts/apply_ui_images.py
+      - name: Apply disease image gallery UI and bump service worker version
+        run: |
+          CUR=$(grep -o "var VER = '[^']*'" sw.js | head -1 | sed "s/var VER = '//;s/'//")
+          echo "current sw: $CUR"
+          python3 scripts/apply_ui_images.py
+          python3 - "$CUR" <<'PY'
+          import re, sys
+          cur = sys.argv[1] if len(sys.argv) > 1 else ""
+          m = re.match(r"batinah-shell-v(\d+)\.(\d+)\.(\d+)$", cur or "")
+          nv = "batinah-shell-v%s.%s.%d" % (m.group(1), m.group(2), int(m.group(3)) + 1) if m else "batinah-shell-v1.3.12"
+          s = open("sw.js", encoding="utf-8").read()
+          s = re.sub(r"var VER = '[^']+';", "var VER = '%s';" % nv, s, count=1)
+          open("sw.js", "w", encoding="utf-8").write(s)
+          print("sw version ->", nv)
+          PY
       - name: Commit gallery UI patch
         run: |
           git config user.name "batinah-bot"
