@@ -26,11 +26,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Apply disease image gallery UI and bump service worker version
+      - name: Ensure disease image gallery UI and bump service worker version
         run: |
           CUR=$(grep -o "var VER = '[^']*'" sw.js | head -1 | sed "s/var VER = '//;s/'//")
           echo "current sw: $CUR"
-          python3 scripts/apply_ui_images.py
+          if ! grep -q "imagesCount" app.js || ! grep -q "img-grid" style.css; then
+            python3 scripts/apply_ui_images.py
+          fi
           python3 - "$CUR" <<'PY'
           import re, sys
           cur = sys.argv[1] if len(sys.argv) > 1 else ""
