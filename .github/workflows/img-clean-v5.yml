@@ -1,0 +1,64 @@
+name: img-clean-v5
+
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prune non-medical images (neuro/rheum)
+        run: |
+          python3 - <<'PY'
+          import json, re, time
+          DROP = {
+            'neuro': r"Nahmad|Butler Gunn|PID-0061293|World Cerebral Palsy Day ceremony|World cerebral palsy day\.jpg|Noun |2683213|2686167|2686185|5288\.svg|Nithinan|Prevalence-of-dementias|Death rate from|world map-Deaths|death rates, RWA|stats\.png|headache diary|Depressed woman relaxing|Middle-aged woman taking medication",
+            'rheum': r"Awareness Ribbon|Hospitalisierungen|Flame Lily|Gloriosa|cyborg|World Psoriasis Day",
+          }
+          for sid, pat in DROP.items():
+              ip = 'data/images/%s.json' % sid
+              sp = 'data/images/%s.stats.json' % sid
+              imgs = json.load(open(ip, encoding='utf-8'))
+              st = json.load(open(sp, encoding='utf-8'))
+              rx = re.compile(pat, re.I)
+              removed = []
+              lic = {}
+              for did, arr in imgs.items():
+                  keep = []
+                  for r in arr:
+                      t = r.get('page', '') + ' ' + r.get('caption', {}).get('en', '')
+                      if rx.search(t):
+                          removed.append((did, r.get('page', '')))
+                      else:
+                          keep.append(r)
+                  imgs[did] = keep
+                  for r in keep:
+                      lic[r['license']] = lic.get(r['license'], 0) + 1
+                  d = st['diseases'].setdefault(did, {})
+                  d['n'] = len(keep)
+                  d['samples'] = [r['caption']['en'][:80] for r in keep[:4]]
+              st['total'] = sum(len(v) for v in imgs.values())
+              st['with_images'] = sum(1 for v in imgs.values() if v)
+              st['zero'] = [k for k, v in imgs.items() if not v]
+              st['licenses'] = lic
+              st['cleaned'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+              json.dump(imgs, open(ip, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+              open(ip, 'a', encoding='utf-8').write('\n')
+              json.dump(st, open(sp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+              open(sp, 'a', encoding='utf-8').write('\n')
+              print(sid, 'removed', len(removed), 'total', st['total'], 'with', st['with_images'])
+              for x in removed:
+                  print('  -', x[0], x[1][:110])
+          PY
+      - name: Commit cleanup and remove this workflow
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/images/neuro.json data/images/neuro.stats.json data/images/rheum.json data/images/rheum.stats.json
+          git rm -f .github/workflows/img-clean-v5.yml
+          git commit -m "images: prune non-medical neuro/rheum entries (delirium junk, ribbon, epi graph, icons)"
+          git pull --rebase origin main || true
+          git push
