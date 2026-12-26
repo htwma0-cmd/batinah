@@ -13,9 +13,9 @@ Standard: each disease should have at least TARGET_DIRECT (10) direct images; th
 (up to MAX_PER_DISEASE = 20) may be related.
 
 For every disease below the target the section is re-searched on Wikimedia Commons with
-direct-focused queries (disease name/synonyms + radiology/CT/MRI/X-ray/ECG/ultrasound/
-histopathology/clinical sign/gross pathology/micrograph/endoscopy/angiography); the
-weakest related images are removed and replaced by direct candidates until the target
+direct-focused queries (disease name/synonyms + CT/MRI/x-ray/ultrasound/ECG/histopathology/
+radiograph/biopsy/clinical sign/gross pathology/micrograph/endoscopy/angiography/radiology);
+the weakest related images are removed and replaced by direct candidates until the target
 is met or the search is exhausted (shortfall is recorded).
 
 Usage (from the repository root):
@@ -43,7 +43,7 @@ import images_quality as Q  # noqa: E402
 TARGET_DIRECT = int(os.environ.get("BATINAH_DIRECT_TARGET", "10"))
 MAX_TOTAL = core.MAX_PER_DISEASE
 AUDIT_ONLY = os.environ.get("BATINAH_DIRECT_MODE", "repair") == "audit"
-DIRECT_QUERIES_MAX = int(os.environ.get("BATINAH_DIRECT_QUERIES", "18"))
+DIRECT_QUERIES_MAX = int(os.environ.get("BATINAH_DIRECT_QUERIES", "12"))
 CAND_CAP = 90
 
 
@@ -187,11 +187,11 @@ def rec_key(rec):
 
 
 DIRECT_MODS = [
-    "radiology", "CT", "MRI", "x-ray", "ECG", "ultrasound", "histopathology",
-    "clinical sign", "gross pathology", "micrograph", "biopsy", "endoscopy",
-    "angiography", "CT scan", "radiograph", "pathology specimen",
+    "CT", "MRI", "x-ray", "ultrasound", "ECG", "histopathology", "radiograph",
+    "biopsy", "clinical sign", "gross pathology", "micrograph", "endoscopy",
+    "angiography", "radiology",
 ]
-SYN_MODS = ["CT", "MRI", "x-ray", "ECG", "histopathology", "radiology", "ultrasound"]
+SYN_MODS = ["CT", "MRI", "x-ray", "ultrasound", "histopathology"]
 
 
 def direct_queries(terms):
@@ -204,20 +204,20 @@ def direct_queries(terms):
         if q and q.lower() not in [x.lower() for x in out]:
             out.append(q)
 
+    add(primary)
     for m in DIRECT_MODS:
         add(primary + " " + m)
     for syn in names[1:3]:
+        add(syn)
         for m in SYN_MODS:
             add(syn + " " + m)
-    for syn in names[1:3]:
-        add(syn)
-    add(primary)
     return out[:DIRECT_QUERIES_MAX]
 
 
-def gather_direct(d, sid, terms_by_id):
+def gather_direct(d, sid, terms_by_id, need=10):
     """Network phase for one disease: category members + direct-focused searches."""
     did = d["id"]
+    stop_at = min(CAND_CAP, max(6, need * 2))
     own_terms = terms_by_id[did]
     neg_re = core.NEG_RULES.get(sid, {}).get(did)
     neg_rx = re.compile(neg_re, re.I) if neg_re else None
@@ -277,8 +277,8 @@ def gather_direct(d, sid, terms_by_id):
                 continue
             consider(p.get("title") or infos[0].get("title") or "", infos[0], p.get("index") or 500)
 
-    for cat in core.category_names(d, sid):
-        if len(cands) >= CAND_CAP:
+    for cat in core.category_names(d, sid)[:1]:
+        if len(cands) >= stop_at:
             break
         res = core.api({
             "action": "query", "generator": "categorymembers", "gcmtitle": cat,
@@ -290,7 +290,7 @@ def gather_direct(d, sid, terms_by_id):
         parse_pages(res)
 
     for q in direct_queries(own_terms):
-        if len(cands) >= CAND_CAP:
+        if len(cands) >= stop_at:
             break
         res = core.api({
             "action": "query", "generator": "search", "gsrsearch": q,
@@ -353,7 +353,7 @@ def repair_section(sid):
     if need and not AUDIT_ONLY:
         def work(d):
             try:
-                return d["id"], gather_direct(d, sid, terms_by_id), None
+                return d["id"], gather_direct(d, sid, terms_by_id, TARGET_DIRECT - per[d["id"]]["direct_before"]), None
             except Exception as e:  # noqa: BLE001
                 sys.stderr.write("disease %s failed: %s: %s\n" % (d.get("id"), type(e).__name__, e))
                 return d["id"], [], "%s: %s" % (type(e).__name__, e)
