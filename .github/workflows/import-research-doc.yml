@@ -11,7 +11,7 @@ jobs:
       - name: Fetch and verify batinah-research.md
         run: |
           set -e
-          curl -fsSL --retry 3 -o /tmp/research.md "[[file-download-link-Y5KG]]"
+          curl -fsSL --retry 3 -o /tmp/research.md "https://github.com/htwma0-cmd/batinah/releases/download/v1.0.0/batinah-research.md"
           echo "165cd3aac211abf19aecffbc75d922a4c724c5ec419e1dc4ce6138dff69f8b02  /tmp/research.md" | sha256sum -c -
           mkdir -p docs
           cp /tmp/research.md docs/batinah-research.md
@@ -33,11 +33,12 @@ jobs:
           else:
               print('README already has docs section')
           PY
-      - name: Commit docs
+      - name: Commit docs and cleanup
         run: |
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/batinah-research.md README.md
+          git rm -r --ignore-unmatch tmp-research
           git commit -m "docs: add batinah-research.md and docs section in README" || echo "nothing to commit"
           git push
       - name: Remove this workflow
