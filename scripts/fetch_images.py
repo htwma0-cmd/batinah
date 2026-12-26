@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Batinah image pipeline v3 — Wikimedia Commons.
+"""Batinah image pipeline v4 — Wikimedia Commons.
 
 Fetches free-licensed medical images for every disease of a section and writes
 data/images/<section>.json as:
@@ -20,6 +20,8 @@ Rules:
   * up to 20 images per disease (BATINAH_IMG_MAX), max 800px thumbnails.
   * v3: no maxlag aborts, global throttle + parallel disease workers
     (BATINAH_IMG_WORKERS, default 5), fewer queries, robust retry on 429/5xx.
+  * v4: medical-context gate (drops aircraft/place-name/photo-of-people junk) and extra
+    non-medical blacklist entries.
 """
 import concurrent.futures as cf
 import html
@@ -34,7 +36,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "BatinahMedicalApp/1.1 (https://github.com/htwma0-cmd/batinah; educational medical app)"
+UA = "BatinahMedicalApp/1.2 (https://github.com/htwma0-cmd/batinah; educational medical app)"
 MAX_PER_DISEASE = int(os.environ.get("BATINAH_IMG_MAX", "20"))
 SEARCH_LIMIT = int(os.environ.get("BATINAH_IMG_SEARCH_LIMIT", "50"))
 WORKERS = max(1, int(os.environ.get("BATINAH_IMG_WORKERS", "5")))
@@ -72,6 +74,25 @@ EXTRA_TERMS = {
         "pulmonary-stenosis": ["pulmonary stenosis", "pulmonic stenosis"],
         "coarctation-of-aorta": ["coarctation of the aorta", "coarctation of aorta"],
     },
+    "chest": {
+        "abpa": ["allergic bronchopulmonary aspergillosis", "aspergillosis"],
+        "ards": ["acute respiratory distress syndrome", "ARDS chest radiograph"],
+        "hap": ["hospital-acquired pneumonia", "healthcare-associated pneumonia", "nosocomial pneumonia"],
+        "tb": ["pulmonary tuberculosis", "tuberculosis chest x-ray"],
+        "silicosis-asbestosis": ["silicosis", "asbestosis"],
+        "obesity-hypoventilation": ["obesity hypoventilation syndrome", "Pickwickian syndrome"],
+        "cor-pulmonale": ["cor pulmonale", "right heart failure pulmonary"],
+        "high-altitude-illness": ["altitude sickness", "high altitude pulmonary edema"],
+        "diving-barotrauma": ["decompression sickness", "barotrauma diving"],
+        "croup-epiglottitis": ["croup", "acute epiglottitis"],
+        "diffuse-alveolar-haemorrhage": ["diffuse alveolar hemorrhage", "pulmonary hemorrhage"],
+        "tropical-pulmonary-eosinophilia": ["pulmonary eosinophilia", "eosinophilic lung"],
+        "bronchopulmonary-sequestration": ["pulmonary sequestration"],
+        "tracheomalacia": ["tracheomalacia"],
+        "vocal-cord-dysfunction": ["vocal cord dysfunction", "vocal cords laryngoscopy"],
+        "chronic-cough": ["chronic cough", "cough"],
+        "drug-induced-lung-disease": ["drug-induced interstitial lung disease", "pneumonitis"],
+    },
 }
 
 STOP = {"of", "the", "in", "and", "with", "for", "to", "a", "an", "disease", "syndrome", "disorder"}
@@ -83,7 +104,33 @@ BAD_TEXT = re.compile(
     r"\bpainting\b|\bfresco\b|\bmosaic\b|stained glass|\blogo\b|\bflag\b|coat of arms|"
     r"\bstamp\b|\bcoin\b|\bbanknote\b|\bcemetery\b|\bgrave\b|\btomb\b|\bstreet\b|"
     r"hospital building|waiting room|\bnurses\b|conference|\bposter\b|book cover|"
-    r"\bcartoon\b|\bmeme\b|\bmascot\b|stethoscope|ambulance)", re.I)
+    r"\bcartoon\b|\bmeme\b|\bmascot\b|stethoscope|ambulance|"
+    r"aircraft|boeing|airbus|airline|airport|flughafen|lufthansa|\belection|constituency|townland|parish|river|mountain|"
+    r"\bstaff sgt\b|mass communication|\bu\.?s\.? (navy|army|air force)\b|senator|senate|air base|\buss \w)", re.I)
+
+# A candidate must read like medicine/anatomy somewhere (English + a few common European terms).
+MED_CONTEXT = re.compile(
+    r"medical|medicine|clinical|patient|disease|diseases|syndrome|disorder|"
+    r"radiograph|radiolog|x-ray|xray|röntgen|roentgen|tomograph|computed tomography|\bct\b|\bctpa\b|"
+    r"\bmri\b|magnetic resonance|\bmrt\b|ultrasound|sonograph|echocardiograph|echocardiogram|\becg\b|\bekg\b|electrocardiogra|"
+    r"histolog|histopatholog|micrograph|microscop|biopsy|biopsie|patholog|"
+    r"anatomy|anatomie|diagram|illustration|schematic|zeichnung|\bschema\b|\bfigure\b|"
+    r"lung|lungs|lunge|pulmonary|pulmonar|bronch|thorax|chest|respiratory|breath|"
+    r"surgery|surgical|chirurg|treatment|therapy|therapie|diagnos|"
+    r"symptom|clinical sign|zeichen|syndrom|krankheit|erkrankung|maladie|enfermedad|"
+    r"infection|infectious|infektion|inflammation|entzündung|pain|schmerz|"
+    r"cancer|carcinoma|sarcoma|lymphoma|leukaemia|leukemia|tumour|tumor|geschwulst|krebs|"
+    r"\bcell\b|\bcells\b|zelle|tissue|gewebe|\borgan\b|"
+    r"medizin|health|gesundheit|klinik|clinic|hospital|doctor|nurse|\barzt\b|"
+    r"virus|bacterial|bakteri|antibiotic|vaccine|impf|"
+    r"fracture|fraktur|bleeding|blutung|haemorrhage|hemorrhage|"
+    r"neuron|nerve|kidney|renal|nephro|heart|cardiac|cardio|kardio|\bherz\b|"
+    r"liver|hepatic|hepato|leber|diabetes|diabetic|thyroid|schilddr|"
+    r"stomach|gastric|intestin|\bdarm\b|colon|bowel|pancrea|"
+    r"blood|blut|anemia|anaemia|platelet|thromb|"
+    r"muscle|joint|gelenk|bone|knochen|skin|\bhaut\b|eye|\bauge\b|brain|gehirn|"
+    r"lesion|hipertrof|hypertroph|zapalen|chorob|nowotw|tętnic|niedokrw|tomograf|"
+    r"untersuchung|darstellung|aufnahme|\bscan\b|imaging| ultrasound|مريض|مرض|تشريح|علاج|صورة", re.I)
 
 ALLOW_LICENSE = re.compile(
     r"^(cc0|cc[ -]?zero|cc[ -]?by([ -]?sa)?([ -]?\d(\.\d)?)?|public domain|pd([ -][a-z0-9. +-]+)?)$", re.I)
@@ -365,6 +412,8 @@ def gather_for_disease(d, sid, terms_by_id):
                 clean(meta(info, "Categories")))
         title_l = re.sub(r"^File:", "", title).replace("_", " ").lower()
         if BAD_TEXT.search(text):
+            return
+        if not MED_CONTEXT.search(text):
             return
         if neg_rx and neg_rx.search(text):
             return
