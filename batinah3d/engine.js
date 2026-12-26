@@ -27,13 +27,13 @@ uniform float uInflate; uniform vec3 uCtr; uniform vec3 uScale; uniform vec4 uBe
 varying vec3 vOP; varying vec3 vWP;`;
 const VERT_NORMAL = `
 for (int i = 0; i < ${MAXS}; i++) { if (uSpot[i].w > 0.0 && uFx[i].x != 0.0) { // tilt the normal with the slope of the bulge
-  vec3 q = position - uSpot[i].xyz; float d = max(length(q), 1e-4), t = clamp(d / uSpot[i].w, 0.0, 1.0); vec3 gr = q / d * (-6.0 * t * (1.0 - t) / uSpot[i].w) * uFx[i].x;
+  vec3 q = position - uSpot[i].xyz; float d = max(length(q), 1e-4), t = clamp(d / uSpot[i].w, 0.0, 1.0); vec3 gr = q / d * (-6.0 * t * (1.0 - t) / uSpot[i].w) * uFx[i].x; if (uFx[i].w > 1.5) gr *= dot(objectNormal, normalize(uSpot[i].xyz - uCtr));
   objectNormal = normalize(objectNormal - (gr - objectNormal * dot(objectNormal, gr))); } }`;
 const VERT_BODY = `
 vOP = position;
 for (int i = 0; i < ${MAXS}; i++) { if (uSpot[i].w > 0.0) {
   float w = 1.0 - smoothstep(0.0, uSpot[i].w, distance(position, uSpot[i].xyz));
-  transformed += normal * (uFx[i].x * w); } }
+  transformed += (uFx[i].w > 1.5 ? normalize(uSpot[i].xyz - uCtr) : normal) * (uFx[i].x * w); } } // out: both faces of a chamber wall move away from its centre
 transformed += normal * uInflate;
 if (uBand.w > 0.0 && position.y > uBand.x && position.y < uBand.y && abs(position.x) < uBand.z) transformed += normal * 0.35;
 transformed = uCtr + (transformed - uCtr) * uScale;
@@ -49,7 +49,7 @@ for (int i = 0; i < ${MAXS}; i++) { if (uSpot[i].w > 0.0) {
   float d = distance(vOP, uSpot[i].xyz) / uSpot[i].w;
   if (d < uFx[i].z && uMode < 0.5) discard;
   float w = (1.0 - smoothstep(0.55, 1.0, d)) * uFx[i].y;
-  if (uFx[i].w > 0.0) w *= mix(1.0, 0.35 + 0.65 * uPulse, uFx[i].w);
+  if (uFx[i].w == 1.0 || uFx[i].w == 3.0) w *= 0.35 + 0.65 * uPulse;
   diffuseColor.rgb = mix(diffuseColor.rgb, uSpotCol[i], w); spotD = max(spotD, w); } }
 if (uBand.w > 0.0 && vOP.y > uBand.x && vOP.y < uBand.y && abs(vOP.x) < uBand.z) diffuseColor.rgb = vec3(0.10, 0.16, 0.20);
 bool capped = false;
@@ -202,7 +202,7 @@ export class Engine {
       p.stages = st.map(c => {
         const sc = c.scale === undefined ? [1, 1, 1] : Array.isArray(c.scale) ? c.scale : [c.scale, c.scale, c.scale];
         return { opacity: c.opacity === undefined ? p.base.opacity : c.opacity, color: c.color ? new THREE.Color(c.color) : p.base.color.clone(), scale: sc, inflate: c.inflate || 0, shift: c.shift || [0, 0, 0], move: c.move === undefined ? 1 : c.move,
-          spots: ids.map(id => { const f = first(id), sp = (c.spots || []).find(x => x.id === id); return { r: (sp || f).r, bulge: sp ? sp.bulge || 0 : 0, amt: sp ? (sp.amt === undefined ? 1 : sp.amt) : 0, hole: sp ? sp.hole || 0 : 0, pulse: (sp || f).pulse ? 1 : 0, color: new THREE.Color((sp || f).color || '#7a1a1a') }; }) };
+          spots: ids.map(id => { const f = first(id), sp = (c.spots || []).find(x => x.id === id); return { r: (sp || f).r, bulge: sp ? sp.bulge || 0 : 0, amt: sp ? (sp.amt === undefined ? 1 : sp.amt) : 0, hole: sp ? sp.hole || 0 : 0, pulse: ((sp || f).pulse ? 1 : 0) + ((sp || f).out ? 2 : 0), color: new THREE.Color((sp || f).color || '#7a1a1a') }; }) };
       });
       p.anchor = this._anchor(p, S);
       p.u.uCtr.value.copy(p.anchor);
@@ -411,7 +411,7 @@ export function drawECG(g, W, H, e) {
     g.strokeStyle = '#1b1b22'; g.lineWidth = 1.6; g.lineJoin = 'round'; g.beginPath();
     for (let x = 0; x <= W; x += 1) {
       const s = x / W * 3; let v = 0; const w = q.qrs / 5.2;
-      if (q.rhythm === 'vf') v = .45 * Math.sin(s * 31) * Math.sin(s * 7.3 + 1) + .3 * Math.sin(s * 43 + 2); else if (q.rhythm === 'vt') v = .9 * Math.sin(s * 2 * Math.PI * q.hr / 60) + .2 * Math.sin(s * 4 * Math.PI * q.hr / 60); else if (q.rhythm === 'asystole') v = .02 * Math.sin(s * 3);
+      if (q.rhythm === 'vf') v = .45 * Math.sin(s * 31) * Math.sin(s * 7.3 + 1) + .3 * Math.sin(s * 43 + 2); else if (q.rhythm === 'tdp') v = 1.1 * Math.sin(s * 2 * Math.PI * q.hr / 60) * Math.sin(s * 2.4 + .5); else if (q.run && s > q.run[0] && s < q.run[1]) v = .9 * Math.sin((s - q.run[0]) * 2 * Math.PI * q.run[2] / 60); else if (q.rhythm === 'vt') v = .9 * Math.sin(s * 2 * Math.PI * q.hr / 60) + .2 * Math.sin(s * 4 * Math.PI * q.hr / 60); else if (q.rhythm === 'asystole') v = .02 * Math.sin(s * 3);
       else {
         if (q.rhythm === 'af') v += .05 * Math.sin(s * 41) + .04 * Math.sin(s * 57 + 1); if (q.rhythm === 'flutter') v += .22 * (1 - 2 * ((s * 5) % 1)); if (q.rhythm === 'chb') { const c = (s + .2) % .75; v += q.p * G(c, .1, .025); }
         for (const [b, r] of beats) { const d = s - b; if (d < -.4 || d > .75) continue; if (!['af', 'flutter', 'chb'].includes(q.rhythm)) { v += q.p * G(d, -q.pr + .02, .024) * r; if (q.prd) v += q.prd * (d > -q.pr + .06 && d < -.03 ? 1 : 0); }
