@@ -157,10 +157,27 @@ nav(env, '#/d/heart/acute-coronary-syndrome/mcq');
 ok(env.appEl.innerHTML.includes('A 62-year-old man'), 'تبويب الامتحان بالإنجليزية');
 const acsMcq = readJson('data/heart.json').diseases.find(d => d.id === 'acute-coronary-syndrome').mcq[0];
 const rightIdx = acsMcq.answer, wrongIdx = (acsMcq.answer + 1) % acsMcq.options.length;
-B.pick('acute-coronary-syndrome', 0, rightIdx);
+B.pick('heart', 'acute-coronary-syndrome', 0, rightIdx);
 ok(env.appEl.innerHTML.includes('Correct answer.'), 'الإجابة الصحيحة تُصحّح بالإنجليزية');
-B.pick('acute-coronary-syndrome', 0, wrongIdx);
+B.pick('heart', 'acute-coronary-syndrome', 0, wrongIdx);
 ok(env.appEl.innerHTML.includes('Correct answer:'), 'الإجابة الخاطئة تعرض الصحيح بالإنجليزية');
+
+// مفتاح الاختيار يحمل القسم: إجابة ACS في القلب لا تنتقل إلى ACS في الطوارئ
+nav(env, '#/d/heart/acute-coronary-syndrome/mcq');
+B.pick('heart', 'acute-coronary-syndrome', 0, rightIdx);
+nav(env, '#/d/emergency/acute-coronary-syndrome/mcq');
+ok(!env.appEl.innerHTML.includes('class="explain"') && !env.appEl.innerHTML.includes('class="opt ok"'), 'إجابة القلب لا تظهر في الطوارئ (مفتاح MCQ يحمل القسم)');
+ok(env.appEl.innerHTML.includes('class="opt"'), 'خيارات الطوارئ تبدأ بلا إجابة');
+const emMcq = readJson('data/emergency.json').diseases.find(d => d.id === 'acute-coronary-syndrome').mcq[0];
+B.pick('emergency', 'acute-coronary-syndrome', 0, (emMcq.answer + 1) % emMcq.options.length);
+nav(env, '#/d/heart/acute-coronary-syndrome/mcq');
+ok(env.appEl.innerHTML.includes('Correct answer.'), 'إجابة القلب تبقى صحيحة بعد إجابةٍ في الطوارئ');
+
+// معرّف مرض غير موجود: شاشة «غير موجود» + زر رجوع، لا تعليق على Loading…
+nav(env, '#/d/heart/no-such-disease-xyz');
+ok(!env.appEl.innerHTML.includes('Loading…') && env.appEl.innerHTML.includes('Disease not found'), 'معرّف غير موجود يعرض شاشة «غير موجود» بدل التحميل');
+ok(env.appEl.innerHTML.includes('#/s/heart') && env.appEl.innerHTML.includes('Back to the section'), 'شاشة «غير موجود» فيها زر رجوع للقسم');
+ok(env.appEl.innerHTML.includes('no-such-disease-xyz'), 'شاشة «غير موجود» تذكر المعرّف المطلوب');
 
 nav(env, '#/search/Killip');
 await flush(); await flush();
@@ -188,6 +205,11 @@ ok(env.appEl.innerHTML.includes('نتيجة'), 'عدّاد نتائج البحث
 ok(env.appEl.innerHTML.includes('التهاب التامور الحاد'), 'البحث العربي يجد التهاب التامور بالعربية');
 B.toggleLang();
 ok(B.getLang() === 'en' && env.cacheStore.get('batinah_lang') === 'en', 'الرجوع للإنجليزية يحفظ en');
+B.toggleLang();
+nav(env, '#/d/heart/no-such-disease-xyz');
+ok(env.appEl.innerHTML.includes('المرض غير موجود') && env.appEl.innerHTML.includes('رجوع للقسم'), 'شاشة «غير موجود» بالعربية');
+B.toggleLang();
+nav(env, '#/search/' + encodeURIComponent('التامور'));
 ok(env.appEl.innerHTML.includes('result') && env.appEl.innerHTML.includes('Acute Pericarditis'), 'نتائج البحث رجعت إنجليزية');
 
 console.log('٥) الاستمرارية بعد إعادة الفتح');
@@ -201,14 +223,17 @@ ok(env2.appEl.innerHTML.includes('القلب') && env2.appEl.innerHTML.includes(
 console.log('٦) صور الأمراض (data/images)');
 ok(read('app.js').includes("id: 'images'") && read('app.js').includes('lightbox'), 'app.js فيه تبويب صور/Images + lightbox');
 ok(read('style.css').includes('.img-grid') && read('style.css').includes('.lb-inner'), 'style.css فيه شبكة الصور والـlightbox');
-const imgPath = path.join(ROOT, 'data/images/heart.json');
-if (fs.existsSync(imgPath)) {
-  const im = readJson('data/images/heart.json');
-  const heart = readJson('data/heart.json').diseases.map(d => d.id);
-  const licOk = /^(CC0|CC BY|CC BY-SA|Public domain|PD)/i;
+const licOk = /^(CC0|CC BY|CC BY-SA|Public domain|PD)/i;
+let imgTotal = 0, imgBad = 0, imgSections = 0, audited = 0;
+for (const sec of sections.sections) {
+  const imPath = path.join(ROOT, 'data/images/' + sec.id + '.json');
+  if (!fs.existsSync(imPath)) { ok(false, 'صور القسم ' + sec.id + ' موجودة'); continue; }
+  imgSections++;
+  const im = readJson('data/images/' + sec.id + '.json');
+  const dids = new Set(readJson('data/' + sec.id + '.json').diseases.map(d => d.id));
   let n = 0, bad = 0;
-  for (const id of heart) {
-    const arr = im[id] || [];
+  for (const [did, arr] of Object.entries(im)) {
+    if (!dids.has(did) || !Array.isArray(arr)) { bad++; continue; }
     if (arr.length > 20) bad++;
     for (const rec of arr) {
       n++;
@@ -216,9 +241,26 @@ if (fs.existsSync(imgPath)) {
       else if (!licOk.test(rec.license) || /NC|ND|fair use/i.test(rec.license)) bad++;
     }
   }
-  ok(n > 0, 'صور القلب موجودة: ' + n + ' صورة');
-  ok(bad === 0, 'كل سجلات الصور مكتملة وبتراخيص حرة');
+  imgTotal += n; imgBad += bad;
+  ok(bad === 0, `صور ${sec.id}: ${n} صورة — كل السجلات مكتملة وبتراخيص حرة و≤20 لكل مرض`);
+  const stPath = path.join(ROOT, 'data/images/' + sec.id + '.stats.json');
+  if (fs.existsSync(stPath)) {
+    const st = readJson('data/images/' + sec.id + '.stats.json');
+    ok(st.section === sec.id && st.total === n, `إحصاء صور ${sec.id} يطابق عدد الصور (${n})`);
+    if (st.audit && typeof st.audit.removed === 'number') audited++;
+  } else ok(false, 'إحصاء صور ' + sec.id + ' موجود');
 }
+ok(imgSections === 13, 'الصور موجودة للأقسام الـ13');
+ok(imgTotal > 0 && imgBad === 0, 'إجمالي الصور سليم: ' + imgTotal + ' صورة');
+ok(audited === 13, `كل الأقسام الـ13 لها تدقيق صور (audit) — ${audited}/13`);
+
+console.log('٧) المجسّم 3D أوفلاين (vendored three.js + SHELL)');
+const eng = read('batinah3d/engine.js');
+ok(!/cdn\.jsdelivr\.net|unpkg\.com|cdnjs\./.test(eng), 'engine.js لا يستورد three.js من أي CDN');
+ok(eng.includes("from './vendor/three.module.min.js'"), 'engine.js يستورد three.js المحلي (./vendor/three.module.min.js)');
+for (const f of ['batinah3d/vendor/three.module.min.js', 'batinah3d/vendor/three.LICENSE.txt', 'batinah3d/viewer.html', 'batinah3d/engine.js', 'batinah3d/assets/manifest.json', 'batinah3d/animations/heart.json', 'batinah3d/animations/chest.json']) ok(fs.existsSync(path.join(ROOT, f)), 'ملف 3D موجود: ' + f);
+ok(fs.statSync(path.join(ROOT, 'batinah3d/vendor/three.module.min.js')).size > 400000, 'three.js المحلي حجمه كامل (>400KB)');
+for (const u of ['./batinah3d/viewer.html', './batinah3d/engine.js', './batinah3d/vendor/three.module.min.js', './batinah3d/assets/manifest.json', './batinah3d/animations/heart.json', './batinah3d/animations/chest.json']) ok(shellList.includes(u), 'sw precache 3D: ' + u);
 
 console.log(`\nالنتيجة: ${pass} ✅ / ${fail} ❌`);
 process.exit(fail ? 1 : 0);

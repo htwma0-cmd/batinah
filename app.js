@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var APP_VER = '1.0.2';
+  var APP_VER = '1.0.3';
   var LANG_KEY = 'batinah_lang';
 
   var TABS = [
@@ -80,6 +80,9 @@
       ddxMissing: 'Differential diagnosis not filled yet.',
       casesMissing: 'Cases not filled yet.',
       mcqMissing: 'Quiz questions not filled yet.',
+      notFoundTitle: 'Disease not found',
+      notFoundBody: 'There is no disease with the id «{id}» in this section. Check the link, or go back to the section list.',
+      backToSection: 'Back to the section',
       story: 'Story: ',
       findings: 'Examination & findings: ',
       dx: 'Diagnosis: ',
@@ -155,6 +158,9 @@
       ddxMissing: 'التشخيص التفريقي لم يُملأ بعد.',
       casesMissing: 'الحالات لم تُملأ بعد.',
       mcqMissing: 'أسئلة الامتحان لم تُملأ بعد.',
+      notFoundTitle: 'المرض غير موجود',
+      notFoundBody: 'لا يوجد مرض بالمعرّف «{id}» في هذا القسم. تأكد من الرابط أو ارجع لقائمة القسم.',
+      backToSection: 'رجوع للقسم',
       story: 'القصة: ',
       findings: 'الفحص والنتائج: ',
       dx: 'التشخيص: ',
@@ -514,7 +520,7 @@
       if (!a5.length) return '<div class="empty">' + esc(t.mcqMissing) + '</div>';
       var h5 = '';
       a5.forEach(function (q, qi) {
-        var key = d.id + ':' + qi;
+        var key = sid + '/' + d.id + ':' + qi;
         var pick = S.picks[key];
         h5 += '<div class="card"><div class="quiz-q">' + num(qi + 1) + '. ' + esc(q.q) + '</div>';
         (q.options || []).forEach(function (o, oi) {
@@ -523,7 +529,7 @@
             if (oi === q.answer) cls += ' ok';
             else if (oi === pick) cls += ' bad';
           }
-          h5 += '<button class="' + cls + '" onclick="Batinah.pick(\'' + esc(d.id) + '\',' + qi + ',' + oi + ')">' + esc(o) + '</button>';
+          h5 += '<button class="' + cls + '" onclick="Batinah.pick(\'' + esc(sid) + '\',\'' + esc(d.id) + '\',' + qi + ',' + oi + ')">' + esc(o) + '</button>';
         });
         if (pick != null) {
           h5 += '<div class="explain">' + (pick === q.answer ? esc(t.correct) : esc(t.wrong) + esc(q.options[q.answer]) + '. ') + esc(q.explain) + '</div>';
@@ -539,7 +545,11 @@
     var t = T();
     var doc = S.sections[sid];
     var d = findDisease(sid, did);
-    if (!doc || !d) return topbar(t.disease, '#/s/' + sid) + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('');
+    if (!doc) return topbar(t.disease, '#/s/' + sid) + '<div class="empty">' + esc(t.loading) + '</div>' + bottomNav('');
+    if (!d) {
+      var nfHash = '#/s/' + encodeURIComponent(sid);
+      return topbar(t.notFoundTitle, nfHash) + '<div class="empty nf"><div class="nf-ic">🔎</div><h3>' + esc(t.notFoundTitle) + '</h3><p>' + esc(t.notFoundBody.replace('{id}', did)) + '</p><button onclick="Batinah.go(\'' + esc(nfHash) + '\')">' + esc(t.backToSection) + '</button></div>' + bottomNav('');
+    }
     if (TABS.map(function (x) { return x.id; }).indexOf(tab) < 0) tab = 'definition';
     var imgs = imagesFor(sid, d.id);
     if (tab === 'images' && S.images[sid] !== undefined && !imgs.length) tab = 'definition';
@@ -724,8 +734,8 @@
       var q = el ? el.value.trim() : '';
       go('#/search/' + encodeURIComponent(q));
     },
-    pick: function (did, qi, oi) {
-      S.picks[did + ':' + qi] = oi;
+    pick: function (sid, did, qi, oi) {
+      S.picks[sid + '/' + did + ':' + qi] = oi;
       render();
     },
     saveNote: function (sid, did, val) {

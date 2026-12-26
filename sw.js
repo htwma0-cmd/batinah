@@ -1,5 +1,6 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.4.18';
+var VER = 'batinah-shell-v1.4.19';
+var IMG_CACHE = 'batinah-img-v1';
 var SHELL = [
   './',
   './index.html',
@@ -24,7 +25,13 @@ var SHELL = [
   './data/fluids.json',
   './data/emergency.json',
   './data/cases.json',
-  './data/_template.json'
+  './data/_template.json',
+  './batinah3d/viewer.html',
+  './batinah3d/engine.js',
+  './batinah3d/vendor/three.module.min.js',
+  './batinah3d/assets/manifest.json',
+  './batinah3d/animations/heart.json',
+  './batinah3d/animations/chest.json'
 ];
 
 self.addEventListener('install', function (e) {
@@ -49,6 +56,21 @@ self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
+  // صور ويكيميديا: كاش-أولاً حتى يبقى معرض الصور شغّالاً أوفلاين بعد أول فتح
+  if (url.hostname === 'upload.wikimedia.org' || url.hostname === 'thumb.wikimedia.org') {
+    e.respondWith(
+      caches.open(IMG_CACHE).then(function (c) {
+        return c.match(req).then(function (hit) {
+          if (hit) return hit;
+          return fetch(req).then(function (res) {
+            if (res && (res.status === 200 || res.type === 'opaque')) { var ic = res.clone(); c.put(req, ic); }
+            return res;
+          });
+        });
+      }).catch(function () { return fetch(req); })
+    );
+    return;
+  }
   if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
