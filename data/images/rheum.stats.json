@@ -5,10 +5,10 @@
  "diseases": {
   "rheumatoid-arthritis": {
    "n": 20,
-   "candidates": 56,
+   "candidates": 54,
    "samples": [
     "X-ray of rheumatoid arthritis of the shoulder of a 28 year old woman. There are ",
-    "Signs of destruction and inflammation on ultrasonography and MRI in second metac",
+    "X-ray of right fourth proximal interphalangeal (PIP) joint with bone erosions by",
     "X-ray of right fourth proximal interphalangeal (PIP) joint with bone erosions by",
     "X-ray of the wrist of a then 58 year old woman with rheumatoid arthritis , showi"
    ]
@@ -35,12 +35,12 @@
   },
   "sjogren-syndrome": {
    "n": 20,
-   "candidates": 28,
+   "candidates": 24,
    "samples": [
     "Figure 1. Schematic representation of the pathogenetic mechanisms at the basis o",
-    "Marinesco-Sjogren Syndrome",
-    "Marinesco-Sjogren Syndrome",
-    "Marinesco-Sjogren Syndrome"
+    "Histopathologic image of focal lymphoid infiltration in the minor salivary gland",
+    "Histopathologic image of focal lymphoplasmacytic infiltration in the minor saliv",
+    "Signs and symptoms of Sjögren syndrome or \"dryness\""
    ]
   },
   "mctd": {
@@ -49,13 +49,13 @@
    "samples": []
   },
   "ankylosing-spondylitis": {
-   "n": 12,
-   "candidates": 12,
+   "n": 20,
+   "candidates": 43,
    "samples": [
-    "The blue circles indicate where ankylosing spondylitis primarily affects the spi",
-    "Cover of Leonard Trask - The wonderful invalid",
-    "The ankylosis, made by Senseiwa, with an image of the spine from Gray's Anatomy.",
-    "Le processus d'ankylose, fait par Senseiwa à partir d'une image tirée du Gray's "
+    "Lateral Lumbar Spine X-Ray demonstrating Ankylosing spondylitis",
+    "[1] This patient with well known ankylosing spondylitis had a fall. CT at the ti",
+    "Ankylosing spondylitis of lumbosacral spine of a 52 year old lady. There is bila",
+    "Bamboo spine in a patient with ankylosing spondylitis."
    ]
   },
   "psoriatic-arthritis": {
@@ -79,12 +79,9 @@
    ]
   },
   "enteropathic-arthritis": {
-   "n": 2,
-   "candidates": 2,
-   "samples": [
-    "Crusts around the ankles and feet in a patient with Crohn's disease and bowel-as",
-    "Pustules and crusts around the elbows in a patient with Crohn's disease and bowe"
-   ]
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "gout": {
    "n": 20,
@@ -145,8 +142,8 @@
    ]
   },
   "giant-cell-arteritis": {
-   "n": 8,
-   "candidates": 8,
+   "n": 20,
+   "candidates": 35,
    "samples": [
     "Histopathology of giant cell arteritis",
     "Micrograph of giant cell arteritis (also temporal arteritis ). H&E stain . See a",
@@ -232,13 +229,13 @@
    ]
   },
   "takayasu-arteritis": {
-   "n": 11,
-   "candidates": 11,
+   "n": 4,
+   "candidates": 4,
    "samples": [
     "\"15 year-old female patient with known Takayasu arteritis presented for MRI to i",
     "Blood flow pulse wave in the central retinal artery (red) and vein (blue), measu",
     "DSA (AP/oblique) from right ICA injections confirms aneurysm of the distal A1 AC",
-    "A case of vasculitis on legs"
+    "Angiogram of aortic arch. Left Image: Plaque of left subclavian artery (red circ"
    ]
   },
   "polyarteritis-nodosa": {
@@ -259,10 +256,11 @@
    ]
   },
   "iga-vasculitis": {
-   "n": 1,
-   "candidates": 1,
+   "n": 2,
+   "candidates": 2,
    "samples": [
-    "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis"
+    "This is an image of Henoch-Schönlein Purpura also commonly called IgA vasculitis",
+    "en:Henoch–Schönlein purpura"
    ]
   },
   "familial-mediterranean-fever": {
@@ -330,13 +328,13 @@
    "samples": []
   },
   "hypermobility-spectrum-disorder": {
-   "n": 20,
-   "candidates": 39,
+   "n": 12,
+   "candidates": 12,
    "samples": [
     "Hypermobility Spectrum Disorder symptom and comorbidity by body system",
     "Beighton Score - thumb reaches forearm",
-    "A: Hyperelastic skin in a case of Ehlers-Danlos syndrome. B: Hypermobile finger ",
-    "These 3 pictures depict 4 hyper-mobility traits: the ability to put hands in the"
+    "Double Jointed Finger",
+    "Double jointed thumb, sometimes it pops up like that when im holding something"
    ]
   },
   "haemochromatosis-arthropathy": {
@@ -352,10 +350,11 @@
    ]
   }
  },
- "total": 394,
- "with_images": 33,
+ "total": 398,
+ "with_images": 32,
  "zero": [
   "mctd",
+  "enteropathic-arthritis",
   "antisynthetase-syndrome",
   "adult-still-disease",
   "sapho-syndrome",
@@ -365,16 +364,16 @@
  ],
  "licenses": {
   "CC BY 3.0": 14,
-  "CC BY 2.0": 23,
-  "CC0": 36,
-  "CC BY-SA 4.0": 75,
-  "Public domain": 28,
-  "CC BY-SA 3.0": 170,
-  "CC BY 4.0": 38,
+  "CC BY 2.0": 24,
+  "CC0": 28,
+  "Public domain": 27,
+  "CC BY-SA 4.0": 86,
+  "CC BY 4.0": 40,
+  "CC BY-SA 3.0": 169,
   "CC BY-SA 2.0": 3,
   "CC BY 2.5": 5,
   "CC BY 1.0": 2
  },
- "elapsed_s": 320.0,
- "generated": "2026-12-26T07:47:02Z"
+ "elapsed_s": 343.8,
+ "generated": "2026-12-26T08:09:56Z"
 }
