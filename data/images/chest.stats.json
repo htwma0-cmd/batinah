@@ -34,13 +34,15 @@
    ]
   },
   "hap": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 1,
+   "candidates": 3,
+   "samples": [
+    "Produced by the National Institute of Allergy and Infectious Diseases (NIAID), t"
+   ]
   },
   "tb": {
    "n": 20,
-   "candidates": 43,
+   "candidates": 57,
    "samples": [
     "Chest x-ray showing patchy opacification on the upper right and mid-zone lung wi",
     "Chest x-ray showing course bronchiectasis of the lungs post-primary pulmonary tu",
@@ -50,7 +52,7 @@
   },
   "pleural-effusion": {
    "n": 20,
-   "candidates": 41,
+   "candidates": 40,
    "samples": [
     "Pleuraerguss in der Computertomographie axial Weichteilfenster rechte Pleurahöhl",
     "CT scan of upper thorax showing right apical pleural effusion, bilateral thyroid",
@@ -60,7 +62,7 @@
   },
   "pneumothorax": {
    "n": 20,
-   "candidates": 54,
+   "candidates": 50,
    "samples": [
     "Left-sided pneumothorax (right side of image) on CT scan of the chest with chest",
     "edit Anteroposterior, inspired. Original image . Lateral, inspired. Original ima",
@@ -70,27 +72,27 @@
   },
   "bronchiectasis": {
    "n": 20,
-   "candidates": 37,
+   "candidates": 28,
    "samples": [
     "Chest X-ray of hyperinflated lung (9th anterior rib intersecting with the diaphr",
-    "Marked cylindirical dilatation of bronchi extendng from the hilar region to the ",
-    "This ectatic bronchus is filled with a colony of Aspergillus. The organisms are ",
-    "Bronşektazi görünümü."
+    "Bronşektazi görünümü.",
+    "Histologic sections of the lung parenchyma show intense acute and chronic inflam",
+    "Marked cylindirical dilatation of bronchi extendng from the hilar region to the "
    ]
   },
   "pe": {
    "n": 20,
-   "candidates": 48,
+   "candidates": 38,
    "samples": [
-    "Electrocardiogram of a patient with pulmonary embolism showing sinus tachycardia",
-    "QR pattern in V1 (Kucher sing) in pulmonary embolism (after Nils Kucher, Nazan W",
-    "CT pulmonary angiography images confirming the presence of a saddle embolus and ",
-    "CT Pulmonary Angiography scan revealing a saddle embolus with complete occlusion"
+    "Chest Spiral CT (with and without contrast agent) showing multiples filling defe",
+    "Ventilation-perfusion scintigraphy in a woman taking oral contraceptives and val",
+    "Pulmonary embolism",
+    "Selective pulmonary angiogram revealing significant thrombus (labelled A) causin"
    ]
   },
   "pulmonary-htn": {
-   "n": 12,
-   "candidates": 12,
+   "n": 20,
+   "candidates": 22,
    "samples": [
     "An illustration depicting pulmonary hypertension.",
     "Widoczne są m.in. ang. angiomatoid lesion (środkowy-dół) i koncentryczna hipertr",
@@ -109,10 +111,13 @@
    ]
   },
   "osa": {
-   "n": 1,
-   "candidates": 1,
+   "n": 6,
+   "candidates": 6,
    "samples": [
-    "The Cycle of Obstructive Sleep Apnea - OSA"
+    "Undiagnosed and untreated obstructed sleep apnea continues to be deadly on our r",
+    "CLM Sleep diagnoses and treatment Obstructive Sleep Apnea · Sleep Study Australi",
+    "Tongue Retaining Device for Obstructive Sleep Apnea.",
+    "Polysomnography in a patient with obstructive sleep apnea"
    ]
   },
   "acute-bronchitis": {
@@ -146,28 +151,28 @@
    "samples": []
   },
   "respiratory-failure": {
-   "n": 20,
-   "candidates": 29,
+   "n": 10,
+   "candidates": 10,
    "samples": [
     "Figure A shows the location of the lungs, airways, diaphragm, rib cage, pulmonar",
-    "Staff Sgt. Alicia Clark and Tech. Sgt. Robert McNeal secure an electrical system",
-    "Staff Sgt. Alicia Clark readies medical equipment before an aeromedical evacuati",
-    "Capt. David Bergeron carries a litter full of medical supplies before an aeromed"
+    "Right common femoral vein drainage and right internal jugular vein infusion.",
+    "Right internal jugular vein drainage and right carotid artery infusion.",
+    "BLUE Protocol. Adapted from Lichtenstein DA, Mezière GA. Relevance of lung ultra"
    ]
   },
   "ards": {
    "n": 20,
-   "candidates": 64,
+   "candidates": 22,
    "samples": [
     "Chest X-ray of a patient with ARDS .",
     "Chest X-ray of a patient with ARDS . Signed release into public domain, and lice",
-    "Results of the 2001 Northern Ireland local elections in Ards",
-    "Micrograph of diffuse alveolar damage , the histologic finding of acute respirat"
+    "Micrograph of diffuse alveolar damage , the histologic finding of acute respirat",
+    "Severe ARDS. Person is intubated with an OG in place."
    ]
   },
   "lung-cancer": {
    "n": 20,
-   "candidates": 59,
+   "candidates": 60,
    "samples": [
     "Cavitation of a lung squamous carcinoma, infrahilar, affecting the left lower lo",
     "Lung cancer seen on chest x-ray. This is an edited version of the source image m",
@@ -177,37 +182,37 @@
   },
   "sarcoidosis": {
    "n": 20,
-   "candidates": 53,
+   "candidates": 54,
    "samples": [
     "An AP chest X-ray of a 45 year old man with verified sarcoidosis , showing the t",
-    "Pulmonary sarcoidosis in a 50 year old male patient, X-ray image, 2006",
-    "Pulmonary sarcoidosis in a 50 year old male patient, X-ray image. Processed imag",
-    "An AP chest xray showing the typical nodularity of sarcoidosis in a person with "
+    "Nodular lung lesions are reported in up to 4% of cases of sarcoidosis. The main ",
+    "Chest CT scan shows extensive mediastinal and bilateral hilar lypmhadenopathy. M",
+    "Patient with a history of pulmonary sarcoidosis developed symptoms attributable "
    ]
   },
   "abpa": {
    "n": 20,
-   "candidates": 32,
+   "candidates": 42,
    "samples": [
-    "D-ABPA AIRCRAFT Boeing 787-9 Dreamliner AIRLINE Lufthansa OPERATOR Lufthansa TYP",
-    "Frankfurt Flughafen Zeppelinheim D-ABPA AIRCRAFT Boeing 787-9 Dreamliner AIRLINE",
-    "Frankfurt Flughafen Zeppelinheim D-ABPA AIRCRAFT Boeing 787-9 Dreamliner AIRLINE",
-    "Boeing 787-9 (D-ABPA) of Lufthansa taking off at Montreal Trudeau International "
+    "Histopathologic image of pulmonary invasive aspergillosis in a patient with inte",
+    "There is patchy consolidation of the upper lobe (bronchopneumonia pattern) and d",
+    "In angioinvasive aspergillosis blood vessel invasion leads to vascular occlusion",
+    "Angioinvasive apergillosis with hemorrhagic infarction. The hemorrhagic cyst is "
    ]
   },
   "cystic-fibrosis": {
    "n": 20,
-   "candidates": 39,
+   "candidates": 22,
    "samples": [
     "Figure depicting normal airway surface layer vs cf volume depleted asl drawn aft",
     "Development of Age statistics in US CF registry 1985-1999 Data taken from IMPROV",
     "Prevalence of selected respiratory microorganisms by age cohort among people wit",
-    "Survival progress in cystic fibrosis"
+    "A graph which depicts the most common bacteria found in the respiratory tracts o"
    ]
   },
   "hypersensitivity-pneumonitis": {
    "n": 20,
-   "candidates": 22,
+   "candidates": 21,
    "samples": [
     "Low magnification view of the histology of chronic hypersensitivity pneumonitis.",
     "This is a high magnification photomicrograph from a lung biopsy taken from a pat",
@@ -216,9 +221,14 @@
    ]
   },
   "silicosis-asbestosis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 20,
+   "candidates": 39,
+   "samples": [
+    "There are multiple calcified pleural plaques (See Notes). Needle core biopsy of ",
+    "There is a calcified pleural plaque on the lateral surface of the right hemodiap",
+    "Chest X-ray in asbestosis shows plaques above diaphragm Source: Early Asbestosis",
+    "Chest X-ray/ILO Classification 2-2 S-S/close-up"
+   ]
   },
   "obesity-hypoventilation": {
    "n": 0,
@@ -226,9 +236,13 @@
    "samples": []
   },
   "cor-pulmonale": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 3,
+   "candidates": 3,
+   "samples": [
+    "Heart - cor pulmonale- right ventricular hypertrophy",
+    "We can see an echocardiogram representing enlarged RV. We can also see RV hypert",
+    "Depicta sunt valvae cordis, atria et ventriculi, velut arteriae venaeque pulmona"
+   ]
   },
   "solitary-pulmonary-nodule": {
    "n": 4,
@@ -241,33 +255,33 @@
    ]
   },
   "sclc": {
-   "n": 20,
-   "candidates": 26,
+   "n": 16,
+   "candidates": 19,
    "samples": [
     "Micrograph of small cell carinoma of the lung , also small cell lung cancer . FN",
     "This is an autopsy case of small cell lung carcinoma (SCLC) with extensive tumor",
     "EGFR-dependent and independent resistance mechanisms in EGFR-mutated non-small c",
-    "Combined Small Cell Lung Carcinoma (with Squamous Cell Carcinoma)"
+    "This is a surgical lobectomy specimen of small cell lung carcinoma (SCLC) combin"
    ]
   },
   "mesothelioma": {
-   "n": 7,
-   "candidates": 7,
+   "n": 6,
+   "candidates": 6,
    "samples": [
-    "Malignant pleural mesothelioma. Video assisted thoracoscopic view.",
     "Figure 3. Roles of microRNAs on immune checkpoints. AML = acute myeloid leukemia",
     "Malignant Mesothelioma, CT scan coronal",
-    "Malignant Mesothelioma, CT axial"
+    "Malignant Mesothelioma, CT axial",
+    "Micrograph of malignant mesothelioma , also mesothelioma . Cytopathology specime"
    ]
   },
   "flail-chest": {
-   "n": 12,
-   "candidates": 12,
+   "n": 10,
+   "candidates": 10,
    "samples": [
-    "flail chest mechanics. Caption reads: \"FIGURE 3.—Schematic showing of pathologic",
     "This picture demonstrates the placement of fractures in a chest that would be co",
     "illustration of unstable chest wall (flail chest)",
-    "illustration of paradoxical breathing caused by an unstable chest wall (flail ch"
+    "illustration of paradoxical breathing caused by an unstable chest wall (flail ch",
+    "A 3D reconstruction from a CT scan showing a flail chest. Arrows mark the rib fr"
    ]
   },
   "foreign-body-aspiration": {
@@ -281,24 +295,26 @@
    ]
   },
   "smoke-inhalation": {
-   "n": 4,
-   "candidates": 4,
-   "samples": [
-    "The original finding aid described this photograph as: Base: Osan Air Base Count",
-    "People trapped in London underground. This image taken by Adam Stacey. He was on",
-    "Elide Fire Ball. The U.S. Consumer Product Safety Commission (CPSC) is warning c",
-    "171126-N-QR145-024 MEDITERRANEAN SEA (Nov. 26, 2017) Machinist's Mate 2nd Class "
-   ]
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "high-altitude-illness": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 1,
+   "candidates": 1,
+   "samples": [
+    "This is now the tiniest planetary nebula I've found in the archive, being about "
+   ]
   },
   "diving-barotrauma": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 12,
+   "candidates": 12,
+   "samples": [
+    "ùedillar CT-scan of medullar injury after decompression sickness",
+    "medullar CT scan after decompression sickness",
+    "Schwimmbad-Black-Out beim Apnoe-Tieftauchen",
+    "Scientists study penguin's physiology to learn how they can dive to depths of 30"
+   ]
   },
   "bronchiolitis": {
    "n": 0,
@@ -306,13 +322,18 @@
    "samples": []
   },
   "croup-epiglottitis": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "AP x-ray of the neck in a child with croup demonstrating the steeple sign ; narr",
+    "An injection against croup at the Hôpital Trousseau, Paris. Lithograph by E. Buv",
+    "Les croupes ou Vingt-quatre croupes et un poitrail, tableau de Théodore Géricaul",
+    "Etude de Vingt-et-une croupes de chevaux par Théodore Géricault"
+   ]
   },
   "influenza": {
    "n": 20,
-   "candidates": 75,
+   "candidates": 64,
    "samples": [
     "Illustration of influenza virus nomenclature system.",
     "Diagram of influenza nomenclature",
@@ -321,8 +342,8 @@
    ]
   },
   "pneumomediastinum": {
-   "n": 18,
-   "candidates": 20,
+   "n": 17,
+   "candidates": 19,
    "samples": [
     "Air in the mediastinum among other places place trauma as seen on CT",
     "Upright chest radiograph showing pneumomediastinum adjacent to the thoracic aort",
@@ -331,13 +352,13 @@
    ]
   },
   "pleurisy": {
-   "n": 18,
-   "candidates": 18,
+   "n": 12,
+   "candidates": 12,
    "samples": [
-    "Title from item.; Edwin Hale Lincoln; Published in: Lincoln, Edwin Hale. \"Wild f",
-    "The English word “pleurisy” written in Gregg shorthand, Anniversary Edition.",
-    "Orange in Saturation. No need for Photoshop filters here. This is the orange ora",
-    "Orange in Saturation. No need for Photoshop filters here. This is the orange ora"
+    "Butterfly Weed. The orange trickster. Providing nectar, but instead of edible po",
+    "Figure A shows the location of the lungs, airways, pleura, and diaphragm (a musc",
+    "Pleurisy. See a full animation of this medical topic.",
+    "The illustration shows a person having thoracentesis. The person sits upright an"
    ]
   },
   "pulmonary-alveolar-proteinosis": {
@@ -359,11 +380,9 @@
    ]
   },
   "aspiration-pneumonia": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "Intraalveolar kayexalate crystal; acute pneumonitis."
-   ]
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "cteph": {
    "n": 4,
@@ -376,33 +395,43 @@
    ]
   },
   "diffuse-alveolar-haemorrhage": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
-  },
-  "eosinophilic-pneumonia": {
-   "n": 6,
-   "candidates": 6,
+   "n": 14,
+   "candidates": 14,
    "samples": [
-    "Chest radiograph on admission.",
-    "Charcot–Leyden crystals are composed of an eosinophil-derived lysophospholipase ",
-    "Charcot–Leyden crystals are composed of an eosinophil-derived lysophospholipase ",
-    "Charcot-Leyden crystals in a cell block prepared from a BAL specimen. H&E. Note "
+    "Erythrocytes free-floating in air spaces with hemosiderin formation in macrophag",
+    "Histopathology of pulmonary hemorrhage in autopsy, with red blood cells filling ",
+    "Histopathology of pulmonary hemorrhage in autopsy, with red blood cells filling ",
+    "Pulmonary hemorrhage, multifocal"
    ]
   },
-  "tropical-pulmonary-eosinophilia": {
+  "eosinophilic-pneumonia": {
    "n": 0,
    "candidates": 0,
    "samples": []
+  },
+  "tropical-pulmonary-eosinophilia": {
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "LOWER RESPIRATORY TRACT: LARGE CELL CARCINOMA The corresponding surgical resecti",
+    "Micrograph of squamous Cell Carcinoma Lung. A lobule of polygonal squamous cells",
+    "Micrograph of squamous Cell Carcinoma Lung. A lobule of polygonal squamous cells",
+    "Micrograph of squamous Cell Carcinoma Lung. A lobule of polygonal squamous cells"
+   ]
   },
   "bronchopulmonary-sequestration": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 7,
+   "candidates": 7,
+   "samples": [
+    "Lesions of this type do not communicate with the tracheobronchial tree and recei",
+    "chest CT: diagnosis is pulmonary sequestration",
+    "Lungensequester rechts im posterobasalen Unterlappen mit systemarteriellen Zustr",
+    "Lungensequester rechts im posterobasalen Unterlappen mit systemarteriellen Zustr"
+   ]
   },
   "cpam": {
-   "n": 20,
-   "candidates": 31,
+   "n": 18,
+   "candidates": 18,
    "samples": [
     "Congenital pulmonary airway malformation (CPAM) der gesamten linken Lunge ohne B",
     "Congenital pulmonary airway malformation (CPAM) der gesamten linken Lunge ohne B",
@@ -411,9 +440,12 @@
    ]
   },
   "tracheomalacia": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 2,
+   "candidates": 2,
+   "samples": [
+    "Bronchoscopy Images of Tracheomalacia",
+    "Fractured tracheal ring prolapsing into tracheal lumen above tracheostomy tube."
+   ]
   },
   "vocal-cord-dysfunction": {
    "n": 0,
@@ -421,42 +453,47 @@
    "samples": []
   },
   "chronic-cough": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
+   "n": 9,
+   "candidates": 9,
+   "samples": [
+    "This 2016 illustration provided by the Centers for Disease Control and Preventio",
+    "Иконка кашляния",
+    "File name: 10_03_001303b Binder label: Medical Title: Red Star Cough Cure (back)",
+    "Advertisement for Smith Brother Cough Drops featured in The Red Book Magazine in"
+   ]
   },
   "pulmonary-rehabilitation": {
-   "n": 7,
-   "candidates": 7,
+   "n": 5,
+   "candidates": 5,
    "samples": [
     "​汐止國泰綜合醫院一樓肺部復原室。",
     "​汐止國泰綜合醫院一樓肺部復原室。",
-    "Photo provided by the office of U.S. Senator Debbie Stabenow.",
-    "Photo Provided by the office of U.S. Senator Debbie Stabenow."
+    "Children, some with their arms in braces, on the beach as part of their sun ther",
+    "Child patients lying outside in beds on a terrace outside the Hospital of Alton,"
    ]
   },
   "long-covid": {
-   "n": 4,
-   "candidates": 4,
-   "samples": [
-    "A sticker in Lower East Side, New York City reading \"sometimes, long covid is fo",
-    "Effetti a lungo termine della malattia da coronavirus 2019 (COVID-19). La meta-a",
-    "Potential \"multiple hits\" effect of CSE and COVID-19 on developing lungs affecte",
-    "Providers and Medics from the Acute Respiratory Clinic at Hohenfels Training Are"
-   ]
-  },
-  "drug-induced-lung-disease": {
-   "n": 0,
-   "candidates": 0,
-   "samples": []
-  },
-  "radiation-pneumonitis": {
    "n": 2,
    "candidates": 2,
    "samples": [
-    "Post-radiation fibrosis; bilateral involvement.",
-    "Interstitial fibrosis, vascular sclerosis, and intraalveolar hemosiderin,"
+    "Effetti a lungo termine della malattia da coronavirus 2019 (COVID-19). La meta-a",
+    "Potential \"multiple hits\" effect of CSE and COVID-19 on developing lungs affecte"
    ]
+  },
+  "drug-induced-lung-disease": {
+   "n": 11,
+   "candidates": 26,
+   "samples": [
+    "Schwere Pneumonitis nach Everolimus-Therapie. Computertomographie axial und coro",
+    "(A) a) Computed tomography (CT) images before stereotactic body radiation therap",
+    "Pneumonitis. See a full animation of this medical topic.",
+    "Low lung volume with bi-basilar dependent atelectasis/consolidation."
+   ]
+  },
+  "radiation-pneumonitis": {
+   "n": 0,
+   "candidates": 0,
+   "samples": []
   },
   "pulmonary-vasculitis": {
    "n": 1,
@@ -466,11 +503,11 @@
    ]
   },
   "plch": {
-   "n": 20,
-   "candidates": 27,
+   "n": 9,
+   "candidates": 9,
    "samples": [
     "Micrograph showing pulmonary Langerhans cell histiocytosis . H&E stain . It is a",
-    "Foto obce Plch",
+    "Micrograph showing pulmonary Langerhans cell histiocytosis . H&E stain . It is a",
     "Micrograph showing pulmonary Langerhans cell histiocytosis . H&E stain . It is a",
     "Micrograph showing pulmonary Langerhans cell histiocytosis . H&E stain . It is a"
    ]
@@ -479,10 +516,10 @@
    "n": 20,
    "candidates": 21,
    "samples": [
-    "Nodular aggregates of LAM cells",
-    "Intraalveolar hemosiderin deposition is commonly seen in LAM. Compression of sma",
-    "Lymphangioleiolyomatyosis is characterized by a proliferation of smooth muscle-l",
-    "Lymphangioleiomyomatosis (LAM) - HMB45 immunostain - Case 261"
+    "Very high magnification micrograph of lymphangioleiomyomatosis (LAM), also lymph",
+    "Low magnification micrograph of lymphangioleiomyomatosis (LAM), also lymphangiom",
+    "High magnification micrograph of lymphangioleiomyomatosis (LAM), also lymphangio",
+    "Very low magnification micrograph of lymphangioleiomyomatosis (LAM), also lympha"
    ]
   },
   "pulmonary-avm": {
@@ -503,39 +540,31 @@
    ]
   }
  },
- "total": 564,
- "with_images": 43,
+ "total": 619,
+ "with_images": 51,
  "zero": [
-  "hap",
   "empyema",
   "hemoptysis",
-  "silicosis-asbestosis",
   "obesity-hypoventilation",
-  "cor-pulmonale",
-  "high-altitude-illness",
-  "diving-barotrauma",
+  "smoke-inhalation",
   "bronchiolitis",
-  "croup-epiglottitis",
-  "diffuse-alveolar-haemorrhage",
-  "tropical-pulmonary-eosinophilia",
-  "bronchopulmonary-sequestration",
-  "tracheomalacia",
+  "aspiration-pneumonia",
+  "eosinophilic-pneumonia",
   "vocal-cord-dysfunction",
-  "chronic-cough",
-  "drug-induced-lung-disease"
+  "radiation-pneumonitis"
  ],
  "licenses": {
-  "CC0": 36,
-  "Public domain": 74,
-  "CC BY-SA 2.5": 6,
+  "CC0": 30,
+  "Public domain": 67,
+  "CC BY-SA 2.5": 7,
   "CC BY 4.0": 41,
-  "CC BY-SA 4.0": 151,
-  "CC BY 2.0": 31,
-  "CC BY-SA 2.0": 105,
-  "CC BY-SA 3.0": 103,
-  "CC BY 3.0": 8,
-  "CC BY 2.5": 9
+  "CC BY-SA 4.0": 156,
+  "CC BY 2.0": 21,
+  "CC BY-SA 2.0": 133,
+  "CC BY-SA 3.0": 148,
+  "CC BY 3.0": 9,
+  "CC BY 2.5": 7
  },
- "elapsed_s": 490.1,
- "generated": "2026-12-26T04:46:53Z"
+ "elapsed_s": 557.2,
+ "generated": "2026-12-26T05:03:11Z"
 }
