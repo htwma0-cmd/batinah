@@ -5,362 +5,432 @@
  "diseases": {
   "cap": {
    "n": 4,
-   "candidates": 4,
    "samples": [
     "Lungs post treatment for Community-acquired Pneumonia",
     "Lungs with Community-acquired Pneumonia pretreatment",
     "This 2005 colorized scanning electron micrograph (SEM) depicted numerous clumps ",
     "ID#: 7821 Description: This 2005 scanning electron micrograph (SEM) depicted num"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 4
   },
   "sepsis": {
-   "n": 3,
-   "candidates": 3,
+   "n": 1,
    "samples": [
-    "Historical SIRS-based classification of sepsis, severe sepsis and septic shock, ",
-    "Patient with severe septic shock & ischemia zones on the skin in microthrombs.",
-    "This image is excerpted from a U.S. GAO report: www.gao.gov/products/GAO-25-1073"
-   ]
+    "Patient with severe septic shock & ischemia zones on the skin in microthrombs."
+   ],
+   "removed": 2,
+   "added": 0,
+   "before": 3
   },
   "infective-endocarditis": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
    "samples": [
     "Gross pathology of a small vegetation of infective endocarditis, seen as a granu",
-    "Basic information on infective endocarditis and injection drug use",
-    "Black and white photograph of the left leg of a man aged 75 years, in a conditio"
-   ]
+    "Basic information on infective endocarditis and injection drug use"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 3
   },
   "bacterial-meningitis": {
-   "n": 15,
-   "candidates": 15,
+   "n": 14,
    "samples": [
     "a) Vein inflammation and abnormal accumulation of cerebrospinal fluid b) Inflamm",
     "Cytospin slide of cerebrospinal fluid from a patient with bacterial meningitis, ",
     "Bakterielle Meningitis; T1w-Kernspinaufnahme mit Kontrastmittel",
     "Histopathology of bacterial Meningitis: autopsy case of a patient with pneumococ"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 15
   },
   "encephalitis": {
    "n": 20,
-   "candidates": 40,
    "samples": [
     "Brain CT scan without contrast enhancement of a patient, female, 8 years old, wi",
     "Brain MRI of a patient, female, 8 years old, with Rasmussen's encephalitis. A. D",
     "Influenza encephalitis MRI",
     "\"This 33 year-old female patient presented with agitation, confusion, mutism, an"
-   ]
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "hiv": {
-   "n": 20,
-   "candidates": 29,
+   "n": 8,
    "samples": [
-    "NO. OF NEW HIV INFECTIONS, AIDS CASES AND AIDS DEATHS BY GENDER PER YEAR REPORTE",
-    "Number of people living with HIV in the United States, and the total cumulative ",
     "Diagram of the average annual number of newly detected HIV infections in the yea",
-    "Prevalence of HIV infection, according to medical surveillance data, in regions "
-   ]
+    "The human immunodeficiency viruses (HIV) are two types of Lentivirus—a subgroup ",
+    "The most important item on the differential diagnosis is mycobacterial infection",
+    "new hiv infection averted due to pmtct"
+   ],
+   "removed": 14,
+   "added": 2,
+   "before": 20
   },
   "tuberculosis": {
    "n": 20,
-   "candidates": 48,
    "samples": [
     "An anteroposterior X-ray of a patient diagnosed with advanced bilateral pulmonar",
     "Cavitary tuberculosis - CT scan",
     "Large apical cavity with extensive tuberculous bronchopneumonia. Note the thicke",
     "Mycobacterium tuberculosis rough, buff and tough colonies on Löwenstein-Jensen m"
-   ]
+   ],
+   "removed": 1,
+   "added": 1,
+   "before": 20
   },
   "malaria": {
    "n": 20,
-   "candidates": 44,
    "samples": [
     "Electron micrograph of red blood cells infected with Plasmodium falciparum, the ",
     "Overview of peripheral blood stain of patient with Malaria tropica. Significant ",
     "Overview of peripheral blood stain of patient with Malaria tertiana. Few single ",
     "ID#: 1381 Description: Histopathology of malaria exoerythrocytic forms in liver."
-   ]
+   ],
+   "removed": 7,
+   "added": 7,
+   "before": 20
   },
   "typhoid": {
-   "n": 5,
-   "candidates": 5,
+   "n": 7,
    "samples": [
-    "Charts of enteric and typhoid fever General Collections Keywords: Diagnosis; Wun",
     "Rose spots on the chest of a patient with typhoid fever due to the bacterium Sal",
     "Cells through a microscope of Typhoid Fever",
-    "Watercolour drawing showing ulceration of the small intestine, pharynx and vagin"
-   ]
+    "The spread of typhoid fever poison",
+    "A glimpse of clinical features in patient suffering from typhoid"
+   ],
+   "removed": 3,
+   "added": 5,
+   "before": 5
   },
   "brucellosis": {
-   "n": 7,
-   "candidates": 7,
+   "n": 2,
    "samples": [
-    "Disease incidence map of Swine brucellosis infections in wild swine in the Unite",
-    "A graph of the cases of Brucellosis in humans in the United States from the year",
-    "Swelling of joints due to hygroma which is a clinical sign of cattle brucellosis",
-    "Map of bovine brucellosis free area (green) in Indonesia."
-   ]
+    "Medical X-rays Lumbar lordosis straightening and Lytic lesions in upper anterior",
+    "Medical X-rays"
+   ],
+   "removed": 5,
+   "added": 0,
+   "before": 7
   },
   "dengue": {
-   "n": 10,
-   "candidates": 10,
+   "n": 9,
    "samples": [
     "The rash of dengue fever in the acute stage of the infection",
     "Main symptoms of dengue fever . Croatian translation.",
     "2019-2020 dengue fever epidemic",
     "Creative layout featuring cryoelectron microscopy renderings of mature dengue vi"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 10
   },
   "hepatitis-ae": {
    "n": 20,
-   "candidates": 32,
    "samples": [
     "Approximate time course of acute hepatitis E virus infection",
     "Electron micrograph of Hepatitis E viruses (HEV). Formerly a member of the en:Ca",
     "Hepatitis E Proposed life cycle of virus",
-    "microscopy of liver,H&E stain, showing evidence of Alcoholic Hepatitis: fatty ch"
-   ]
+    "Creative layout featuring microscopy-derived 3D renderings of the hepatitis E vi"
+   ],
+   "removed": 2,
+   "added": 2,
+   "before": 20
   },
   "tetanus": {
-   "n": 20,
-   "candidates": 45,
+   "n": 13,
    "samples": [
     "3D X-ray diffraction structure of the heavy chain C terminal fragment of tetanus",
-    "Locked jaw in tetanus condition",
     "This figure shows a vesicle full of the neurotransmitter Glycine at the postsyna",
-    "number new tetanus infections by world region"
-   ]
+    "number new tetanus infections by world region",
+    "The breakdown of responsibilities and mechanisms of the heavy (HC) and light cha"
+   ],
+   "removed": 11,
+   "added": 4,
+   "before": 20
   },
   "rabies": {
-   "n": 20,
-   "candidates": 41,
+   "n": 19,
    "samples": [
     "A patient with rabies , in 1959.",
     "Colorized transmission electron micrograph of rabies virus particles (gold) repl",
     "Colorized transmission electron micrograph of rabies virus particles (blue) repl",
     "Colorized transmission electron micrograph of rabies virus particles (pink) repl"
-   ]
+   ],
+   "removed": 5,
+   "added": 4,
+   "before": 20
   },
   "infective-diarrhoea": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "ssti-cellulitis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "osteomyelitis-septic-arthritis": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "leptospirosis": {
-   "n": 20,
-   "candidates": 28,
+   "n": 12,
    "samples": [
-    "Adapted from: Lau, Smythe, Craig, & Weinstein. (2010). Climate change, flooding,",
     "",
     "Diffuse pulmonary haemorrhages of the lungs infected by leptospirosis",
-    "In July 2014, Indonesia FETP residents worked with the Boyolali District Health "
-   ]
+    "In July 2014, Indonesia FETP residents worked with the Boyolali District Health ",
+    "On May 26, 2014, during the investigation of a leptospirosis outbreak in Nogosar"
+   ],
+   "removed": 11,
+   "added": 3,
+   "before": 20
   },
   "covid-19": {
    "n": 20,
-   "candidates": 49,
    "samples": [
     "X-ray photograph of lungs tissue involved by COVID-19. Chernivtsi, Ukraine.",
     "X-ray photograph of lungs tissue involved by COVID-19 virus. Chernivtsi, Ukraine",
     "\"a(i), A 3D reconstruction from HiP-CT scanning at 25 µm per voxel of the intact",
     "Röntgenbild (Bettlunge) einer COVID-19-Pneumonie. Zu diesem Fall sind auch CT-Bi"
-   ]
+   ],
+   "removed": 3,
+   "added": 3,
+   "before": 20
   },
   "c-difficile": {
-   "n": 2,
-   "candidates": 2,
+   "n": 1,
    "samples": [
-    "pathogenesis",
-    "Multidrug-resistant Clostridioides difficile ribotypes"
-   ]
+    "pathogenesis"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 2
   },
   "viral-meningitis": {
-   "n": 1,
-   "candidates": 1,
-   "samples": [
-    "When the Great War broke out in the latter part of 1914, Kitchener was appointed"
-   ]
+   "n": 0,
+   "samples": [],
+   "removed": 1,
+   "added": 0,
+   "before": 1
   },
   "brain-abscess": {
-   "n": 11,
-   "candidates": 11,
+   "n": 10,
    "samples": [
     "Brain CT (Plain): showing dilated ventricles and right parietal low-density area",
     "Hirnabszess in der MRT (axial T1w nach Kontrastmittel) mit klassischer ringförmi",
     "MRI (T1 + contrast): showing a small ring-enhancing lesion with mild surrounding",
     "Brain abscess showing irregular borders"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 11
   },
   "subdural-empyema": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Adult male presented with meningism and seizures. MRI demonstrates extensive sub",
     "An abscess that has let to an intracranial subdural empyema as seen on CT"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "q-fever": {
-   "n": 10,
-   "candidates": 10,
+   "n": 7,
    "samples": [
     "Q fever management diagram, from Morbidity and Mortality Weekly Report (MMWR),",
     "Figure 1. . . Immunohistochemical detection of Coxiella burnetii in resected car",
-    "\"Chloropleth map of Q fever outbreaks reported globally that were included in a ",
+    "A dry fracture of a Vero cell exposing the contents of a vacuole where Coxiella ",
     "A dry fracture of a Vero cell exposing the contents of a vacuole where Coxiella "
-   ]
+   ],
+   "removed": 3,
+   "added": 0,
+   "before": 10
   },
   "rickettsial-infections": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "syphilis": {
-   "n": 20,
-   "candidates": 40,
+   "n": 15,
    "samples": [
-    "X-ray showing the effects of syphilis in an Alaskan Inuit (Eskimo) skull. The bo",
-    "Illustration to article: 'Notes of Cases on an Outbreak of Syphilis following on",
     "This photograph depicts the destruction of a patient’s left knee joint, which wa",
-    "Congenital #syphilis occurs when a mother with syphilis passes it on to her baby"
-   ]
+    "This photograph depicts a left lateral view of a patient’s face revealing a perf",
+    "Drawn from specimen by Dulcie Mary Pillers for Geoffrey Hadfield at Bristol Gene",
+    "The skull of Maria Salviati in frontal view. Cavitations on the frontal bone are"
+   ],
+   "removed": 11,
+   "added": 6,
+   "before": 20
   },
   "gonorrhoea-chlamydia": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "pid": {
-   "n": 9,
-   "candidates": 9,
+   "n": 4,
    "samples": [
     "Typical Sites for Pelvic Inflammatory Disease. See a related animation of this m",
-    "المواقع النمطيَّة لِمرض التهاب الحوض. انظر مقطعًا مُشابهًا لِهذا الموضوع الطبي.",
-    "Mucopurulent cervical discharge",
-    "Brief explanation of pelvic inflammatory disease management."
-   ]
+    "Brief explanation of pelvic inflammatory disease management.",
+    "Pelvic Inflammatory Disease. See a full animation of this medical topic.",
+    "An ultrasound picture of pyometra in a 10-year-old Golden Retriever dog."
+   ],
+   "removed": 5,
+   "added": 0,
+   "before": 9
   },
   "invasive-candidiasis": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "During invasive candidiasis (a systemic mycosis caused by Candida spp.), the hum",
     "During invasive candidiasis (a systemic mycosis caused by Candida spp.), the hum"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "invasive-aspergillosis": {
-   "n": 11,
-   "candidates": 11,
+   "n": 8,
    "samples": [
-    "Some species of Aspergillus produce oxalic acid which combines with calcium to f",
-    "Some species of Aspergillus produce oxalic acid which combines with calcium to f",
     "Original caption: Axial CT-image in lung window setting in a 25-year-old immunoc",
-    "Histopathologic image of pulmonary invasive aspergillosis."
-   ]
+    "Histopathologic image of pulmonary invasive aspergillosis.",
+    "Histopathologic image of pulmonary invasive aspergillosis in a patient with inte",
+    "PHIL ID#: 10523 Description: This photomicrograph revealed the presence of Asper"
+   ],
+   "removed": 3,
+   "added": 0,
+   "before": 11
   },
   "mucormycosis": {
-   "n": 14,
-   "candidates": 14,
+   "n": 9,
    "samples": [
     "Large, irregular, non-septate hyphae; some with 90 degree angle branching. Some ",
-    "Zygomycosis/mucormycosis Large, irregular, non-septate hyphae; some with 90 degr",
-    "Zygomycosis/mucormycosis Large, irregular, non-septate hyphae; some with 90 degr",
-    "Mucormycosis: Diagnosis and treatment-Dr Piyush Kumar"
-   ]
+    "Mucormycosis: Diagnosis and treatment-Dr Piyush Kumar",
+    "a. A 47-year-old farmer was presented to our clinic with 1-year history of progr",
+    "Reversed halo sign in pulmonary Mucormycosis -Dr Piyush Kumar"
+   ],
+   "removed": 5,
+   "added": 0,
+   "before": 14
   },
   "cryptococcal-meningitis": {
    "n": 2,
-   "candidates": 2,
    "samples": [
     "Image of a sample of cerebrospinal fluid (CSF) from patients with cryptococcal m",
     "Cryptococcus is a type of yeast-like fungus that can cause infections in humans,"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 2
   },
   "toxoplasmosis": {
    "n": 20,
-   "candidates": 46,
    "samples": [
     "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
     "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
     "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-",
     "Cerebral toxoplasmosis with primary involvement in the right occipital lobe. 48-"
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 20
   },
   "amoebic-liver-abscess": {
-   "n": 7,
-   "candidates": 7,
+   "n": 2,
    "samples": [
-    "Histopathology of the liver: amoebic abscess This is a low power view of a whole",
-    "Histopathology of the liver: amoebic abscess This is a medium power view of live",
-    "Histopathology of the liver: amoebic abscess This is a high power view of liver ",
-    "Histopathology of the liver: amoebic abscess This is a low power view of liver. "
-   ]
+    "First case of amebic liver abscess 22 years after the first occurrence. Figure 1",
+    "First case of amebic liver abscess 22 years after the first occurrence. Figure 2"
+   ],
+   "removed": 5,
+   "added": 0,
+   "before": 7
   },
   "giardiasis": {
-   "n": 19,
-   "candidates": 19,
+   "n": 18,
    "samples": [
     "Multiple pear shaped trophozoites within intestinal crypt resembling ‘tumpling l",
     "High magnification micrograph of a small bowel mucosa ( duodenum ) biopsy with g",
     "Histopathology of giardiasis",
-    "Incidence of Giardia lamblia infection reported to the US Centers for Disease Co"
-   ]
+    "Intermediate magnification micrograph of a small bowel mucosa ( duodenum ) biops"
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 19
   },
   "schistosomiasis": {
-   "n": 20,
-   "candidates": 30,
+   "n": 15,
    "samples": [
-    "Life Cycle of Schistosoma mansoni",
     "Schistosome dermatitis, or \"swimmers itch” occurs when skin is penetrated by a f",
     "Histopathology of schistosomiasis haematobia, bladder Histopathology of bladder ",
-    "Experiment of infection route of schistosomiasis japonica. June 20, 1909."
-   ]
+    "Experiment of infection route of schistosomiasis japonica. June 20, 1909.",
+    "Case with cerebral granulomas containing eggs of Schistosoma mansoni (HE stain)"
+   ],
+   "removed": 7,
+   "added": 2,
+   "before": 20
   },
   "hydatid-disease": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "viral-haemorrhagic-fever": {
    "n": 0,
-   "candidates": 0,
-   "samples": []
+   "samples": [],
+   "removed": 0,
+   "added": 0,
+   "before": 0
   },
   "varicella-zoster": {
    "n": 4,
-   "candidates": 4,
    "samples": [
     "Electron micrograph of a Varicella (Chickenpox) Virus. Varicella or Chickenpox, ",
     "Firey-looking electron micrograph of herpes simplex virus. Credit: NIAID",
     "infection caused by the varicella-zoster virus, which is the same virus that cau",
     "Various viruses from the Herpesviridae family seen using an electron microscope "
-   ]
+   ],
+   "removed": 0,
+   "added": 0,
+   "before": 4
   },
   "measles-mumps-rubella": {
-   "n": 3,
-   "candidates": 3,
+   "n": 2,
    "samples": [
-    "Priorix - Powder and solvent for solution for injection in a pre-filled syringe ",
     "Commercial vaccine for the prevention of measles, epidemic mumps and rubella. Th",
     "\"Measles is a highly infectious febrile rash illness and was declared eliminated"
-   ]
+   ],
+   "removed": 1,
+   "added": 0,
+   "before": 3
   }
  },
- "total": 384,
- "with_images": 33,
+ "total": 312,
+ "with_images": 32,
  "zero": [
   "infective-diarrhoea",
   "ssti-cellulitis",
   "osteomyelitis-septic-arthritis",
+  "viral-meningitis",
   "rickettsial-infections",
   "gonorrhoea-chlamydia",
   "hydatid-disease",
@@ -368,16 +438,32 @@
  ],
  "licenses": {
   "CC BY-SA 3.0": 62,
-  "Public domain": 83,
-  "CC BY-SA 4.0": 96,
-  "CC0": 27,
-  "CC BY 4.0": 66,
-  "CC BY-SA 2.0": 18,
-  "CC BY 3.0": 11,
+  "Public domain": 76,
+  "CC BY-SA 4.0": 71,
+  "CC0": 19,
+  "CC BY 4.0": 40,
+  "CC BY-SA 2.0": 14,
+  "CC BY 3.0": 5,
   "CC BY 2.5": 4,
-  "CC BY 2.0": 15,
-  "CC BY-SA 2.5": 2
+  "CC BY 2.0": 21
  },
- "elapsed_s": 381.1,
- "generated": "2026-12-26T07:15:37Z"
+ "elapsed_s": 1527.6,
+ "generated": "2026-12-26T10:51:08Z",
+ "audit": {
+  "before": 384,
+  "removed": 112,
+  "added": 40,
+  "after": 312,
+  "reasons": {
+   "epi": 43,
+   "art_history": 26,
+   "nonmedical": 23,
+   "animal_vet": 5,
+   "place_build": 3,
+   "icon_symbol": 1,
+   "object_prod": 2,
+   "people_event": 8,
+   "awareness": 1
+  }
+ }
 }
