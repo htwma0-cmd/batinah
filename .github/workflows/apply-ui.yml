@@ -1,0 +1,50 @@
+name: apply-ui
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode staged files into place
+        run: |
+          python3 - <<'PY'
+          import gzip, base64, shutil, os
+          pairs = [
+            ('ui-staging/app.js.b64', 'app.js'),
+            ('ui-staging/sw.js.b64', 'sw.js'),
+            ('ui-staging/style-ext.css.b64', 'style-ext.css'),
+            ('ui-staging/index.html.b64', 'index.html'),
+            ('ui-staging/dom-test.mjs.b64', 'tests/dom-test.mjs'),
+            ('ui-staging/validate_data.mjs.b64', 'scripts/validate_data.mjs'),
+            ('ui-staging/build_indexes.mjs.b64', 'scripts/build_indexes.mjs'),
+          ]
+          for src, dst in pairs:
+            if not os.path.exists(src):
+              print('missing', src); continue
+            raw = base64.b64decode(open(src, 'rb').read().strip())
+            data = gzip.decompress(raw)
+            os.makedirs(os.path.dirname(dst) or '.', exist_ok=True)
+            open(dst, 'wb').write(data)
+            print('wrote', dst, len(data), 'bytes')
+          PY
+          rm -rf ui-staging
+      - name: Commit decoded files
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A app.js sw.js style-ext.css index.html tests/dom-test.mjs scripts/validate_data.mjs scripts/build_indexes.mjs ui-staging .github/workflows
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "rebuild: app.js 1.1.0, sw.js 1.6.0, style-ext, index.html, tests + validators (decoded)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin rebuild/app-1.1.0 >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
+            if git push; then exit 0; fi
+            sleep 6
+          done
+          exit 1
