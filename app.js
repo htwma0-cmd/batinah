@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var APP_VER = '1.1.0';
+  var APP_VER = '1.1.1';
   var LANG_KEY = 'batinah_lang';
 
   var TABS = [
@@ -36,7 +36,7 @@
   };
 
   var STUDY_STATES = ['todo', 'doing', 'done', 'review', 'need'];
-  var SRS_DAYS = [1, 3, 7, 14, 30];
+  var SRS_DAYS = [0, 1, 3, 7, 14, 30];
 
   var UI = {
     en: {
@@ -713,7 +713,7 @@
     var html = topbar(secName(doc.section), '#/') + '<div class="crumbs"><a onclick="Batinah.go(\'#/\')">' + esc(t.home) + '</a> / ' + esc(secName(doc.section)) + '</div>';
     html += '<p class="source-note">' + esc(secDesc(doc.section)) + ' — ' + num(doc.count) + ' ' + esc(t.entriesWord) + ' · ' + num(doc.complete_count) + ' ' + esc(t.completeWord) + '</p>';
     var stN = studiedTotal(sid);
-    html += '<div class="card dl-card"><div class="rowline"><span>' + esc(t.offlineTitle) + ' — ' + num(stN) + ' / ' + num(doc.diseases.length) + '</span><button class="chip" onclick="Batinah.downloadSection(\'' + sid + '\')">' + esc(t.dlSection) + '</button></div>' +
+    html += '<div class="card dl-card"><div class="rowline"><span>' + esc(t.progress) + ' — ' + num(stN) + ' / ' + num(doc.diseases.length) + '</span><button class="chip" onclick="Batinah.downloadSection(\'' + sid + '\')">' + esc(t.dlSection) + '</button></div>' +
       '<div class="bar"><span style="width:' + Math.round(100 * stN / Math.max(1, doc.diseases.length)) + '%"></span></div></div>';
     html += '<div class="list">';
     doc.diseases.forEach(function (d, i) {
@@ -746,7 +746,7 @@
       var hi = '<p class="source-note">' + esc(t.imagesCount.replace('{n}', num(imgs.length))) + '</p><div class="img-grid">';
       imgs.forEach(function (im, i) {
         var cap = imgCaption(im);
-        hi += '<button class="img-cell" onclick="Batinah.lightbox(\'' + sid + '\',\'' + d.id + '\',' + i + ')" title="' + esc(cap) + '"><img loading="lazy" src="' + esc(im.thumb) + '" alt="' + esc(t.imgAlt + cap) + '"></button>';
+        hi += '<button class="img-cell loading" onclick="Batinah.lightbox(\'' + sid + '\',\'' + d.id + '\',' + i + ')" title="' + esc(cap) + '"><img loading="lazy" src="' + esc(im.thumb) + '" alt="' + esc(t.imgAlt + cap) + '" onload="this.parentNode.classList.remove(\'loading\')" onerror="this.parentNode.classList.remove(\'loading\');this.parentNode.classList.add(\'failed\')"></button>';
       });
       return hi + '</div>';
     }
@@ -999,6 +999,18 @@
       '</div>';
     if (!S.index) return html;
     if (!studiedTotal('') && !qn) html += '<div class="empty">' + esc(t.statsNoneYet) + '</div>';
+    var wrong = [];
+    Object.keys(S.quiz).forEach(function (k) {
+      var bad = wrongCount(k); if (!bad) return;
+      var pr = k.split('/'), c = S.srs[k] || {};
+      wrong.push({ sid: pr[0], did: pr[1], nm: isAr() ? (c.ar || c.en || pr[1]) : (c.en || c.ar || pr[1]), bad: bad, n: S.quiz[k].n || 0 });
+    });
+    if (wrong.length) {
+      html += '<h3 class="h3">' + esc(t.statsWeak) + ' (' + num(wrong.length) + ')</h3>';
+      wrong.forEach(function (w) {
+        html += '<button class="disease-row" onclick="Batinah.go(\'#/d/' + w.sid + '/' + w.did + '/mcq\')"><span class="num">' + num(w.bad) + '</span><span class="t"><b>' + esc(w.nm) + '</b><small>' + esc(secLabelById(w.sid)) + ' · ' + num(w.bad) + ' ' + esc(t.wrongCount) + ' / ' + num(w.n) + ' ' + esc(t.questionsWord) + '</small></span><span class="arr">' + rowArrow() + '</span></button>';
+      });
+    }
     html += '<h3 class="h3">' + esc(t.statsSections) + '</h3>';
     S.index.sections.forEach(function (s) {
       var n = studiedTotal(s.id), m = masteredTotal(s.id);
@@ -1016,7 +1028,7 @@
     html += '<div class="card"><h3>' + esc(t.aboutSources) + '</h3><p>' + esc(t.aboutSourcesBody) + '</p></div>';
     html += '<div class="card"><h3>' + esc(t.aboutMethod) + '</h3><p>' + esc(t.aboutMethodBody) + '</p></div>';
     html += '<div class="card cream"><h3>' + esc(t.aboutDisclaimer) + '</h3><p>' + esc(t.aboutDisclaimerBody) + '</p></div>';
-    html += '<div class="card"><h3>' + esc(t.aboutLicenses) + '</h3><p>' + esc(t.aboutLicensesBody) + '</p><p class="sub">' + esc(t.aboutReport) + '</p></div>';
+    html += '<div class="card"><h3>' + esc(t.aboutLicenses) + '</h3><p>' + esc(t.aboutLicensesBody) + '</p><p class="sub about-issue">' + esc(t.aboutReport) + ' <a href="https://github.com/htwma0-cmd/batinah/issues" target="_blank" rel="noopener">github.com/htwma0-cmd/batinah</a></p></div>';
     return html;
   }
 
@@ -1076,13 +1088,13 @@
   var keepScrollTo = null;
 
   var toastTimer = null;
-  function toast(msg) {
+  function toast(msg, hold) {
     try {
       var t = $('toast');
       if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
       t.textContent = msg; t.className = 'toast show';
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(function () { t.className = 'toast'; }, 1600);
+      if (!hold) toastTimer = setTimeout(function () { t.className = 'toast'; }, 1600);
     } catch (e) {}
   }
 
@@ -1180,19 +1192,27 @@
     },
     share: function (sid, did) {
       var url = '';
-      try { url = location.href.split('#')[0] + '#/d/' + sid + '/' + did + '/definition'; } catch (e) {}
+      try { var tab = (S.route && S.route.tab) || 'definition'; url = location.href.split('#')[0] + '#/d/' + sid + '/' + did + '/' + tab; } catch (e) {}
       var t = T();
+      var fallback = function () {
+        try {
+          if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function () { toast(t.linkCopied); }, function () { toast(url); });
+            return;
+          }
+        } catch (e) {}
+        try {
+          var ta = document.createElement('textarea'); ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+          var ok = document.execCommand && document.execCommand('copy'); document.body.removeChild(ta); toast(ok ? t.linkCopied : url);
+        } catch (e) { toast(url); }
+      };
       try {
         if (typeof navigator !== 'undefined' && navigator.share) {
-          navigator.share({ title: dName(findDisease(sid, did) || {}), url: url }).catch(function () {});
-          return;
-        }
-        if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).then(function () { toast(t.linkCopied); }, function () { toast(t.shareFail); });
+          navigator.share({ title: dName(findDisease(sid, did) || {}), url: url }).then(function () {}, function (err) { if (!err || err.name !== 'AbortError') fallback(); });
           return;
         }
       } catch (e) {}
-      toast(url);
+      fallback();
     },
     exportData: function () {
       var json = JSON.stringify(buildExport());
@@ -1227,7 +1247,7 @@
       S.downloading[sid] = true;
       try {
         if (typeof navigator !== 'undefined' && navigator.serviceWorker && navigator.serviceWorker.controller) {
-          toast(t.dlWorking);
+          toast(t.dlWorking, true);
           navigator.serviceWorker.controller.postMessage({ type: 'cache-section', sid: sid });
         } else {
           toast(t.dlFail);
