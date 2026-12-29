@@ -1,5 +1,5 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.6.0';
+var VER = 'batinah-shell-v1.7.0';
 var IMG_CACHE = 'batinah-img-v1';
 // نطاقات الصور التي تُخزَّن في كاش الصور (ويكيميديا + Open-i)
 var IMG_HOSTS = ['upload.wikimedia.org', 'thumb.wikimedia.org', 'openi.nlm.nih.gov'];
@@ -31,6 +31,7 @@ var SHELL = [
   './data/emergency.json',
   './data/cases.json',
   './batinah3d/viewer.html',
+  './batinah3d/engine.js',
   './batinah3d/engine.js',
   './batinah3d/vendor/three.module.min.js',
   './batinah3d/assets/manifest.json',
