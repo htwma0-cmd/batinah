@@ -322,7 +322,8 @@
     /* new */
     searchIndex: null,
     searchState: 0,     // 0 untouched · 1 loading · 2 ready · 3 unavailable
-    aliases: null,
+    aliases: undefined,
+    aliasesPending: null,
     study: {},          // sid/did -> {st, at}
     quiz: {},           // sid/did -> {n, ok, at}
     srs: {},            // sid/did -> {box, due, sid, did, en, ar}
@@ -578,9 +579,10 @@
   // ---------- aliases (cross-section duplicate ids) + related ----------
   function loadAliases() {
     if (S.aliases !== undefined) return Promise.resolve(S.aliases);
-    S.aliases = null;
-    return fetchJson('./data/indexes/aliases.json').then(function (a) { S.aliases = a; return a; })
+    if (S.aliasesPending) return S.aliasesPending;
+    S.aliasesPending = fetchJson('./data/indexes/aliases.json').then(function (a) { S.aliases = a || { groups: [] }; return S.aliases; })
       .catch(function () { S.aliases = { groups: [] }; return S.aliases; });
+    return S.aliasesPending;
   }
   function sameInOtherSections(sid, did) {
     if (!S.aliases || !S.aliases.groups) return [];
@@ -1033,7 +1035,7 @@
       if (S.images[r.sid] === undefined) loadImages(r.sid).then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid) render(); });
       var d3 = findDisease(r.sid, r.did);
       if (d3 && d3.model3d && S.anim3d[r.sid] === undefined) loadAnim3d(r.sid).then(function (ids) { if (!ids) return; var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
-      if (S.aliases === null) loadAliases().then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
+      if (S.aliases === undefined) loadAliases().then(function () { var rr = parseHash(); if (rr.view === 'disease' && rr.sid === r.sid && rr.did === r.did) render(); });
       if (d3) { S.last = { hash: '#/d/' + r.sid + '/' + r.did + '/' + r.tab, sid: r.sid, did: r.did, en: d3.name_en || '', ar: d3.name || '', at: Date.now() }; lsSet('batinah.last', S.last); }
     } else if (r.view === 'search') {
       html = viewSearch(r.q);
