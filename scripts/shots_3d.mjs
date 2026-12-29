@@ -17,52 +17,55 @@ const srv = http.createServer((req, res) => {
 });
 await new Promise(r => srv.listen(0, '127.0.0.1', r));
 const base = 'http://127.0.0.1:' + srv.address().port;
+const GO = { waitUntil: 'domcontentloaded', timeout: 120000 };
 const result = { at: new Date().toISOString(), shots: [], metrics: {}, checks: {}, consoleErrors: [] };
 let browser;
 try {
   browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-webgl', '--disable-dev-shm-usage'] });
 } catch (e) { result.fatal = 'browser launch: ' + e.message; }
 if (browser) {
-  const page = await browser.newPage({ viewport: { width: 1000, height: 1120 }, deviceScaleFactor: 1 });
-  page.on('console', m => { if (m.type() === 'error') result.consoleErrors.push(m.text().slice(0, 300)); });
-  page.on('pageerror', e => result.consoleErrors.push('pageerror: ' + String(e && e.message || e).slice(0, 300)));
-  const shot = async (name, file) => { await page.screenshot({ path: path.join(OUT, file) }); result.shots.push({ name, file }); };
+  const newPage = async (vp) => { const p = await browser.newPage({ viewport: vp, deviceScaleFactor: 1 }); p.on('console', m => { if (m.type() === 'error') result.consoleErrors.push(m.text().slice(0, 300)); }); p.on('pageerror', e => result.consoleErrors.push('pageerror: ' + String(e && e.message || e).slice(0, 300))); return p; };
   const measure = (p) => p.evaluate(async () => {
     const eng = window.__engine; if (!eng) return { error: 'no engine' };
     const b = await eng.screenshot(); if (!b || b.size < 8000) return { error: 'blank canvas' };
-    const ms = []; for (let i = 0; i < 60; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
+    const ms = []; for (let i = 0; i < 40; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
     const a = ms.slice(5).sort((x, y) => x - y), avg = a.reduce((s, v) => s + v, 0) / a.length, p95 = a[Math.floor(a.length * 0.95)];
     return { avgFrameMs: +avg.toFixed(2), p95FrameMs: +p95.toFixed(2), fps: +(1000 / avg).toFixed(1), info: eng.info && eng.info(), tris: eng.organ && eng.organ.tris, parts: eng.organ && eng.organ.parts.length };
   });
-  const openRef = async (q) => { await page.goto(base + '/batinah3d/scene-ref.html?' + q, { waitUntil: 'load' }); await page.waitForFunction('window.__refReady === true', null, { timeout: 45000 }); await page.waitForTimeout(700); };
-  try {
-    for (const q of ['high', 'balanced', 'performance']) {
-      await openRef('q=' + q + '&model=pub');
-      await shot('ref-published-' + q, 'ref-published-' + q + '.png');
-      result.metrics['published-' + q] = { ...(await measure(page)), ref: await page.evaluate('window.__refInfo') };
-    }
-    await openRef('q=high&model=pub&disease=acute-coronary-syndrome&stage=50');
-    await shot('ref-published-acs-50', 'ref-published-acs-50.png');
-    let hd = true; try { const r = await page.request.get(base + '/batinah3d/assets/heart-hd.json'); hd = r.ok(); } catch (e) { hd = false; }
-    if (hd) {
-      await openRef('q=high&model=hd');
-      await shot('ref-hd-high', 'ref-hd-high.png');
-      result.metrics['hd-high'] = { ...(await measure(page)), ref: await page.evaluate('window.__refInfo') };
-      await page.goto(base + '/batinah3d/scene-compare.html?q=high', { waitUntil: 'load' });
-      await page.waitForTimeout(4000);
-      await shot('compare-published-vs-hd', 'compare-published-vs-hd.png');
-    } else result.checks.hd = 'heart-hd.json missing in the repo';
-  } catch (e) { result.checks.refError = String(e && e.message || e).slice(0, 300); }
+  const refShot = async (name, file, query) => {
+    const p = await newPage({ width: 1000, height: 1120 });
+    try {
+      await p.goto(base + '/batinah3d/scene-ref.html?' + query, GO);
+      await p.waitForFunction('window.__refReady === true', null, { timeout: 120000 });
+      await p.waitForTimeout(600);
+      await p.screenshot({ path: path.join(OUT, file) }); result.shots.push({ name, file });
+      result.metrics[name] = { ...(await measure(p)), ref: await p.evaluate('window.__refInfo') };
+    } catch (e) { result.checks['err_' + name] = String(e && e.message || e).slice(0, 200); }
+    finally { await p.close(); }
+  };
+  await refShot('published-high', 'ref-published-high.png', 'q=high&model=pub');
+  await refShot('published-balanced', 'ref-published-balanced.png', 'q=balanced&model=pub');
+  await refShot('published-performance', 'ref-published-performance.png', 'q=performance&model=pub');
+  await refShot('published-acs-50', 'ref-published-acs-50.png', 'q=high&model=pub&disease=acute-coronary-syndrome&stage=50');
+  let hd = false; try { hd = fs.existsSync(path.join(ROOT, 'batinah3d/assets/heart-hd.json')); } catch (e) {}
+  if (hd) {
+    await refShot('hd-high', 'ref-hd-high.png', 'q=high&model=hd');
+    const cp = await newPage({ width: 1400, height: 860 });
+    try {
+      await cp.goto(base + '/batinah3d/scene-compare.html?q=high', GO);
+      await cp.waitForTimeout(12000);
+      await cp.screenshot({ path: path.join(OUT, 'compare-published-vs-hd.png') }); result.shots.push({ name: 'compare-published-vs-hd', file: 'compare-published-vs-hd.png' });
+    } catch (e) { result.checks.compareError = String(e && e.message || e).slice(0, 200); }
+    finally { await cp.close(); }
+  } else result.checks.hd = 'heart-hd.json missing in the repo';
 
-  const vpage = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
-  vpage.on('console', m => { if (m.type() === 'error') result.consoleErrors.push('viewer: ' + m.text().slice(0, 300)); });
-  vpage.on('pageerror', e => result.consoleErrors.push('viewer pageerror: ' + String(e && e.message || e).slice(0, 300)));
+  const vp = await newPage({ width: 1280, height: 800 });
   try {
-    await vpage.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&from=heart/acute-coronary-syndrome/definition&lang=en', { waitUntil: 'load' });
-    await vpage.waitForFunction('window.__engine && window.__engine.disease && window.__engine.organ', null, { timeout: 45000 });
-    await vpage.waitForTimeout(800);
-    await vpage.screenshot({ path: path.join(OUT, 'viewer-acs.png') }); result.shots.push({ name: 'viewer-acs', file: 'viewer-acs.png' });
-    result.checks.viewer = await vpage.evaluate(() => {
+    await vp.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&from=heart/acute-coronary-syndrome/definition&lang=en', GO);
+    await vp.waitForFunction('window.__engine && window.__engine.disease && window.__engine.organ', null, { timeout: 120000 });
+    await vp.waitForTimeout(1200);
+    await vp.screenshot({ path: path.join(OUT, 'viewer-acs.png') }); result.shots.push({ name: 'viewer-acs', file: 'viewer-acs.png' });
+    result.checks.viewer = await vp.evaluate(() => {
       const eng = window.__engine, tl = document.getElementById('timeline');
       const out = { tris: eng.organ.tris, parts: eng.parts.size, quality: eng.quality };
       out.timeline = { scrollWidth: tl ? tl.scrollWidth : null, clientWidth: tl ? tl.clientWidth : null, clipped: !!tl && tl.scrollWidth > tl.clientWidth + 2 };
@@ -72,24 +75,26 @@ if (browser) {
       out.compareBefore = !!document.getElementById('bCompare');
       return out;
     });
-    const cb = await vpage.$('#bCompare'); if (cb) { await cb.click(); await vpage.waitForTimeout(900); }
-    result.checks.compareAfter = await vpage.evaluate(() => ({ paneBVisible: !document.getElementById('paneB').hidden, labelB: document.getElementById('labB').textContent }));
-    await vpage.screenshot({ path: path.join(OUT, 'viewer-acs-compare.png') }); result.shots.push({ name: 'viewer-acs-compare', file: 'viewer-acs-compare.png' });
-    result.metrics['viewer-acs-high'] = await vpage.evaluate(async () => {
-      const eng = window.__engine; const ms = []; for (let i = 0; i < 40; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
+    const cb = await vp.$('#bCompare'); if (cb) { await cb.click(); await vp.waitForTimeout(1500); }
+    result.checks.compareAfter = await vp.evaluate(() => ({ paneBVisible: !document.getElementById('paneB').hidden, labelB: document.getElementById('labB').textContent }));
+    await vp.screenshot({ path: path.join(OUT, 'viewer-acs-compare.png') }); result.shots.push({ name: 'viewer-acs-compare', file: 'viewer-acs-compare.png' });
+    result.metrics['viewer-acs-high'] = await vp.evaluate(async () => {
+      const eng = window.__engine; const ms = []; for (let i = 0; i < 30; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
       const a = ms.slice(5).sort((x, y) => x - y), avg = a.reduce((s, v) => s + v, 0) / a.length, p95 = a[Math.floor(a.length * 0.95)];
       return { avgFrameMs: +avg.toFixed(2), p95FrameMs: +p95.toFixed(2), fps: +(1000 / avg).toFixed(1) };
     });
   } catch (e) { result.checks.viewerError = String(e && e.message || e).slice(0, 300); }
+  finally { await vp.close(); }
 
-  const mpage = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+  const mp = await newPage({ width: 390, height: 844 });
   try {
-    await mpage.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&lang=en', { waitUntil: 'load' });
-    await mpage.waitForFunction('window.__engine && window.__engine.disease', null, { timeout: 45000 });
-    await mpage.waitForTimeout(600);
-    await mpage.screenshot({ path: path.join(OUT, 'viewer-acs-390.png') }); result.shots.push({ name: 'viewer-acs-390', file: 'viewer-acs-390.png' });
-    result.checks.viewer390 = await mpage.evaluate(() => { const tl = document.getElementById('timeline'); return { timelineClipped: !!tl && tl.scrollWidth > tl.clientWidth + 2, scrollWidth: document.documentElement.scrollWidth, clientWidth: document.documentElement.clientWidth }; });
+    await mp.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&lang=en', GO);
+    await mp.waitForFunction('window.__engine && window.__engine.disease', null, { timeout: 120000 });
+    await mp.waitForTimeout(800);
+    await mp.screenshot({ path: path.join(OUT, 'viewer-acs-390.png') }); result.shots.push({ name: 'viewer-acs-390', file: 'viewer-acs-390.png' });
+    result.checks.viewer390 = await mp.evaluate(() => { const tl = document.getElementById('timeline'); return { timelineClipped: !!tl && tl.scrollWidth > tl.clientWidth + 2, scrollWidth: document.documentElement.scrollWidth, clientWidth: document.documentElement.clientWidth }; });
   } catch (e) { result.checks.viewer390Error = String(e && e.message || e).slice(0, 200); }
+  finally { await mp.close(); }
   await browser.close();
 }
 srv.close();
