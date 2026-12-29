@@ -1,13 +1,15 @@
 name: apply-ui
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [rebuild/app-1.1.0]
 
 permissions:
   contents: write
 
 jobs:
   decode:
+    if: hashFiles('ui-staging/app.js.b64') != ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -44,7 +46,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A app.js sw.js style-ext.css index.html tests/dom-test.mjs scripts/validate_data.mjs scripts/build_indexes.mjs ui-staging
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "rebuild: app.js 1.1.0, sw.js 1.6.0, style-ext, index.html, tests + validators"
+          git commit -m "rebuild: decode app.js 1.1.0, sw.js 1.6.0, style-ext, index.html, tests + validators"
           for i in 1 2 3 4 5; do
             git pull --rebase origin rebuild/app-1.1.0 >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
             if git push; then exit 0; fi
