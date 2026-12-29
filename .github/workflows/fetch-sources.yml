@@ -11,6 +11,10 @@ on:
         description: 'Space-separated sources: openi epmc servier'
         required: false
         default: 'openi epmc servier'
+      max_seconds:
+        description: 'Time budget per source pass in seconds (default 9000)'
+        required: false
+        default: '9000'
 
 permissions:
   contents: write
@@ -40,7 +44,7 @@ jobs:
           EPMC_INTERVAL: '0.6'
           EPMC_ARTICLES: '6'
           SERVIER_INTERVAL: '1.0'
-          BATINAH_MAX_SECONDS: '9000'
+          BATINAH_MAX_SECONDS: ${{ github.event.inputs.max_seconds || '9000' }}
           PYTHONUNBUFFERED: '1'
         run: |
           set -e
