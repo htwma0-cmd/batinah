@@ -1,5 +1,5 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.7.0';
+var VER = 'batinah-shell-v1.7.1';
 var IMG_CACHE = 'batinah-img-v1';
 // نطاقات الصور التي تُخزَّن في كاش الصور (ويكيميديا + Open-i)
 var IMG_HOSTS = ['upload.wikimedia.org', 'thumb.wikimedia.org', 'openi.nlm.nih.gov'];
@@ -15,21 +15,9 @@ var SHELL = [
   './icons/icon-512-maskable.png',
   './icons/apple-touch-icon.png',
   './data/sections.json',
+  './data/indexes/diseases.json',
   './data/indexes/search-index.json',
   './data/indexes/aliases.json',
-  './data/heart.json',
-  './data/chest.json',
-  './data/git.json',
-  './data/neuro.json',
-  './data/rheum.json',
-  './data/blood.json',
-  './data/renal.json',
-  './data/endocrine.json',
-  './data/infectious.json',
-  './data/oncology.json',
-  './data/fluids.json',
-  './data/emergency.json',
-  './data/cases.json',
   './batinah3d/viewer.html',
   './batinah3d/engine.js',
   './batinah3d/vendor/three.module.min.js',
@@ -79,7 +67,7 @@ self.addEventListener('message', function (e) {
         if (r && r.ok) await shell.put(files[i], r.clone());
       }
       var imgs = {};
-      var ir = await caches.match('./data/images/' + sid + '.json');
+      var ir = await caches.match('./data/images/' + sid + '.json', { ignoreSearch: true });
       if (ir && ir.ok) imgs = await ir.json();
       var imgCache = await caches.open(IMG_CACHE);
       var list = [];
