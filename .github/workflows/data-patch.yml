@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Remove stale mcq4 chunk files (bad transfer; will be replaced by a single file)
+        run: rm -f data/patches/mcq4-2026-12-29.json.gz.b64.p*
       - name: Apply pending data patches (idempotent)
         run: node scripts/apply_data_patches.mjs
       - name: Validate 3D animations against the manifest
@@ -27,9 +29,9 @@ jobs:
         run: |
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data batinah3d/animations
+          git add -A data batinah3d/animations
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "data: chest 3D 20->60 diseases (123 stages, validated against manifest)"
+          git commit -m "data: apply patches (chest 3D 20->60 diseases validated against manifest)"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
             if git push; then exit 0; fi
