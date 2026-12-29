@@ -5,39 +5,59 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الباطنة ٣D</title>
 <link rel="icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#0f766e">
 <style>
-:root{--bg:#f3f6fc;--surface:#fff;--surface-2:#e9eff9;--text:#0f1b2d;--muted:#5b6b82;--brand:#0f766e;--on-brand:#fff;--accent:#8a6b0c;--border:rgba(15,27,45,.10);--bad:#b3261e;--stage1:#fbfdff;--stage2:#e4ecf8}
-html[data-theme=dark]{--bg:#0d1424;--surface:#141e33;--surface-2:#1c2942;--text:#e8eef9;--muted:#95a5bf;--brand:#2dd4bf;--on-brand:#06231f;--accent:#e0b94a;--border:rgba(232,238,249,.11);--bad:#f87171;--stage1:#182338;--stage2:#0a1220}
+/* هوية «مَدار» — نفس متغيرات التطبيق: #F3F6FC / #0D1424 · زوايا 14–30 · بطاقات بلا صناديق ثقيلة */
+:root{--bg:#f3f6fc;--surface:#fff;--surface-2:#e9eff9;--text:#0f1b2d;--muted:#5b6b82;--brand:#0f766e;--brand-2:#14a395;--brand-ink:#0b4f4a;--on-brand:#fff;--accent:#b98a16;--border:rgba(15,27,45,.10);--ok:#12804a;--bad:#b3261e;--shadow:0 1px 2px rgba(15,27,45,.04),0 10px 28px rgba(15,27,45,.06);--stage1:#fbfdff;--stage2:#e4ecf8}
+html[data-theme=dark]{--bg:#0d1424;--surface:#141e33;--surface-2:#1c2942;--text:#e8eef9;--muted:#95a5bf;--brand:#2dd4bf;--brand-2:#14b8a6;--brand-ink:#99f6e4;--on-brand:#06231f;--accent:#e0b94a;--border:rgba(232,238,249,.11);--ok:#4ade80;--bad:#f87171;--shadow:0 1px 2px rgba(0,0,0,.25),0 12px 30px rgba(0,0,0,.35);--stage1:#16223a;--stage2:#0a1220}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic","IBM Plex Sans",-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic","Geeza Pro",Arial,sans-serif;line-height:1.6;overflow-x:clip}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:10px}
 .app{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100dvh;overflow-x:clip}
 header{display:flex;gap:8px;align-items:center;padding:8px 12px;min-width:0;background:var(--surface);border-bottom:1px solid var(--border)}
-header a,header button{display:grid;place-items:center;min-width:44px;height:44px;border:0;border-radius:14px;color:var(--text);text-decoration:none;font-size:1.3rem;background:var(--surface-2);flex:none}
-header button{font-size:.85rem;font-weight:600}
-a.chip{display:inline-grid;place-items:center;text-decoration:none;color:var(--text)}
-header select{flex:1;min-width:0;height:44px;border:1px solid var(--border);border-radius:14px;background:var(--surface);padding:0 10px;font-weight:600;text-overflow:ellipsis}
-header select#section{flex:0 1 150px}
-main{display:grid;min-height:0;min-width:0;grid-template-columns:minmax(0,1fr) minmax(320px,390px)}
+header a,header button.hd{display:grid;place-items:center;min-width:44px;height:44px;border:0;border-radius:14px;color:var(--text);text-decoration:none;font-size:1.15rem;background:var(--surface-2);flex:none}
+header button.hd{font-size:.82rem;font-weight:700;padding:0 12px}
+header .ttl{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+header .ttl b{font-size:15.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .ttl small{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header select{flex:0 1 150px;height:44px;border:1px solid var(--border);border-radius:14px;background:var(--surface);padding:0 10px;font-weight:600;text-overflow:ellipsis;min-width:0}
+@media (max-width:560px){header select{display:none}}
+main{display:grid;min-height:0;min-width:0;grid-template-columns:minmax(0,1fr) minmax(320px,400px)}
 .stage{position:relative;min-height:0;min-width:0;background:radial-gradient(circle at 50% 42%,var(--stage1),var(--stage2));overflow:hidden}
-.stage canvas#gl{position:absolute;inset:0;width:100%;height:100%;display:block;outline-offset:-4px}
-.tools{position:absolute;inset-inline-start:10px;top:10px;display:flex;flex-direction:column;gap:6px}
-.tools button{min-width:44px;height:44px;padding:0 10px;border-radius:14px;border:1px solid var(--border);background:var(--surface);font-size:.85rem;font-weight:600}
-.tools button[aria-pressed=true]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
-.tag{position:absolute;left:0;top:0;pointer-events:none;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:4px 10px;font-size:.85rem;font-weight:600;max-width:min(70%,280px);white-space:normal;line-height:1.4;overflow-wrap:anywhere;will-change:transform}
+.glwrap{position:absolute;inset:0;display:flex}
+.glwrap.split .pane{position:relative;width:50%;height:100%;overflow:hidden}
+.glwrap.split .pane+.pane{border-inline-start:2px solid var(--surface)}
+.glwrap .pane{position:relative;width:100%;height:100%}
+.glwrap canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline-offset:-4px}
+.pane .plabel{position:absolute;top:10px;inset-inline-start:10px;background:color-mix(in srgb,var(--surface) 86%,transparent);border:1px solid var(--border);border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:700;color:var(--muted);pointer-events:none}
+.toolbar{position:absolute;inset-inline-start:50%;transform:translateX(-50%);bottom:12px;display:flex;gap:6px;padding:6px;border-radius:22px;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);box-shadow:var(--shadow);max-width:calc(100% - 20px);overflow-x:auto;scrollbar-width:none}
+[dir=rtl] .toolbar{transform:translateX(50%)}
+.toolbar::-webkit-scrollbar{display:none}
+.toolbar button{flex:none;min-width:44px;height:44px;padding:0 12px;border-radius:16px;border:1px solid transparent;background:transparent;font-size:.82rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.toolbar button:hover{background:var(--surface-2)}
+.toolbar button[aria-pressed=true]{background:var(--brand);color:var(--on-brand)}
+.toolbar .sep{width:1px;background:var(--border);margin:6px 2px;flex:none}
+.tag{position:absolute;left:0;top:0;pointer-events:none;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:6px 12px;font-size:.85rem;font-weight:700;max-width:min(70%,280px);white-space:normal;line-height:1.4;overflow-wrap:anywhere;will-change:transform;box-shadow:var(--shadow);z-index:3}
 .tag small{display:block;font-weight:400;color:var(--muted)}
-.now{position:absolute;inset-inline:64px 10px;bottom:10px;text-align:center;pointer-events:none}
-.now b{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:4px 14px;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
-.now b:empty{display:none}
+.nowbar{position:absolute;inset-inline:12px;bottom:70px;display:flex;justify-content:center;pointer-events:none}
+.nowbar b{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:16px;padding:6px 16px;max-width:min(100%,520px);font-size:.9rem;line-height:1.45;text-align:center;white-space:normal;overflow-wrap:anywhere}
+.nowbar b:empty{display:none}
+.fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;overflow:auto;background:radial-gradient(circle at 50% 35%,var(--stage1),var(--stage2))}
+.fallback .fb-card{background:var(--surface);border:1px solid var(--border);border-radius:30px;padding:22px;max-width:520px;box-shadow:var(--shadow)}
+.fallback img{max-width:min(360px,80%);max-height:38vh;object-fit:contain;border-radius:24px;margin-bottom:8px}
+.fallback h2{margin:0 0 6px;font-size:1.05rem}
+.fallback p{max-width:48ch;margin:0 auto 10px;color:var(--muted)}
+.fallback .fb-stages{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
+.fallback .fb-stages span{border:1px solid var(--border);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600;background:var(--bg)}
 .panel{display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--surface);border-inline-start:1px solid var(--border)}
-.tabs{display:flex;border-bottom:1px solid var(--border)}
-.tabs button{flex:1;min-width:0;height:48px;border:0;background:none;font-weight:600;color:var(--muted);border-bottom:3px solid transparent;padding:0 4px}
-.tabs button[aria-selected=true]{color:var(--brand);border-color:var(--brand)}
+.tabs{display:flex;border-bottom:1px solid var(--border);padding:6px 6px 0;gap:4px}
+.tabs button{flex:1;min-width:0;height:44px;border:0;background:none;font-weight:700;color:var(--muted);border-radius:14px 14px 0 0;padding:0 6px;font-size:.9rem}
+.tabs button[aria-selected=true]{color:var(--brand);background:var(--surface-2)}
 .body{overflow:auto;padding:16px;flex:1;min-height:0;overscroll-behavior:contain;overflow-wrap:anywhere;overflow-x:hidden}
-h2{font-size:1.02rem;margin:18px 0 6px}
+h2{font-size:1rem;margin:16px 0 6px;font-weight:800}
 h2:first-child{margin-top:0}
 p{margin:0 0 8px}
 .alt{color:var(--muted);font-size:.92rem;text-align:start}
@@ -52,78 +72,116 @@ input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:var(--brand);border:3px solid var(--surface);box-shadow:0 0 0 1px var(--brand)}
 input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--brand);border:3px solid var(--surface)}
 .steps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.chip{min-height:44px;padding:4px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);font-weight:600;font-size:.9rem;text-align:start}
-.chip[aria-pressed=true]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.chip{min-height:44px;padding:4px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);font-weight:600;font-size:.9rem;text-align:start;text-decoration:none;display:inline-flex;align-items:center}
+.chip[aria-pressed=true],.chip.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.timeline{display:flex;gap:0;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:none;scroll-snap-type:x proximity}
+.timeline::-webkit-scrollbar{display:none}
+.timeline button{flex:none;border:0;background:none;padding:0 2px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:86px;min-height:64px;scroll-snap-align:center;color:var(--muted);font-size:12px;font-weight:600;text-align:center}
+.timeline button i{width:30px;height:30px;border-radius:50%;border:2px solid var(--border);background:var(--surface);display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--muted)}
+.timeline button[aria-pressed=true] i{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.timeline button[aria-pressed=true]{color:var(--brand)}
+.timeline button span{max-width:86px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stagecard{border:1px solid var(--border);border-radius:20px;padding:14px 16px;background:var(--surface-2);margin-bottom:12px}
+.stagecard h3{margin:0 0 4px;font-size:1rem;color:var(--brand)}
+.stagecard p{margin:0 0 4px}
 .part{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--border)}
+.part[hidden]{display:none}
 .part .nm{flex:1;min-width:0;border:0;background:none;text-align:start;min-height:52px;padding:4px 0;display:flex;gap:10px;align-items:center}
 .part i{width:16px;height:16px;border-radius:5px;flex:none;border:1px solid var(--border)}
 .part small{display:block;color:var(--muted);text-align:start}
 .part[data-on=true] .nm b{color:var(--brand)}
-.part .eye{min-width:52px;height:44px;border:1px solid var(--border);background:var(--surface);border-radius:12px;font-size:.82rem}
-.sel{border:1px solid var(--border);border-radius:16px;padding:12px;margin-bottom:12px;background:var(--surface-2)}
+.part .eye{min-width:52px;height:44px;border:1px solid var(--border);background:var(--surface);border-radius:12px;font-size:.82rem;font-weight:600}
+.sel{border:1px solid var(--border);border-radius:20px;padding:12px 14px;margin-bottom:12px;background:var(--surface-2)}
+.search-parts{width:100%;height:44px;border:1px solid var(--border);border-radius:999px;background:var(--bg);padding:0 14px;margin-bottom:8px}
 .imgs{display:grid;gap:12px}
-figure{margin:0;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+figure{margin:0;border:1px solid var(--border);border-radius:20px;overflow:hidden;background:var(--surface)}
 figure canvas{display:block;width:100%;height:auto;background:#000}
 figcaption{padding:8px 12px;font-size:.9rem}
 ul{margin:0;padding-inline-start:20px}
 li i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px;border:1px solid var(--border)}
-.fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;overflow:auto}
-.fallback img{max-width:min(420px,90%);max-height:60%;object-fit:contain}
-.fallback p{max-width:46ch;margin:0}
-@media (max-width:820px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:52% minmax(0,1fr)}.panel{border-inline-start:0;border-top:1px solid var(--border)}header select#section{flex-basis:104px}}
+.help{display:grid;gap:8px}
+.help div{display:flex;justify-content:space-between;gap:10px;font-size:.86rem;border-bottom:1px solid var(--border);padding-bottom:6px}
+.help kbd{direction:ltr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:1px 7px;white-space:nowrap}
+.acc{border:1px solid var(--border);border-radius:20px;margin-bottom:10px;overflow:hidden}
+.acc summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:48px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:'＋';color:var(--muted);font-weight:400}
+.acc[open] summary::after{content:'－'}
+.acc .acc-body{padding:0 14px 12px}
+.toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.switch{min-width:52px;height:28px;border-radius:999px;border:1px solid var(--border);background:var(--surface-2);position:relative}
+.switch::after{content:'';position:absolute;top:2px;inset-inline-start:2px;width:22px;height:22px;border-radius:50%;background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.switch[aria-pressed=true]{background:var(--brand);border-color:var(--brand)}
+.switch[aria-pressed=true]::after{inset-inline-start:calc(100% - 24px)}
+@media (max-width:820px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:54% minmax(0,1fr)}.panel{border-inline-start:0;border-top:1px solid var(--border);border-radius:24px 24px 0 0;margin-top:-6px;z-index:2}.toolbar{bottom:8px}.nowbar{bottom:62px}}
 @media (max-width:820px) and (orientation:landscape){main{grid-template-columns:minmax(0,1fr) 46%;grid-template-rows:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="app">
 <header>
   <a id="back" href="../index.html" data-l="back">→</a>
-  <select id="section" data-l="section"></select>
-  <select id="disease" data-l="disease"></select>
-  <button id="bLang" type="button"></button>
+  <div class="ttl"><b id="hTitle">—</b><small id="hSub"></small></div>
+  <select id="section" aria-label="section"></select>
+  <select id="disease" aria-label="disease"></select>
+  <button id="bLang" class="hd" type="button"></button>
 </header>
 <main>
-  <section class="stage" data-l="stage3d">
-    <canvas id="gl" tabindex="0" role="img" data-l="canvas"></canvas>
-    <div class="tools" id="tools">
-      <button id="bPlay" aria-pressed="false" data-t="play"></button>
-      <button id="bView" aria-pressed="false" data-t="patient"></button>
-      <button id="bShot" data-t="shot"></button>
-      <button id="bReset" data-t="reset"></button>
+  <section class="stage" id="stage">
+    <div class="glwrap" id="glwrap">
+      <div class="pane" id="paneA"><canvas id="gl" tabindex="0" role="img" data-l="canvas"></canvas><span class="plabel" id="labA" hidden></span></div>
+      <div class="pane" id="paneB" hidden><canvas id="glB" tabindex="-1" aria-hidden="true"></canvas><span class="plabel" id="labB" hidden></span></div>
     </div>
     <div class="tag" id="tag" hidden></div>
-    <div class="now" aria-live="polite"><b id="now"></b></div>
+    <div class="nowbar" aria-live="polite"><b id="now"></b></div>
+    <div class="toolbar" id="tools" role="toolbar">
+      <button id="bPlay" aria-pressed="false" data-t="play"></button>
+      <button id="bView" aria-pressed="false" data-t="patient"></button>
+      <button id="bCompare" aria-pressed="false" data-t="compare"></button>
+      <span class="sep"></span>
+      <button id="bResetCam" data-t="resetCam"></button>
+      <button id="bReset" data-t="reset"></button>
+      <button id="bShot" data-t="shot"></button>
+    </div>
     <div class="fallback" id="fallback" hidden></div>
   </section>
   <aside class="panel">
     <div class="tabs" role="tablist">
       <button role="tab" id="t0" aria-controls="p0" aria-selected="true" data-t="disease"></button>
       <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" data-t="parts"></button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-t="cut"></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-t="controls"></button>
     </div>
     <div class="body" id="p0" role="tabpanel" aria-labelledby="t0">
       <div class="row" id="stageRow"><label for="rStage" data-t="stage"></label><input type="range" id="rStage" min="0" max="100" value="0"><output id="oStage">0%</output></div>
-      <div class="steps" id="steps"></div>
+      <div class="timeline" id="timeline"></div>
       <div id="info"></div>
     </div>
     <div class="body" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
       <div class="sel" id="sel"></div>
+      <input class="search-parts" id="partSearch" type="search" data-l="searchParts">
       <div id="parts"></div>
       <h2 data-t="source"></h2><div id="credit" class="muted"></div>
     </div>
     <div class="body" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
-      <div class="row"><label for="rExp" data-t="explode"></label><input type="range" id="rExp" min="0" max="100" value="0"><output id="oExp">0%</output></div>
-      <h2 data-t="plane"></h2>
-      <div class="steps" id="axes">
-        <button class="chip" data-ax="" aria-pressed="true" data-t="noCut"></button>
-        <button class="chip" data-ax="z" aria-pressed="false" data-t="coronal"></button>
-        <button class="chip" data-ax="x" aria-pressed="false" data-t="sagittal"></button>
-        <button class="chip" data-ax="y" aria-pressed="false" data-t="axial"></button>
-      </div>
-      <div class="row"><label for="rCut" data-t="cutPos"></label><input type="range" id="rCut" min="0" max="100" value="50" disabled><output id="oCut">50%</output></div>
-      <button class="chip" id="bFlip" aria-pressed="false" disabled data-t="flip"></button>
-      <h2 data-t="controls"></h2>
-      <p class="muted" data-t="help"></p>
+      <details class="acc" open><summary data-t="sectionCut"></summary><div class="acc-body">
+        <div class="steps" id="axes">
+          <button class="chip" data-ax="" aria-pressed="true" data-t="noCut"></button>
+          <button class="chip" data-ax="z" aria-pressed="false" data-t="coronal"></button>
+          <button class="chip" data-ax="x" aria-pressed="false" data-t="sagittal"></button>
+          <button class="chip" data-ax="y" aria-pressed="false" data-t="axial"></button>
+        </div>
+        <div class="row"><label for="rCut" data-t="cutPos"></label><input type="range" id="rCut" min="0" max="100" value="50" disabled><output id="oCut">50%</output></div>
+        <button class="chip" id="bFlip" aria-pressed="false" disabled data-t="flip"></button>
+      </div></details>
+      <details class="acc"><summary data-t="explodeTitle"></summary><div class="acc-body">
+        <div class="row"><label for="rExp" data-t="explode"></label><input type="range" id="rExp" min="0" max="100" value="0"><output id="oExp">0%</output></div>
+      </div></details>
+      <details class="acc"><summary data-t="viewOpts"></summary><div class="acc-body">
+        <div class="toggle"><span data-t="lowQ"></span><button class="switch" id="swLow" aria-pressed="false" data-l="lowQ"></button></div>
+        <div class="toggle"><span data-t="autoSpin"></span><button class="switch" id="swSpin" aria-pressed="false" data-l="autoSpin"></button></div>
+      </div></details>
+      <details class="acc" open><summary data-t="helpTitle"></summary><div class="acc-body"><div class="help" id="helpList"></div></div></details>
     </div>
   </aside>
 </main>
@@ -134,30 +192,51 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&a
 let theme = null; try { theme = JSON.parse(localStorage.getItem('batinah.theme')); } catch (e) {}
 document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 const SECTIONS = { heart: ['القلب', 'Heart'], chest: ['الصدر', 'Chest'], renal: ['الكلى', 'Renal'], git: ['الهضمي والكبد', 'GI and liver'], endocrine: ['الغدد', 'Endocrine'], infectious: ['المعدية', 'Infectious'], blood: ['الدم', 'Blood'], neuro: ['الأعصاب', 'Neurology'], oncology: ['الأورام', 'Oncology'], fluids: ['السوائل', 'Fluids'], emergency: ['الطوارئ', 'Emergency'], rheum: ['الروماتيزم', 'Rheumatology'], cases: ['الحالات', 'Cases'] };
-// the language is the app's own setting (localStorage batinah_lang, English by default); ?lang= is only used where storage is blocked
 let lang = Q.get('lang'); try { lang = localStorage.getItem('batinah_lang') || lang; } catch (e) {} lang = lang === 'ar' ? 'ar' : 'en';
 const W = {
-  title: ['الباطنة ٣D', 'Batinah 3D'], back: ['رجوع لصفحة المرض في تطبيق الباطنة', 'Back to the disease page in Batinah'], section: ['القسم', 'Section'], disease: ['المرض', 'Disease'], stage3d: ['الموديل ثلاثي الأبعاد', '3D model'],
-  canvas: ['موديل ثلاثي الأبعاد. الأسهم للتدوير، + و - للتقريب، N و P للتنقل بين الأجزاء', '3D model. Arrows rotate, + and - zoom, N and P move between parts'], play: ['حركة', 'Motion'], patient: ['المريض', 'Patient'], shot: ['حفظ صورة', 'Save image'], reset: ['إعادة ضبط', 'Reset'], parts: ['الأجزاء', 'Parts'], cut: ['القطع', 'Section cut'], stage: ['المرحلة', 'Stage'],
-  source: ['مصدر الموديل', 'Model source'], explode: ['تفكيك الأجزاء', 'Explode'], plane: ['مستوى القطع', 'Cutting plane'], noCut: ['بدون قطع', 'No cut'], coronal: ['أمامي (Coronal)', 'Coronal'], sagittal: ['جانبي (Sagittal)', 'Sagittal'], axial: ['عرضي (Axial)', 'Axial'], cutPos: ['مكان القطع', 'Cut position'], flip: ['عكس الجهة', 'Flip side'], controls: ['التحكم', 'Controls'],
+  title: ['الباطنة ٣D', 'Batinah 3D'], error: ['تعذّر', 'Error'],
+  back: ['رجوع لصفحة المرض في تطبيق الباطنة', 'Back to the disease page in Batinah'],
+  section: ['القسم', 'Section'], disease: ['المرض', 'Disease'], stage3d: ['الموديل ثلاثي الأبعاد', '3D model'],
+  canvas: ['موديل ثلاثي الأبعاد. الأسهم للتدوير، + و − للتقريب، N و P للتنقل بين الأجزاء', '3D model. Arrows rotate, + and - zoom, N and P move between parts'],
+  play: ['▶ حركة', '▶ Motion'], pause: ['⏸ إيقاف الحركة', '⏸ Pause motion'], patient: ['👤 على الجسم', '👤 On the body'], compare: ['⇄ مقارنة', '⇄ Compare'],
+  resetCam: ['⟲ الكاميرا', '⟲ Camera'], reset: ['↺ ضبط الكل', '↺ Reset all'], shot: ['📷 صورة', '📷 Image'],
+  parts: ['الأجزاء', 'Parts'], cut: ['القطع', 'Section cut'], stage: ['المرحلة', 'Stage'],
+  source: ['مصدر الموديل', 'Model source'], explode: ['تفكيك الأجزاء', 'Explode'], explodeTitle: ['تفكيك وتقريب', 'Explode and zoom'],
+  plane: ['مستوى القطع', 'Cutting plane'], sectionCut: ['مستوى القطع', 'Section cut'], noCut: ['بدون قطع', 'No cut'], coronal: ['أمامي', 'Coronal'], sagittal: ['جانبي', 'Sagittal'], axial: ['عرضي', 'Axial'], cutPos: ['مكان القطع', 'Cut position'], flip: ['عكس الجهة', 'Flip side'],
+  viewOpts: ['جودة العرض', 'View and quality'], lowQ: ['جودة منخفضة (للأجهزة الضعيفة)', 'Low quality (slower devices)'], autoSpin: ['دوران بطيء', 'Slow auto-rotation'],
+  controls: ['التحكم', 'Controls'], helpTitle: ['الإيماءات والاختصارات', 'Gestures and shortcuts'],
   help: ['التدوير بإصبع واحد أو بالماوس، والتقريب بإصبعين أو بالعجلة، والتحريك بإصبعين أو بالسحب مع Shift. من لوحة المفاتيح: الأسهم للتدوير، + و − للتقريب، N و P للتنقل بين الأجزاء، Esc لإلغاء التحديد.', 'Rotate with one finger or the mouse, zoom with two fingers or the wheel, pan with two fingers or Shift and drag. Keyboard: arrows rotate, + and − zoom, N and P move between parts, Esc clears the selection.'],
-  XRAY: ['أشعة سينية', 'X-ray'], CT: ['أشعة مقطعية CT', 'CT'], MRI: ['رنين مغناطيسي', 'MRI'], US: ['سونار / إيكو', 'Ultrasound / echo'], ECG: ['رسم قلب ECG', 'ECG'], normal: ['الطبيعي', 'Normal'], stillAlt: ['صورة ثابتة: ', 'Still image: '], panelStill: ['الشرح والمراحل متاحة من اللوحة.', 'The explanation and the stages are in the panel.'],
+  helpRows: [
+    ['تدوير', 'Rotate', 'سحب بإصبع / بالماوس', 'Drag / mouse', 'أسهم / arrows'],
+    ['تقريب', 'Zoom', 'إصبعان / عجلة', 'Pinch / wheel', '+ −'],
+    ['تحريك', 'Pan', 'إصبعان / Shift+سحب', 'Two fingers / Shift+drag', 'Shift+أسهم / arrows'],
+    ['اختيار جزء', 'Pick a part', 'لمسة / نقرة', 'Tap / click', 'N · P'],
+    ['إعادة الكاميرا', 'Reset camera', 'زر ⟲ أو نقرتان سريعتان', '⟲ button or double-tap', '0'],
+    ['مقارنة سليم/مصاب', 'Compare', 'زر ⇄', '⇄ button', 'C'],
+    ['حركة', 'Motion', 'زر ▶', '▶ button', 'Space'],
+    ['صورة', 'Image', 'زر 📷', '📷 button', 'S'],
+    ['إلغاء التحديد', 'Clear selection', '—', '—', 'Esc']
+  ],
+  XRAY: ['أشعة سينية', 'X-ray'], CT: ['أشعة مقطعية CT', 'CT'], MRI: ['رنين مغناطيسي', 'MRI'], US: ['سونار / إيكو', 'Ultrasound / echo'], ECG: ['رسم قلب ECG', 'ECG'],
+  normal: ['الطبيعي', 'Normal'], healthy: ['سليم', 'Healthy'], affected: ['مصاب', 'Affected'], stillAlt: ['صورة ثابتة: ', 'Still image: '], panelStill: ['الشرح والمراحل متاحة من اللوحة.', 'The explanation and the stages are in the panel.'],
   signs: ['العلامات على المريض', 'Signs on the patient'], showSigns: ['عرضها على الجسم', 'Show on the body'], imaging: ['الأشعة والفحوص', 'Imaging and tests'], simulated: ['هذه محاكاة مرسومة من الموديل للتوضيح، وليست صور مرضى.', 'These are simulations drawn from the model to explain, not patient images.'], cls: ['التصنيف المستخدم', 'Classification used'],
-  hide: ['إخفاء', 'Hide'], show: ['إظهار', 'Show'], toggle: ['إظهار أو إخفاء ', 'Show or hide '], pickPart: ['اضغط على أي جزء في الموديل أو من القائمة.', 'Select a part on the model or in the list.'], derived: ['هذا الجزء غير متوفر في أي مصدر مفتوح، فحُدّد على سطح الموديل الحقيقي في موضعه التشريحي. المقاس تقريبي.', 'No open source has this part, so it is marked on the surface of the real model at its anatomical position. The size is approximate.'], alpha: ['الشفافية', 'Transparency'], focus: ['تقريب', 'Focus'], isolate: ['عزل', 'Isolate'], showAll: ['إظهار الكل', 'Show all'],
+  hide: ['إخفاء', 'Hide'], show: ['إظهار', 'Show'], toggle: ['إظهار أو إخفاء ', 'Show or hide '], pickPart: ['اضغط على أي جزء في الموديل أو من القائمة.', 'Select a part on the model or in the list.'], derived: ['هذا الجزء غير متوفر في أي مصدر مفتوح، فحُدّد على سطح الموديل الحقيقي في موضعه التشريحي. المقاس تقريبي.', 'No open source has this part, so it is marked on the surface of the real model at its anatomical position. The size is approximate.'],
+  alpha: ['الشفافية', 'Transparency'], focus: ['تقريب', 'Focus'], isolate: ['عزل', 'Isolate'], showAll: ['إظهار الكل', 'Show all'], searchParts: ['ابحث عن جزء…', 'Search parts…'],
   choose: ['اختر مرضًا', 'Choose a disease'], chooseLong: ['اختر مرضًا من القائمة بالأعلى لعرض مراحله. المعروض الآن هو العضو الطبيعي.', 'Choose a disease from the list above to see its stages. The model shown now is the normal organ.'],
   naTitle: ['لا يوجد عرض ثلاثي الأبعاد لهذا المرض بعد', 'No 3D view for this disease yet'], naSection: ['لا يوجد عرض ثلاثي الأبعاد لهذا القسم بعد', 'No 3D view for this section yet'], naBody: ['لن نعرض مرضًا آخر بدلاً منه. ارجع لصفحة المرض، أو اختر مرضًا متاحًا من القائمة بالأعلى.', 'Another disease is not shown in its place. Go back to the disease page, or choose an available disease from the list above.'], goBack: ['رجوع لصفحة المرض', 'Back to the disease page'], goSection: ['رجوع للقسم', 'Back to the section'], goHome: ['رجوع لتطبيق الباطنة', 'Back to Batinah'],
   loadFail: ['تعذّر تحميل بيانات هذا القسم. تأكد من الاتصال ثم أعد المحاولة.', 'Could not load the data of this section. Check the connection and try again.'], manFail: ['تعذّر تحميل بيانات الموديل. تأكد من الاتصال ثم أعد المحاولة.', 'Could not load the model data. Check the connection and try again.'], fileFail: ['افتح هذه الصفحة من الموقع، وليس من ملف على الجهاز.', 'Open this page from the website, not from a file on the device.'], retry: ['إعادة المحاولة', 'Try again'],
-  noGL: ['هذا المتصفح لا يدعم العرض ثلاثي الأبعاد (WebGL2). هذه صورة ثابتة بدلاً منه.', 'This browser does not support the 3D view (WebGL2). A still image is shown instead.'], glFail: ['تعذّر تشغيل العرض ثلاثي الأبعاد، وقد يكون الاتصال مقطوعاً. هذه صورة ثابتة بدلاً منه.', 'The 3D view could not start, and the connection may be down. A still image is shown instead.'], glLost: ['توقف العرض ثلاثي الأبعاد في كرت الشاشة. أعد فتح الصفحة.', 'The graphics card stopped the 3D view. Open the page again.'],
-  repr: ['ما الذي يمثله هذا العرض', 'What this view represents'], complete: ['تمثيل كامل', 'Complete'], partial: ['تمثيل جزئي', 'Partial'], real: ['تشريح حقيقي: ', 'Real anatomy: '], overlay: ['رسم توضيحي: ', 'Illustrative overlay: '], limits: ['حدود العرض: ', 'Limits: '], refs: ['المراجع', 'References'], related: ['يشرحه في التطبيق: ', 'Covered in the app under: ']
+  noGLTitle: ['المتصفح لا يدعم العرض ثلاثي الأبعاد', 'This browser cannot show the 3D view'],
+  noGL: ['يحتاج العرض ثلاثي الأبعاد إلى WebGL2. أدناه صورة ثابتة للعضو ومراحل المرض مكتوبة، والشرح كامل في اللوحة.', 'The 3D view needs WebGL2. Below is a still image of the organ with the stages in text, and the full explanation is in the panel.'],
+  glFail: ['تعذّر تشغيل العرض ثلاثي الأبعاد، وقد يكون الاتصال مقطوعاً. أدناه صورة ثابتة للعضو.', 'The 3D view could not start, and the connection may be down. Below is a still image of the organ.'],
+  glLost: ['توقف العرض ثلاثي الأبعاد في كرت الشاشة. أعد فتح الصفحة.', 'The graphics card stopped the 3D view. Open the page again.'],
+  repr: ['ما الذي يمثله هذا العرض', 'What this view represents'], complete: ['تمثيل كامل', 'Complete'], partial: ['تمثيل جزئي', 'Partial'], real: ['تشريح حقيقي: ', 'Real anatomy: '], overlay: ['رسم توضيحي: ', 'Illustrative overlay: '], limits: ['حدود العرض: ', 'Limits: '], refs: ['المراجع', 'References']
 };
 const t = k => W[k][lang === 'ar' ? 0 : 1], tx = o => (lang === 'ar' ? o.ar || o.en : o.en || o.ar) || '', secName = s => Object.hasOwn(SECTIONS, s) ? SECTIONS[s][lang === 'ar' ? 0 : 1] : s;
 const ltr = s => (/[\u0600-\u06ff]/.test(s) ? 'rtl' : 'ltr'), second = (o, tag = 'p', cls = 'alt') => { const s = lang === 'ar' ? o.en : o.ar; return s ? `<${tag} class="${cls}" lang="${lang === 'ar' ? 'en' : 'ar'}" dir="${lang === 'ar' ? 'ltr' : 'rtl'}">${esc(s)}</${tag}>` : ''; };
-let man, anim, dis = null, disId = '', eng = null, glErr = null, cur = -2, section = Q.get('section') || 'heart', wanted = Q.get('disease') || '', cut = { axis: '', pos: 50, flip: false }, rowOf = new Map();
+let man, anim, dis = null, disId = '', eng = null, engB = null, glErr = null, cur = -2, section = Q.get('section') || 'heart', wanted = Q.get('disease') || '', cut = { axis: '', pos: 50, flip: false }, rowOf = new Map();
+let compare = false, lowQ = false, spinning = false;
 const pos = { x: 0, y: 0 };
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
-
-// ---------- where the page came from ----------
-// from=<section>/<disease>[/<tab>] is written by the app's 3D button and kept while the reader looks at other diseases
 const FROM = /^[a-z0-9-]+\/[a-z0-9-]+(\/[a-z]+)?$/.test(Q.get('from') || '') ? Q.get('from') : '';
 function backTarget() {
   if (FROM && Object.hasOwn(SECTIONS, FROM.split('/')[0])) return ['../index.html#/d/' + FROM, 'goBack'];
@@ -165,38 +244,42 @@ function backTarget() {
   if (Object.hasOwn(SECTIONS, section)) return id ? [`../index.html#/d/${section}/${id}`, 'goBack'] : [`../index.html#/s/${section}`, 'goSection'];
   return ['../index.html', 'goHome'];
 }
-const records = new Map(); // diseases of the section, read from the app's data only when an animation is missing
+const records = new Map();
 function setBack() { const [h, k] = backTarget(); $('back').href = h; $('back').setAttribute('aria-label', t(k)); $('back').title = t(k); const b = $('naBack'); if (b) { b.href = h; b.textContent = t(k); } }
-function goBack(e) { // opened by the app in this tab: step back in history, so that the app keeps its scroll position
+function goBack(e) {
   if (e.ctrlKey || e.metaKey || e.shiftKey || !FROM || history.length < 2) return; let r = null; try { r = new URL(document.referrer); } catch (x) {} const app = new URL('../', location.href);
   if (r && r.origin === app.origin && (r.pathname === app.pathname || r.pathname === app.pathname + 'index.html')) { e.preventDefault(); history.back(); }
 }
-function keepUrl() { const p = new URLSearchParams({ section, ...(disId ? { disease: disId } : {}), ...(FROM ? { from: FROM } : {}), ...(Q.has('nogl') ? { nogl: '1' } : {}) }); history.replaceState(null, '', '?' + p); }
-
-// ---------- states without a 3D disease ----------
-function stageOn(on) { $('gl').hidden = !on; $('tools').hidden = !on; if (!on) $('tag').hidden = true; $('fallback').hidden = on; }
-function panelOn(on) { $('stageRow').hidden = !on; $('steps').hidden = !on; for (const k of [1, 2]) $('t' + k).disabled = !on || !eng; if (!on) tab(0); }
-function fallback(msg) { // no WebGL: the still picture of the organ that belongs to the open disease, never another organ
-  const o = man && dis && man.organs[dis.organ]; stageOn(false); $('fallback').innerHTML = (o && o.still ? `<img src="${o.still}" alt="${esc(t('stillAlt') + tx(o))}">` : '') + `<p><b>${esc(msg)}</b></p>` + (dis ? `<p class="muted">${esc(t('panelStill'))}</p>` : '');
+function keepUrl() { const p = new URLSearchParams({ section, ...(disId ? { disease: disId } : {}), ...(FROM ? { from: FROM } : {}) }); history.replaceState(null, '', '?' + p); }
+function stageOn(on) { $('glwrap').hidden = !on; $('tools').hidden = !on; if (!on) $('tag').hidden = true; $('fallback').hidden = on; }
+function panelOn(on) { $('stageRow').hidden = !on; $('timeline').hidden = !on; for (const k of [1, 2]) $('t' + k).disabled = !on || !eng; if (!on) tab(0); }
+function fallback(msg) {
+  const o = man && dis && man.organs[dis.organ];
+  stageOn(false); $('tools').hidden = true;
+  let h = `<div class="fb-card">` + (o && o.still ? `<img src="${o.still}" alt="${esc(t('stillAlt') + tx(o))}">` : '') + `<h2>${esc(glErr === 'noGL' ? t('noGLTitle') : t('error'))}</h2><p>${esc(msg)}</p>`;
+  if (dis) h += `<p class="muted">${esc(t('panelStill'))}</p><div class="fb-stages"><span>${esc(t('normal'))}</span>` + dis.stages.map(s => `<span>${esc(tx(s.name))}</span>`).join('') + '</div>';
+  h += '</div>';
+  $('fallback').innerHTML = h;
 }
-function clearDisease() { dis = null; disId = ''; cur = -2; clearTimeout(info.t); $('now').textContent = ''; $('steps').innerHTML = ''; $('info').innerHTML = ''; $('disease').value = ''; panelOn(false); }
-async function unavailable(kind) { // the requested id stays in the address and on the page
+function clearDisease() { dis = null; disId = ''; cur = -2; clearTimeout(info.t); $('now').textContent = ''; $('timeline').innerHTML = ''; $('info').innerHTML = ''; setCompare(false); panelOn(false); }
+async function unavailable(kind) {
   clearDisease(); stageOn(false); document.title = t(kind) + ' - ' + t('title');
-  const draw = () => { const d = records.get(wanted), n = d ? tx(d) : ''; $('fallback').innerHTML = `<p><b id="naTitle">${esc(t(kind))}</b></p>` + (wanted ? `<p>${n ? esc(n) + '<br>' : ''}<code id="naId" dir="ltr">${esc(section + '/' + wanted)}</code></p>` : `<p><code id="naId" dir="ltr">${esc(section)}</code></p>`) + `<p class="muted">${esc(t('naBody'))}</p><a class="chip" id="naBack" href="../index.html"></a>`; setBack(); };
+  const draw = () => { const d = records.get(wanted), n = d ? tx(d) : ''; $('fallback').innerHTML = `<div class="fb-card"><h2 id="naTitle">${esc(t(kind))}</h2>` + (wanted ? `<p>${n ? esc(n) + '<br>' : ''}<code id="naId" dir="ltr">${esc(section + '/' + wanted)}</code></p>` : `<p><code id="naId" dir="ltr">${esc(section)}</code></p>`) + `<p class="muted">${esc(t('naBody'))}</p><a class="chip" id="naBack" href="../index.html"></a></div>`; setBack(); };
   draw(); if (wanted && Object.hasOwn(SECTIONS, section) && !records.size) { const s = section; try { const d = await json(`../data/${s}.json`); if (s !== section || dis) return; for (const x of d.diseases) records.set(x.id, { ar: x.name && x.name.ar || x.name, en: x.name_en && x.name_en.en || x.name_en || x.name && x.name.en }); draw(); } catch (e) {} }
 }
-function loadError(k, again) { clearDisease(); stageOn(false); $('fallback').innerHTML = `<p><b>${esc(t(k))}</b></p>` + (again ? `<button class="chip" id="naRetry">${esc(t('retry'))}</button>` : '') + '<a class="chip" id="naBack" href="../index.html"></a>'; if (again) $('naRetry').onclick = again; setBack(); }
-function choose() { // no disease was asked for: the normal organ of the section and a prompt
+function loadError(k, again) { clearDisease(); stageOn(false); $('fallback').innerHTML = `<div class="fb-card"><h2>${esc(t('error'))}</h2><p><b>${esc(t(k))}</b></p>` + (again ? `<button class="chip" id="naRetry">${esc(t('retry'))}</button> ` : '') + '<a class="chip" id="naBack" href="../index.html"></a></div>'; if (again) $('naRetry').onclick = again; setBack(); }
+function choose() {
   clearDisease(); document.title = secName(section) + ' - ' + t('title'); const first = Object.values(anim.diseases)[0], o = first && man.organs[first.organ];
   if (eng && o) { stageOn(true); if (eng.view === 'patient') setView('organ'); eng.loadOrgan(o, man.context); partList(o); setCut({ axis: '' }); eng.setExplode(0); eng.fitView(false); $('t1').disabled = $('t2').disabled = false; } else fallback(glErr ? t(glErr) : t('choose'));
-  $('now').textContent = o ? tx(o) : ''; $('info').innerHTML = `<p>${esc(t('chooseLong'))}</p>`; setBack();
+  $('now').textContent = o ? tx(o) : ''; $('info').innerHTML = `<p>${esc(t('chooseLong'))}</p>`; headerTitle(); setBack();
 }
+function headerTitle() { $('hTitle').textContent = dis ? tx(dis.name) : secName(section); $('hSub').textContent = dis ? secName(section) : t('title'); }
 async function loadSection(id) {
   anim = null; section = id; records.clear(); $('section').value = id; $('disease').innerHTML = `<option value="">${esc(t('choose'))}</option>`;
   const a = await json(`animations/${id}.json`); if (id !== section) return false; anim = a; diseaseList(); return true;
 }
 function diseaseList() { $('disease').innerHTML = `<option value="">${esc(t('choose'))}</option>` + Object.entries(anim.diseases).map(([k, d]) => `<option value="${esc(k)}">${esc(tx(d.name))}</option>`).join(''); $('disease').value = disId; }
-async function openSection(id, disease, stage) { // the only way in: a known id opens, anything else is explained
+async function openSection(id, disease, stage) {
   section = id; wanted = disease || ''; if (!man.sections.includes(id)) { sectionList(); return unavailable('naSection'); }
   try { if (!await loadSection(id)) return; } catch (e) { if (id === section) { console.warn('section data:', e.message); loadError('loadFail', () => openSection(id, disease, stage)); } return; }
   if (!wanted) { choose(); return; } openDisease(wanted, stage);
@@ -206,23 +289,36 @@ function openDisease(id, stage = 0) {
   wanted = id; if (anim.aliases && Object.hasOwn(anim.aliases, id)) id = anim.aliases[id]; const d = Object.hasOwn(anim.diseases, id) ? anim.diseases[id] : null, o = d && Object.hasOwn(man.organs, d.organ) ? man.organs[d.organ] : null;
   if (!d || !o || !Array.isArray(d.stages) || !d.stages.length) return unavailable('naTitle');
   dis = d; disId = id; $('disease').value = id; document.title = tx(dis.name) + ' - ' + t('title'); panelOn(true);
-  steps(); if (eng) {
+  timeline(); if (eng) {
     stageOn(true); if (eng.organ !== o) { eng.loadOrgan(o, man.context); partList(o); }
     setCut({ axis: '' }); eng.setExplode(0); $('rExp').value = 0; $('oExp').textContent = '0%'; eng.setDisease(dis); if (eng.view === 'patient') setView('organ');
   } else fallback(t(glErr || 'glFail'));
-  cur = -2; stageTo(Math.min(100, Math.max(0, stage || 0)), false); keepUrl(); setBack();
+  cur = -2; stageTo(Math.min(100, Math.max(0, stage || 0)), false); keepUrl(); setBack(); headerTitle();
 }
-function steps() { const n = dis.stages.length; $('steps').innerHTML = `<button class="chip" data-v="0">${esc(t('normal'))}</button>` + dis.stages.map((s, i) => `<button class="chip" data-v="${(i + 1) / n * 100}">${esc(tx(s.name))}</button>`).join(''); }
+function timeline() {
+  const n = dis.stages.length, b = $('timeline');
+  b.innerHTML = `<button data-v="0"><i>0</i><span>${esc(t('normal'))}</span></button>` + dis.stages.map((s, i) => `<button data-v="${(i + 1) / n * 100}"><i>${i + 1}</i><span>${esc(tx(s.name))}</span></button>`).join('');
+  b.querySelectorAll('button').forEach(x => x.onclick = () => stageTo(+x.dataset.v));
+}
 function stageTo(v, animate = true, cam = true) {
   v = Math.round(v); $('rStage').value = v; $('oStage').textContent = v + '%'; const n = dis.stages.length, i = Math.round(v / 100 * n) - 1;
-  if (eng) eng.setStage(v, animate); if (i !== cur) { cur = i; info(i); if (eng) { const c = i >= 0 && dis.stages[i].cut; if (c || cut.stage) { setCut({ axis: c && c.axis || '', pos: c && c.pos !== undefined ? c.pos : 50, flip: !!(c && c.flip) }, c); cut.stage = !!c; } if (i >= 0 && cam) eng.preset(dis.stages[i].camera); else if (i < 0 && cam) eng.fitView(animate); } }
-  $('steps').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === i + 1)); $('rStage').setAttribute('aria-valuetext', i < 0 ? t('normal') : tx(dis.stages[i].name));
+  if (eng) eng.setStage(v, animate); if (i !== cur) {
+    cur = i; info(i);
+    if (eng) {
+      const c = i >= 0 && dis.stages[i].cut;
+      if (c || cut.stage) { setCut({ axis: c && c.axis || '', pos: c && c.pos !== undefined ? c.pos : 50, flip: !!(c && c.flip) }, c); cut.stage = !!c; }
+      if (i >= 0 && cam) eng.preset(dis.stages[i].camera); else if (i < 0 && cam) eng.fitView(animate);
+    }
+  }
+  $('timeline').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === i + 1));
+  const on = $('timeline').querySelector('[aria-pressed=true]'); if (on && on.scrollIntoView) try { on.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {}
+  $('rStage').setAttribute('aria-valuetext', i < 0 ? t('normal') : tx(dis.stages[i].name));
 }
 function info(i) {
   const s = dis.stages[i], o = man.organs[dis.organ]; $('now').textContent = s ? tx(s.name) : t('normal'); let h = '';
-  if (!s) { const p = { ar: `${o.ar} في الحالة الطبيعية. حرّك شريط المرحلة لترى ما يحدث في ${dis.name.ar}.`, en: `Normal ${o.en.toLowerCase()}. Move the slider to see ${dis.name.en}.` }; h = `<p>${esc(tx(p))}</p>` + second(p); }
+  if (!s) { const p = { ar: `${o.ar} في الحالة الطبيعية. حرّك شريط المرحلة لترى ما يحدث في ${dis.name.ar}.`, en: `Normal ${o.en.toLowerCase()}. Move the slider to see ${dis.name.en}.` }; h = `<div class="stagecard"><h3>${esc(tx(o))}</h3><p>${esc(tx(p))}</p>` + second(p) + '</div>'; }
   else {
-    h = `<h2>${esc(tx(s.name))}</h2>` + second(s.name) + s.captions.map(c => `<p>${esc(tx(c))}</p>` + second(c)).join('');
+    h = `<div class="stagecard"><h3>${esc(tx(s.name))}</h3>` + second(s.name) + s.captions.map(c => `<p>${esc(tx(c))}</p>` + second(c)).join('') + '</div>';
     if (s.signs.length) h += `<h2>${esc(t('signs'))}</h2><ul>${s.signs.map(g => `<li><i style="background:${esc(g.color)}"></i>${esc(tx(g))}</li>`).join('')}</ul>` + (eng ? `<button class="chip" id="seeSigns" style="margin-top:8px">${esc(t('showSigns'))}</button>` : '');
     if (s.imaging.length) h += `<h2>${esc(t('imaging'))}</h2><div class="imgs">${s.imaging.map((m, k) => `<figure>${eng || m.type === 'ECG' ? `<canvas data-k="${k}" width="${m.type === 'ECG' ? 640 : 320}" height="${m.type === 'ECG' ? 90 + 70 * ((m.leads || [1]).length) : 300}" role="img" aria-label="${esc(t(m.type) + ': ' + tx(m.finding))}"></canvas>` : ''}<figcaption><b>${esc(t(m.type))}</b>: ${esc(tx(m.finding))}${second(m.finding, 'span')}</figcaption></figure>`).join('')}</div><p class="muted" style="margin-top:8px">${esc(t('simulated'))}</p>`;
   }
@@ -237,8 +333,10 @@ async function frames(s, i) {
   for (const c of $('info').querySelectorAll('canvas[data-k]')) { if (cur !== i) return; const m = s.imaging[+c.dataset.k]; if (eng) { if (eng.t !== eng.tGoal) eng.setStage(eng.tGoal, false); eng.imaging(m, c); } else if (m.type === 'ECG') { try { (await import('./engine.js')).drawECG(c.getContext('2d'), c.width, c.height, m); } catch (e) { c.hidden = true; } } await new Promise(r => setTimeout(r, 30)); }
 }
 function partList(o) {
-  rowOf.clear(); const box = $('parts'); box.innerHTML = o.parts.map(p => `<div class="part" data-id="${esc(p.id)}"><button class="nm"><i style="background:${esc(p.color)}"></i><span><b>${esc(tx(p))}</b>${second(p, 'small', '')}</span></button><button class="eye" aria-pressed="true" aria-label="${esc(t('toggle') + tx(p))}"></button></div>`).join('');
-  box.querySelectorAll('.part').forEach(r => { const id = r.dataset.id; rowOf.set(id, r); r.querySelector('.nm').onclick = () => { eng.select(id); eng.focus(id); }; r.querySelector('.eye').onclick = () => { eng.setHidden(id, eng.isVisible(id)); eyes(); }; }); eyes(); selected(null);
+  rowOf.clear(); const box = $('parts'); box.innerHTML = o.parts.map(p => `<div class="part" data-id="${esc(p.id)}" data-name="${esc((tx(p) + ' ' + (lang === 'ar' ? p.en : p.ar) + ' ' + p.id).toLowerCase())}"><button class="nm"><i style="background:${esc(p.color)}"></i><span><b>${esc(tx(p))}</b>${second(p, 'small', '')}</span></button><button class="eye" aria-pressed="true" aria-label="${esc(t('toggle') + tx(p))}"></button></div>`).join('');
+  box.querySelectorAll('.part').forEach(r => { const id = r.dataset.id; rowOf.set(id, r); r.querySelector('.nm').onclick = () => { eng.select(id); eng.focus(id); }; r.querySelector('.eye').onclick = () => { eng.setHidden(id, eng.isVisible(id)); eyes(); }; });
+  $('partSearch').oninput = e => { const q = e.target.value.trim().toLowerCase(); for (const r of box.querySelectorAll('.part')) r.hidden = !!q && !r.dataset.name.includes(q); };
+  eyes(); selected(null);
   $('credit').innerHTML = o.credit.map(c => { const s = man.sources[c]; return `<p><span dir="ltr">${esc(s.attribution)}</span> · <a href="${esc(s.license_url)}" rel="noopener">${esc(s.license)}</a></p>`; }).join('');
 }
 function eyes() { for (const [id, r] of rowOf) { const v = eng.isVisible(id), b = r.querySelector('.eye'); b.textContent = v ? t('hide') : t('show'); b.setAttribute('aria-pressed', v); } }
@@ -250,38 +348,86 @@ function selected(p) {
   <div class="steps" style="margin:6px 0 0"><button class="chip" id="bFocus">${esc(t('focus'))}</button><button class="chip" id="bIso" aria-pressed="false">${esc(t('isolate'))}</button><button class="chip" id="bAll">${esc(t('showAll'))}</button></div>`;
   const al = $('rAl'); $('oAl').textContent = al.value + '%'; al.oninput = () => { $('oAl').textContent = al.value + '%'; eng.setAlpha(p.id, 1 - al.value / 100); eyes(); }; $('bFocus').onclick = () => eng.focus(p.id); $('bIso').onclick = () => { eng.isolate(p.id); eng.focus(p.id); $('bIso').setAttribute('aria-pressed', 'true'); eyes(); }; $('bAll').onclick = () => { eng.isolate(null); eng.fitView(true); $('bIso').setAttribute('aria-pressed', 'false'); eyes(); };
 }
-function setView(v) { eng.setView(v); const p = v === 'patient'; $('bView').setAttribute('aria-pressed', p); $('tag').hidden = p || !eng.selected; if (!p && cur >= 0) eng.preset(dis.stages[cur].camera); }
+function setView(v) { eng.setView(v); const p = v === 'patient'; $('bView').setAttribute('aria-pressed', p); $('tag').hidden = p || !eng.selected; if (!p && cur >= 0) eng.preset(dis.stages[cur].camera); if (compare && p) setCompare(false); }
 function setCut(c, st) { Object.assign(cut, c); const on = !!cut.axis || !!st; document.querySelectorAll('#axes button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ax === cut.axis && !(st && st.through))); $('rCut').disabled = $('bFlip').disabled = !cut.axis; $('rCut').value = cut.pos; $('oCut').textContent = cut.pos + '%'; $('bFlip').setAttribute('aria-pressed', cut.flip); if (eng) eng.setCut({ on, axis: cut.axis || 'x', pos: +cut.pos, flip: cut.flip, through: st && st.through || null, keep: st && st.keep || null, offset: st && st.offset || 0 }); }
 function tab(i) { for (let k = 0; k < 3; k++) { $('t' + k).setAttribute('aria-selected', k === i); $('t' + k).tabIndex = k === i ? 0 : -1; $('p' + k).hidden = k !== i; } }
-
+/* مقارنة سليم/مصاب: محرّك ثانٍ على كانفس ثانٍ بنفس الكاميرا */
+let M = null;
+function ensureCompareEngine(o) {
+  if (engB || !M) return;
+  try { engB = new M.Engine($('glB'), { reducedMotion: true, onSelect: () => {}, onRender: () => {} }); if (man.body) engB.loadBody(man.body); engB.loadOrgan(o, man.context); } catch (e) { engB = null; }
+}
+function syncCompare() { if (!engB || !eng || !engB.box) return; const a = eng.cam, b = engB.cam; b.target.copy(a.target); b.dist = a.dist; b.yaw = a.yaw; b.pitch = a.pitch; engB.invalidate(); }
+function setCompare(on) {
+  compare = !!on && !!eng && !!dis && eng.view !== 'patient';
+  $('glwrap').classList.toggle('split', compare); $('paneB').hidden = !compare; $('bCompare').setAttribute('aria-pressed', compare); $('labA').hidden = !compare; $('labB').hidden = !compare;
+  if (compare) {
+    $('labA').textContent = t('affected'); $('labB').textContent = t('healthy');
+    ensureCompareEngine(man.organs[dis.organ]);
+    if (engB) { engB.fitView(false); engB.setStage(0, false); syncCompare(); }
+  }
+  if (eng) eng.invalidate();
+}
 [0, 1, 2].forEach(k => { $('t' + k).onclick = () => tab(k); $('t' + k).onkeydown = e => { const d = (e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0) * (lang === 'ar' ? 1 : -1); if (d) { const n = (k + d + 3) % 3; if ($('t' + n).disabled) return; tab(n); $('t' + n).focus(); } }; });
-$('rStage').oninput = e => { if (dis) stageTo(+e.target.value); }; $('steps').onclick = e => { const b = e.target.closest('button'); if (b && dis) stageTo(+b.dataset.v); };
+$('rStage').oninput = e => { if (dis) stageTo(+e.target.value); };
 $('rExp').oninput = e => { $('oExp').textContent = e.target.value + '%'; if (eng) eng.setExplode(+e.target.value); };
-$('axes').onclick = e => { const b = e.target.closest('button'); if (b) setCut({ axis: b.dataset.ax }); }; $('rCut').oninput = e => setCut({ pos: +e.target.value }); $('bFlip').onclick = () => setCut({ flip: !cut.flip });
-$('bPlay').onclick = () => { const on = !eng.playing; eng.play(on); $('bPlay').setAttribute('aria-pressed', on); };
-$('bView').onclick = () => setView(eng.view === 'patient' ? 'organ' : 'patient');
-$('bReset').onclick = () => { if (eng.view === 'patient') setView('organ'); eng.reset(); cur = -2; setCut({ axis: '', pos: 50, flip: false }); $('rExp').value = 0; $('oExp').textContent = '0%'; $('bPlay').setAttribute('aria-pressed', 'false'); if (dis) stageTo(0, false); eyes(); };
-$('bShot').onclick = async () => { const b = await eng.screenshot(), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-${section}-${disId || 'normal'}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+$('axes').onclick = e => { const b = e.target.closest('button'); if (b) setCut({ axis: b.dataset.ax }); };
+$('rCut').oninput = e => setCut({ pos: +e.target.value }); $('bFlip').onclick = () => setCut({ flip: !cut.flip });
+$('bPlay').onclick = () => { if (!eng) return; const on = !eng.playing; eng.play(on); $('bPlay').setAttribute('aria-pressed', on); $('bPlay').textContent = on ? t('pause') : t('play'); };
+$('bView').onclick = () => { if (eng) setView(eng.view === 'patient' ? 'organ' : 'patient'); };
+$('bCompare').onclick = () => setCompare(!compare);
+$('bResetCam').onclick = () => { if (eng) { eng.fitView(true); syncCompare(); } };
+$('bReset').onclick = () => {
+  if (!eng) return;
+  if (eng.view === 'patient') setView('organ');
+  eng.reset(); cur = -2; setCut({ axis: '', pos: 50, flip: false }); $('rExp').value = 0; $('oExp').textContent = '0%'; $('bPlay').setAttribute('aria-pressed', 'false'); $('bPlay').textContent = t('play');
+  if (dis) stageTo(0, false); else eng.fitView(true); eyes(); syncCompare();
+};
+$('bShot').onclick = async () => { if (!eng) return; const b = await eng.screenshot(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-${section}-${disId || 'normal'}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+$('swLow').onclick = () => { lowQ = !lowQ; $('swLow').setAttribute('aria-pressed', lowQ); applyQuality(); };
+$('swSpin').onclick = () => { spinning = !spinning; $('swSpin').setAttribute('aria-pressed', spinning); if (spinning && eng) eng.invalidate(); };
+function applyQuality() { if (!eng) return; try { eng.renderer.setPixelRatio(lowQ ? 1 : Math.min(window.devicePixelRatio || 1, 2)); eng.renderer.setSize(eng.w, eng.h, false); eng.resize(); } catch (e) {} }
 $('disease').onchange = e => { if (e.target.value) openDisease(e.target.value); else { wanted = ''; choose(); keepUrl(); } };
 $('section').onchange = async e => { await openSection(e.target.value, ''); keepUrl(); sectionList(); };
 $('back').onclick = goBack;
 $('bLang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('batinah_lang', lang); } catch (e) {} words(); redraw(); };
-function words() { // static texts of the page in the chosen language
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return; const tag = (e.target && e.target.tagName || '').toLowerCase(); if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+  if (e.key === 'c' || e.key === 'C') { setCompare(!compare); e.preventDefault(); }
+  else if (e.key === ' ' && eng) { $('bPlay').click(); e.preventDefault(); }
+  else if ((e.key === 's' || e.key === 'S') && eng) { $('bShot').click(); e.preventDefault(); }
+});
+let lastTap = 0;
+$('gl').addEventListener('pointerup', () => { const now = performance.now(); if (now - lastTap < 320 && eng) { eng.fitView(true); syncCompare(); } lastTap = now; });
+function words() {
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'; $('back').textContent = lang === 'ar' ? '→' : '←'; $('bLang').textContent = lang === 'ar' ? 'EN' : 'عربي'; $('bLang').setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية'); if (!dis) document.title = t('title');
-  document.querySelectorAll('[data-t]').forEach(e => { e.textContent = t(e.dataset.t); }); document.querySelectorAll('[data-l]').forEach(e => { e.setAttribute('aria-label', t(e.dataset.l)); }); setBack();
+  document.querySelectorAll('[data-t]').forEach(e => { if (e.id === 'bPlay') return; e.textContent = t(e.dataset.t); }); document.querySelectorAll('[data-l]').forEach(e => { e.setAttribute('aria-label', t(e.dataset.l)); if (e.id === 'partSearch') e.placeholder = t('searchParts'); });
+  $('bPlay').textContent = (eng && eng.playing) ? t('pause') : t('play');
+  $('helpList').innerHTML = W.helpRows.map(r => `<div><span>${esc(lang === 'ar' ? r[0] : r[1])} · <span class="muted">${esc(lang === 'ar' ? r[2] : r[3])}</span></span><kbd>${esc(r[4] || '')}</kbd></div>`).join('');
+  setBack(); headerTitle();
 }
-function redraw() { // after a language change: same disease, same stage, same camera
-  if (!man) return; sectionList(); if (anim) diseaseList(); if (eng && eng.organ && (dis || !$('gl').hidden)) { const sel = eng.selected; partList(eng.organ); if (sel) eng.select(sel.id); }
-  if (dis) { document.title = tx(dis.name) + ' - ' + t('title'); steps(); const c = cur; info(c); $('steps').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === c + 1)); if (!eng) fallback(t(glErr || 'glFail')); } else openSection(section, wanted);
+function redraw() {
+  if (!man) return; sectionList(); if (anim) diseaseList();
+  if (eng && eng.organ && (dis || !$('glwrap').hidden)) { const sel = eng.selected; partList(eng.organ); if (sel) eng.select(sel.id); }
+  if (dis) { document.title = tx(dis.name) + ' - ' + t('title'); timeline(); const c = cur; info(c); $('timeline').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-pressed', k === c + 1)); if (!eng) fallback(t(glErr || 'glFail')); setCompare(compare); } else openSection(section, wanted);
 }
-
 async function start() {
   words();
   try { man = await json('assets/manifest.json'); } catch (e) { return location.protocol === 'file:' ? loadError('fileFail') : loadError('manFail', () => location.reload()); }
-  sectionList(); const canvas = $('gl');
+  sectionList();
   try {
-    const M = await import('./engine.js'); if (Q.has('nogl') || !M.webglOK()) glErr = 'noGL';
-    else { eng = new M.Engine(canvas, { reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, onSelect: selected, onLost: () => { eng = null; glErr = 'glLost'; if (dis) fallback(t(glErr)); }, onRender: en => { if (en.selected && !$('tag').hidden) { en.project(en.selected.id, pos); $('tag').style.transform = `translate(${pos.x + 12}px,${pos.y - 20}px)`; } } }); if (man.body) eng.loadBody(man.body); window.__engine = eng; }
+    M = await import('./engine.js');
+    if (Q.has('nogl') || !M.webglOK()) glErr = 'noGL';
+    else {
+      eng = new M.Engine($('gl'), {
+        reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+        onSelect: selected,
+        onLost: () => { eng = null; glErr = 'glLost'; if (dis) fallback(t(glErr)); },
+        onRender: en => { if (en.selected && !$('tag').hidden) { en.project(en.selected.id, pos); $('tag').style.transform = `translate(${pos.x + 12}px,${pos.y - 20}px)`; } if (compare && engB) syncCompare(); if (spinning) en.orbit(0.004, 0); }
+      });
+      if (man.body) eng.loadBody(man.body);
+      window.__engine = eng;
+    }
   } catch (e) { eng = null; glErr = 'glFail'; }
   await openSection(section, wanted, +Q.get('stage') || 0);
 }
