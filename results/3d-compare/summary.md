@@ -1,12 +1,13 @@
 # 3D compare package (Phase A)
 
-Generated: 2026-12-29T21:39:22.754Z
+Generated: 2026-12-29T22:52:12.436Z
 
 ## Screenshots
 - `ref-published-high.png` — published-high
 - `ref-published-balanced.png` — published-balanced
 - `ref-published-performance.png` — published-performance
 - `ref-published-acs-50.png` — published-acs-50
+- `ref-hd-high.png` — hd-high
 - `compare-published-vs-hd.png` — compare-published-vs-hd
 - `viewer-acs.png` — viewer-acs
 - `viewer-acs-compare.png` — viewer-acs-compare
@@ -16,9 +17,10 @@ Generated: 2026-12-29T21:39:22.754Z
 ```json
 {
   "published-high": {
-    "avgFrameMs": 1.51,
-    "p95FrameMs": 4,
-    "fps": 661.6,
+    "avgFrameMs": 0.65,
+    "p95FrameMs": 3.2,
+    "fps": 1528.4,
+    "frames": 40,
     "info": {
       "calls": 24,
       "triangles": 7230,
@@ -38,9 +40,10 @@ Generated: 2026-12-29T21:39:22.754Z
     }
   },
   "published-balanced": {
-    "avgFrameMs": 0.91,
-    "p95FrameMs": 2.8,
-    "fps": 1093.8,
+    "avgFrameMs": 0.81,
+    "p95FrameMs": 3.9,
+    "fps": 1228.1,
+    "frames": 40,
     "info": {
       "calls": 24,
       "triangles": 7230,
@@ -60,9 +63,10 @@ Generated: 2026-12-29T21:39:22.754Z
     }
   },
   "published-performance": {
-    "avgFrameMs": 0.74,
-    "p95FrameMs": 3.7,
-    "fps": 1351.4,
+    "avgFrameMs": 0.95,
+    "p95FrameMs": 4.4,
+    "fps": 1054.2,
+    "frames": 40,
     "info": {
       "calls": 24,
       "triangles": 7230,
@@ -82,9 +86,10 @@ Generated: 2026-12-29T21:39:22.754Z
     }
   },
   "published-acs-50": {
-    "avgFrameMs": 1.64,
-    "p95FrameMs": 4,
-    "fps": 610.8,
+    "avgFrameMs": 0.79,
+    "p95FrameMs": 3.2,
+    "fps": 1272.7,
+    "frames": 40,
     "info": {
       "calls": 25,
       "triangles": 7609,
@@ -103,10 +108,33 @@ Generated: 2026-12-29T21:39:22.754Z
       "quality": "high"
     }
   },
+  "hd-high": {
+    "avgFrameMs": 1.6,
+    "p95FrameMs": 1.6,
+    "fps": 625,
+    "frames": 3,
+    "info": {
+      "calls": 43,
+      "triangles": 60097,
+      "geometries": 47,
+      "textures": 2,
+      "programs": 3,
+      "quality": "high",
+      "fps": 0
+    },
+    "tris": 61377,
+    "parts": 44,
+    "ref": {
+      "model": "hd",
+      "tris": 61377,
+      "parts": 44,
+      "quality": "high"
+    }
+  },
   "viewer-acs-high": {
-    "avgFrameMs": 0.86,
-    "p95FrameMs": 2.6,
-    "fps": 1157.4
+    "avgFrameMs": 0.35,
+    "p95FrameMs": 0.7,
+    "fps": 2840.9
   }
 }
 ```
@@ -114,7 +142,22 @@ Generated: 2026-12-29T21:39:22.754Z
 ## Viewer checks
 ```json
 {
-  "err_hd-high": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+  "compareFrames": [
+    {
+      "model": "pub",
+      "tris": 7550,
+      "parts": 25,
+      "quality": "high",
+      "ready": true
+    },
+    {
+      "model": "hd",
+      "tris": 61377,
+      "parts": 44,
+      "quality": "high",
+      "ready": true
+    }
+  ],
   "viewer": {
     "tris": 7550,
     "parts": 25,

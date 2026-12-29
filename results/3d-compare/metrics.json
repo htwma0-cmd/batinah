@@ -1,44 +1,58 @@
 {
-  "at": "2026-12-29T21:39:22.754Z",
+  "at": "2026-12-29T22:52:12.436Z",
   "shots": [
     {
       "name": "published-high",
-      "file": "ref-published-high.png"
+      "file": "ref-published-high.png",
+      "via": "page"
     },
     {
       "name": "published-balanced",
-      "file": "ref-published-balanced.png"
+      "file": "ref-published-balanced.png",
+      "via": "page"
     },
     {
       "name": "published-performance",
-      "file": "ref-published-performance.png"
+      "file": "ref-published-performance.png",
+      "via": "page"
     },
     {
       "name": "published-acs-50",
-      "file": "ref-published-acs-50.png"
+      "file": "ref-published-acs-50.png",
+      "via": "page"
+    },
+    {
+      "name": "hd-high",
+      "file": "ref-hd-high.png",
+      "via": "page"
     },
     {
       "name": "compare-published-vs-hd",
-      "file": "compare-published-vs-hd.png"
+      "file": "compare-published-vs-hd.png",
+      "via": "page"
     },
     {
       "name": "viewer-acs",
-      "file": "viewer-acs.png"
+      "file": "viewer-acs.png",
+      "via": "page"
     },
     {
       "name": "viewer-acs-compare",
-      "file": "viewer-acs-compare.png"
+      "file": "viewer-acs-compare.png",
+      "via": "page"
     },
     {
       "name": "viewer-acs-390",
-      "file": "viewer-acs-390.png"
+      "file": "viewer-acs-390.png",
+      "via": "page"
     }
   ],
   "metrics": {
     "published-high": {
-      "avgFrameMs": 1.51,
-      "p95FrameMs": 4,
-      "fps": 661.6,
+      "avgFrameMs": 0.65,
+      "p95FrameMs": 3.2,
+      "fps": 1528.4,
+      "frames": 40,
       "info": {
         "calls": 24,
         "triangles": 7230,
@@ -58,9 +72,10 @@
       }
     },
     "published-balanced": {
-      "avgFrameMs": 0.91,
-      "p95FrameMs": 2.8,
-      "fps": 1093.8,
+      "avgFrameMs": 0.81,
+      "p95FrameMs": 3.9,
+      "fps": 1228.1,
+      "frames": 40,
       "info": {
         "calls": 24,
         "triangles": 7230,
@@ -80,9 +95,10 @@
       }
     },
     "published-performance": {
-      "avgFrameMs": 0.74,
-      "p95FrameMs": 3.7,
-      "fps": 1351.4,
+      "avgFrameMs": 0.95,
+      "p95FrameMs": 4.4,
+      "fps": 1054.2,
+      "frames": 40,
       "info": {
         "calls": 24,
         "triangles": 7230,
@@ -102,9 +118,10 @@
       }
     },
     "published-acs-50": {
-      "avgFrameMs": 1.64,
-      "p95FrameMs": 4,
-      "fps": 610.8,
+      "avgFrameMs": 0.79,
+      "p95FrameMs": 3.2,
+      "fps": 1272.7,
+      "frames": 40,
       "info": {
         "calls": 25,
         "triangles": 7609,
@@ -123,14 +140,52 @@
         "quality": "high"
       }
     },
+    "hd-high": {
+      "avgFrameMs": 1.6,
+      "p95FrameMs": 1.6,
+      "fps": 625,
+      "frames": 3,
+      "info": {
+        "calls": 43,
+        "triangles": 60097,
+        "geometries": 47,
+        "textures": 2,
+        "programs": 3,
+        "quality": "high",
+        "fps": 0
+      },
+      "tris": 61377,
+      "parts": 44,
+      "ref": {
+        "model": "hd",
+        "tris": 61377,
+        "parts": 44,
+        "quality": "high"
+      }
+    },
     "viewer-acs-high": {
-      "avgFrameMs": 0.86,
-      "p95FrameMs": 2.6,
-      "fps": 1157.4
+      "avgFrameMs": 0.35,
+      "p95FrameMs": 0.7,
+      "fps": 2840.9
     }
   },
   "checks": {
-    "err_hd-high": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+    "compareFrames": [
+      {
+        "model": "pub",
+        "tris": 7550,
+        "parts": 25,
+        "quality": "high",
+        "ready": true
+      },
+      {
+        "model": "hd",
+        "tris": 61377,
+        "parts": 44,
+        "quality": "high",
+        "ready": true
+      }
+    ],
     "viewer": {
       "tris": 7550,
       "parts": 25,
