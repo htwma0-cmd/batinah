@@ -1,0 +1,26 @@
+name: check-viewer
+
+on:
+  workflow_dispatch:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Extract module script and syntax-check it
+        run: |
+          python3 - <<'PY'
+          import re,sys
+          s=open('batinah3d/viewer.html',encoding='utf-8').read()
+          m=re.search(r'<script type="module">(.*?)</script>', s, re.S)
+          if not m: print('no script'); sys.exit(1)
+          open('v.mjs','w',encoding='utf-8').write(m.group(1))
+          print('script chars', len(m.group(1)))
+          PY
+          node --check v.mjs && echo VIEWER-SCRIPT-OK
+          node -e "const fs=require('fs');const s=fs.readFileSync('v.mjs','utf8');for(const k of ['bCompare','timeline','swLow','fallback','setCompare','engB'])console.log(k, s.includes(k));"
