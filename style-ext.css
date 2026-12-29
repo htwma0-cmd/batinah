@@ -7,16 +7,16 @@
 .card.due-card { border-color: color-mix(in srgb, var(--brand) 30%, var(--border)); }
 .chip.primary { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
 .chip.on { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
-.steps .chip { text-align: center; }
+.steps .chip { text-align: center; min-height: 44px; padding: 8px 14px; }
 .d-head { display: flex; align-items: flex-start; gap: 8px; }
 .d-head .d-title { flex: 1; min-width: 0; }
 .share-btn { margin-top: 2px; }
 .card.study-card { padding: 10px 14px; }
 .card.study-card h3 { margin: 0 0 6px; font-size: 13.5px; }
 .card.toc-card { padding: 10px 14px; }
-.card.toc-card summary { cursor: pointer; font-weight: 700; color: var(--brand); min-height: 32px; display: flex; align-items: center; }
+.card.toc-card summary { cursor: pointer; font-weight: 700; color: var(--brand); min-height: 44px; display: flex; align-items: center; }
 .toc-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.toc-link { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); color: var(--text); text-decoration: none; font-size: 13px; cursor: pointer; }
+.toc-link { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); color: var(--text); text-decoration: none; font-size: 13px; cursor: pointer; }
 .toc-link.on { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
 .related-card a { color: var(--brand); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .related-card .sub { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
@@ -39,3 +39,15 @@
 .file-btn input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .home-links { display: flex; justify-content: center; margin: 10px 0 0; }
 .bottom-nav button { padding: 4px 10px; }
+
+/* 1.1.1 fixes from the 1.1.0 QA report */
+.tabs .tab { min-height: 44px; padding: 10px 16px; }
+.steps .chip, .steps button.chip, .steps a.chip { min-height: 44px; }
+.img-cell { position: relative; }
+.img-cell img { opacity: 1; transition: opacity .25s ease; }
+.img-cell.loading img { opacity: 0; }
+.img-cell.loading::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, var(--surface-2) 30%, color-mix(in srgb, var(--surface) 70%, var(--surface-2)) 50%, var(--surface-2) 70%); background-size: 200% 100%; animation: imgshimmer 1.2s linear infinite; }
+.img-cell.failed::after { content: '⚠'; position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 20px; background: var(--surface-2); }
+@keyframes imgshimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .img-cell.loading::after { animation: none; } }
+.about-issue a { color: var(--brand); font-weight: 600; }
