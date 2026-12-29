@@ -25,22 +25,49 @@ try {
 } catch (e) { result.fatal = 'browser launch: ' + e.message; }
 if (browser) {
   const newPage = async (vp) => { const p = await browser.newPage({ viewport: vp, deviceScaleFactor: 1 }); p.on('console', m => { if (m.type() === 'error') result.consoleErrors.push(m.text().slice(0, 300)); }); p.on('pageerror', e => result.consoleErrors.push('pageerror: ' + String(e && e.message || e).slice(0, 300))); return p; };
-  const measure = (p) => p.evaluate(async () => {
+  // Freeze motion in the page (and in scene-compare iframes), wait for fonts, then wait two animation frames.
+  const calm = (p) => p.evaluate(async () => {
+    try { await document.fonts.ready; } catch (e) {}
+    const stop = (w) => { try { if (w && w.__engine && w.__engine.play) w.__engine.play(false); } catch (e) {} };
+    stop(window);
+    for (const fr of document.querySelectorAll('iframe')) { try { stop(fr.contentWindow); } catch (e) {} }
+    await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+  });
+  // Long-timeout page screenshot; if the compositor capture still times out on a heavy mesh (HD under SwiftShader),
+  // fall back to the engine's own canvas PNG (eng.screenshot() = toBlob after one explicit render).
+  const snap = async (p, file) => {
+    await calm(p);
+    try {
+      await p.screenshot({ path: file, timeout: 180000, animations: 'disabled', caret: 'hide' });
+      return 'page';
+    } catch (e1) {
+      const dataUrl = await p.evaluate(async () => {
+        const eng = window.__engine; if (!eng) return null;
+        try { const b = await eng.screenshot(); if (!b) return null; return await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => r(null); fr.readAsDataURL(b); }); } catch (e) { return null; }
+      });
+      if (dataUrl && dataUrl.length > 2000) { fs.writeFileSync(file, Buffer.from(dataUrl.split(',')[1], 'base64')); return 'canvas'; }
+      throw e1;
+    }
+  };
+  const measure = (p, iters = 40) => p.evaluate(async (n) => {
     const eng = window.__engine; if (!eng) return { error: 'no engine' };
     const b = await eng.screenshot(); if (!b || b.size < 8000) return { error: 'blank canvas' };
-    const ms = []; for (let i = 0; i < 40; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
-    const a = ms.slice(5).sort((x, y) => x - y), avg = a.reduce((s, v) => s + v, 0) / a.length, p95 = a[Math.floor(a.length * 0.95)];
-    return { avgFrameMs: +avg.toFixed(2), p95FrameMs: +p95.toFixed(2), fps: +(1000 / avg).toFixed(1), info: eng.info && eng.info(), tris: eng.organ && eng.organ.tris, parts: eng.organ && eng.organ.parts.length };
-  });
+    const ms = []; for (let i = 0; i < n; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
+    const warm = ms.length > 8 ? 5 : 1;
+    const a = ms.slice(warm).sort((x, y) => x - y), avg = a.reduce((s, v) => s + v, 0) / a.length, p95 = a[Math.floor(a.length * 0.95)];
+    return { avgFrameMs: +avg.toFixed(2), p95FrameMs: +p95.toFixed(2), fps: +(1000 / avg).toFixed(1), frames: ms.length, info: eng.info && eng.info(), tris: eng.organ && eng.organ.tris, parts: eng.organ && eng.organ.parts.length };
+  }, iters);
   const refShot = async (name, file, query) => {
     const p = await newPage({ width: 1000, height: 1120 });
     try {
       await p.goto(base + '/batinah3d/scene-ref.html?' + query, GO);
-      await p.waitForFunction('window.__refReady === true', null, { timeout: 120000 });
+      await p.waitForFunction('window.__refReady === true', null, { timeout: 180000 });
       await p.waitForTimeout(600);
-      await p.screenshot({ path: path.join(OUT, file) }); result.shots.push({ name, file });
-      result.metrics[name] = { ...(await measure(p)), ref: await p.evaluate('window.__refInfo') };
-    } catch (e) { result.checks['err_' + name] = String(e && e.message || e).slice(0, 200); }
+      const via = await snap(p, path.join(OUT, file)); result.shots.push({ name, file, via });
+      // HD (61k triangles) is heavy under SwiftShader: measure a few frames only so the job stays inside its limit.
+      const iters = name.startsWith('hd') ? 3 : 40;
+      result.metrics[name] = { ...(await measure(p, iters)), ref: await p.evaluate('window.__refInfo') };
+    } catch (e) { result.checks['err_' + name] = String(e && e.message || e).slice(0, 300); }
     finally { await p.close(); }
   };
   await refShot('published-high', 'ref-published-high.png', 'q=high&model=pub');
@@ -53,9 +80,23 @@ if (browser) {
     const cp = await newPage({ width: 1400, height: 860 });
     try {
       await cp.goto(base + '/batinah3d/scene-compare.html?q=high', GO);
-      await cp.waitForTimeout(12000);
-      await cp.screenshot({ path: path.join(OUT, 'compare-published-vs-hd.png') }); result.shots.push({ name: 'compare-published-vs-hd', file: 'compare-published-vs-hd.png' });
-    } catch (e) { result.checks.compareError = String(e && e.message || e).slice(0, 200); }
+      await cp.waitForFunction(() => document.querySelectorAll('iframe').length >= 2, null, { timeout: 30000 });
+      const waitReady = async (match) => {
+        const t0 = Date.now();
+        while (Date.now() - t0 < 240000) {
+          const f = cp.frames().find(fr => fr.url().includes(match));
+          if (f) { try { if (await f.evaluate(() => window.__refReady === true)) return; } catch (e) {} }
+          await cp.waitForTimeout(1000);
+        }
+        throw new Error('frame ' + match + ' not ready in 240s');
+      };
+      await waitReady('model=pub');
+      await waitReady('model=hd');
+      await cp.waitForTimeout(1200);
+      const via = await snap(cp, path.join(OUT, 'compare-published-vs-hd.png'));
+      result.shots.push({ name: 'compare-published-vs-hd', file: 'compare-published-vs-hd.png', via });
+      result.checks.compareFrames = await cp.evaluate(() => [...document.querySelectorAll('iframe')].map(fr => { try { const i = fr.contentWindow.__refInfo; return i ? { model: i.model, tris: i.tris, parts: i.parts, quality: i.quality, ready: !!fr.contentWindow.__refReady } : { ready: false }; } catch (e) { return { ready: false, err: String(e && e.message || e) }; } }));
+    } catch (e) { result.checks.compareError = String(e && e.message || e).slice(0, 300); }
     finally { await cp.close(); }
   } else result.checks.hd = 'heart-hd.json missing in the repo';
 
@@ -64,7 +105,7 @@ if (browser) {
     await vp.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&from=heart/acute-coronary-syndrome/definition&lang=en', GO);
     await vp.waitForFunction('window.__engine && window.__engine.disease && window.__engine.organ', null, { timeout: 120000 });
     await vp.waitForTimeout(1200);
-    await vp.screenshot({ path: path.join(OUT, 'viewer-acs.png') }); result.shots.push({ name: 'viewer-acs', file: 'viewer-acs.png' });
+    const via = await snap(vp, path.join(OUT, 'viewer-acs.png')); result.shots.push({ name: 'viewer-acs', file: 'viewer-acs.png', via });
     result.checks.viewer = await vp.evaluate(() => {
       const eng = window.__engine, tl = document.getElementById('timeline');
       const out = { tris: eng.organ.tris, parts: eng.parts.size, quality: eng.quality };
@@ -77,7 +118,7 @@ if (browser) {
     });
     const cb = await vp.$('#bCompare'); if (cb) { await cb.click(); await vp.waitForTimeout(1500); }
     result.checks.compareAfter = await vp.evaluate(() => ({ paneBVisible: !document.getElementById('paneB').hidden, labelB: document.getElementById('labB').textContent }));
-    await vp.screenshot({ path: path.join(OUT, 'viewer-acs-compare.png') }); result.shots.push({ name: 'viewer-acs-compare', file: 'viewer-acs-compare.png' });
+    const via2 = await snap(vp, path.join(OUT, 'viewer-acs-compare.png')); result.shots.push({ name: 'viewer-acs-compare', file: 'viewer-acs-compare.png', via: via2 });
     result.metrics['viewer-acs-high'] = await vp.evaluate(async () => {
       const eng = window.__engine; const ms = []; for (let i = 0; i < 30; i++) { const t0 = performance.now(); eng.render(); ms.push(performance.now() - t0); }
       const a = ms.slice(5).sort((x, y) => x - y), avg = a.reduce((s, v) => s + v, 0) / a.length, p95 = a[Math.floor(a.length * 0.95)];
@@ -91,9 +132,9 @@ if (browser) {
     await mp.goto(base + '/batinah3d/viewer.html?section=heart&disease=acute-coronary-syndrome&lang=en', GO);
     await mp.waitForFunction('window.__engine && window.__engine.disease', null, { timeout: 120000 });
     await mp.waitForTimeout(800);
-    await mp.screenshot({ path: path.join(OUT, 'viewer-acs-390.png') }); result.shots.push({ name: 'viewer-acs-390', file: 'viewer-acs-390.png' });
+    const via = await snap(mp, path.join(OUT, 'viewer-acs-390.png')); result.shots.push({ name: 'viewer-acs-390', file: 'viewer-acs-390.png', via });
     result.checks.viewer390 = await mp.evaluate(() => { const tl = document.getElementById('timeline'); return { timelineClipped: !!tl && tl.scrollWidth > tl.clientWidth + 2, scrollWidth: document.documentElement.scrollWidth, clientWidth: document.documentElement.clientWidth }; });
-  } catch (e) { result.checks.viewer390Error = String(e && e.message || e).slice(0, 200); }
+  } catch (e) { result.checks.viewer390Error = String(e && e.message || e).slice(0, 300); }
   finally { await mp.close(); }
   await browser.close();
 }
@@ -101,7 +142,7 @@ srv.close();
 fs.writeFileSync(path.join(OUT, 'metrics.json'), JSON.stringify(result, null, 2));
 const L = ['# 3D compare package (Phase A)', '', 'Generated: ' + result.at, ''];
 if (result.fatal) L.push('**Fatal:** ' + result.fatal, '');
-if (result.shots.length) L.push('## Screenshots', ...result.shots.map(s => '- `' + s.file + '` — ' + s.name), '');
+if (result.shots.length) L.push('## Screenshots', ...result.shots.map(s => '- `' + s.file + '` — ' + s.name + (s.via === 'canvas' ? ' (canvas PNG fallback — compositor screenshot timed out)' : '')), '');
 L.push('## Metrics (SwiftShader headless — relative timings, not phone FPS)', '```json', JSON.stringify(result.metrics, null, 2), '```', '', '## Viewer checks', '```json', JSON.stringify(result.checks, null, 2), '```', '');
 if (result.consoleErrors.length) L.push('## Console errors', ...result.consoleErrors.slice(0, 15).map(e => '- ' + e), '');
 if (!result.shots.length) L.push('**Headless WebGL did not run in this environment** — no PNGs were produced. Open `batinah3d/scene-ref.html` (and `scene-compare.html`) in a browser and press “Save PNG”.');
