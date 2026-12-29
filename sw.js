@@ -1,6 +1,8 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.4.21';
+var VER = 'batinah-shell-v1.5.0';
 var IMG_CACHE = 'batinah-img-v1';
+// نطاقات الصور التي تُخزَّن في كاش الصور (ويكيميديا + Open-i)
+var IMG_HOSTS = ['upload.wikimedia.org', 'thumb.wikimedia.org', 'openi.nlm.nih.gov'];
 var SHELL = [
   './',
   './index.html',
@@ -25,7 +27,6 @@ var SHELL = [
   './data/fluids.json',
   './data/emergency.json',
   './data/cases.json',
-  './data/_template.json',
   './batinah3d/viewer.html',
   './batinah3d/engine.js',
   './batinah3d/vendor/three.module.min.js',
@@ -34,10 +35,18 @@ var SHELL = [
   './batinah3d/animations/chest.json'
 ];
 
+// تثبيت القشرة: كل مورد يُخزَّن لحاله — فشل ملف واحد لا يُسقط التثبيت كله، والخطأ يُطبع ولا يُكتَم
 self.addEventListener('install', function (e) {
   e.waitUntil(
     caches.open(VER).then(function (c) {
-      return c.addAll(SHELL.map(function (u) { return new Request(u, { cache: 'reload' }); }));
+      return Promise.all(SHELL.map(function (u) {
+        return fetch(new Request(u, { cache: 'reload' })).then(function (res) {
+          if (!res || !res.ok) throw new Error('HTTP ' + (res ? res.status : 'none'));
+          return c.put(u, res);
+        }).catch(function (err) {
+          console.warn('[batinah sw] لم يُخزَّن:', u, err && err.message);
+        });
+      }));
     }).then(function () { return self.skipWaiting(); })
   );
 });
@@ -56,8 +65,8 @@ self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
-  // صور ويكيميديا: كاش-أولاً حتى يبقى معرض الصور شغّالاً أوفلاين بعد أول فتح
-  if (url.hostname === 'upload.wikimedia.org' || url.hostname === 'thumb.wikimedia.org') {
+  // صور ويكيميديا و Open-i: كاش-أولاً حتى يبقى معرض الصور شغّالاً أوفلاين بعد أول فتح
+  if (IMG_HOSTS.indexOf(url.hostname) >= 0) {
     e.respondWith(
       caches.open(IMG_CACHE).then(function (c) {
         return c.match(req).then(function (hit) {
