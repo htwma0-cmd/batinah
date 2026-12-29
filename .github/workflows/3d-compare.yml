@@ -1,0 +1,43 @@
+name: 3d-compare
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 3d-compare
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Timeline CSS fix for viewer
+        run: node scripts/fix_viewer_3d.mjs
+      - name: Fetch heart-hd.json from heart-texture branch (compare only, not wired into the app)
+        run: |
+          if [ ! -f batinah3d/assets/heart-hd.json ]; then
+            curl -fsSL https://raw.githubusercontent.com/htwma0-cmd/batinah/batinah3d/heart-texture/batinah3d/assets/heart-hd.json -o batinah3d/assets/heart-hd.json && ls -la batinah3d/assets/heart-hd.json || echo "heart-hd.json unavailable"
+          fi
+      - name: Search index checks (Killip, Arabic term, aliases)
+        run: node scripts/check_search.mjs
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y >/dev/null 2>&1 || true
+          npm i --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Shoot 3D comparison package
+        run: node scripts/shots_3d.mjs
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f results/3d-compare batinah3d/assets/heart-hd.json batinah3d/viewer.html 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "3d-compare: PNGs (published high/balanced/performance, hd, viewer ACS) + metrics"; git push; fi
