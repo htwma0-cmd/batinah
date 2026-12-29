@@ -25,7 +25,7 @@ for (const s of secs) {
       if (Array.isArray(ref)) { if (ref.length !== 3 || !ref.every(x => typeof x === 'number')) errors.push(s.id + '/' + did + ' ' + where + ': bad coord ' + JSON.stringify(ref)); return; }
       if (typeof ref !== 'string') { errors.push(s.id + '/' + did + ' ' + where + ': bad ref'); return; }
       if (ref.startsWith('mark:')) { if (!(ref.slice(5) in marks)) errors.push(s.id + '/' + did + ' ' + where + ': unknown mark ' + ref); return; }
-      const m = /^(\\w+)(~)?(?:@([\\d.]+)-([\\d.]+))?$/.exec(ref);
+      const m = /^([A-Za-z0-9_]+)(~)?(?:@([0-9.]+)-([0-9.]+))?$/.exec(ref);
       const base = m ? m[1] : ref.split('@')[0].split(':')[0];
       if (!parts.has(base)) { errors.push(s.id + '/' + did + ' ' + where + ': unknown part ' + ref); return; }
       if (ref.includes('@') && !parts.get(base).line) errors.push(s.id + '/' + did + ' ' + where + ': part has no line ' + ref);
@@ -52,7 +52,7 @@ for (const s of secs) {
   cover.push(s.id + ': ' + n + '/' + docS.diseases.length);
 }
 console.log('validate_3d: ' + totalAnim + ' animated diseases · ' + totalStages + ' stages · coverage ' + covA + '/' + covT + ' · ' + errors.length + ' errors');
-console.log('  ' + cover.filter(x => !/: 0\\//.test(x)).join(' | '));
+console.log('  ' + cover.filter(x => x.indexOf(': 0/') !== 0).join(' | '));
 warns.slice(0, 10).forEach(w => console.log('  warn: ' + w));
 errors.slice(0, 30).forEach(e => console.log('  ERROR: ' + e));
 process.exit(errors.length ? 1 : 0);
