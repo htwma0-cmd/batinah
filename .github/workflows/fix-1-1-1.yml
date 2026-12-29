@@ -1,0 +1,27 @@
+name: fix-1-1-1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Apply 1.1.1 app fixes
+        run: |
+          node scripts/fix_1_1_1.mjs
+          node --check app.js
+      - name: Commit app.js when changed
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js
+          if git diff --cached --quiet; then echo "already applied"; else git commit -m "app 1.1.1: SRS due today, share tab + clipboard, wrong-answer list, about link, progress label, sticky toast, image placeholder"; git push; fi
