@@ -61,7 +61,8 @@ const sw = read('sw.js');
 ok(/batinah-shell-v1\.\d+\.\d+/.test(sw), 'sw.js على إصدار batinah-shell محدّث');
 const shellList = [...sw.matchAll(/'(\.[\/][^']*)'/g)].map(m => m[1]).filter(u => u !== './' && !u.startsWith('batinah-shell'));
 for (const u of shellList) ok(fs.existsSync(path.join(ROOT, u.replace('./', ''))), 'sw precache: ' + u);
-ok(shellList.some(u => u === './data/heart.json'), 'sw يخزّن بيانات القلب');
+ok(shellList.some(u => u === './data/indexes/search-index.json') && shellList.some(u => u === './data/indexes/aliases.json'), 'sw يخزّن فهارس البحث والتكرارات');
+ok(!shellList.some(u => u === './data/heart.json') && shellList.length < 26, 'sw لا يحمّل كل الأقسام عند أول زيارة (تخزين كسول: ' + shellList.length + ' ملف)');
 const tpl = readJson('data/_template.json');
 ok(tabKeys.every(k => k in tpl), 'القالب الفارغ فيه الحقول التسعة');
 
