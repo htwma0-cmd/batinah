@@ -1,0 +1,42 @@
+name: build-indexes
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_indexes.mjs'
+      - 'scripts/lib_data.mjs'
+      - 'data/*.json'
+      - 'batinah3d/animations/*.json'
+      - 'data/images/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-indexes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build data/indexes
+        run: node scripts/build_indexes.mjs
+      - name: Commit indexes when they changed
+        run: |
+          git config user.name "batinah-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/indexes
+          if git diff --cached --quiet; then
+            echo "indexes up to date";
+          else
+            git commit -m "data: build indexes (diseases, search-index, aliases)"
+            git push
+          fi
