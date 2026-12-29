@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batinah 3D — reference scene</title>
+<style>
+  html,body{margin:0;height:100%;background:#f3f6fc;color:#0f1b2d;font-family:-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+  body{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px}
+  .stage{width:min(900px,96vw);aspect-ratio:1/1;position:relative;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 42%,#fbfdff,#e4ecf8);border:1px solid rgba(15,27,45,.1)}
+  canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:13px}
+  button,select{font:inherit;min-height:38px;border-radius:12px;border:1px solid rgba(15,27,45,.14);background:#fff;padding:0 12px;font-weight:600;cursor:pointer}
+  button.primary{background:#0f766e;color:#fff;border-color:#0f766e}
+  small{color:#5b6b82}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><canvas id="gl" width="900" height="900"></canvas></div>
+<div class="bar">
+  <button id="shot" class="primary">Save PNG (before/after)</button>
+  <label>Quality <select id="q"><option value="high">High</option><option value="balanced">Balanced</option><option value="performance">Performance</option></select></label>
+  <label>Disease <select id="dis"><option value="">normal heart</option></select></label>
+  <label>Stage <select id="st"><option value="0">0%</option><option value="50">50%</option><option value="100">100%</option></select></label>
+  <button id="spin">Motion</button>
+  <small id="fps">—</small>
+</div>
+<script type="module">
+/* Fixed reference scene: same camera, lighting, background and image size every run,
+   so two screenshots (before/after a rendering change) can be compared directly.
+   Open from the site: batinah3d/scene-ref.html?q=high&disease=acute-coronary-syndrome&stage=50 */
+import { Engine } from './engine.js';
+const $ = id => document.getElementById(id), Q = new URLSearchParams(location.search);
+const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
+try {
+  const man = await json('assets/manifest.json'), anim = await json('animations/heart.json');
+  const dis = Object.fromEntries(Object.entries(anim.diseases).filter(([, d]) => d.organ === 'heart'));
+  $('dis').innerHTML = '<option value="">normal heart</option>' + Object.entries(dis).map(([k, d]) => `<option value="${k}">${d.name.en}</option>`).join('');
+  if (Q.get('disease') && dis[Q.get('disease')]) $('dis').value = Q.get('disease');
+  if (Q.get('stage')) $('st').value = Q.get('stage');
+  if (Q.get('q')) $('q').value = Q.get('q');
+  const eng = new Engine($('gl'), { quality: $('q').value, reducedMotion: true });
+  window.__engine = eng;
+  const organ = man.organs.heart;
+  eng.loadOrgan(organ, man.context);
+  function fixCam() { eng.fitView(false); eng.cam.dist = eng.cam.fit / 1.15; eng.cam.yaw = 25 * Math.PI / 180; eng.cam.pitch = 5 * Math.PI / 180; eng.cam.target.copy(eng.center); eng.invalidate(); }
+  function loadDisease() {
+    const id = $('dis').value;
+    if (id && dis[id]) { eng.setDisease(dis[id]); eng.setStage(+$('st').value, false); } else { eng.setDisease(null); eng.setStage(0, false); }
+    fixCam(); eng.render(); window.__refReady = true;
+  }
+  loadDisease();
+  $('dis').onchange = loadDisease;
+  $('st').onchange = loadDisease;
+  $('q').onchange = () => { eng.setQuality($('q').value); fixCam(); eng.render(); };
+  $('spin').onclick = () => { eng.play(!eng.playing); $('spin').textContent = eng.playing ? 'Motion ❚❚' : 'Motion'; };
+  $('shot').onclick = async () => { const b = await eng.screenshot(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-ref-${$('dis').value || 'normal'}-${$('st').value}-${$('q').value}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+  setInterval(() => { $('fps').textContent = `quality ${eng.quality} · fps ${Math.round(eng.fps || 0)}`; }, 500);
+} catch (e) { document.body.insertAdjacentHTML('beforeend', `<p style="color:#b3261e">${String(e && e.message || e)}</p>`); }
+</script>
+</body>
+</html>
