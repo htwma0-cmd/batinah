@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var APP_VER = '1.0.3';
+  var APP_VER = '1.0.4';
   var LANG_KEY = 'batinah_lang';
 
   var TABS = [
@@ -104,7 +104,7 @@
       langNote: 'Display language: English is the default; Arabic stays one tap away.',
       imagesLoading: 'Loading images…',
       imagesEmpty: 'No images for this disease yet.',
-      imagesCount: '{n} free-licensed images · Wikimedia Commons',
+      imagesCount: '{n} free-licensed images · Wikimedia Commons / Open-i',
       imgCredit: 'Credit: ',
       imgLicense: 'Licence: ',
       imgSource: 'Source page',
@@ -182,7 +182,7 @@
       langNote: 'لغة العرض: الإنجليزية افتراضياً، والعربية بزر واحد.',
       imagesLoading: 'جارٍ تحميل الصور…',
       imagesEmpty: 'لا صور لهذا المرض بعد.',
-      imagesCount: '{n} صورة برخصة حرة · ويكيميديا كومنز',
+      imagesCount: '{n} صورة برخصة حرة · ويكيميديا كومنز و Open-i',
       imgCredit: 'المصدر: ',
       imgLicense: 'الرخصة: ',
       imgSource: 'صفحة المصدر',
@@ -582,6 +582,17 @@
     return html;
   }
 
+  // every string inside a raw record, both languages — so the search matches English and Arabic whatever the UI language is
+  function rawText(v) {
+    var out = [];
+    (function walk(x) {
+      if (x == null) return;
+      if (typeof x === 'string') { out.push(x); return; }
+      if (Array.isArray(x)) { for (var i = 0; i < x.length; i++) walk(x[i]); return; }
+      if (typeof x === 'object') { Object.keys(x).forEach(function (k) { walk(x[k]); }); }
+    })(v);
+    return out.join(' ');
+  }
   function searchAll(q) {
     var nq = norm(q), res = [];
     if (!nq) return res;
@@ -589,11 +600,14 @@
     S.index.sections.forEach(function (s) {
       var doc = S.sections[s.id];
       if (!doc) return;
-      doc.diseases.forEach(function (d) {
+      var rawList = S.raw[s.id] && S.raw[s.id].diseases ? S.raw[s.id].diseases : null;
+      doc.diseases.forEach(function (d, i) {
+        var rd = (rawList && rawList[i] && rawList[i].id === d.id) ? rawList[i] : null;
         var hit = { sid: s.id, d: d, where: '', snippet: '' };
-        if (norm(d.name).indexOf(nq) >= 0 || norm(d.name_en).indexOf(nq) >= 0) { hit.where = 'name'; res.push(hit); return; }
+        var names = norm(rawText([(rd || {}).name, (rd || {}).name_en, d.name, d.name_en]));
+        if (names.indexOf(nq) >= 0) { hit.where = 'name'; res.push(hit); return; }
         if (!d.complete) return;
-        var txt = diseaseText(d);
+        var txt = rd ? rawText(rd) : diseaseText(d);
         var pos = norm(txt).indexOf(nq);
         if (pos >= 0) {
           hit.where = 'content';
@@ -661,8 +675,24 @@
       html = viewHome();
     }
     app.innerHTML = html;
-    try { window.scrollTo(0, 0); } catch (e) {}
+    // the scroll position is kept only when answering a quiz question (the card is re-rendered in place)
+    var keepY = keepScrollTo;
+    keepScrollTo = null;
+    try { window.scrollTo(0, keepY != null ? keepY : 0); } catch (e) {}
+    // the tab strip on a phone is wider than the screen: fade the edge and keep the open tab in view
+    try {
+      var tabsEl = app.querySelector ? app.querySelector('.tabs') : null;
+      if (tabsEl) {
+        if (tabsEl.scrollWidth > tabsEl.clientWidth + 2) {
+          tabsEl.classList.add('scrollable');
+          var onTab = tabsEl.querySelector('.tab.on');
+          if (onTab) tabsEl.scrollLeft = Math.max(0, onTab.offsetLeft - (tabsEl.clientWidth - onTab.offsetWidth) / 2);
+        }
+      }
+    } catch (e) {}
   }
+
+  var keepScrollTo = null;
 
   var toastTimer = null;
   function toast(msg) {
@@ -736,6 +766,8 @@
     },
     pick: function (sid, did, qi, oi) {
       S.picks[sid + '/' + did + ':' + qi] = oi;
+      lsSet('batinah.picks', S.picks);
+      try { keepScrollTo = window.scrollY || window.pageYOffset || 0; } catch (e) { keepScrollTo = 0; }
       render();
     },
     saveNote: function (sid, did, val) {
@@ -751,6 +783,7 @@
     S.lang = getLang();
     applyLang();
     S.notes = lsGet('batinah.notes', {}) || {};
+    S.picks = lsGet('batinah.picks', {}) || {};
     S.theme = lsGet('batinah.theme', null);
     if (!S.theme) {
       S.theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
@@ -767,10 +800,11 @@
     });
     function start() {
       render();
+      // first paint loads the section index only (a few KB); a section's full file is read when it is opened,
+      // and the whole set is loaded only for search or the notes list
       loadIndex().then(function () {
         render();
-        return loadAllSections();
-      }).then(function () { render(); }).catch(function () {
+      }).catch(function () {
         if ($('app')) $('app').innerHTML = topbar(T().appName, null) + '<div class="empty">' + esc(T().loadDataError) + '</div>';
       });
     }
