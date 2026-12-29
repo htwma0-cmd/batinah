@@ -1,5 +1,5 @@
 /* خدمة العمل أوفلاين — تطبيق الباطنة */
-var VER = 'batinah-shell-v1.5.0';
+var VER = 'batinah-shell-v1.6.0';
 var IMG_CACHE = 'batinah-img-v1';
 // نطاقات الصور التي تُخزَّن في كاش الصور (ويكيميديا + Open-i)
 var IMG_HOSTS = ['upload.wikimedia.org', 'thumb.wikimedia.org', 'openi.nlm.nih.gov'];
@@ -7,6 +7,7 @@ var SHELL = [
   './',
   './index.html',
   './style.css',
+  './style-ext.css',
   './app.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -14,6 +15,8 @@ var SHELL = [
   './icons/icon-512-maskable.png',
   './icons/apple-touch-icon.png',
   './data/sections.json',
+  './data/indexes/search-index.json',
+  './data/indexes/aliases.json',
   './data/heart.json',
   './data/chest.json',
   './data/git.json',
@@ -59,6 +62,46 @@ self.addEventListener('activate', function (e) {
       }));
     }).then(function () { return self.clients.claim(); })
   );
+});
+
+// تنزيل قسم كامل للأوفلاين (بيانات + فهرس صور + صوره) عند طلب الصفحة
+self.addEventListener('message', function (e) {
+  var d = e.data || {};
+  if (d.type !== 'cache-section' || !d.sid) return;
+  var port = e.ports && e.ports[0];
+  var sid = String(d.sid).replace(/[^a-z0-9-]/g, '');
+  (async function () {
+    try {
+      var shell = await caches.open(VER);
+      var files = ['./data/' + sid + '.json', './data/images/' + sid + '.json'];
+      for (var i = 0; i < files.length; i++) {
+        var r = await fetch(new Request(files[i], { cache: 'reload' }));
+        if (r && r.ok) await shell.put(files[i], r.clone());
+      }
+      var imgs = {};
+      var ir = await caches.match('./data/images/' + sid + '.json');
+      if (ir && ir.ok) imgs = await ir.json();
+      var imgCache = await caches.open(IMG_CACHE);
+      var list = [];
+      Object.keys(imgs || {}).forEach(function (k) { (imgs[k] || []).forEach(function (rec) { if (rec && rec.thumb) list.push(rec.thumb); }); });
+      var okN = 0;
+      for (var j = 0; j < list.length; j++) {
+        try {
+          var hit = await imgCache.match(list[j]);
+          if (hit) { okN++; continue; }
+          var res = await fetch(list[j]);
+          if (res && (res.ok || res.type === 'opaque')) { await imgCache.put(list[j], res.clone()); okN++; }
+        } catch (x) {}
+      }
+      var msg = { type: 'cached-section', sid: sid, ok: true, images: okN, total: list.length };
+      if (port) port.postMessage(msg);
+      if (e.source) e.source.postMessage(msg);
+    } catch (err) {
+      var bad = { type: 'cached-section', sid: sid, ok: false, error: String(err && err.message || err) };
+      if (port) port.postMessage(bad);
+      if (e.source) e.source.postMessage(bad);
+    }
+  })();
 });
 
 self.addEventListener('fetch', function (e) {
