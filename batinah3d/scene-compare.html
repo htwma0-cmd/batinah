@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batinah 3D — heart compare (published vs HD)</title>
+<style>
+  html,body{margin:0;background:#f3f6fc;color:#0f1b2d;font-family:-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+  body{padding:12px}
+  h1{font-size:16px;margin:0 0 10px}
+  .wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:860px){.wrap{grid-template-columns:1fr}}
+  .cell{background:#fff;border:1px solid rgba(15,27,45,.1);border-radius:18px;padding:10px}
+  .cell h2{font-size:14px;margin:0 0 6px;font-weight:800}
+  .cell small{color:#5b6b82;font-size:12px;display:block;margin-bottom:6px}
+  iframe{width:100%;aspect-ratio:1/1;border:0;border-radius:12px;background:#f3f6fc}
+  p.note{font-size:12px;color:#5b6b82;margin:10px 0 0}
+</style>
+</head>
+<body>
+<h1>Heart model compare — same camera, lighting, background and size</h1>
+<div class="wrap">
+  <div class="cell">
+    <h2>Published heart</h2>
+    <small id="m1">—</small>
+    <iframe id="f1" title="Published heart"></iframe>
+  </div>
+  <div class="cell">
+    <h2>HD heart (heart-hd, experimental)</h2>
+    <small id="m2">—</small>
+    <iframe id="f2" title="HD heart"></iframe>
+  </div>
+</div>
+<p class="note">Both frames run scene-ref.html with the same fixed camera (yaw 25°, pitch 5°, zoom 1.15) and the same quality/stage: <code id="ql"></code></p>
+<script>
+/* batinah3d/scene-compare.html?q=high&disease=acute-coronary-syndrome&stage=50 */
+(function () {
+  var Q = new URLSearchParams(location.search);
+  var q = Q.get('q') || 'high', dis = Q.get('disease') || '', st = Q.get('stage') || '0';
+  var tail = '&q=' + encodeURIComponent(q) + (dis ? '&disease=' + encodeURIComponent(dis) : '') + '&stage=' + encodeURIComponent(st);
+  document.getElementById('f1').src = 'scene-ref.html?model=pub' + tail;
+  document.getElementById('f2').src = 'scene-ref.html?model=hd' + tail;
+  document.getElementById('ql').textContent = 'q=' + q + (dis ? ' · disease=' + dis : '') + ' · stage=' + st;
+  fetch('assets/manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+    var h = m.organs.heart;
+    document.getElementById('m1').textContent = h.tris.toLocaleString() + ' triangles · ' + h.parts.length + ' parts';
+  }).catch(function () {});
+  fetch('assets/heart-hd.json').then(function (r) { if (!r.ok) throw new Error(); return r.json(); }).then(function (h) {
+    document.getElementById('m2').textContent = h.tris.toLocaleString() + ' triangles · ' + h.parts.length + ' structures';
+  }).catch(function () { document.getElementById('m2').textContent = 'heart-hd.json is not in the repo yet'; });
+})();
+</script>
+</body>
+</html>
