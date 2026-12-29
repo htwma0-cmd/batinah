@@ -2,7 +2,7 @@
    World units are centimetres: +x patient's left, +y up, +z front. */
 import * as THREE from './vendor/three.module.min.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 const MAXS = 6;            // lesion spots per part
 const MAXFINE = 400;       // extra triangles allowed around lesions
 const ROUTES = 4, PARTICLES = 420, PATH = 48;
@@ -10,6 +10,25 @@ const V3 = THREE.Vector3;
 const lerp = (a, b, t) => a + (b - a) * t;
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const ease = t => t * t * (3 - 2 * t);
+
+/* ---------- quality levels (Phase A) ---------- */
+const QUALITY = {
+  high: { dpr: 1.5, shadow: true, env: 0.5 },
+  balanced: { dpr: 1.25, shadow: false, env: 0.32 },
+  performance: { dpr: 1, shadow: false, env: 0 }
+};
+const QKEY = 'batinah3d.quality';
+
+/* per-part surface class: roughness / clearcoat / clearcoat roughness / env strength */
+function surfaceOf(p) {
+  const id = String(p.id || '');
+  if (/valve|^mitral$|^tricuspid$/.test(id)) return { rough: 0.46, cc: 0.24, ccR: 0.26, env: 0.85 };
+  if (/node$|^his$|^purkinje$/.test(id)) return { rough: 0.5, cc: 0.08, ccR: 0.4, env: 0.6 };
+  if (/(artery|^aorta$|^asc$|^arch$|^desc$|^abd$|^brachio$|^rcca$|^lcca$|^rsca$|^lsca$|^celiac$|^sma$|^ima$|^renal_|^cia|^eia|^fa$|^pa$|^ata$|^pta$|^dpa$|^plantar$|^lca$|^lad$|^lcx$|^rca$|^pulmonary_trunk$|^pulm_veins$|^dpa)/.test(id)) return { rough: 0.38, cc: 0.22, ccR: 0.28, env: 0.8 };
+  if (/(vein|^svc$|^ivc$|^civ|^eiv|^fv$|^dfv$|^atv$|^ptv$|^fibv$|^gsv$|^ssv$|^cardiac_veins$)/.test(id)) return { rough: 0.42, cc: 0.18, ccR: 0.3, env: 0.75 };
+  if (/^pap_|^lv$|^rv$|^la$|^ra$|^diaphragm$/.test(id)) return { rough: 0.58, cc: 0.1, ccR: 0.42, env: 0.55 };
+  return { rough: 0.55, cc: 0.12, ccR: 0.38, env: 0.6 };
+}
 
 export function webglOK() {
   try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; }
@@ -104,11 +123,22 @@ export class Engine {
   constructor(canvas, opts = {}) {
     this.canvas = canvas; this.opts = opts; this.onSelect = opts.onSelect || (() => {}); this.onRender = opts.onRender || (() => {});
     const r = this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-    r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2)); r.setClearColor(0, 0);
+    r.setClearColor(0, 0);
+    r.outputColorSpace = THREE.SRGBColorSpace;
+    r.toneMapping = THREE.ACESFilmicToneMapping;
+    r.toneMappingExposure = 1.02;
+    r.shadowMap.enabled = true;
+    r.shadowMap.type = THREE.PCFSoftShadowMap;
     this.scene = new THREE.Scene(); this.camera = new THREE.PerspectiveCamera(32, 1, 1, 2000);
-    const hemi = new THREE.HemisphereLight(0xfff4ec, 0x50404a, 1.7); this.scene.add(hemi);
-    this.key = new THREE.DirectionalLight(0xffffff, 2.1); this.rim = new THREE.DirectionalLight(0xbfd4ff, .8);
-    this.scene.add(this.key, this.rim, this.key.target, this.rim.target);
+    /* three-point lighting: soft sky hemisphere + warm key + cool fill + cool rim */
+    const hemi = this.hemi = new THREE.HemisphereLight(0xfff6ee, 0x3a4a66, 1.05);
+    this.key = new THREE.DirectionalLight(0xfff2e6, 2.3);
+    this.fill = new THREE.DirectionalLight(0xdbe7ff, 0.55);
+    this.rim = new THREE.DirectionalLight(0xcfe0ff, 0.95);
+    this.key.castShadow = true; this.key.shadow.mapSize.set(1024, 1024);
+    this.key.shadow.bias = -0.0004; this.key.shadow.normalBias = 0.3; this.key.shadow.radius = 4;
+    this.scene.add(hemi, this.key, this.fill, this.rim, this.key.target, this.fill.target, this.rim.target);
+    this.env = null; try { this._makeEnv(); } catch (e) { this.env = null; }
     this.root = new THREE.Group(); this.ctx = new THREE.Group(); this.bodyG = new THREE.Group(); this.ctx.visible = this.bodyG.visible = false; this.scene.add(this.root, this.ctx, this.bodyG);
     this.shared = { uBeat: { value: new THREE.Vector4(0, 0, 0, 0) }, uPulse: { value: 0 }, uCut: { value: new THREE.Vector4(1, 0, 0, 0) }, uMode: { value: 0 }, uD0: { value: 0 }, uMoveC: { value: new V3() } };
     this.parts = new Map(); this.bodyPart = null; this.cut = { on: false, axis: 'x', pos: 50, flip: false }; this.explode = 0;
@@ -116,9 +146,43 @@ export class Engine {
     this.cam = { target: new V3(), yaw: 0, pitch: 0, dist: 40, fit: 40 }; this.goal = null; this.selected = null;
     this._tmp = new V3(); this._tmp2 = new V3(); this._col = new THREE.Color(); this._ray = new THREE.Raycaster(); this._ndc = new THREE.Vector2();
     this._tick = this._tick.bind(this); this._raf = 0; this._last = 0; this.frame = { ms: 0, n: 0 };
+    this.quality = 'high'; this.fps = 0; this._fps = { t0: 0, n: 0, last: 0, warns: 0 };
     this._makeFlow(); this._bind(); this.resize();
+    this.setQuality(this.opts.quality || Engine.preferredQuality(), true);
     this._ro = new ResizeObserver(() => this.resize()); this._ro.observe(canvas.parentElement || canvas);
     canvas.addEventListener('webglcontextlost', this._lost = e => { e.preventDefault(); opts.onLost && opts.onLost(); });
+  }
+
+  static preferredQuality() {
+    let q = null; try { q = localStorage.getItem(QKEY); } catch (e) {}
+    if (q && QUALITY[q]) return q;
+    const mem = (navigator && navigator.deviceMemory) || 4, cores = (navigator && navigator.hardwareConcurrency) || 4;
+    return (mem < 4 || cores <= 4) ? 'balanced' : 'high';
+  }
+  setQuality(q, silent) {
+    if (!QUALITY[q]) q = 'high';
+    const prev = this.quality; this.quality = q; const Q = QUALITY[q];
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, Q.dpr));
+    this.renderer.setSize(this.w || 300, this.h || 300, false);
+    this.renderer.shadowMap.enabled = Q.shadow;
+    this.key.castShadow = Q.shadow;
+    this.scene.environmentIntensity = this.env ? Q.env : 0;
+    if (this.env) this.scene.environment = Q.env > 0 ? this.env : null;
+    if (prev !== q) { for (const p of this.parts.values()) p.mesh.material.needsUpdate = true; try { localStorage.setItem(QKEY, q); } catch (e) {} }
+    if (!silent && prev !== q && this.opts.onQuality) this.opts.onQuality(q);
+    this.invalidate();
+  }
+  _makeEnv() {
+    const pm = new THREE.PMREMGenerator(this.renderer); pm.compileEquirectangularShader();
+    const s = new THREE.Scene();
+    const plane = (c, x, y, z, w, h, rx, ry) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide })); m.position.set(x, y, z); m.rotation.set(rx, ry, 0); s.add(m); return m; };
+    plane(new THREE.Color(3.0, 2.7, 2.3), 0, 7, 2, 10, 10, Math.PI / 2, 0);        // warm soft box above
+    plane(new THREE.Color(0.9, 1.0, 1.25), -8, 2, 1, 8, 9, 0, Math.PI / 2);         // cool fill
+    plane(new THREE.Color(1.6, 1.7, 1.9), 0, 2, -8, 9, 9, 0, 0);                     // rim behind
+    plane(new THREE.Color(0.25, 0.28, 0.34), 0, -6, 0, 14, 14, -Math.PI / 2, 0);     // dim floor
+    const rt = pm.fromScene(s, 0.04);
+    this.env = rt.texture; this.scene.environment = this.env; this.scene.environmentIntensity = QUALITY[this.quality || 'high'].env;
+    pm.dispose();
   }
 
   /* ----- loading ----- */
@@ -126,12 +190,13 @@ export class Engine {
     const u = { uSpot: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uFx: { value: Array.from({ length: MAXS }, () => new THREE.Vector4()) }, uSpotCol: { value: Array.from({ length: MAXS }, () => new THREE.Color()) },
       uInflate: { value: 0 }, uCtr: { value: new V3() }, uScale: { value: new V3(1, 1, 1) }, uMove: { value: new THREE.Vector4(0, 0, 0, 0) }, uBand: { value: new THREE.Vector4(0, 0, 0, 0) }, uAlpha: { value: 1 }, uSel: { value: 0 }, uDens: { value: p.dens || .05 }, uCap: { value: cap ? 1 : 0 } };
     Object.assign(u, this.shared);
-    const m = new THREE.MeshStandardMaterial({ color: p.color, roughness: p.rough || .52, metalness: 0, side: THREE.DoubleSide }); m.forceSinglePass = true;
+    const S = surfaceOf(p);
+    const m = new THREE.MeshPhysicalMaterial({ color: p.color, roughness: p.rough || S.rough, metalness: 0, clearcoat: p.cc === undefined ? S.cc : p.cc, clearcoatRoughness: S.ccR, envMapIntensity: S.env, side: THREE.DoubleSide }); m.forceSinglePass = true;
     m.onBeforeCompile = s => {
       Object.assign(s.uniforms, u);
       s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VERT_HEAD).replace('#include <beginnormal_vertex>', '#include <beginnormal_vertex>' + VERT_NORMAL).replace('#include <begin_vertex>', '#include <begin_vertex>' + VERT_BODY);
       s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>' + FRAG_HEAD).replace('#include <color_fragment>', '#include <color_fragment>' + FRAG_COLOR).replace('#include <opaque_fragment>', FRAG_OUT)
-        .replace('#include <tonemapping_fragment>', '').replace('#include <colorspace_fragment>', 'if (uMode < 0.5) { gl_FragColor = linearToOutputTexel(gl_FragColor); }');
+        .replace('#include <tonemapping_fragment>', 'if (uMode < 0.5) { gl_FragColor.rgb = toneMapping(gl_FragColor.rgb); }').replace('#include <colorspace_fragment>', 'if (uMode < 0.5) { gl_FragColor = linearToOutputTexel(gl_FragColor); }');
     };
     m.customProgramCacheKey = () => 'batinah' + (m.defines && m.defines.CUT !== undefined ? 'C' : '');
     return { m, u };
@@ -152,8 +217,9 @@ export class Engine {
     for (const d of o.parts) { const p = this._mesh(o, d); this.parts.set(d.id, p); this.root.add(p.mesh); if (p.base.opacity > .05) box.union(p.bb); }
     this.box = box; box.getCenter(this.center = new V3()); this.size = box.getSize(new V3()); this.shared.uMoveC.value.copy(this.center);
     if (o.motionCenter) this.shared.uMoveC.value.fromArray(o.motionCenter);
-    for (const p of this.parts.values()) { p.dir.copy(p.c).sub(this.center); const l = p.dir.length() || 1; p.dir.multiplyScalar((.35 + .65 * l / this.size.length()) / l * this.size.length() * .55); const mv = p.def.move; if (mv) p.u.uMove.value.fromArray(mv); }
+    for (const p of this.parts.values()) { p.dir.copy(p.c).sub(this.center); const l = p.dir.length() || 1; p.dir.multiplyScalar((.35 + .65 * l / this.size.length()) / l * this.size.length() * .55); const mv = p.def.move; if (mv) p.u.uMove.value.fromArray(mv); p.mesh.castShadow = p.base.opacity >= .9; p.mesh.receiveShadow = p.base.opacity >= .6; }
     if (context) for (const d of context.parts) { const p = this._mesh(context, d); this.ctx.add(p.mesh); }
+    const R = (this.size.length() || 30) * .72, sc = this.key.shadow.camera; sc.left = -R; sc.right = R; sc.top = R; sc.bottom = -R; sc.near = .5; sc.far = R * 5; sc.updateProjectionMatrix();
     this._routesOff(); this.setCut({ on: false }); this.fitView(false); this._apply(0); this.invalidate();
   }
   loadBody(b) { this._clear(this.bodyG); const p = this.bodyPart = this._mesh(b, b.parts[0]); this.bodySites = b.sites; if (b.shorts) p.u.uBand.value.set(b.shorts[0], b.shorts[1], b.shorts[2], 1); this.bodyG.add(p.mesh); this.bodyBox = p.bb; p.u.uAlpha.value = 1; }
@@ -309,8 +375,10 @@ export class Engine {
   _place() {
     const c = this.cam, cp = Math.cos(c.pitch), p = this.camera.position; p.set(c.target.x + Math.sin(c.yaw) * cp * c.dist, c.target.y + Math.sin(c.pitch) * c.dist, c.target.z + Math.cos(c.yaw) * cp * c.dist);
     this.camera.near = Math.max(.1, c.dist / 60); this.camera.far = c.dist * 5 + 60; this.camera.updateProjectionMatrix(); this.camera.lookAt(c.target); this.camera.updateMatrixWorld();
-    this.key.target.position.copy(c.target); this.rim.target.position.copy(c.target); const e = this.camera.matrixWorld.elements, d = c.dist;
-    this.key.position.set(p.x + (-e[0] * .5 + e[4] * .7) * d, p.y + (-e[1] * .5 + e[5] * .7) * d, p.z + (-e[2] * .5 + e[6] * .7) * d); this.rim.position.set(c.target.x + e[0] * d - e[8] * d, c.target.y + e[1] * d, c.target.z + e[2] * d - e[10] * d);
+    this.key.target.position.copy(c.target); this.fill.target.position.copy(c.target); this.rim.target.position.copy(c.target); const e = this.camera.matrixWorld.elements, d = c.dist;
+    this.key.position.set(p.x + (-e[0] * .5 + e[4] * .7) * d, p.y + (-e[1] * .5 + e[5] * .7) * d, p.z + (-e[2] * .5 + e[6] * .7) * d);
+    this.fill.position.set(p.x + (e[0] * .55 - e[4] * .35) * d, p.y + (e[1] * .55 - e[5] * .35) * d, p.z + (e[2] * .55 - e[6] * .35) * d);
+    this.rim.position.set(c.target.x + e[0] * d - e[8] * d, c.target.y + e[1] * d, c.target.z + e[2] * d - e[10] * d);
   }
   _bind() {
     const c = this.canvas, P = new Map(); let moved = 0, pinch = 0, mx = 0, my = 0; c.style.touchAction = 'none';
@@ -347,7 +415,15 @@ export class Engine {
     if (this.playing || this.coast > 0) { if (!this.playing) this.coast -= dt; this.clock += dt; this._beat(this.clock); for (const r of this.routes) if (r.visible) r.material.uniforms.uT.value = this.clock; more = true; }
     this.render(); this._last = more ? now : 0; this.frame.ms = performance.now() - t0; this.frame.n++; if (more) this.invalidate();
   }
-  render() { this._place(); const px = this.h * this.renderer.getPixelRatio() / (2 * Math.tan(16 * Math.PI / 180)); for (const r of this.routes) if (r.visible) r.material.uniforms.uSize.value = r.userData.cm * px; this.renderer.render(this.scene, this.camera); this.onRender(this); }
+  render() {
+    this._place(); const px = this.h * this.renderer.getPixelRatio() / (2 * Math.tan(16 * Math.PI / 180)); for (const r of this.routes) if (r.visible) r.material.uniforms.uSize.value = r.userData.cm * px; this.renderer.render(this.scene, this.camera);
+    /* FPS window: only counts frames that follow another frame closely (motion), not idle renders */
+    const now = performance.now(), F = this._fps; if (!F.last || now - F.last > 180) { F.t0 = now; F.n = 0; } F.last = now; F.n++; if (F.n >= 24 && now - F.t0 >= 400) {
+      this.fps = F.n * 1000 / (now - F.t0); F.n = 0; F.t0 = now;
+      if (this.quality === 'high' && this.fps < 24) { if (++F.warns >= 2) { F.warns = 0; this.setQuality('balanced'); } } else if (F.warns) F.warns = 0;
+    }
+    this.onRender(this);
+  }
   _beat(t) {
     this.shared.uPulse.value = .5 + .5 * Math.sin(t * 5); const r = this.rhythm, b = this.shared.uBeat.value; if (!r) { b.set(0, 0, 0, 0); return; }
     const T = 60 / (r.hr || 72), amp = r.amp === undefined ? 1 : r.amp; let ph = (t / T) % 1, a = 0, v = 0;
@@ -357,15 +433,16 @@ export class Engine {
     else { a = bump(ph, .12, .12); v = bump(ph, .4, .2); }
     b.set(-.085 * v * amp, -.07 * a, .5 - .5 * Math.cos(t * 2 * Math.PI * (r.rr || 14) / 60), 0);
   }
-  resize() { const e = this.canvas.parentElement || this.canvas, w = e.clientWidth || 300, h = e.clientHeight || 300; if (w === this.w && h === this.h) return; this.w = w; this.h = h; this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2)); this.renderer.setSize(w, h, false); const z = this.cam.fit / this.cam.dist; this.camera.aspect = w / h; this.camera.updateProjectionMatrix(); if (this.box) { const g = this.goal, c = this.cam, y = c.yaw, p = c.pitch, k = this._tmp2.copy(c.target).clone(); this.fitView(false); if (!g) { c.yaw = y; c.pitch = p; c.target.copy(k); c.dist = c.fit / z; } } this.invalidate(); }
+  resize() { const e = this.canvas.parentElement || this.canvas, w = e.clientWidth || 300, h = e.clientHeight || 300; if (w === this.w && h === this.h) return; this.w = w; this.h = h; this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, QUALITY[this.quality].dpr)); this.renderer.setSize(w, h, false); const z = this.cam.fit / this.cam.dist; this.camera.aspect = w / h; this.camera.updateProjectionMatrix(); if (this.box) { const g = this.goal, c = this.cam, y = c.yaw, p = c.pitch, k = this._tmp2.copy(c.target).clone(); this.fitView(false); if (!g) { c.yaw = y; c.pitch = p; c.target.copy(k); c.dist = c.fit / z; } } this.invalidate(); }
   reset() { for (const p of this.parts.values()) { p.user.hidden = false; p.user.alpha = null; } this.explode = 0; this.select(null); this.coast = 0; this.playing = false; this.setCut({ on: false, axis: 'x', pos: 50, flip: false }); this.setStage(0); this.coast = 0; this.shared.uBeat.value.set(0, 0, 0, 0); this.fitView(true); }
   screenshot() { this.render(); return new Promise(r => this.canvas.toBlob(r, 'image/png')); }
-  info() { const i = this.renderer.info; return { calls: i.render.calls, triangles: i.render.triangles, geometries: i.memory.geometries, textures: i.memory.textures, programs: i.programs.length }; }
+  info() { const i = this.renderer.info; return { calls: i.render.calls, triangles: i.render.triangles, geometries: i.memory.geometries, textures: i.memory.textures, programs: i.programs.length, quality: this.quality, fps: this.fps }; }
 
   /* ----- simulated imaging: drawn from the current state of the model, never a patient's image ----- */
   imaging(spec, cv) {
     const g = cv.getContext('2d'); if (spec.type === 'ECG') return drawECG(g, cv.width, cv.height, spec);
     const W = cv.width, H = cv.height, xr = spec.type === 'XRAY', r = this.renderer; const st = { on: this.cut.on, axis: this.cut.axis, pos: this.cut.pos, flip: this.cut.flip, through: this.cut.through || null, keep: this.cut.keep || null, offset: this.cut.offset || 0 }, cam = this.camera, cs = this.cam, keep = [cs.dist, cs.yaw, cs.pitch, cs.target.clone(), cam.aspect];
+    const env0 = this.scene.environment, envI = this.scene.environmentIntensity; this.scene.environment = null; /* imaging reads raw density, no environment light */
     const wide = this.ctx.children.length > 0 && spec.type !== 'US' && spec.context !== false, box = wide ? this._ctxBox() : this.box, s = box.getSize(new V3()), axis = spec.axis || (xr ? 'z' : 'y');
     this.ctx.visible = wide; const seen = []; for (const p of this.parts.values()) { seen.push(p.mesh.visible, p.mesh.material.transparent, p.u.uDens.value); const o = spec.density && spec.density[p.id]; p.u.uDens.value = o !== undefined ? o : xr ? (p.def.xr === undefined ? p.def.dens || .05 : p.def.xr) : p.def.dens || .05; const solid = p.u.uCap.value > 0 || p.def.closed; p.mesh.visible = solid && p.u.uDens.value !== 0 && (xr && p.def.xr > 0 && !p.def.only || p.u.uAlpha.value > .02); } const cd = this.ctx.children.map(m => m.visible), hd = (spec.hide || []).concat(this.organ.ctxHide || []); for (const m of this.ctx.children) if (hd.includes(m.name)) m.visible = false;
     const list = [...this.parts.values()].map(p => p.mesh).concat(wide ? this.ctx.children : []); const rv = this.root.visible, bv = this.bodyG.visible; this.root.visible = true; this.bodyG.visible = false; const fl = this.routes.map(q => q.visible); this.routes.forEach(q => { q.visible = false; });
@@ -378,7 +455,7 @@ export class Engine {
     r.setRenderTarget(rt); r.clear(); r.render(this.scene, cam); const buf = this._buf && this._buf.length === W * H * 4 ? this._buf : (this._buf = new Uint16Array(W * H * 4)); r.readRenderTargetPixels(rt, 0, 0, W, H, buf); r.setRenderTarget(null);
     let mark = spec.mark ? this.resolve(spec.mark) : null; if (mark && !xr) { const c = this.shared.uCut.value; if (Math.abs(mark.x * c.x + mark.y * c.y + mark.z * c.z - c.w) > 2.5) mark = null; } if (mark) mark.project(cam); const blobs = (spec.opac || []).map(b => { const p = this.resolve(b.at, false), e = cam.matrixWorld.elements, q = p.clone(); q.x += e[0] * b.r; q.y += e[1] * b.r; q.z += e[2] * b.r; p.project(cam); q.project(cam); return { x: (p.x * .5 + .5) * W, y: (.5 - p.y * .5) * H, r: Math.abs(q.x - p.x) * .5 * W, v: b.v, sy: b.sy || 1, flat: b.flat || 0 }; }); this.ctx.children.forEach((m, k) => { m.visible = cd[k]; });
     this.shared.uMode.value = 0; let i = 0; for (const p of this.parts.values()) { p.mesh.visible = seen[i++]; p.mesh.material.transparent = seen[i++]; p.u.uDens.value = seen[i++]; } for (const m of list) { m.material.blending = THREE.NormalBlending; m.material.depthTest = true; }
-    this.root.visible = rv; this.bodyG.visible = bv; this.ctx.visible = false; this.routes.forEach((q, k) => { q.visible = fl[k]; }); this.explode = ex; if (sel) sel.u.uSel.value = 1; this.setCut(st); [cs.dist, cs.yaw, cs.pitch] = keep; cs.target.copy(keep[3]); cam.aspect = keep[4]; this._apply(this.t); this._place(); this.invalidate();
+    this.root.visible = rv; this.bodyG.visible = bv; this.ctx.visible = false; this.routes.forEach((q, k) => { q.visible = fl[k]; }); this.explode = ex; if (sel) sel.u.uSel.value = 1; this.setCut(st); [cs.dist, cs.yaw, cs.pitch] = keep; cs.target.copy(keep[3]); cam.aspect = keep[4]; this.scene.environment = env0; this.scene.environmentIntensity = envI; this._apply(this.t); this._place(); this.invalidate();
     const im = g.createImageData(W, H), d = im.data, h2f = THREE.DataUtils.fromHalfFloat, us = spec.type === 'US', mri = spec.type === 'MRI'; let sd = 11;
     const N = W * H, F = this._F && this._F.length === N ? this._F : (this._F = new Float32Array(N)), O = this._O && this._O.length === N ? this._O.fill(0) : (this._O = new Uint8Array(N)); for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) F[y * W + x] = h2f(buf[((H - 1 - y) * W + x) * 4]);
     let gain = .55; if (xr) { const srt = Float32Array.from(F).sort(); gain = 1.9 / Math.max(.2, srt[N * .985 | 0]); }
@@ -396,7 +473,7 @@ export class Engine {
     return true;
   }
   _ctxBox() { const b = new THREE.Box3(); for (const m of this.ctx.children) b.union(m.geometry.boundingBox); return b; }
-  dispose() { this._dead = true; cancelAnimationFrame(this._raf); (this._off || []).forEach(f => f()); this._ro.disconnect(); this.canvas.removeEventListener('webglcontextlost', this._lost); this._clear(this.root); this._clear(this.ctx); this._clear(this.bodyG); this.flowGeo.dispose(); this.routes.forEach(r => r.material.dispose()); if (this._rt) this._rt.dispose(); this.renderer.dispose(); }
+  dispose() { this._dead = true; cancelAnimationFrame(this._raf); (this._off || []).forEach(f => f()); this._ro.disconnect(); this.canvas.removeEventListener('webglcontextlost', this._lost); this._clear(this.root); this._clear(this.ctx); this._clear(this.bodyG); this.flowGeo.dispose(); this.routes.forEach(r => r.material.dispose()); if (this._rt) this._rt.dispose(); if (this.env) this.env.dispose(); this.renderer.dispose(); }
 }
 
 /* ---------- schematic ECG ---------- */
