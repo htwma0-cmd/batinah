@@ -19,19 +19,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Remove stale mcq4 chunk files (bad transfer; will be replaced by a single file)
-        run: rm -f data/patches/mcq4-2026-12-29.json.gz.b64.p*
+      - name: Remove superseded mcq4 transfer files (truncated uploads)
+        run: rm -f data/patches/mcq4-2026-12-29.json data/patches/mcq4-2026-12-29.json.gz.b64.p* data/patches/mcq4-2026-12-29.p*.json
       - name: Apply pending data patches (idempotent)
         run: node scripts/apply_data_patches.mjs
+      - name: Balance answer positions (each section <= 35% per slot)
+        run: node scripts/balance_answers.mjs
       - name: Validate 3D animations against the manifest
         run: node scripts/validate_3d.mjs
+      - name: Count MCQ per section
+        run: |
+          node -e "import('./scripts/lib_data.mjs').then(m=>{let t=0;for(const s of m.sections()){const d=m.readJson('data/'+s.id+'.json');let n=0;d.diseases.forEach(x=>n+=(x.mcq||[]).length);t+=n;console.log(s.id,n)}console.log('TOTAL MCQ',t)})"
       - name: Commit patched data
         run: |
           git config user.name "batinah-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data batinah3d/animations
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "data: apply patches (chest 3D 20->60 diseases validated against manifest)"
+          git commit -m "data: apply patches (4th MCQs, answer balance, chest 3D)"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main >/dev/null 2>&1 || git rebase --abort 2>/dev/null || true
             if git push; then exit 0; fi
