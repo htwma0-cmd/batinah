@@ -9,13 +9,13 @@ permissions:
 
 jobs:
   decode:
-    if: hashFiles('ui-staging/app.js.b64') != ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Decode staged files into place
         run: |
+          if [ ! -d ui-staging ]; then echo "nothing staged"; exit 0; fi
           python3 - <<'PY'
           import gzip, base64, os
           pairs = [
