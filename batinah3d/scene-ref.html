@@ -20,6 +20,7 @@
 <div class="bar">
   <button id="shot" class="primary">Save PNG (before/after)</button>
   <label>Quality <select id="q"><option value="high">High</option><option value="balanced">Balanced</option><option value="performance">Performance</option></select></label>
+  <label>Model <select id="model"><option value="pub">Published heart</option><option value="hd">HD heart (heart-hd)</option></select></label>
   <label>Disease <select id="dis"><option value="">normal heart</option></select></label>
   <label>Stage <select id="st"><option value="0">0%</option><option value="50">50%</option><option value="100">100%</option></select></label>
   <button id="spin">Motion</button>
@@ -27,8 +28,8 @@
 </div>
 <script type="module">
 /* Fixed reference scene: same camera, lighting, background and image size every run,
-   so two screenshots (before/after a rendering change) can be compared directly.
-   Open from the site: batinah3d/scene-ref.html?q=high&disease=acute-coronary-syndrome&stage=50 */
+   so two screenshots (before/after a rendering change, or published vs HD heart) can be compared directly.
+   Open from the site: batinah3d/scene-ref.html?q=high&model=pub|hd&disease=acute-coronary-syndrome&stage=50 */
 import { Engine } from './engine.js';
 const $ = id => document.getElementById(id), Q = new URLSearchParams(location.search);
 const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
@@ -39,10 +40,19 @@ try {
   if (Q.get('disease') && dis[Q.get('disease')]) $('dis').value = Q.get('disease');
   if (Q.get('stage')) $('st').value = Q.get('stage');
   if (Q.get('q')) $('q').value = Q.get('q');
+  let model = Q.get('model') === 'hd' ? 'hd' : 'pub';
+  if (Q.get('model')) $('model').value = model;
+  const loadOrgan = async () => {
+    if (model === 'hd') {
+      try { const hd = await json('assets/heart-hd.json'); man.organs.heart = Object.assign({}, hd, { still: man.organs.heart.still }); }
+      catch (e) { console.warn('heart-hd not available: ' + e.message); model = 'pub'; $('model').value = 'pub'; }
+    } else { const m2 = await json('assets/manifest.json'); man.organs.heart = m2.organs.heart; }
+  };
+  await loadOrgan();
   const eng = new Engine($('gl'), { quality: $('q').value, reducedMotion: true });
   window.__engine = eng;
-  const organ = man.organs.heart;
-  eng.loadOrgan(organ, man.context);
+  eng.loadOrgan(man.organs.heart, man.context);
+  window.__refInfo = { model, tris: man.organs.heart.tris, parts: man.organs.heart.parts.length, quality: $('q').value };
   function fixCam() { eng.fitView(false); eng.cam.dist = eng.cam.fit / 1.15; eng.cam.yaw = 25 * Math.PI / 180; eng.cam.pitch = 5 * Math.PI / 180; eng.cam.target.copy(eng.center); eng.invalidate(); }
   function loadDisease() {
     const id = $('dis').value;
@@ -52,10 +62,11 @@ try {
   loadDisease();
   $('dis').onchange = loadDisease;
   $('st').onchange = loadDisease;
-  $('q').onchange = () => { eng.setQuality($('q').value); fixCam(); eng.render(); };
+  $('q').onchange = () => { eng.setQuality($('q').value); fixCam(); eng.render(); window.__refInfo.quality = $('q').value; };
+  $('model').onchange = async () => { model = $('model').value; await loadOrgan(); eng.loadOrgan(man.organs.heart, man.context); window.__refInfo = { model, tris: man.organs.heart.tris, parts: man.organs.heart.parts.length, quality: $('q').value }; loadDisease(); };
   $('spin').onclick = () => { eng.play(!eng.playing); $('spin').textContent = eng.playing ? 'Motion ❚❚' : 'Motion'; };
-  $('shot').onclick = async () => { const b = await eng.screenshot(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-ref-${$('dis').value || 'normal'}-${$('st').value}-${$('q').value}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
-  setInterval(() => { $('fps').textContent = `quality ${eng.quality} · fps ${Math.round(eng.fps || 0)}`; }, 500);
+  $('shot').onclick = async () => { const b = await eng.screenshot(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `batinah-ref-${$('model').value}-${$('dis').value || 'normal'}-${$('st').value}-${$('q').value}.png`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
+  setInterval(() => { $('fps').textContent = `${$('model').value === 'hd' ? 'HD' : 'published'} · quality ${eng.quality} · fps ${Math.round(eng.fps || 0)}`; }, 500);
 } catch (e) { document.body.insertAdjacentHTML('beforeend', `<p style="color:#b3261e">${String(e && e.message || e)}</p>`); }
 </script>
 </body>
