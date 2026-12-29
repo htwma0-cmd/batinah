@@ -32,7 +32,6 @@ var SHELL = [
   './data/cases.json',
   './batinah3d/viewer.html',
   './batinah3d/engine.js',
-  './batinah3d/engine.js',
   './batinah3d/vendor/three.module.min.js',
   './batinah3d/assets/manifest.json',
   './batinah3d/animations/heart.json',
