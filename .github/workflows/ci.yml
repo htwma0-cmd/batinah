@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate 3D animations against the manifest
+        run: node scripts/validate_3d.mjs
+      - name: Build indexes (diseases, search-index, aliases)
+        run: node scripts/build_indexes.mjs
+      - name: Validate data (schema, languages, MCQ, balance, images, ids)
+        run: node scripts/validate_data.mjs
+      - name: DOM and data regression tests
+        run: node tests/dom-test.mjs
