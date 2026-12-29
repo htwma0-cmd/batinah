@@ -6,7 +6,7 @@ import zlib from 'node:zlib';
 const changed = [];
 
 function b64Text(file) {
-  let s = read(file).replace(/^B64\s*\n/, '').replace(/\s+/g, '');
+  const s = read(file).replace(/^B64\s*\n/, '').replace(/\s+/g, '');
   return JSON.parse(zlib.gunzipSync(Buffer.from(s, 'base64')).toString('utf8'));
 }
 
@@ -53,6 +53,21 @@ if (tp && tp.diseases && exists('batinah3d/animations/chest.json')) {
   if (tp.aliases) anim.aliases = Object.assign({}, anim.aliases || {}, tp.aliases);
   if (added) { anim.version = tp.version || anim.version; writeJson('batinah3d/animations/chest.json', anim); }
   changed.push('chest3d: +' + added + ' diseases (total ' + Object.keys(anim.diseases).length + ')');
+}
+
+// 2b) link a ready heart animation to its disease page (rename orphan key, keep the old id as alias)
+if (exists('batinah3d/animations/heart.json')) {
+  const la = readJson('batinah3d/animations/heart.json');
+  const moves = [['pericardial-effusion', 'cardiac-tamponade']];
+  const moved = [];
+  for (const [from, to] of moves) {
+    if (la.diseases[from] && !la.diseases[to]) {
+      la.diseases[to] = la.diseases[from]; delete la.diseases[from];
+      la.aliases = Object.assign({}, la.aliases || {}, { [from]: to });
+      moved.push(from + '->' + to);
+    }
+  }
+  if (moved.length) { writeJson('batinah3d/animations/heart.json', la); changed.push('heart links: ' + moved.join(', ')); }
 }
 
 // 3) repair flow routes with fewer than 2 points (the engine needs at least two)
